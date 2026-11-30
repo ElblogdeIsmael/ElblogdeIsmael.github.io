@@ -1,5 +1,6 @@
 ---
 subject: "Dirección Financiera — Problemas tipo del Parcial 1"
+tema: cambridge
 type: ade
 about: "Lo que cae siempre en la práctica, resuelto paso a paso con casos reales de examen"
 header-includes:

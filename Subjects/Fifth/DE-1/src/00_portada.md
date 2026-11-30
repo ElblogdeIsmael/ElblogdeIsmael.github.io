@@ -1,6 +1,6 @@
 ---
 subject: "Dirección Estratégica de la Empresa I"
-tema: plano
+tema: cleanthesis
 type: ade
 about: "Actividades Prácticas y Casos de Debate"
 header-includes:

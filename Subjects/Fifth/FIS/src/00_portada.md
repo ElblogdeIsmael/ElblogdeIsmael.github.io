@@ -1,6 +1,6 @@
 ---
 subject: "Derecho Fiscal"
-tema: plano
+tema: arsclassica
 type: ade
 about: "Apuntes y Casos Prácticos"
 header-includes:
