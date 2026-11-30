@@ -1,0 +1,119 @@
+% Tema «elegantbook»: inspirado en ElegantBook, depurado hacia un tono formal
+% de manual universitario (sin iconos decorativos ni pestañas recargadas).
+% Tipografía Palatino (newpxtext + newpxmath) + Lato + Inconsolata, con bloques
+% diferenciados por color contenido para definiciones, teoremas y ejercicios.
+\input{preambulos_oficiales/temas/_comun.tex}
+
+% Tipografía Palatino para prosa/fórmulas + Lato en títulos + Inconsolata en código
+\usepackage{newpxtext}
+\let\openbox\relax
+\let\Bbbk\relax
+\usepackage{newpxmath}
+\usepackage[defaultsans,scale=0.92]{lato}
+\setstretch{1.16}
+
+% Paleta editorial estructurada
+\definecolor{ebink}{HTML}{182026}
+\definecolor{ebblue}{HTML}{1B4965}
+\definecolor{ebgreen}{HTML}{1E6B52}
+\definecolor{ebamber}{HTML}{B05E14}
+\definecolor{ebslate}{HTML}{475569}
+\definecolor{ebrule}{HTML}{CBD5E1}
+\color{ebink}
+
+% Geometría estándar de libro didáctico
+\geometry{a4paper,top=26mm,bottom=26mm,left=25mm,right=25mm,headsep=10mm,footskip=14mm}
+\setlength{\headheight}{28pt}
+
+\hypersetup{linkcolor=ebblue,citecolor=ebblue,urlcolor=ebblue}
+
+% Cajas limpias codificadas por función (sin símbolos decorativos)
+\tcbset{ebbox/.style={
+  enhanced,breakable,arc=1.5pt,boxrule=0.45pt,leftrule=3pt,
+  colframe=#1!75!black,colback=#1!5,
+  left=10pt,right=10pt,top=7pt,bottom=7pt,
+  before skip=10pt,after skip=10pt
+}}
+\temaenvolver{definicion}{ebbox=ebgreen}
+\temaenvolver{teorema,proposicion,corolario,propuesta}{ebbox=ebamber}
+\temaenvolver{ejercicio,ejercicioresuelto}{ebbox=ebblue}
+\temaenvolver{ejemplo,solucion,demostracion}{
+  enhanced,breakable,arc=1.5pt,boxrule=0.4pt,leftrule=2pt,
+  colframe=ebrule,colback=ebslate!4,
+  left=10pt,right=10pt,top=6pt,bottom=6pt,before skip=9pt,after skip=9pt
+}
+\temaenvolver{anotacion,nota}{
+  enhanced,breakable,arc=1.5pt,boxrule=0pt,leftrule=2.5pt,
+  colframe=ebblue,colback=ebblue!5,
+  left=10pt,right=10pt,top=6pt,bottom=6pt,before skip=9pt,after skip=9pt,
+  fontupper=\small\color{ebink}
+}
+\ifcsname Shaded\endcsname
+  \ifcsname Highlighting\endcsname
+    \RecustomVerbatimEnvironment{Highlighting}{Verbatim}{commandchars=\\\{\},fontsize=\footnotesize}
+  \fi
+  \renewenvironment{Shaded}{%
+    \begin{tcolorbox}[enhanced,breakable,arc=1.5pt,boxrule=0.4pt,colframe=ebrule,colback=ebslate!4,
+      left=7pt,right=7pt,top=5pt,bottom=5pt,before skip=8pt,after skip=8pt]%
+  }{\end{tcolorbox}}%
+\fi
+
+% Pies de figura/tabla y listas
+\captionsetup{font={small},labelfont={bf,sf,color=ebblue},textfont={color=ebslate},labelsep=colon,justification=centering}
+\setlist[itemize]{label={\color{ebblue}\textbullet},left=1.4em}
+\setlist[enumerate]{label={\color{ebblue}\sffamily\bfseries\arabic*.},left=1.4em}
+
+% Capítulos centrados en sans-serif institucional
+\titleformat{\chapter}[display]
+  {\centering\normalfont}
+  {\sffamily\small\bfseries\color{ebamber}CAPÍTULO \thechapter}
+  {4mm}
+  {\sffamily\fontsize{24}{28}\selectfont\bfseries\color{ebblue}}
+  [\vspace{3mm}{\color{ebblue}\rule{0.7\textwidth}{0.9pt}}]
+\titleformat{name=\chapter,numberless}[display]
+  {\centering\normalfont}
+  {}
+  {0pt}
+  {\sffamily\fontsize{24}{28}\selectfont\bfseries\color{ebblue}}
+  [\vspace{3mm}{\color{ebblue}\rule{0.5\textwidth}{0.8pt}}]
+\titlespacing*{\chapter}{0pt}{4mm}{10mm}
+
+\titleformat{\section}{\Large\sffamily\bfseries\color{ebblue}}{\thesection}{0.8em}{}
+\titleformat{\subsection}{\large\sffamily\bfseries\color{ebslate}}{\thesubsection}{0.7em}{}
+\titleformat{\subsubsection}{\normalsize\sffamily\bfseries\color{ebink}}{\thesubsubsection}{0.6em}{}
+
+% Encabezados y pies
+\renewcommand{\headrulewidth}{0.5pt}
+\renewcommand{\footrulewidth}{0pt}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{ebblue!55}\leaders\hrule height \headrulewidth\hfill}}
+\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{ebblue}\truncate{\dimexpr\headwidth-2.2cm\relax}{\nouppercase{\leftmark}}}
+\fancyhead[R]{\small\sffamily\bfseries\color{ebblue}\thepage}
+\fancypagestyle{plain}{\fancyhf{}\fancyfoot[C]{\small\sffamily\color{ebslate}\thepage}\renewcommand{\headrulewidth}{0pt}}
+
+% Portada editorial estructurada
+\newcommand\portadatema{\begin{titlepage}\thispagestyle{empty}
+\begin{tikzpicture}[remember picture,overlay]
+  \fill[ebblue] (current page.north west) rectangle ([yshift=-62mm]current page.north east);
+  \fill[ebamber] ([yshift=-62mm]current page.north west) rectangle ([yshift=-64mm]current page.north east);
+
+  \node[anchor=north west,font=\sffamily\small\bfseries\color{white},align=left]
+    at ([xshift=25mm,yshift=-24mm]current page.north west)
+    {UNIVERSIDAD DE GRANADA};
+  \node[anchor=north west,font=\sffamily\small\color{ebrule},align=left]
+    at ([xshift=25mm,yshift=-31mm]current page.north west)
+    {Doble Grado en Ingeniería Informática y ADE · Quinto Curso};
+
+  \node[anchor=south west,font=\sffamily\fontsize{30}{35}\selectfont\bfseries\color{ebblue},text width=155mm,align=flush left]
+    at ([xshift=25mm,yshift=6mm]current page.west) {\asignatura};
+  \node[anchor=north west,font=\large\color{ebslate},text width=152mm,align=flush left]
+    at ([xshift=25mm,yshift=-4mm]current page.west) {\descripcion};
+
+  \draw[ebrule,line width=0.6pt]
+    ([xshift=25mm,yshift=42mm]current page.south west) -- ([xshift=-25mm,yshift=42mm]current page.south east);
+  \node[anchor=south west,font=\sffamily\bfseries\normalsize\color{ebink}]
+    at ([xshift=25mm,yshift=29mm]current page.south west) {Ismael Sallami Moreno};
+  \node[anchor=south west,font=\sffamily\small\color{ebslate}]
+    at ([xshift=25mm,yshift=22mm]current page.south west) {elblogdeismael.github.io};
+\end{tikzpicture}
+\end{titlepage}}

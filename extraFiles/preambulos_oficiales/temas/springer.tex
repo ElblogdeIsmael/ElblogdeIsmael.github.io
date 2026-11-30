@@ -1,0 +1,118 @@
+% Tema «springer»: inspirado en monografías técnicas de Springer (modelo
+% «Computer Vision: Algorithms and Applications» de Richard Szeliski).
+% Tipografía Times (newtxtext + newtxmath), azul marino institucional (#0F3D6E),
+% aperturas de capítulo alineadas a la derecha y bloques técnicos sobrios.
+\input{preambulos_oficiales/temas/_comun.tex}
+
+% Tipografía Times editorial y matemáticas sincronizadas
+\usepackage{newtxtext}
+\let\openbox\relax
+\let\Bbbk\relax
+\usepackage{newtxmath}
+\setstretch{1.16}
+
+% Paleta Springer
+\definecolor{spink}{HTML}{1A1A1A}
+\definecolor{spblue}{HTML}{0F3D6E}
+\definecolor{spdeep}{HTML}{092747}
+\definecolor{spgray}{HTML}{5A6577}
+\definecolor{spbg}{HTML}{F4F7FB}
+\definecolor{sprule}{HTML}{C7D3E3}
+\color{spink}
+
+% Geometría estándar de manual técnico
+\geometry{a4paper,top=26mm,bottom=26mm,left=26mm,right=26mm,headsep=10mm,footskip=14mm}
+\setlength{\headheight}{28pt}
+
+\hypersetup{linkcolor=spblue,citecolor=spblue,urlcolor=spblue}
+
+% Cajas técnicas con fondo azulado muy tenue y filetes finos
+\tcbset{spbox/.style={
+  enhanced,breakable,sharp corners,boxrule=0pt,frame hidden,
+  colback=spbg,borderline west={2.2pt}{0pt}{spblue},
+  left=10pt,right=10pt,top=7pt,bottom=7pt,
+  before skip=10pt,after skip=10pt
+}}
+\temaenvolver{teorema,proposicion,corolario,propuesta}{spbox}
+\temaenvolver{definicion,ejercicio,ejercicioresuelto}{
+  enhanced,breakable,sharp corners,boxrule=0pt,frame hidden,
+  colback=spbg,borderline north={0.5pt}{0pt}{spblue!55},borderline south={0.5pt}{0pt}{spblue!55},
+  left=10pt,right=10pt,top=7pt,bottom=7pt,before skip=10pt,after skip=10pt
+}
+\temaenvolver{ejemplo,solucion,demostracion}{
+  blanker,breakable,borderline west={1pt}{-8pt}{sprule},
+  before skip=9pt,after skip=9pt
+}
+\temaenvolver{anotacion,nota}{
+  enhanced,breakable,sharp corners,boxrule=0pt,frame hidden,
+  colback=spbg,borderline west={1.5pt}{0pt}{spgray},
+  left=10pt,right=10pt,top=6pt,bottom=6pt,before skip=9pt,after skip=9pt,
+  fontupper=\small\color{spink}
+}
+\ifcsname Shaded\endcsname
+  \renewenvironment{Shaded}{%
+    \begin{tcolorbox}[enhanced,breakable,sharp corners,boxrule=0.4pt,colframe=sprule,colback=spbg,
+      left=8pt,right=8pt,top=5pt,bottom=5pt,before skip=8pt,after skip=8pt]%
+  }{\end{tcolorbox}}%
+\fi
+
+% Pies de figura/tabla y listas
+\captionsetup{font={small},labelfont={bf,color=spblue},textfont={color=spgray},labelsep=colon,justification=centering}
+\setlist[itemize]{label={\color{spblue}\textbullet},left=1.4em}
+\setlist[enumerate]{label={\color{spblue}\bfseries\arabic*.},left=1.4em}
+
+% Capítulos alineados a la derecha estilo Springer Szeliski
+\titleformat{\chapter}[display]
+  {\raggedleft\normalfont}
+  {\LARGE\color{spgray}Capítulo \thechapter}
+  {4mm}
+  {\fontsize{25}{29}\selectfont\bfseries\color{spdeep}}
+  [\vspace{3mm}{\color{spblue}\rule{\textwidth}{0.9pt}}]
+\titleformat{name=\chapter,numberless}[display]
+  {\raggedleft\normalfont}
+  {}
+  {0pt}
+  {\fontsize{25}{29}\selectfont\bfseries\color{spdeep}}
+  [\vspace{3mm}{\color{spblue}\rule{\textwidth}{0.9pt}}]
+\titlespacing*{\chapter}{0pt}{4mm}{10mm}
+
+\titleformat{\section}{\Large\bfseries\color{spblue}}{\thesection}{0.8em}{}
+\titleformat{\subsection}{\large\bfseries\color{spdeep}}{\thesubsection}{0.7em}{}
+\titleformat{\subsubsection}{\normalsize\bfseries\color{spgray}}{\thesubsubsection}{0.6em}{}
+
+% Encabezados sobrios con línea fina
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\footrulewidth}{0pt}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{sprule}\leaders\hrule height \headrulewidth\hfill}}
+\fancyhf{}
+\fancyhead[L]{\small\color{spgray}\truncate{\dimexpr\headwidth-2.2cm\relax}{\nouppercase{\leftmark}}}
+\fancyhead[R]{\small\bfseries\color{spblue}\thepage}
+\fancypagestyle{plain}{\fancyhf{}\fancyfoot[R]{\small\color{spgray}\thepage}\renewcommand{\headrulewidth}{0pt}}
+
+% Portada monográfica Springer con banda lateral sobria
+\newcommand\portadatema{\begin{titlepage}\thispagestyle{empty}
+\begin{tikzpicture}[remember picture,overlay]
+  \fill[spblue] (current page.south west) rectangle ([xshift=14mm]current page.north west);
+  \fill[spdeep] ([xshift=14mm]current page.south west) rectangle ([xshift=16mm]current page.north west);
+
+  \node[anchor=north west,font=\small\scshape\color{spgray},align=left]
+    at ([xshift=28mm,yshift=-26mm]current page.north west)
+    {monografía docente · quinto curso\\doble grado en ingeniería informática y ade};
+  \node[anchor=north east,font=\small\bfseries\color{spblue}]
+    at ([xshift=-24mm,yshift=-26mm]current page.north east) {UGR};
+
+  \node[anchor=south west,font=\fontsize{30}{35}\selectfont\bfseries\color{spdeep},text width=152mm,align=flush left]
+    at ([xshift=28mm,yshift=14mm]current page.west) {\asignatura};
+  \draw[spblue,line width=1.1pt]
+    ([xshift=28mm,yshift=5mm]current page.west) -- ([xshift=-24mm,yshift=5mm]current page.east);
+  \node[anchor=north west,font=\large\color{spgray},text width=150mm,align=flush left]
+    at ([xshift=28mm,yshift=-3mm]current page.west) {\descripcion};
+
+  \draw[sprule,line width=0.5pt]
+    ([xshift=28mm,yshift=42mm]current page.south west) -- ([xshift=-24mm,yshift=42mm]current page.south east);
+  \node[anchor=south west,font=\normalsize\bfseries\color{spink}]
+    at ([xshift=28mm,yshift=29mm]current page.south west) {Ismael Sallami Moreno};
+  \node[anchor=south west,font=\small\color{spgray}]
+    at ([xshift=28mm,yshift=22mm]current page.south west) {Universidad de Granada · elblogdeismael.github.io};
+\end{tikzpicture}
+\end{titlepage}}

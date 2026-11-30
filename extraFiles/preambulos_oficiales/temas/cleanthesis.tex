@@ -1,0 +1,102 @@
+% Tema «cleanthesis»: inspirado en CleanThesis (Ricardo Langner) y los estilos
+% clásicos de Memoir. Combina XCharter en prosa (serif de alta legibilidad),
+% Lato en títulos y metadatos, tinta antracita y acento azul acero (#1D5B8A).
+\input{preambulos_oficiales/temas/_comun.tex}
+
+% Tipografía: XCharter en cuerpo + Lato en títulos + Inconsolata en código
+\usepackage[scaled=0.98]{XCharter}
+\usepackage[defaultsans,scale=0.92]{lato}
+\setstretch{1.16}
+
+% Paleta minimalista contemporánea
+\definecolor{ctink}{HTML}{1E242B}
+\definecolor{ctblue}{HTML}{1D5B8A}
+\definecolor{ctgray}{HTML}{64748B}
+\definecolor{ctbg}{HTML}{F8FAFC}
+\definecolor{ctrule}{HTML}{CBD5E1}
+\color{ctink}
+
+% Geometría equilibrada
+\geometry{a4paper,top=26mm,bottom=28mm,left=27mm,right=27mm,headsep=10mm,footskip=15mm}
+\setlength{\headheight}{28pt}
+
+\hypersetup{linkcolor=ctblue,citecolor=ctblue,urlcolor=ctblue}
+
+% Cajas minimalistas con filete izquierdo limpio
+\tcbset{ctbox/.style={
+  enhanced,breakable,sharp corners,boxrule=0pt,frame hidden,
+  colback=ctbg,borderline west={2pt}{0pt}{#1},
+  left=10pt,right=10pt,top=7pt,bottom=7pt,
+  before skip=10pt,after skip=10pt
+}}
+\temaenvolver{teorema,proposicion,corolario,propuesta,definicion}{ctbox=ctblue}
+\temaenvolver{ejercicio,ejercicioresuelto}{ctbox=ctblue!65}
+\temaenvolver{ejemplo,solucion,demostracion}{ctbox=ctgray!60}
+\temaenvolver{anotacion,nota}{
+  enhanced,breakable,sharp corners,boxrule=0pt,frame hidden,
+  colback=ctblue!5,borderline west={1.5pt}{0pt}{ctblue},
+  left=10pt,right=10pt,top=6pt,bottom=6pt,before skip=9pt,after skip=9pt,
+  fontupper=\small\color{ctink}
+}
+\ifcsname Shaded\endcsname
+  \renewenvironment{Shaded}{%
+    \begin{tcolorbox}[ctbox=ctrule,top=5pt,bottom=5pt]%
+  }{\end{tcolorbox}}%
+\fi
+
+% Pies de figura/tabla y listas
+\captionsetup{font={small},labelfont={bf,sf,color=ctblue},textfont={color=ctgray},labelsep=quad,justification=centering}
+\setlist[itemize]{label={\color{ctblue}\textendash},left=1.4em}
+\setlist[enumerate]{label={\color{ctblue}\sffamily\bfseries\arabic*.},left=1.4em}
+
+% Capítulos estilo CleanThesis: título a la izquierda, barra vertical y numeral a la derecha
+\newcommand\ctchapfmt[1]{%
+  \noindent\begin{minipage}[b]{0.80\textwidth}%
+    \raggedright\sffamily\fontsize{23}{27}\selectfont\bfseries\color{ctink}#1%
+  \end{minipage}\hfill
+  {\color{ctblue}\rule[-4pt]{1pt}{42pt}}\hspace{4mm}%
+  {\sffamily\fontsize{42}{42}\selectfont\color{ctblue}\thechapter}\par\vspace{3mm}%
+}
+\newcommand\ctchapnonumfmt[1]{%
+  \noindent{\sffamily\fontsize{23}{27}\selectfont\bfseries\color{ctink}#1}\par
+  \vspace{2mm}{\color{ctblue}\rule{\textwidth}{0.8pt}}\par\vspace{2mm}%
+}
+\titleformat{\chapter}[display]{\normalfont}{}{0pt}{\ctchapfmt}
+\titleformat{name=\chapter,numberless}[display]{\normalfont}{}{0pt}{\ctchapnonumfmt}
+\titlespacing*{\chapter}{0pt}{4mm}{10mm}
+
+\titleformat{\section}{\Large\sffamily\color{ctblue}}{\color{ctink}\thesection}{0.8em}{}
+\titleformat{\subsection}{\large\sffamily\color{ctink}}{\color{ctblue}\thesubsection}{0.7em}{}
+\titleformat{\subsubsection}{\normalsize\sffamily\bfseries\color{ctgray}}{\thesubsubsection}{0.6em}{}
+
+% Cabecera limpia y pie estilo CleanThesis (folio + barra vertical + sección)
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\fancyhf{}
+\fancyfoot[L]{\small\sffamily\bfseries\color{ctink}\thepage\hspace{3mm}{\color{ctblue}\rule[-2pt]{0.8pt}{11pt}}\hspace{3mm}%
+  {\normalfont\color{ctblue}\truncate{\dimexpr\headwidth-2.2cm\relax}{\nouppercase{\leftmark}}}}
+\fancypagestyle{plain}{\fancyhf{}\fancyfoot[L]{\small\sffamily\bfseries\color{ctink}\thepage}\renewcommand{\headrulewidth}{0pt}}
+
+% Portada minimalista contemporánea sobre blanco
+\newcommand\portadatema{\begin{titlepage}\thispagestyle{empty}
+\begin{tikzpicture}[remember picture,overlay]
+  \draw[ctblue,line width=1.6pt]
+    ([xshift=27mm,yshift=44mm]current page.west) -- ([xshift=27mm,yshift=-32mm]current page.west);
+
+  \node[anchor=north west,font=\sffamily\footnotesize\color{ctgray},align=left]
+    at ([xshift=27mm,yshift=-26mm]current page.north west)
+    {\textls[70]{UNIVERSIDAD DE GRANADA · QUINTO CURSO}\\Doble Grado en Ingeniería Informática y ADE};
+
+  \node[anchor=north west,font=\sffamily\fontsize{30}{35}\selectfont\bfseries\color{ctink},text width=148mm,align=flush left]
+    at ([xshift=34mm,yshift=42mm]current page.west) {\asignatura};
+  \node[anchor=north west,font=\large\itshape\color{ctgray},text width=145mm,align=flush left]
+    at ([xshift=34mm,yshift=-6mm]current page.west) {\descripcion};
+
+  \draw[ctrule,line width=0.5pt]
+    ([xshift=27mm,yshift=42mm]current page.south west) -- ([xshift=-27mm,yshift=42mm]current page.south east);
+  \node[anchor=south west,font=\sffamily\bfseries\normalsize\color{ctink}]
+    at ([xshift=27mm,yshift=29mm]current page.south west) {Ismael Sallami Moreno};
+  \node[anchor=south west,font=\sffamily\small\color{ctgray}]
+    at ([xshift=27mm,yshift=22mm]current page.south west) {elblogdeismael.github.io};
+\end{tikzpicture}
+\end{titlepage}}

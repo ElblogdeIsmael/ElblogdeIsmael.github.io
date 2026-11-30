@@ -1,0 +1,110 @@
+% Tema «cambridge»: inspirado en monografías de Cambridge University Press
+% (modelo «Mathematics for Machine Learning»). Tipografía Libertinus Serif,
+% azul Cambridge (#1B365D), capítulos centrados con filete fino y cajas en
+% gris neutro suave sin bordes estridentes.
+\input{preambulos_oficiales/temas/_comun.tex}
+
+% Tipografía editorial académica Libertinus + Inconsolata
+\usepackage[tt=false]{libertinus}
+\setstretch{1.15}
+
+% Paleta Cambridge
+\definecolor{cmink}{HTML}{111827}
+\definecolor{cmblue}{HTML}{1B365D}
+\definecolor{cmslate}{HTML}{4B5563}
+\definecolor{cmbg}{HTML}{F3F4F6}
+\definecolor{cmrule}{HTML}{CBD5E1}
+\color{cmink}
+
+% Geometría equilibrada de manual universitario
+\geometry{a4paper,top=26mm,bottom=26mm,left=26mm,right=26mm,headsep=10mm,footskip=14mm}
+\setlength{\headheight}{28pt}
+
+\hypersetup{linkcolor=cmblue,citecolor=cmblue,urlcolor=cmblue}
+
+% Cajas con sombreado gris neutro estilo MML
+\tcbset{cmbox/.style={
+  enhanced,breakable,sharp corners,boxrule=0pt,frame hidden,
+  colback=cmbg,left=10pt,right=10pt,top=7pt,bottom=7pt,
+  before skip=10pt,after skip=10pt
+}}
+\temaenvolver{teorema,proposicion,corolario,propuesta}{cmbox,borderline west={2.2pt}{0pt}{cmblue}}
+\temaenvolver{definicion}{cmbox,borderline west={1.5pt}{0pt}{cmblue!75}}
+\temaenvolver{ejercicio,ejercicioresuelto}{cmbox,borderline west={1.5pt}{0pt}{cmslate}}
+\temaenvolver{ejemplo,solucion,demostracion}{cmbox}
+\temaenvolver{anotacion,nota}{
+  enhanced,breakable,sharp corners,boxrule=0pt,frame hidden,
+  colback=cmblue!5,borderline north={0.4pt}{0pt}{cmblue!40},borderline south={0.4pt}{0pt}{cmblue!40},
+  left=10pt,right=10pt,top=6pt,bottom=6pt,before skip=9pt,after skip=9pt,
+  fontupper=\small\color{cmink}
+}
+\ifcsname Shaded\endcsname
+  \renewenvironment{Shaded}{%
+    \begin{tcolorbox}[cmbox,borderline west={1.5pt}{0pt}{cmrule},top=5pt,bottom=5pt]%
+  }{\end{tcolorbox}}%
+\fi
+
+% Pies de figura/tabla y listas
+\captionsetup{font={small},labelfont={bf,color=cmblue},textfont={it,color=cmslate},labelsep=period,justification=centering}
+\setlist[itemize]{label={\color{cmblue}\textbullet},left=1.4em}
+\setlist[enumerate]{label={\color{cmblue}\bfseries\arabic*.},left=1.4em}
+
+% Partes y capítulos estilo Cambridge MML
+\titleformat{\part}[display]
+  {\centering\normalfont}
+  {\small\scshape\color{cmblue}Parte \thepart}
+  {8pt}
+  {\fontsize{24}{28}\selectfont\bfseries\color{cmink}}
+
+\titleformat{\chapter}[display]
+  {\centering\normalfont}
+  {\fontsize{24}{26}\selectfont\bfseries\color{cmblue}\thechapter\\[2mm]\color{cmrule}\rule{\textwidth}{0.6pt}}
+  {6pt}
+  {\fontsize{21}{25}\selectfont\bfseries\color{cmink}}
+\titleformat{name=\chapter,numberless}[display]
+  {\centering\normalfont}
+  {}
+  {0pt}
+  {\fontsize{21}{25}\selectfont\bfseries\color{cmink}}
+  [\vspace{3mm}\color{cmrule}\rule{0.45\textwidth}{0.6pt}]
+\titlespacing*{\chapter}{0pt}{4mm}{11mm}
+
+\titleformat{\section}{\large\bfseries\color{cmink}}{\color{cmblue}\thesection}{0.8em}{}
+\titleformat{\subsection}{\normalsize\bfseries\color{cmblue}}{\thesubsection}{0.7em}{}
+\titleformat{\subsubsection}{\normalsize\bfseries\itshape\color{cmslate}}{\thesubsubsection}{0.6em}{}
+
+% Encabezados limpios sin línea inferior (estilo MML)
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\fancyhf{}
+\fancyhead[L]{\small\color{cmink}\thepage}
+\fancyhead[R]{\small\itshape\color{cmslate}\truncate{\dimexpr\headwidth-2.2cm\relax}{\nouppercase{\leftmark}}}
+\fancypagestyle{plain}{\fancyhf{}\fancyfoot[C]{\small\color{cmslate}\thepage}\renewcommand{\headrulewidth}{0pt}}
+
+% Portada editorial Cambridge sobre blanco
+\newcommand\portadatema{\begin{titlepage}\thispagestyle{empty}
+\begin{tikzpicture}[remember picture,overlay]
+  \fill[cmblue] (current page.north west) rectangle ([yshift=-16mm]current page.north east);
+  \node[anchor=west,font=\small\scshape\color{white}]
+    at ([xshift=26mm,yshift=-8mm]current page.north west)
+    {universidad de granada · doble grado en ingeniería informática y ade};
+  \node[anchor=east,font=\small\scshape\color{cmrule}]
+    at ([xshift=-26mm,yshift=-8mm]current page.north east) {quinto curso};
+
+  \node[anchor=south west,font=\fontsize{30}{35}\selectfont\bfseries\color{cmink},text width=155mm,align=flush left]
+    at ([xshift=26mm,yshift=14mm]current page.west) {\asignatura};
+  \draw[cmblue,line width=1.2pt]
+    ([xshift=26mm,yshift=5mm]current page.west) -- ([xshift=-26mm,yshift=5mm]current page.east);
+  \node[anchor=north west,font=\large\itshape\color{cmslate},text width=152mm,align=flush left]
+    at ([xshift=26mm,yshift=-3mm]current page.west) {\descripcion};
+
+  \draw[cmrule,line width=0.5pt]
+    ([xshift=26mm,yshift=42mm]current page.south west) -- ([xshift=-26mm,yshift=42mm]current page.south east);
+  \node[anchor=south west,font=\normalsize\bfseries\color{cmink}]
+    at ([xshift=26mm,yshift=28mm]current page.south west) {Ismael Sallami Moreno};
+  \node[anchor=south west,font=\small\color{cmslate}]
+    at ([xshift=26mm,yshift=21mm]current page.south west) {elblogdeismael.github.io};
+  \node[anchor=south east,font=\small\scshape\color{cmblue}]
+    at ([xshift=-26mm,yshift=26mm]current page.south east) {manual universitario};
+\end{tikzpicture}
+\end{titlepage}}

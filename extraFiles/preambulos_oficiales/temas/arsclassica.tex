@@ -1,0 +1,118 @@
+% Tema «arsclassica»: inspirado en ClassicThesis (André Miede) y ArsClassica
+% (Lorenzo Pantieri), homenaje a «The Elements of Typographic Style» de
+% Robert Bringhurst. Tipografía Palatino (newpxtext + newpxmath) con cifras
+% elzevirianas, versalitas espaciadas, tinta grafito y acento burdeos.
+\input{preambulos_oficiales/temas/_comun.tex}
+
+% Tipografía: Palatino en texto y matemáticas + Inconsolata en código
+\usepackage[osf]{newpxtext}
+\let\openbox\relax
+\let\Bbbk\relax
+\usepackage{newpxmath}
+\setstretch{1.16}
+
+% Paleta editorial clásica
+\definecolor{acink}{HTML}{1C1C1C}
+\definecolor{acburg}{HTML}{7A1F2B}
+\definecolor{acgray}{HTML}{6B7280}
+\definecolor{acrule}{HTML}{D6D3CD}
+\definecolor{acsoft}{HTML}{FAF9F7}
+\color{acink}
+
+% Geometría clásica aireada con márgenes equilibrados
+\geometry{a4paper,top=28mm,bottom=28mm,left=30mm,right=30mm,headsep=10mm,footskip=14mm}
+\setlength{\headheight}{28pt}
+
+% Enlaces discretos
+\hypersetup{linkcolor=acburg!85!black,citecolor=acburg!85!black,urlcolor=acburg!85!black}
+
+% Cajas sobrias mediante filetes finos en el margen izquierdo
+\tcbset{acfilete/.style={
+  blanker,breakable,borderline west={#1}{-9pt}{acburg},
+  before skip=10pt,after skip=10pt
+}}
+\temaenvolver{teorema,proposicion,corolario,propuesta}{acfilete=1.8pt}
+\temaenvolver{definicion,ejercicio,ejercicioresuelto}{acfilete=0.9pt}
+\temaenvolver{ejemplo,solucion,demostracion}{
+  blanker,breakable,borderline west={0.6pt}{-9pt}{acgray!70},
+  before skip=9pt,after skip=9pt
+}
+\temaenvolver{anotacion,nota}{
+  enhanced,breakable,sharp corners,boxrule=0pt,
+  frame hidden,colback=acsoft,
+  borderline north={0.4pt}{0pt}{acrule},
+  borderline south={0.4pt}{0pt}{acrule},
+  left=10pt,right=10pt,top=6pt,bottom=6pt,
+  before skip=9pt,after skip=9pt,
+  fontupper=\small\color{acink}
+}
+\ifcsname Shaded\endcsname
+  \renewenvironment{Shaded}{%
+    \begin{tcolorbox}[enhanced,breakable,sharp corners,boxrule=0pt,frame hidden,
+      colback=acsoft,borderline west={1.2pt}{0pt}{acgray!60},
+      left=8pt,right=8pt,top=5pt,bottom=5pt,before skip=8pt,after skip=8pt]%
+  }{\end{tcolorbox}}%
+\fi
+
+% Pies de figura/tabla y listas
+\captionsetup{font={small},labelfont={sc,color=acburg},textfont={it,color=acgray},labelsep=quad,justification=centering}
+\setlist[itemize]{label={\color{acburg}\textendash},left=1.4em}
+\setlist[enumerate]{label={\color{acburg}\arabic*.},left=1.4em}
+
+% Títulos de capítulo estilo ArsClassica: gran numeral gris + filete burdeos + versalitas
+\newcommand\acchapfmt[1]{%
+  \noindent\begin{minipage}[b]{0.16\textwidth}%
+    \raggedleft{\fontsize{56}{56}\selectfont\color{acgray!65}\thechapter}\hspace{3mm}%
+  \end{minipage}%
+  {\color{acburg}\rule[-4pt]{0.9pt}{44pt}}\hspace{4mm}%
+  \begin{minipage}[b]{0.78\textwidth}%
+    \raggedright{\Large\scshape\textls[75]{\color{acink}#1}}%
+  \end{minipage}\par\vspace{3mm}%
+}
+\newcommand\acchapnonumfmt[1]{%
+  \noindent{\Large\scshape\textls[75]{\color{acink}#1}}\par
+  \vspace{2mm}{\color{acburg}\rule{\textwidth}{0.6pt}}\par\vspace{2mm}%
+}
+\titleformat{\chapter}[display]{\normalfont}{}{0pt}{\acchapfmt}
+\titleformat{name=\chapter,numberless}[display]{\normalfont}{}{0pt}{\acchapnonumfmt}
+\titlespacing*{\chapter}{0pt}{4mm}{10mm}
+
+\titleformat{\section}{\large\scshape}{\color{acburg}\thesection}{0.8em}{}
+\titleformat{\subsection}{\normalsize\itshape\bfseries}{\color{acburg}\thesubsection}{0.7em}{}
+\titleformat{\subsubsection}{\normalsize\itshape}{\color{acgray}\thesubsubsection}{0.6em}{}
+
+% Encabezados y pies clásicos sin estridencias
+\renewcommand{\headrulewidth}{0.3pt}
+\renewcommand{\footrulewidth}{0pt}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{acrule}\leaders\hrule height \headrulewidth\hfill}}
+\fancyhf{}
+\fancyhead[L]{\small\scshape\color{acgray}\truncate{\dimexpr\headwidth-2.2cm\relax}{\nouppercase{\leftmark}}}
+\fancyhead[R]{\small\color{acink}\thepage}
+\fancypagestyle{plain}{\fancyhf{}\fancyfoot[C]{\small\color{acgray}\thepage}\renewcommand{\headrulewidth}{0pt}}
+
+% Portada editorial clásica sobre blanco
+\newcommand\portadatema{\begin{titlepage}\thispagestyle{empty}
+\begin{tikzpicture}[remember picture,overlay]
+  \node[anchor=north west,font=\small\scshape\color{acgray},align=left]
+    at ([xshift=30mm,yshift=-28mm]current page.north west)
+    {\textls[70]{universidad de granada}\\doble grado en ingeniería informática y ade · quinto curso};
+  \draw[acburg,line width=0.8pt]
+    ([xshift=30mm,yshift=-44mm]current page.north west) -- ([xshift=-30mm,yshift=-44mm]current page.north east);
+
+  \node[anchor=south west,font=\fontsize{30}{36}\selectfont\scshape\color{acink},text width=148mm,align=flush left]
+    at ([xshift=30mm,yshift=14mm]current page.west) {\textls[45]{\asignatura}};
+  \draw[acburg,line width=0.5pt]
+    ([xshift=30mm,yshift=4mm]current page.west) -- ([xshift=86mm,yshift=4mm]current page.west);
+  \node[anchor=north west,font=\large\itshape\color{acgray},text width=145mm,align=flush left]
+    at ([xshift=30mm,yshift=-4mm]current page.west) {\descripcion};
+
+  \draw[acrule,line width=0.5pt]
+    ([xshift=30mm,yshift=44mm]current page.south west) -- ([xshift=-30mm,yshift=44mm]current page.south east);
+  \node[anchor=south west,font=\normalsize\scshape\color{acink},align=left]
+    at ([xshift=30mm,yshift=30mm]current page.south west) {\textls[50]{ismael sallami moreno}};
+  \node[anchor=south west,font=\small\itshape\color{acgray},align=left]
+    at ([xshift=30mm,yshift=23mm]current page.south west) {elblogdeismael.github.io};
+  \node[anchor=south east,font=\small\scshape\color{acburg}]
+    at ([xshift=-30mm,yshift=28mm]current page.south east) {edición de estudio};
+\end{tikzpicture}
+\end{titlepage}}

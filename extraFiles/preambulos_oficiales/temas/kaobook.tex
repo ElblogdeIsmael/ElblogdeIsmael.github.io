@@ -1,0 +1,115 @@
+% Tema «kaobook»: inspirado en kaobook (Federico Marotta) y Tufte-Book.
+% Rejilla asimétrica editorial (texto principal legible + margen exterior amplio),
+% Palatino (newpxtext + newpxmath) + Cabin + Inconsolata, acento verde salvia
+% y cajas suaves en tono arena claro.
+\input{preambulos_oficiales/temas/_comun.tex}
+
+% Tipografía Palatino + Cabin + Inconsolata
+\usepackage{newpxtext}
+\let\openbox\relax
+\let\Bbbk\relax
+\usepackage{newpxmath}
+\usepackage[scaled=0.92]{cabin}
+\setstretch{1.17}
+
+% Paleta Kaobook sobria
+\definecolor{kbink}{HTML}{1F2421}
+\definecolor{kbgray}{HTML}{4A5568}
+\definecolor{kbteal}{HTML}{245C52}
+\definecolor{kbaccent}{HTML}{8C6218}
+\definecolor{kbcream}{HTML}{FAF6EB}
+\definecolor{kbrule}{HTML}{D8D2C5}
+\color{kbink}
+
+% Geometría asimétrica editorial (150mm de cuerpo, margen exterior cómodo)
+\geometry{a4paper,top=26mm,bottom=26mm,inner=22mm,outer=38mm,marginparwidth=28mm,marginparsep=5mm,headsep=10mm,footskip=14mm}
+\setlength{\headheight}{28pt}
+
+\hypersetup{linkcolor=kbteal,citecolor=kbteal,urlcolor=kbteal}
+
+% Cajas editoriales en tono arena muy suave
+\tcbset{kbbox/.style={
+  enhanced,breakable,sharp corners,boxrule=0pt,frame hidden,
+  colback=kbcream,borderline west={1.6pt}{0pt}{kbaccent},
+  left=10pt,right=10pt,top=7pt,bottom=7pt,
+  before skip=10pt,after skip=10pt
+}}
+\temaenvolver{teorema,proposicion,corolario,propuesta}{kbbox,borderline west={2pt}{0pt}{kbteal}}
+\temaenvolver{definicion,ejercicio,ejercicioresuelto}{kbbox}
+\temaenvolver{ejemplo,solucion,demostracion}{
+  enhanced,breakable,sharp corners,boxrule=0pt,frame hidden,
+  colback=kbcream!50!white,borderline west={1pt}{0pt}{kbrule},
+  left=10pt,right=10pt,top=6pt,bottom=6pt,before skip=9pt,after skip=9pt
+}
+\temaenvolver{anotacion,nota}{
+  enhanced,breakable,sharp corners,boxrule=0pt,frame hidden,
+  colback=kbteal!6,borderline west={1.5pt}{0pt}{kbteal},
+  left=10pt,right=10pt,top=6pt,bottom=6pt,before skip=9pt,after skip=9pt,
+  fontupper=\small\color{kbink}
+}
+\ifcsname Shaded\endcsname
+  \renewenvironment{Shaded}{%
+    \begin{tcolorbox}[enhanced,breakable,sharp corners,boxrule=0pt,frame hidden,
+      colback=kbcream!45!white,borderline west={1.2pt}{0pt}{kbgray!55},
+      left=8pt,right=8pt,top=5pt,bottom=5pt,before skip=8pt,after skip=8pt]%
+  }{\end{tcolorbox}}%
+\fi
+
+% Pies de figura/tabla y listas
+\captionsetup{font={small},labelfont={bf,sf,color=kbteal},textfont={it,color=kbgray},labelsep=quad,justification=raggedright,singlelinecheck=true}
+\setlist[itemize]{label={\color{kbteal}\textbullet},left=1.4em}
+\setlist[enumerate]{label={\color{kbteal}\bfseries\arabic*.},left=1.4em}
+
+% Capítulos estilo Kaobook: título alineado a la derecha + barra vertical + numeral
+\newcommand\kbchapfmt[1]{%
+  \noindent\begin{minipage}[b]{0.82\textwidth}%
+    \raggedleft{\fontsize{23}{27}\selectfont\bfseries\color{kbink}#1}%
+  \end{minipage}\hfill
+  {\color{kbteal}\rule[-4pt]{0.9pt}{40pt}}\hspace{4mm}%
+  {\fontsize{44}{44}\selectfont\bfseries\color{kbteal}\thechapter}\par\vspace{3mm}%
+}
+\newcommand\kbchapnonumfmt[1]{%
+  \noindent\raggedleft{\fontsize{23}{27}\selectfont\bfseries\color{kbink}#1}\par
+  \vspace{2mm}{\color{kbteal}\rule{\textwidth}{0.7pt}}\par\vspace{2mm}%
+}
+\titleformat{\chapter}[display]{\normalfont}{}{0pt}{\kbchapfmt}
+\titleformat{name=\chapter,numberless}[display]{\normalfont}{}{0pt}{\kbchapnonumfmt}
+\titlespacing*{\chapter}{0pt}{4mm}{10mm}
+
+\titleformat{\section}{\Large\bfseries\color{kbink}}{\color{kbteal}\thesection}{0.8em}{}
+\titleformat{\subsection}{\large\bfseries\color{kbgray}}{\color{kbteal}\thesubsection}{0.7em}{}
+\titleformat{\subsubsection}{\normalsize\bfseries\itshape\color{kbgray}}{\thesubsubsection}{0.6em}{}
+
+% Cabecera con barra vertical discreta junto al número de página
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\fancyhf{}
+\fancyhead[R]{\small\itshape\color{kbgray}\truncate{\dimexpr\headwidth-2.2cm\relax}{\nouppercase{\leftmark}}%
+  \hspace{3mm}{\color{kbteal}\rule[-2pt]{0.7pt}{11pt}}\hspace{3mm}{\normalfont\bfseries\color{kbink}\thepage}}
+\fancypagestyle{plain}{\fancyhf{}\fancyfoot[R]{\small\color{kbgray}\thepage}\renewcommand{\headrulewidth}{0pt}}
+
+% Portada editorial asimétrica 1.5 columnas
+\newcommand\portadatema{\begin{titlepage}\thispagestyle{empty}
+\begin{tikzpicture}[remember picture,overlay]
+  \draw[kbteal,line width=1.1pt]
+    ([xshift=22mm,yshift=-26mm]current page.north west) -- ([xshift=22mm,yshift=26mm]current page.south west);
+
+  \node[anchor=north west,font=\sffamily\small\color{kbteal},align=left]
+    at ([xshift=30mm,yshift=-28mm]current page.north west)
+    {DOBLE GRADO EN INGENIERÍA INFORMÁTICA Y ADE · 5.º CURSO};
+  \node[anchor=north west,font=\small\itshape\color{kbgray}]
+    at ([xshift=30mm,yshift=-35mm]current page.north west) {Universidad de Granada};
+
+  \node[anchor=south west,font=\fontsize{28}{34}\selectfont\bfseries\color{kbink},text width=152mm,align=flush left]
+    at ([xshift=30mm,yshift=14mm]current page.west) {\asignatura};
+  \draw[kbaccent,line width=0.9pt]
+    ([xshift=30mm,yshift=5mm]current page.west) -- ([xshift=100mm,yshift=5mm]current page.west);
+  \node[anchor=north west,font=\large\itshape\color{kbgray},text width=144mm,align=flush left]
+    at ([xshift=30mm,yshift=-3mm]current page.west) {\descripcion};
+
+  \node[anchor=south west,font=\sffamily\bfseries\normalsize\color{kbink}]
+    at ([xshift=30mm,yshift=30mm]current page.south west) {Ismael Sallami Moreno};
+  \node[anchor=south west,font=\small\color{kbgray}]
+    at ([xshift=30mm,yshift=23mm]current page.south west) {elblogdeismael.github.io};
+\end{tikzpicture}
+\end{titlepage}}
