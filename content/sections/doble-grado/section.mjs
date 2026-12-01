@@ -22,8 +22,8 @@ export default {
   titleOutline: "Grado",
   blurb:
     "Cinco cursos de Ingeniería Informática y ADE en la Universidad de Granada. " +
-    "Los cuatro cursados tienen temario propio, escrito siguiendo la guía docente " +
-    "de cada asignatura; quinto todavía está por cursar.",
+    "Los cuatro primeros cuentan con temario propio siguiendo la guía docente " +
+    "de cada asignatura, y quinto se completa a lo largo del curso.",
   summary: "5 cursos · 59 asignaturas",
   pages: [primero, segundo, tercero, cuarto, quinto],
 };

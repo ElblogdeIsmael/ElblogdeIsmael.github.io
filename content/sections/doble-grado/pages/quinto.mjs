@@ -28,14 +28,14 @@ export default {
             {
               resources: [
                 {
-                  name: "Libro teórico-práctico de Creación de Empresas (Temas 1–10)",
-                  href: "/Subjects/Fifth/CE/build/CE.pdf",
-                  kind: "PDF",
-                },
-                {
                   name: "Guía docente",
                   href: "https://grados.ugr.es/informatica-ade/docencia/plan-estudios/creacion-empresas/guia-docente",
                   kind: "GUIA",
+                },
+                {
+                  name: "Libro de teoría y casos (Temas 1–10)",
+                  href: "/Subjects/Fifth/CE/build/CE.pdf",
+                  kind: "PDF",
                 },
               ],
             },
@@ -53,7 +53,7 @@ export default {
                   kind: "GUIA",
                 },
                 {
-                  name: "Apuntes y Casos Prácticos",
+                  name: "Apuntes y casos prácticos",
                   href: "/Subjects/Fifth/FIS/build/FIS.pdf",
                   kind: "PDF",
                 },
@@ -63,17 +63,17 @@ export default {
               label: "Guías del Parcial 1",
               resources: [
                 {
-                  name: "Guía de estudio (temas 1 a 4.1 y prácticas 1 a 16)",
+                  name: "Guía de estudio (Temas 1–4.1 y Prácticas 1–16)",
                   href: "/Subjects/Fifth/FIS/guias/guia-estudio-primer-parcial.pdf",
                   kind: "PDF",
                 },
                 {
-                  name: "Repaso express y qué subrayar (4 páginas)",
+                  name: "Repaso breve y guía de subrayado",
                   href: "/Subjects/Fifth/FIS/guias/repaso-express-primer-parcial.pdf",
                   kind: "PDF",
                 },
                 {
-                  name: "Hoja de ruta para subrayar la LIRPF y el RIRPF",
+                  name: "Hoja de ruta de LIRPF y RIRPF",
                   href: "/Subjects/Fifth/FIS/guias/hoja-de-ruta-codigo-primer-parcial.pdf",
                   kind: "PDF",
                 },
@@ -83,17 +83,17 @@ export default {
               label: "Exámenes",
               resources: [
                 {
-                  name: "Test de teoría Parcial 1",
+                  name: "Test de teoría · Parcial 1",
                   href: "/Subjects/Fifth/FIS/test/test-teoria-primer-parcial.html",
                   kind: "HTML",
                 },
                 {
-                  name: "Casos prácticos tipo test Parcial 1",
+                  name: "Casos prácticos tipo test · Parcial 1",
                   href: "/Subjects/Fifth/FIS/test/casos-practicos-primer-parcial.html",
                   kind: "HTML",
                 },
                 {
-                  name: "Banco de preguntas tipo test Parcial 1",
+                  name: "Banco de preguntas tipo test · Parcial 1",
                   href: "/Subjects/Fifth/FIS/test/banco-test-primer-parcial.html",
                   kind: "HTML",
                 },
@@ -114,12 +114,12 @@ export default {
                   kind: "GUIA",
                 },
                 {
-                  name: "Actividades Prácticas y Casos de Debate",
+                  name: "Actividades prácticas y casos de debate",
                   href: "/Subjects/Fifth/DE-1/build/DE-1.pdf",
                   kind: "PDF",
                 },
                 {
-                  name: "Hackathon Puleva Health · Diagnóstico Estratégico y Ventajas Competitivas",
+                  name: "Hackathon Puleva Health",
                   href: "/Subjects/Fifth/DE-1/practicas/hackathon-puleva-health.pdf",
                   kind: "PDF",
                 },
@@ -129,27 +129,27 @@ export default {
               label: "Caso 1 · Honda",
               resources: [
                 {
-                  name: "Enunciado oficial del caso Honda",
+                  name: "Enunciado oficial",
                   href: "/Subjects/Fifth/DE-1/practicas/01-honda.pdf",
                   kind: "PDF",
                 },
                 {
-                  name: "Resumen del caso (guía de estudio)",
+                  name: "Resumen de estudio",
                   href: "/viewer/?file=Subjects/Fifth/DE-1/practicas/casos/01-honda/resumen.md",
                   kind: "MD",
                 },
                 {
-                  name: "Respuestas trabajadas (Markdown)",
+                  name: "Respuestas trabajadas",
                   href: "/viewer/?file=Subjects/Fifth/DE-1/practicas/casos/01-honda/respuestas.md",
                   kind: "MD",
                 },
                 {
-                  name: "Respuestas entregadas (PDF)",
+                  name: "Respuestas entregadas",
                   href: "/Subjects/Fifth/DE-1/practicas/01-honda-respuestas.pdf",
                   kind: "PDF",
                 },
                 {
-                  name: "Notas adicionales en PDF",
+                  name: "Notas adicionales",
                   href: "/Subjects/Fifth/DE-1/practicas/01-honda-notas.pdf",
                   kind: "PDF",
                 },
@@ -159,22 +159,22 @@ export default {
               label: "Caso 2 · Unilever",
               resources: [
                 {
-                  name: "Enunciado oficial del caso Unilever",
+                  name: "Enunciado oficial",
                   href: "/Subjects/Fifth/DE-1/practicas/02-unilever.pdf",
                   kind: "PDF",
                 },
                 {
-                  name: "Resumen y análisis del caso (Markdown)",
+                  name: "Resumen y análisis",
                   href: "/viewer/?file=Subjects/Fifth/DE-1/practicas/casos/02-unilever/resumen.md",
                   kind: "MD",
                 },
                 {
-                  name: "Ideas clave del debate (Markdown)",
+                  name: "Ideas clave del debate",
                   href: "/viewer/?file=Subjects/Fifth/DE-1/practicas/casos/02-unilever/ideas-clave.md",
                   kind: "MD",
                 },
                 {
-                  name: "Respuestas del grupo (PDF)",
+                  name: "Respuestas del grupo",
                   href: "/Subjects/Fifth/DE-1/practicas/02-unilever-respuestas.pdf",
                   kind: "PDF",
                 },
@@ -184,17 +184,17 @@ export default {
               label: "Caso 3 · LEGO",
               resources: [
                 {
-                  name: "Resumen del caso LEGO (Markdown)",
+                  name: "Resumen del caso",
                   href: "/viewer/?file=Subjects/Fifth/DE-1/practicas/casos/03-lego/resumen.md",
                   kind: "MD",
                 },
                 {
-                  name: "Ideas clave y análisis estratégico (Markdown)",
+                  name: "Ideas clave y análisis",
                   href: "/viewer/?file=Subjects/Fifth/DE-1/practicas/casos/03-lego/ideas-clave.md",
                   kind: "MD",
                 },
                 {
-                  name: "Respuestas entregadas (PDF)",
+                  name: "Respuestas entregadas",
                   href: "/Subjects/Fifth/DE-1/practicas/03-lego-respuestas.pdf",
                   kind: "PDF",
                 },
@@ -202,7 +202,6 @@ export default {
             },
           ],
         },
-
         {
           code: "DFIN",
           name: "Dirección Financiera",
@@ -210,44 +209,54 @@ export default {
             {
               resources: [
                 {
-                  name: "Libro teórico-práctico completo de Dirección Financiera (Temas 1–8 y ampliación)",
-                  href: "/Subjects/Fifth/DFIN/libro/build/DFIN_Libro.pdf",
-                  kind: "PDF",
-                },
-                {
                   name: "Guía docente",
                   href: "https://grados.ugr.es/informatica-ade/docencia/plan-estudios/direccion-financiera/guia-docente",
                   kind: "GUIA",
                 },
                 {
-                  name: "Relación de Problemas",
+                  name: "Libro de teoría y problemas (Temas 1–8)",
+                  href: "/Subjects/Fifth/DFIN/libro/build/DFIN_Libro.pdf",
+                  kind: "PDF",
+                },
+                {
+                  name: "Relación de problemas",
                   href: "/Subjects/Fifth/DFIN/build/DFIN.pdf",
                   kind: "PDF",
                 },
               ],
             },
             {
-              label: "Parcial 1 (Temas 1-4)",
+              label: "Parcial 1 (Temas 1–4)",
               resources: [
                 {
-                  name: "Apuntes del Parcial 1: teoría, problemas y exámenes resueltos",
+                  name: "Apuntes completos y exámenes resueltos",
                   href: "/Subjects/Fifth/DFIN/parcial1/build/DFIN_Parcial1.pdf",
                   kind: "PDF",
                 },
                 {
-                  name: "Formulario del Parcial 1",
+                  name: "Formulario",
                   href: "/Subjects/Fifth/DFIN/formulario1/build/DFIN_Formulario_Parcial1.pdf",
                   kind: "PDF",
                 },
                 {
-                  name: "Problemas tipo del Parcial 1: lo que cae siempre, resuelto paso a paso",
+                  name: "Problemas tipo resueltos",
                   href: "/Subjects/Fifth/DFIN/problemas1/build/DFIN_Problemas_Tipo_Parcial1.pdf",
                   kind: "PDF",
                 },
                 {
-                  name: "Test Parcial 1 (más repetidas primero, 236 preguntas)",
+                  name: "Test de autoevaluación (236 preguntas)",
                   href: "/Subjects/Fifth/DFIN/test/test-parcial1.html",
                   kind: "HTML",
+                },
+              ],
+            },
+            {
+              label: "Parcial 2 (Temas 5–8)",
+              resources: [
+                {
+                  name: "Apuntes consolidados: teoría y ejercicios resueltos",
+                  href: "/Subjects/Fifth/DFIN/parcial2/build/DFIN_Parcial2.pdf",
+                  kind: "PDF",
                 },
               ],
             },
@@ -265,7 +274,7 @@ export default {
                   kind: "GUIA",
                 },
                 {
-                  name: "Libro de teoría: fundamentos IHM, multimodalidad, RV/RA, gestos, computación ubicua y diálogo oral",
+                  name: "Libro de teoría (Temas 1–6)",
                   href: "/Subjects/Fifth/NPI/build/NPI.pdf",
                   kind: "PDF",
                 },
@@ -285,7 +294,7 @@ export default {
                   kind: "GUIA",
                 },
                 {
-                  name: "Temario, Hoja de Métodos, Relaciones y Ejercicios de Examen (Temas 1 al 6)",
+                  name: "Temario, métodos y exámenes (Temas 1–6)",
                   href: "/Subjects/Fifth/PL/build/PL.pdf",
                   kind: "PDF",
                 },
@@ -305,12 +314,12 @@ export default {
                   kind: "GUIA",
                 },
                 {
-                  name: "Temario y Cuestiones de Examen (Temas 1, 2 y 3)",
+                  name: "Temario y cuestiones de examen (Temas 1–3)",
                   href: "/Subjects/Fifth/VC/build/VC.pdf",
                   kind: "PDF",
                 },
                 {
-                  name: "Práctica 1 · OpenCV, filtros, gradientes y kernels gaussianos 1D (Notebook)",
+                  name: "Práctica 1 · OpenCV, filtros y gradientes",
                   href: "/ipynb/?file=Subjects/Fifth/VC/practicas/practica1.ipynb",
                   kind: "IPYNB",
                 },
