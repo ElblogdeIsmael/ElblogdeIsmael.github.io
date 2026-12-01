@@ -1989,6 +1989,10 @@ Según el *Manual práctico de Renta 2025* (pág. 855) y la doctrina consolidada
 
 ## Bloque 7: Liquidación, Integración y Compensación de Rentas
 
+\vspace{0.2cm}
+
+\incluirimagen{media/esquema_cuota_integra_irpf.png}{Esquema de determinación de las cuotas íntegras del IRPF: tarifas general y del ahorro en parte estatal (arts. 62--66 LIRPF) y autonómica (arts. 73--76 LIRPF y Ley 5/2021 de Andalucía).}
+
 \vspace{0.4cm}
 
 **PRÁCTICA 23: Determinación de la Base Imponible General y de la Base Imponible del Ahorro**
@@ -2111,6 +2115,7 @@ Calcular la cuota íntegra IRPF del Sr. García, teniendo en cuenta los siguient
 Tiene 56 años y una minusvalía del 70%, está separado sin hijos y convive con su madre de 76 años que recibe una pensión de viudedad de 12.500 € anuales. Paga una pensión de alimentos a su ex cónyuge de 5.000 € establecida por sentencia judicial.
 
 Rendimientos:
+
 - Rendimiento neto del trabajo: 30.000 €
 - Imputación de rentas inmobiliarias: 250 €
 - Rendimientos capital mobiliario (dividendos): 1.950 €
@@ -2120,99 +2125,93 @@ Realiza una aportación a un plan de pensiones de 10.500 €. Y realiza donacion
 
 \vspace{0.4cm}
 
-**Resolución:**
+**Resolución (procedimiento en 6 pasos, art. 15 LIRPF — criterio de clase):**
 
-**1. Determinación de Bases Imponibles**
+Los 6 pasos de liquidación del artículo 15 LIRPF son: (1) calificación y cuantificación de rentas, (2) clasificación en renta general (RG) y del ahorro (RA), (3) integración y compensación en bases imponibles (BIG y BIA), (4) reducciones para obtener bases liquidables (BLG y BLA), (5) determinación del Mínimo Personal y Familiar (MPF) estatal y autonómico en orden legal, y (6) aplicación de escalas/tipos para hallar las Cuotas Íntegras (y posteriores deducciones para las Cuotas Líquidas).
 
-- **Base Imponible General (BIG):**
-  $$\text{BIG} = \text{RNT (30.000 €)} + \text{Imputación rentas inmobiliarias (250 €)} = \mathbf{30.250 \text{ €}}$$
+**1. Calificación, clasificación e integración en Bases Imponibles (Pasos 1 a 3)**
 
-- **Base Imponible del Ahorro (BIA):**
-  $$\text{BIA} = \text{Dividendos (1.950 €)} + \text{Ganancia patrimonial acciones (1.500 €)} = \mathbf{3.450 \text{ €}}$$
+- **Renta General y Base Imponible General (BIG):**
+  $$\text{BIG} = \text{RNT (30.000,00 €)} + \text{Imputación rentas inmobiliarias (250,00 €)} = \mathbf{30.250,00\ \text{€}}$$
 
-\vspace{0.4cm}
-
-**2. Reducciones de la Base Imponible General (orden del art. 50.1 LIRPF)**
-
-El enunciado no especifica si el plan de pensiones al que aporta el Sr. García (discapacidad del 70%) es un plan individual ordinario o un plan especial constituido a favor de personas con discapacidad (art. 53 y DA 10.ª LIRPF). Se presenta como **Opción A (principal)** el régimen general de planes ordinarios y como **Opción B** la alternativa del artículo 53 LIRPF:
-
-- **Opción A — Plan de pensiones ordinario (arts. 51 y 52 LIRPF):**
-  1. *Aportaciones a sistemas de previsión social (1.º en el orden del art. 50.1 LIRPF):* Aportación desembolsada de 10.500 €. El límite de reducción es el menor entre el 30% del RNT ($30\% \times 30.000 = 9.000,00\ \text{€}$) y el límite financiero máximo de **1.500,00 €** (art. 51.6 y art. 52.1 LIRPF). Reducción aplicable = **1.500,00 €**. Los **9.000,00 €** que exceden del límite financiero máximo de 1.500,00 € **NO pueden trasladarse a los 5 ejercicios siguientes** por prohibición expresa del **artículo 52.2 LIRPF**.
-  2. *Pensión compensatoria/alimentos judicial a la ex cónyuge (art. 55 LIRPF, 2.º en orden):* Reduce la base en su cuantía íntegra (**5.000,00 €**).
-  3. **Base Liquidable General (Opción A):** $\text{BLG} = 30.250 - 1.500 - 5.000 = \mathbf{23.750,00\ \text{€}}$; **BLA = 3.450,00 €**.
-
-- **Opción B — Plan constituido a favor de personas con discapacidad (art. 53.1.b y DA 10.ª LIRPF):**
-  Si el plan reúne los requisitos de la Disposición Adicional 10.ª LIRPF, el grado de discapacidad del 70% ($\ge 65\%$) habilita un límite propio de **24.250,00 € anuales** sin tope del 30%. Se reducirían íntegramente los **10.500,00 €** (y después los 5.000,00 € del art. 55 LIRPF), resultando $\text{BLG} = 30.250 - 10.500 - 5.000 = \mathbf{14.750,00\ \text{€}}$ (y $\text{BLA} = 3.450,00\ \text{€}$).
+- **Renta del Ahorro y Base Imponible del Ahorro (BIA):**
+  $$\text{BIA} = \text{RCM dividendos (1.950,00 €)} + \text{Ganancia patrimonial acciones (1.500,00 €)} = \mathbf{3.450,00\ \text{€}}$$
 
 \vspace{0.4cm}
 
-**3. Determinación del Mínimo Personal y Familiar**
+**2. Reducciones de la Base Imponible General y Bases Liquidables (Paso 4, orden del art. 50.1 LIRPF)**
 
-Al acreditar un grado de discapacidad del **70% ($\ge 65\%$)**, el incremento por gastos de asistencia (**+3.000,00 €** estatal / **+3.130,00 €** Andalucía) se aplica **de forma automática** por imperativo legal (art. 60.1 párrafo 2.º LIRPF y art. 23 bis Ley 5/2021):
+En clase se aplica el régimen especial de planes de pensiones a favor de personas con discapacidad (art. 53.1.b y DA 10.ª LIRPF), al acreditar el Sr. García una discapacidad del **70% ($\ge 65\%$)**, lo que eleva el límite propio anual a **24.250,00 €** sin tope porcentual del 30%:
 
-- **Parte Estatal (arts. 57 y 60 LIRPF):**
-  - Mínimo del contribuyente: **5.550,00 €**.
-  - Mínimo por discapacidad ($\ge 65\%$): $9.000,00 + 3.000,00\ (\text{asistencia}) = \mathbf{12.000,00\ \text{€}}$.
-  - Madre (76 años): percibe 12.500 €/año $> 8.000\ \text{€}$ $\implies$ **0,00 €** (no procede mínimo por ascendientes).
-  - **Total MPF Estatal = $5.550,00 + 12.000,00 = \mathbf{17.550,00\ \text{€}}$**.
+1. *Aportación al plan de pensiones (1.º en el orden del art. 50.1 LIRPF; arts. 51 y 53.1.b LIRPF):* Se reduce íntegramente la aportación de **10.500,00 €** (dentro del límite de 24.250 €).
+2. *Pensión judicial a la ex cónyuge (2.º en orden; art. 55 LIRPF):* Al ser fijada por sentencia judicial a favor del excónyuge (no de hijos), reduce la base en su cuantía íntegra (**5.000,00 €**).
+3. **Bases Liquidables resultantes:**
 
-- **Parte Autonómica Andalucía (art. 23 bis Ley 5/2021):**
+   - **Base Liquidable General (BLG):** $\text{BLG} = 30.250,00 - 10.500,00 - 5.000,00 = \mathbf{14.750,00\ \text{€}}$.
+   - **Base Liquidable del Ahorro (BLA):** $\text{BLA} = \mathbf{3.450,00\ \text{€}}$ (al no existir remanente de reducciones).
+
+\vspace{0.4cm}
+
+**3. Determinación del Mínimo Personal y Familiar en orden legal (Paso 5)**
+
+Se calcula siguiendo el orden exigido en clase (**Mínimo del contribuyente $\to$ Descendientes $\to$ Ascendientes $\to$ Discapacidad**). Al acreditar un grado de discapacidad del **70% ($\ge 65\%$)**, el incremento por gastos de asistencia (**+3.000,00 €** estatal / **+3.130,00 €** Andalucía) opera de forma automática (art. 60.1 párrafo 2.º LIRPF y art. 23 bis Ley 5/2021):
+
+- **Parte Estatal (arts. 57 a 60 LIRPF):**
+  - Mínimo del contribuyente (56 años, art. 57): **5.550,00 €**.
+  - Mínimo por descendientes (sin hijos, art. 58): **0,00 €**.
+  - Mínimo por ascendientes (madre de 76 años con pensión de viudedad de 12.500 €/año $> 8.000\ \text{€}$, art. 59.1): **0,00 €**.
+  - Mínimo por discapacidad ($\ge 65\%$, art. 60.1): $9.000,00 + 3.000,00\ (\text{asistencia}) = \mathbf{12.000,00\ \text{€}}$.
+  - **Total MPF Estatal:** $5.550,00 + 0 + 0 + 12.000,00 = \mathbf{17.550,00\ \text{€}}$.
+
+- **Parte Autonómica Andalucía (art. 56.3 LIRPF y art. 23 bis Ley 5/2021):**
   - Mínimo del contribuyente: **5.790,00 €**.
+  - Mínimo por descendientes: **0,00 €**.
+  - Mínimo por ascendientes: **0,00 €**.
   - Mínimo por discapacidad ($\ge 65\%$): $9.390,00 + 3.130,00\ (\text{asistencia}) = \mathbf{12.520,00\ \text{€}}$.
-  - **Total MPF Andalucía = $5.790,00 + 12.520,00 = \mathbf{18.310,00\ \text{€}}$**.
+  - **Total MPF Autonómico (Andalucía):** $5.790,00 + 0 + 0 + 12.520,00 = \mathbf{18.310,00\ \text{€}}$.
 
 \vspace{0.4cm}
 
-**4. Liquidación de la Cuota Íntegra (Opción A — Plan ordinario: BLG 23.750 € y BLA 3.450 €)**
+**4. Liquidación de las Cuotas Íntegras: Estatal y Autonómica (Paso 6, arts. 62–66 y 73–76 LIRPF)**
 
-Aunque el enunciado solicita calcular la **Cuota Íntegra**, también aporta el dato de los donativos a Médicos Sin Fronteras (que operan posteriormente para hallar la **Cuota Líquida**). Se distinguen ambas magnitudes bajo el criterio autonómico andaluz aplicado por defecto en clase y bajo la escala combinada estándar `2 × estatal`:
+Como en ambas partes la **BLG (14.750,00 €)** es inferior al **MPF**, la cuota íntegra general queda absorbida (**0,00 €**) y el **remanente de mínimo no aplicado pasa a la Base Liquidable del Ahorro** conforme al **artículo 56.2 LIRPF**:
 
-*A. Liquidación vigente en Andalucía (Escala Estatal art. 63/66 LIRPF + Escala Autonómica Andalucía art. 23 Ley 5/2021):*
+1. **Cuota Íntegra Estatal ($\text{CIE} = \text{CI}_{eg} + \text{CI}_{ea}$, arts. 62, 63 y 66 LIRPF):**
 
-1. **Gravamen Estatal (MPF Estatal = 17.550,00 €):**
-   - Cuota sobre BLG (23.750 €): $2.112,75 + (23.750 - 20.200) \times 15\% = 2.112,75 + 532,50 = 2.645,25\ \text{€}$.
-   - Cuota sobre MPF (17.550 €): $1.182,75 + (17.550 - 12.450) \times 12\% = 1.182,75 + 612,00 = 1.794,75\ \text{€}$.
-   - Cuota Íntegra General Estatal = $2.645,25 - 1.794,75 = \mathbf{850,50\ \text{€}}$.
-   - Cuota Íntegra del Ahorro Estatal (3.450 € al 9,5%): **327,75 €**.
-   - **Cuota Íntegra Estatal Total:** $850,50 + 327,75 = \mathbf{1.178,25\ \text{€}}$.
+   - **Parte General ($\text{CI}_{eg}$):** al ser $\text{BLG}\ (14.750\ \text{€}) < \text{MPF estatal}\ (17.550\ \text{€})$, resulta $\mathbf{\text{CI}_{eg} = 0,00\ \text{€}}$.
+   - **Remanente de MPF estatal para el ahorro (art. 56.2 LIRPF):** $17.550,00 - 14.750,00 = \mathbf{2.800,00\ \text{€}}$.
+   - **Parte del Ahorro ($\text{CI}_{ea}$, art. 66 LIRPF, primer tramo estatal hasta 6.000 € al 9,5%):**
+     $$\text{CI}_{ea} = (3.450,00 \times 9,5\%) - (2.800,00 \times 9,5\%) = 327,75 - 266,00 = \mathbf{61,75\ \text{€}}$$
+   - **Cuota Íntegra Estatal Total:** $\text{CIE} = 0,00 + 61,75 = \mathbf{61,75\ \text{€}}$.
 
-2. **Gravamen Autonómico Andalucía (MPF Andalucía = 18.310,00 €):**
-   - Cuota sobre BLG (23.750 €): $2.207,00 + (23.750 - 21.100) \times 15\% = 2.207,00 + 397,50 = 2.604,50\ \text{€}$.
-   - Cuota sobre MPF (18.310 €): $1.235,00 + (18.310 - 13.000) \times 12\% = 1.235,00 + 637,20 = 1.872,20\ \text{€}$.
-   - Cuota Íntegra General Andalucía = $2.604,50 - 1.872,20 = \mathbf{732,30\ \text{€}}$.
-   - Cuota Íntegra del Ahorro Andalucía (3.450 € al 9,5%): **327,75 €**.
-   - **Cuota Íntegra Autonómica Total:** $732,30 + 327,75 = \mathbf{1.060,05\ \text{€}}$.
+2. **Cuota Íntegra Autonómica Andalucía ($\text{CIA} = \text{CI}_{ag} + \text{CI}_{aa}$, arts. 73, 74 y 76 LIRPF + Ley 5/2021):**
 
-3. **Cuota Íntegra Total (Estatal + Andalucía):**
-   $$\text{Cuota Íntegra Total (Andalucía)} = 1.178,25 + 1.060,05 = \mathbf{2.238,30\ \text{€}}$$
+   - **Parte General ($\text{CI}_{ag}$):** al ser $\text{BLG}\ (14.750\ \text{€}) < \text{MPF autonómico}\ (18.310\ \text{€})$, resulta $\mathbf{\text{CI}_{ag} = 0,00\ \text{€}}$.
+   - **Remanente de MPF autonómico para el ahorro (arts. 56.2 y 56.3 LIRPF):** $18.310,00 - 14.750,00 = \mathbf{3.560,00\ \text{€}}$.
+   - **Parte del Ahorro ($\text{CI}_{aa}$, art. 76 LIRPF, primer tramo autonómico al 9,5%):** el remanente ($3.560,00\ \text{€}$) supera la totalidad de la BLA ($3.450,00\ \text{€}$). Como la cuota íntegra no puede resultar negativa, el remanente absorbe toda la BLA (los 110 € sobrantes se pierden):
+     $$\text{CI}_{aa} = (3.450,00 \times 9,5\%) - (3.450,00 \times 9,5\%) = \mathbf{0,00\ \text{€}}$$
+   - **Cuota Íntegra Autonómica Total:** $\text{CIA} = 0,00 + 0,00 = \mathbf{0,00\ \text{€}}$.
 
-*B. Liquidación bajo escala combinada estándar `2 × estatal` (MPF = 17.550,00 €):*
-
-1. **Cuota sobre la BLG (23.750 €):**
-   - Hasta 20.200 €: cuota acumulada de $2 \times 2.112,75 = \mathbf{4.225,50\ \text{€}}$ *(12.450 × 19% + 7.750 × 24%)*.
-   - Resto ($3.550\ \text{€}$ al 30%): $1.065,00\ \text{€}$. Total sobre BLG = $4.225,50 + 1.065,00 = \mathbf{5.290,50\ \text{€}}$.
-2. **Cuota sobre el MPF (17.550 €):**
-   - Hasta 12.450 €: $2.365,50\ \text{€}$; resto ($5.100\ \text{€}$ al 24%): $1.224,00\ \text{€}$. Total sobre MPF = $\mathbf{3.589,50\ \text{€}}$.
-3. **Cuota Íntegra General (`2 × estatal`):** $5.290,50 - 3.589,50 = \mathbf{1.701,00\ \text{€}}$.
-4. **Cuota Íntegra del Ahorro (`2 × estatal`):** $3.450 \times 19\% = \mathbf{655,50\ \text{€}}$.
-5. **Cuota Íntegra Total (`2 × estatal`):** $1.701,00 + 655,50 = \mathbf{2.356,50\ \text{€}}$.
+3. **Cuota Íntegra Total ($\text{CIE} + \text{CIA}$):**
+   $$\text{Cuota Íntegra Total} = 61,75 + 0,00 = \mathbf{61,75\ \text{€}}$$
 
 \vspace{0.4cm}
 
 **5. Deducción por Donativos (Ley 49/2002) y Cuota Líquida Resultante**
 
-Donaciones a Médicos Sin Fronteras: $4 \times 150 = 600,00\ \text{€}$ anuales (dentro del límite del 10% de la BL total, $2.720\ \text{€}$, art. 69.1 LIRPF).
+Aunque el enunciado pide la Cuota Íntegra, incluye donaciones a Médicos Sin Fronteras: $4 \times 150 = 600,00\ \text{€}$ anuales (dentro del límite del 10% de la BL total, $1.820,00\ \text{€}$, art. 69.1 LIRPF):
 
 - Tramo prioritario (primeros 250 € al 80%): $200,00\ \text{€}$.
 - Resto ($350\ \text{€}$ al 40%, sin reiteración): $140,00\ \text{€}$.
-- **Deducción total por donativos:** **340,00 €** (170,00 € en cuota estatal y 170,00 € en cuota autonómica).
+- **Deducción total por donativos:** **340,00 €** (repartidos al 50%: **170,00 €** en cuota estatal y **170,00 €** en cuota autonómica, arts. 67.1 y 77.1 LIRPF).
 - *(Deducción autonómica art. 16 Ley 5/2021 de Andalucía —150 € por contribuyente con discapacidad—: no resulta aplicable porque la suma $\text{BIG} + \text{BIA} = 30.250 + 3.450 = 33.700\ \text{€} > 25.000\ \text{€}$).*
+- **Cuota Líquida Resultante (arts. 67.2 y 77.2 LIRPF — nunca negativa):**
 
-- **Cuota Líquida Resultante (Opción A):**
-  - *Bajo Estatal + Andalucía:* $\text{CL} = 2.238,30 - 340,00 = \mathbf{1.898,30\ \text{€}}$ ($1.008,25\ \text{€}$ estatal + $890,05\ \text{€}$ autonómica).
-  - *Bajo `2 × estatal`:* $\text{CL} = 2.356,50 - 340,00 = \mathbf{2.016,50\ \text{€}}$.
+  - **Cuota Líquida Estatal:** $\max(0;\ 61,75 - 170,00) = \mathbf{0,00\ \text{€}}$.
+  - **Cuota Líquida Autonómica:** $\max(0;\ 0,00 - 170,00) = \mathbf{0,00\ \text{€}}$.
+  - **Cuota Líquida Total:** **0,00 €**.
 
-*(Nota bajo Opción B — plan para discapacidad art. 53.1.b LIRPF, BLG = 14.750,00 €: al ser la BLG inferior al MPF, el remanente de mínimo pasa a la BLA ex art. 56.2 LIRPF. En la parte estatal, el remanente de 2.800 € deja $\text{CI}_{\text{est}} = (3.450 - 2.800) \times 9,5\% = 61,75\ \text{€}$; en Andalucía, el remanente de 3.560 € absorbe toda la BLA dando $\text{CI}_{\text{and}} = 0,00\ \text{€}$. Tras aplicar los donativos —arts. 67.2 y 77.2 LIRPF impiden cuota líquida negativa—, la **Cuota Líquida Total** sería **0,00 €**).*
+*(Nota alternativa — si el plan de pensiones fuese ordinario bajo arts. 51 y 52 LIRPF en lugar del art. 53.1.b: el límite financiero máximo sería 1.500,00 €, sin posibilidad de trasladar los 9.000 € de exceso ex art. 52.2 LIRPF, resultando $\text{BLG} = 23.750,00\ \text{€}$ y $\text{BLA} = 3.450,00\ \text{€}$. Bajo estatal + Andalucía se obtendría $\text{CIE} = (2.645,25 - 1.794,75) + 327,75 = 1.178,25\ \text{€}$, $\text{CIA} = (2.604,50 - 1.872,20) + 327,75 = 1.060,05\ \text{€}$, **Cuota Íntegra Total = 2.238,30 €** y, tras la deducción de 340,00 € por donativos, **Cuota Líquida Total = 1.898,30 €**; bajo escala combinada `2 × estatal`, Cuota Íntegra = 2.356,50 € y Cuota Líquida = 2.016,50 €).*
 
 \vspace{0.4cm}
 
