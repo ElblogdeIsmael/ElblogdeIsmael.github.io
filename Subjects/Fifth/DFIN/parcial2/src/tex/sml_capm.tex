@@ -1,0 +1,35 @@
+% Linea del Mercado de Titulos (SML) - CAPM: valoracion y proyectos
+\begin{tikzpicture}[x=1.0cm, y=0.72cm, >=latex, font=\small]
+  % Ejes
+  \draw[->, thick] (0,0) -- (8.8,0) node[right] {$\beta_i$};
+  \draw[->, thick] (0,0) -- (0,7.2) node[above] {$r_i = E(R_i)$};
+
+  % Recta SML: rf = 1.5, pendiente 2.5 -> en beta=1 (x=3.2), y=4.0; en x=7.6, y=1.5 + 2.5*(7.6/3.2)=7.44 -> use slope 0.72 per x-unit
+  % Sea x = 3.2 * beta => beta=1 en x=3.2, beta=2 en x=6.4. y(0)=1.5, y(3.2)=3.8, y(6.4)=6.1, y(7.6)=6.96
+  \draw[very thick, kbteal] (0,1.5) -- (7.6,6.96);
+
+  % Puntos de referencia rf y M (beta=1)
+  \fill[kbteal] (0,1.5) circle (2.3pt);
+  \node[left, font=\footnotesize, kbteal] at (0,1.5) {$r_f$};
+
+  \fill[kbink] (3.2,3.8) circle (2.4pt);
+  \draw[dashed, gray] (3.2,3.8) -- (3.2,0) node[below, font=\footnotesize] {$\beta_M = 1$};
+  \draw[dashed, gray] (3.2,3.8) -- (0,3.8) node[left, font=\footnotesize] {$E(R_M)$};
+  \node[anchor=north west, font=\footnotesize, kbink] at (3.28,3.68) {$M$};
+
+  % Titulo infravalorado T1 (alfa > 0, por encima de SML)
+  \fill[green!45!black] (2.2,4.7) circle (2.6pt);
+  \draw[dashed, green!45!black] (2.2,3.08) -- (2.2,4.7);
+  \node[anchor=south, font=\footnotesize, green!45!black, align=center] at (2.1,4.85)
+    {$T_1$ ($\alpha > 0$)\\Infravalorado / Aceptar};
+
+  % Titulo sobrevalorado T2 (alfa < 0, por debajo de SML)
+  \fill[red!75!black] (5.4,3.1) circle (2.6pt);
+  \draw[dashed, red!75!black] (5.4,5.38) -- (5.4,3.1);
+  \node[anchor=north, font=\footnotesize, red!75!black, align=center] at (5.4,2.95)
+    {$T_2$ ($\alpha < 0$)\\Sobrevalorado / Rechazar};
+
+  % Ecuacion SML
+  \node[anchor=north west, font=\footnotesize, kbteal, fill=kbcream, draw=kbrule, inner sep=4pt]
+    at (4.6,6.85) {$\text{SML: } r_i = r_f + \beta_i\,[E(R_M)-r_f]$};
+\end{tikzpicture}

@@ -1,0 +1,30 @@
+% Curva de diversificacion: riesgo total = riesgo unico + riesgo sistematico
+\begin{tikzpicture}[x=0.82cm, y=0.72cm, >=latex, font=\small]
+  % Ejes
+  \draw[->, thick] (0,0) -- (11.2,0) node[right] {$N$ (n.\textsuperscript{o} de títulos)};
+  \draw[->, thick] (0,0) -- (0,7.4) node[above] {$\sigma(R_p)$};
+
+  % Zona sombreada de riesgo sistematico (asintota y=2.2)
+  \fill[kbteal!10] (0,0) rectangle (10.4,2.2);
+  \draw[dashed, kbteal, thick] (0,2.2) -- (10.4,2.2);
+
+  % Curva de riesgo total decreciente hacia la asintota
+  \draw[very thick, kbaccent, domain=0.4:10.2, samples=90]
+    plot (\x, {2.2 + 4.3*exp(-0.36*(\x-0.4))});
+
+  % Riesgo sistematico
+  \node[anchor=west, font=\footnotesize, kbink] at (0.3,1.1)
+    {\textbf{Riesgo sistemático o de mercado} ($\sqrt{CM}$): no diversificable};
+
+  % Flecha vertical en x=0.95 mostrando riesgo unico vs sistematico
+  \draw[<->, thick, kbaccent] (0.95,2.2) -- (0.95,5.72);
+  \node[anchor=west, font=\footnotesize, kbaccent, align=left] at (1.15,2.82)
+    {Riesgo único\\(diversificable)};
+
+  % Formula arriba a la derecha, bien alejada de la curva y textos
+  \node[anchor=south west, font=\footnotesize, kbink, fill=kbcream, draw=kbrule, inner sep=4pt] at (4.5,4.8)
+    {$\sigma^2(R_p) = \dfrac{VM}{N} + CM\!\left(1-\dfrac{1}{N}\right)$};
+
+  % Etiqueta del eje Y en la asintota
+  \node[left, font=\footnotesize, kbteal] at (0,2.2) {$\sigma_M$};
+\end{tikzpicture}

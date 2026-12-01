@@ -1,62 +1,27 @@
-# Plantilla de asignatura
+# Dirección Financiera (DFIN)
 
-Copia esta carpeta para empezar una asignatura nueva. El `_` del nombre la deja
-fuera de todo: ni el `Makefile` de curso la compila, ni el generador del sitio
-la mira.
+Material de Dirección Financiera correspondiente al quinto curso del Doble Grado en Ingeniería Informática y Administración y Dirección de Empresas (Universidad de Granada).
+
+## Estructura del directorio
+
+- `src/` y `Makefile`: relación de problemas oficial (`build/DFIN.pdf`).
+- `libro/`: manual completo de la asignatura, Temas 1 a 8 (`libro/build/DFIN_Libro.pdf`).
+- `parcial1/`: apuntes, problemas resueltos y exámenes del Parcial 1, Temas 1 a 4 (`parcial1/build/DFIN_Parcial1.pdf`).
+- `parcial2/`: apuntes consolidados de teoría y ejercicios resueltos del Parcial 2, Temas 5 a 8 (`parcial2/build/DFIN_Parcial2.pdf`).
+- `problemas1/`: colección de problemas tipo del Parcial 1 (`problemas1/build/DFIN_Problemas_Tipo_Parcial1.pdf`).
+- `formulario1/`: formulario resumen del Parcial 1 (`formulario1/build/DFIN_Formulario_Parcial1.pdf`).
+- `test/`: cuestionario interactivo de autoevaluación del Parcial 1 (`test/test-parcial1.html`).
+
+## Compilación
+
+En cualquiera de los subdirectorios con `Makefile` (o en la raíz de `DFIN/`):
 
 ```bash
-cp -r Subjects/_template Subjects/Second/SO
+make all
 ```
 
-Después, tres cosas:
-
-1. **`Makefile`** — `PROJECT = SO`. Y `TEMPLATE_DIR` solo si la asignatura no
-   queda en `Subjects/<Curso>/<CODIGO>/`, que es lo normal.
-2. **`src/00_portada.md`** — el nombre de la asignatura, `type` y `about`.
-3. **`src/01_tema1.md`** — escribe. Un fichero por tema, numerados, que el orden
-   del PDF sale de ordenar sus nombres.
+Para limpiar archivos auxiliares conservando los PDF generados:
 
 ```bash
-make                      # build/SO.pdf
+make clean
 ```
-
-Lo último es enlazarlo desde
-`content/sections/doble-grado/pages/segundo.mjs` y ejecutar `npm run build`.
-
-## Cómo se escribe
-
-**En Markdown.** Prosa, listas, tablas con `|`, matemática con `$…$` y `$$…$$`,
-código con vallas. MAC son 1.942 líneas de Markdown y 67 páginas, con veinte
-bloques de matemática y setenta filas de tabla: aguanta de sobra.
-
-**LaTeX crudo dentro del propio `.md`** cuando Markdown no llegue —`tikzpicture`,
-`align` de varias líneas, tablas con celdas combinadas, `algorithm`—. Pandoc lo
-deja pasar intacto, así que no hay que sacarlo a otro fichero.
-
-**Un `.tex` aparte solo si el bloque pasa de unas cincuenta líneas** y estorba
-leer el capítulo. Va en `src/tex/` y se trae con `\input{src/tex/nombre}`.
-
-Lo que no se hace es escribir el capítulo entero en `.tex`. Ya pasó cinco veces
-en cuarto: CG tiene 1.402 líneas de LaTeX sin un solo diagrama ni una sola
-ecuación, y es prosa que en Markdown ocuparía un tercio.
-
-## Dos cosas que abortan la compilación
-
-- **`--listings` con acentos.** El Makefile no lo pasa, y el comentario de al
-  lado explica por qué. Si lo añades y un bloque de código lleva una tilde, el
-  build muere señalando una línea que no es.
-- **`$$…$$` en un encabezado.** Pandoc lo mete en `\[…\]` dentro de un argumento
-  móvil y revienta. En títulos, matemática en línea con `$…$`.
-
-## Qué hay aquí
-
-| | |
-| --- | --- |
-| `src/` | los capítulos, en Markdown |
-| `src/tex/` | los bloques de LaTeX que no caben en el Markdown |
-| `media/` | imágenes |
-| `test/` | tests, hechos con [`/md2html/`](../../md2html/). `*.md` es la fuente |
-| `build/` | generado. Solo se versiona el `.pdf` |
-| `referencias.bib` | vacío a propósito: biber necesita que exista |
-
-@author Ismael Sallami Moreno
