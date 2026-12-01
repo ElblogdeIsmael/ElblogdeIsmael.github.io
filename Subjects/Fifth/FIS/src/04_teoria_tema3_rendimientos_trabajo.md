@@ -155,7 +155,7 @@ La cuantificación final de la renta del trabajo personal culmina con la aplicac
 2. **Aplicación de reducciones por irregularidad:** Se deduce el 30% de los rendimientos con generación superior a dos años o notoriamente irregulares.
 3. **Deducción de gastos del artículo 19:** Se restan las cotizaciones a la Seguridad Social, cuotas sindicales, colegios profesionales, defensa jurídica y la partida general de otros gastos (2.000 €).
 4. **Rendimiento Neto Previo:** Saldo resultante tras minorar los gastos deducibles.
-5. **Reducción del artículo 20 LIRPF:** Aplicable a contribuyentes con rendimientos netos del trabajo inferiores a 19.747,50 euros (siempre que no tengan rentas, excluidas las exentas, distintas de las del trabajo superiores a 6.500 euros), alcanzando una reducción máxima de hasta 7.302 euros anuales para rendimientos netos iguales o inferiores a 14.047,50 euros.
+5. **Reducción del artículo 20 LIRPF:** Aplicable a contribuyentes con rendimientos netos del trabajo (calculados tras restar únicamente los gastos de las letras a) a e) del art. 19.2 LIRPF, sin la letra f)) inferiores a 19.747,50 euros (siempre que no tengan rentas, excluidas las exentas, distintas de las del trabajo superiores a 6.500 euros), alcanzando una reducción máxima de hasta 7.302 euros anuales para rendimientos netos iguales o inferiores a 14.852 euros (art. 20.a LIRPF).
 6. **Rendimiento Neto Reducido del Trabajo:** Magnitud final que se integra directamente en la Base Imponible General del IRPF para someterse a la escala de gravamen combinada estatal y autonómica.
 
 \vspace{0.6cm}

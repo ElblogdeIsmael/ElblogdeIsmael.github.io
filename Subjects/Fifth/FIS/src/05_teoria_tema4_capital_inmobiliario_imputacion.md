@@ -94,7 +94,7 @@ $$\text{Porcentaje de Construcción} = \frac{\text{Valor Catastral Construcción
 En adquisiciones a título lucrativo (herencias o donaciones), la jurisprudencia fijada por el Tribunal Supremo en su trascendental **Sentencia 1130/2021, de 15 de septiembre**, resolvió que el coste de adquisición satisfecho comprende el valor real o comprobado a efectos del Impuesto sobre Sucesiones y Donaciones (ISD) más los gastos y tributos inherentes a la adquisición correspondientes a la construcción, evitando la penalización que pretendía la Administración al limitar la base de cálculo al importe de los tributos abonados.
 
 **B. Amortización de bienes muebles e instalaciones:**
-Tratándose de mobiliario, electrodomésticos, enseres e instalaciones cedidos conjuntamente con el inmueble, la amortización se practica aplicando el **10% anual** sobre el coste de adquisición de dichos bienes muebles (art. 14.1.b RIRPF).
+Tratándose de mobiliario, electrodomésticos, enseres e instalaciones cedidos conjuntamente con el inmueble, la amortización se practica aplicando el **10% anual** sobre el coste de adquisición de dichos bienes muebles (art. 14.2.b RIRPF).
 
 **C. Amortización de derechos reales de uso y disfrute:**
 Si el arrendador no es propietario sino titular de un derecho real de goce (como un usufructo vitalicio o temporal), la amortización se calcula aplicando el **3% sobre el coste de adquisición satisfecho** por dicho derecho real (o valor liquidado en el ISD si fue a título lucrativo ex STS 15/09/2021), ex artículo 14.3 del RIRPF.
@@ -118,15 +118,15 @@ Quedan expresamente excluidos de esta reducción:
 
 **Marco normativo dual según la fecha de formalización del contrato:**
 
-1. **Régimen general transitorio (Contratos anteriores al 26 de mayo de 2023 o 1 de enero de 2024):**
+1. **Régimen general transitorio (Contratos celebrados con anterioridad al 26 de mayo de 2023):**
    Resulta aplicable la reducción tradicional del **60%** sobre el rendimiento neto positivo, de conformidad con la Disposición Transitoria Trigésima Octava de la LIRPF.
 
-2. **Régimen derivado de la Ley 12/2023, de 24 de mayo, por el derecho a la vivienda (Contratos formalizados a partir del 1 de enero de 2024):**
+2. **Régimen derivado de la Ley 12/2023, de 24 de mayo, por el derecho a la vivienda (Contratos celebrados a partir del 26 de mayo de 2023, con efectos desde el 1 de enero de 2024):**
    Se sustituye el porcentaje único del 60% por un sistema modulado de incentivos:
-   - **90% de reducción:** Cuando se formalice un nuevo contrato de arrendamiento sobre una vivienda situada en una zona de mercado residencial tensionado, en el que la renta inicial se rebaje en más de un 5% en relación con la última renta del contrato anterior sobre la misma vivienda.
+   - **90% de reducción:** Cuando se formalice un nuevo contrato de arrendamiento por el mismo arrendador sobre una vivienda situada en una zona de mercado residencial tensionado, en el que la renta inicial se rebaje en más de un 5% en relación con la última renta del contrato anterior sobre la misma vivienda (una vez aplicada, en su caso, la cláusula de actualización anual del contrato anterior).
    - **70% de reducción:** Cuando se trate del alquiler de vivienda en zona de mercado residencial tensionado a jóvenes de edad comprendida entre 18 y 35 años, o bien se trate de vivienda asequible incentivada o protegida cedida a la Administración pública o entidades del tercer sector.
    - **60% de reducción:** Cuando la vivienda hubiera sido objeto de actuaciones de rehabilitación en los términos del artículo 41 del RIRPF finalizadas en los dos años anteriores a la fecha del contrato de arrendamiento.
-   - **50% de reducción:** Porcentaje general aplicable a los restantes contratos de arrendamiento de vivienda habitual formalizados desde el 1 de enero de 2024.
+   - **50% de reducción:** Porcentaje general aplicable a los restantes contratos de arrendamiento de vivienda habitual celebrados desde el 26 de mayo de 2023 (en ejercicios devengados desde el 1 de enero de 2024).
 
 
 ### 2. Reducción por Irregularidad o Rendimientos Plurianuales (Art. 23.3 LIRPF)
