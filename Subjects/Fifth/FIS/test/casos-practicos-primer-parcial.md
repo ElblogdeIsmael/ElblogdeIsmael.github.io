@@ -6,7 +6,7 @@
 
 <!-- Caso 1: residencia fiscal y condición de contribuyente -->
 
-1. **Caso 1 (residencia).** Durante 2026 se plantean cuatro situaciones: (a) **Dña. Marta Quesada**, española, soltera y sin hijos, trabaja para una empresa chilena y ha pasado 230 días en Santiago de Chile y el resto en Granada, donde tiene un piso alquilado a terceros; aporta certificado de residencia fiscal expedido por la administración tributaria chilena (SII). (b) **D. Héctor Lozano** trabaja en Oporto 300 días al año; su esposa (no separada) y sus dos hijos menores viven en Jaén y dependen de él; no aporta certificado de residencia portugués. (c) **D. Bruno Ferrer**, de nacionalidad española, traslada en marzo de 2026 su residencia a Gibraltar (jurisdicción no cooperativa) y aporta certificado de residencia gibraltareño. (d) **Dña. Elena Rius** ha estado físicamente 170 días en España y los 195 restantes viajando por varios países por ocio, sin residir de forma estable en ninguno ni acreditar residencia fiscal en otro Estado. ¿Cómo tributa Dña. Marta Quesada en 2026?
+1. **Caso 1 (residencia).** Durante 2026 se plantean cuatro situaciones: (a) **Dña. Marta Quesada**, española, soltera y sin hijos, trabaja para una empresa chilena y ha pasado 230 días en Santiago de Chile y el resto en Granada, donde tiene un piso alquilado a terceros; aporta certificado de residencia fiscal expedido por la administración tributaria chilena (SII). (b) **D. Héctor Lozano** trabaja en Oporto 300 días al año; su esposa (no separada) y sus dos hijos menores viven en Jaén y dependen de él; no aporta certificado de residencia portugués. (c) **D. Bruno Ferrer**, de nacionalidad española, traslada en marzo de 2026 su residencia a las Islas Caimán (jurisdicción no cooperativa vigente tras la Orden HAC/649/2026) y aporta certificado de residencia de las Islas Caimán. (d) **Dña. Elena Rius** ha estado físicamente 170 días en España y los 195 restantes viajando por varios países por ocio, sin residir de forma estable en ninguno ni acreditar residencia fiscal en otro Estado. ¿Cómo tributa Dña. Marta Quesada en 2026?
 
     - ( ) Es contribuyente del IRPF por su renta mundial, porque tiene un piso en Granada.
     - (x) No es contribuyente del IRPF; tributará por el IRNR solo por las rentas obtenidas en España (el alquiler del piso de Granada).
@@ -24,14 +24,14 @@
 
     > Art. 9.1, último párrafo, LIRPF: se presume, salvo prueba en contrario, que el contribuyente tiene su residencia habitual en España cuando residan en España su cónyuge no separado legalmente y sus hijos menores de edad que dependan de él. Es una presunción *iuris tantum*. Mientras D. Héctor no presente el certificado de residencia fiscal de Portugal (CDI España-Portugal), es contribuyente del IRPF y tributa por su renta mundial.
 
-3. Caso 1 (residencia; D. Bruno Ferrer, español, se traslada en marzo de 2026 a Gibraltar, jurisdicción no cooperativa, con certificado de residencia). ¿Cuál es su situación en el IRPF?
+3. Caso 1 (residencia; D. Bruno Ferrer, español, se traslada en marzo de 2026 a las Islas Caimán, jurisdicción no cooperativa, con certificado de residencia). ¿Cuál es su situación en el IRPF?
 
     - ( ) Deja de ser contribuyente desde marzo de 2026, porque acredita su nueva residencia con certificado.
     - ( ) Es contribuyente solo por los meses de enero y febrero de 2026.
     - (x) Sigue siendo contribuyente del IRPF en 2026 y en los cuatro periodos impositivos siguientes.
     - ( ) Sigue siendo contribuyente durante diez años, como ocurre con el valor catastral revisado.
 
-    > Art. 8.2 LIRPF: las personas de nacionalidad española que acrediten su nueva residencia fiscal en una jurisdicción no cooperativa (antes, paraíso fiscal) no pierden la condición de contribuyente en el periodo del cambio ni en los cuatro siguientes. El certificado de Gibraltar no le sirve para salir del IRPF en 2026-2030. Además, el IRPF no se fracciona por meses por un cambio de residencia, porque el periodo impositivo es el año natural (arts. 12 y 13).
+    > Art. 8.2 LIRPF: las personas de nacionalidad española que acrediten su nueva residencia fiscal en una jurisdicción no cooperativa vigente (Orden HFP/115/2023 y Orden HAC/649/2026) no pierden la condición de contribuyente en el periodo del cambio ni en los cuatro siguientes. El certificado de las Islas Caimán no le sirve para salir del IRPF en 2026-2030. Además, el IRPF no se fracciona por meses por un cambio de residencia, porque el periodo impositivo es el año natural (arts. 12 y 13).
 
 4. Caso 1 (residencia; Dña. Elena Rius: 170 días en España y 195 días de viajes de ocio por varios países, sin acreditar residencia fiscal en ninguno). ¿Cuántos días de permanencia en España se le computan y cuál es la conclusión?
 
@@ -107,7 +107,7 @@
     - ( ) 35.500,00 €
     - ( ) 37.900,00 €
 
-    > Art. 7.j LIRPF y art. 2.2 RIRPF: la beca pública para estudios reglados está exenta en el coste de la matrícula más una dotación de hasta 6.000 € anuales. El tope sube a 18.000 € solo si la dotación cubre transporte y alojamiento, que no es el caso. Exento: 2.400 + 6.000 = 8.400 €. No exento: 7.500 − 6.000 = 1.500 €, que es rendimiento del trabajo (las becas no exentas se califican como tales en el art. 17.2 LIRPF). Rendimiento íntegro del trabajo: 28.000 + 1.500 = 29.500,00 €. La indemnización por lesiones y el premio no se suman.
+    > Art. 7.j LIRPF y art. 2.2.1.º RIRPF: la beca pública para estudios reglados está exenta en el coste de la matrícula más una dotación de hasta 6.000 € anuales. El tope sube a 18.000 € solo si la dotación cubre transporte y alojamiento, que no es el caso. Exento: 2.400 + 6.000 = 8.400 €. No exento: 7.500 − 6.000 = 1.500 €, que es rendimiento del trabajo (las becas no exentas se califican como tales en el art. 17.2.h LIRPF). Rendimiento íntegro del trabajo: 28.000 + 1.500 = 29.500,00 €. La indemnización por lesiones y el premio no se suman.
 
 12. Caso 3 (Dña. Celia: garaje comprado con la vivienda habitual, VC 6.000 €; otro garaje comprado aparte, VC 8.000 € revisado en 2018; piso cedido gratis a una amiga, VC 70.000 € revisado en 2009). ¿Cuál es el total de imputación de rentas inmobiliarias?
 
@@ -116,7 +116,7 @@
     - (x) 1.488,00 €
     - ( ) 88,00 €
 
-    > Art. 85 LIRPF. La plaza de garaje comprada junto con la vivienda habitual (hasta dos plazas) se considera parte de la vivienda habitual y no imputa nada. El garaje comprado aparte, que ni se usa ni se alquila, sí imputa, al 1,1 % porque el valor catastral se revisó dentro de los diez periodos anteriores: 8.000 × 1,1 % = 88 €. El piso cedido gratis a una amiga no genera rendimientos y está a disposición de un tercero sin contraprestación, así que también imputa, al 2 % porque la revisión de 2009 queda fuera de los diez años: 70.000 × 2 % = 1.400 €. Total: 88 + 1.400 = 1.488,00 €. Si se imputara también el garaje anexo (66 €) saldrían 1.554 €. Si se aplicara el 1,1 % al piso, 858 €.
+    > Art. 85 LIRPF y criterio AEAT sobre anexos (art. 55.2.b RIRPF). La plaza de garaje comprada junto con la vivienda habitual (hasta dos plazas) se asimila a la vivienda habitual y no imputa nada. El garaje comprado aparte, que ni se usa ni se alquila, sí imputa, al 1,1 % porque el valor catastral se revisó dentro de los diez periodos anteriores: 8.000 × 1,1 % = 88 €. El piso cedido gratis a una amiga no genera rendimientos y está a disposición de un tercero sin contraprestación, así que también imputa, al 2 % porque la revisión de 2009 queda fuera de los diez años: 70.000 × 2 % = 1.400 €. Total: 88 + 1.400 = 1.488,00 €. Si se imputara también el garaje anexo (66 €) saldrían 1.554 €. Si se aplicara el 1,1 % al piso, 858 €.
 
 <!-- Caso 4: dietas con y sin pernocta, kilometraje y día de regreso -->
 
@@ -165,7 +165,7 @@
     - ( ) 5.310,00 €
     - ( ) 3.540,00 €
 
-    > Art. 43.1.1.º.b LIRPF: el uso de un vehículo propiedad del pagador se valora en el 20 % anual de su coste de adquisición, ponderado por la disponibilidad particular y prorrateado por meses. 30.000 × 20 % × 50 % × 9/12 = 2.250 €. Ingreso a cuenta no repercutido (art. 43.2 LIRPF y art. 102 RIRPF): 2.250 × 18 % = 405 €. Valor computable: 2.250 + 405 = 2.655,00 €. Sin ponderar el 50 % saldrían 5.310 €; sin prorratear los 9 meses, 3.540 €; sin el ingreso a cuenta, 2.250 €.
+    > Art. 43.1.1.º.b LIRPF: el uso de un vehículo propiedad del pagador se valora en el 20 % anual de su coste de adquisición, ponderado por la disponibilidad particular y prorrateado (por meses según criterio de clase: 9/12; en cómputo estricto por días serían 275/365 = 2.260,27 € más ingreso a cuenta = 2.667,12 €). 30.000 × 20 % × 50 % × 9/12 = 2.250 €. Ingreso a cuenta no repercutido (art. 43.2 LIRPF y art. 102 RIRPF): 2.250 × 18 % = 405 €. Valor computable: 2.250 + 405 = 2.655,00 €. Sin ponderar el 50 % saldrían 5.310 €; sin prorratear los 9 meses, 3.540 €; sin el ingreso a cuenta, 2.250 €.
 
 18. Caso 5 (D. Gonzalo: vehículo 2.655 €; 200 tickets de 14 €; seguro médico de 600 € por persona para 4 personas; transporte 1.200 €; acciones en oferta general 9.000 €; retención del 18 % no repercutida). ¿Cuál es el total de retribución en especie que integra?
 
@@ -174,7 +174,7 @@
     - ( ) 14.455,00 €
     - (x) 3.835,00 €
 
-    > Tickets (art. 42.3.a LIRPF y art. 45 RIRPF): exentos hasta 11 €/día; exceso 200 × (14 − 11) = 600 € + 18 % de ingreso a cuenta (108 €) = 708 €. Seguro médico (art. 42.3.c): exento hasta 500 € por persona (contribuyente, cónyuge e hijos); exceso 4 × 100 = 400 € + 72 € de ingreso a cuenta = 472 €. Transporte (1.200 € ≤ 1.500 €) y acciones en oferta general (9.000 € ≤ 12.000 €): exentos. Total: 2.655 + 708 + 472 = 3.835,00 €. Sin ingresos a cuenta saldrían 3.250 €. Si se computa el ticket entero, 6.431 €.
+    > Tickets (art. 42.3.a LIRPF y art. 45 RIRPF): exentos hasta 11 €/día; exceso 200 × (14 − 11) = 600 € + 18 % de ingreso a cuenta (108 €) = 708 €. Seguro médico (art. 42.3.c LIRPF): exento hasta 500 € por persona (contribuyente, cónyuge e hijos); exceso 4 × 100 = 400 € + 72 € de ingreso a cuenta = 472 €. Transporte colectivo (art. 42.3.e LIRPF y art. 46 bis RIRPF: 1.200 € ≤ 1.500 €/año y ≤ 136,36 €/mes) y acciones en oferta general (art. 42.3.f LIRPF y art. 43 RIRPF: 9.000 € ≤ 12.000 €, participación ≤ 5 % incluyendo familia ex art. 43.2.2.º y mantenimiento 3 años ex art. 43.2.3.º): exentos. Total: 2.655 + 708 + 472 = 3.835,00 €. Sin ingresos a cuenta saldrían 3.250 €. Si se computa el ticket entero, 6.431 €.
 
 19. Caso 5 (D. Gonzalo). ¿Cuál de estas partidas está exenta en su totalidad?
 
@@ -183,7 +183,7 @@
     - (x) La tarjeta de transporte público (1.200 €) y las acciones entregadas en oferta general (9.000 €).
     - ( ) El vehículo, porque también se usa para trabajar.
 
-    > Art. 42.3 LIRPF. El servicio de transporte colectivo está exento hasta 1.500 € anuales, y la entrega de acciones a trabajadores en activo dentro de una oferta general, hasta 12.000 € anuales. Ambas cumplen. El seguro está exento solo hasta 500 € por persona. Los tickets, solo hasta 11 €/día. El vehículo no está exento: el uso profesional solo rebaja el valor mediante la ponderación del 50 %.
+    > Art. 42.3.e y f LIRPF, art. 43 y art. 46 bis RIRPF. El servicio de transporte colectivo está exento hasta 1.500 € anuales (con sublímite de 136,36 €/mes), y la entrega de acciones a trabajadores en activo dentro de una oferta general, hasta 12.000 € anuales (participación ≤ 5 % ex art. 43.2.2.º RIRPF y mantenimiento de 3 años ex art. 43.2.3.º RIRPF). Ambas cumplen. El seguro está exento solo hasta 500 € por persona. Los tickets, solo hasta 11 €/día. El vehículo no está exento: el uso profesional solo rebaja el valor mediante la ponderación del 50 %.
 
 20. Caso 5 (D. Gonzalo). Si la empresa **sí le hubiera descontado en nómina** todos los ingresos a cuenta, ¿cuál sería el total de retribución en especie computable?
 
@@ -230,7 +230,7 @@
     - ( ) Sí, porque todo trabajador con dos pagadores declara siempre, sea cual sea el importe.
     - (x) Sí, porque tiene dos pagadores, el segundo le paga más de 1.500 € y sus rendimientos íntegros superan los 15.876 €.
 
-    > Art. 96.3 LIRPF: el límite general de 22.000 € baja a 15.876 € cuando hay más de un pagador y la suma de lo cobrado del segundo y siguientes supera 1.500 €. La empresa B le paga 8.400 €, y sus rendimientos del trabajo (18.200 € brutos, o 17.600 € tras el 30 %) superan los 15.876 €, así que está obligada. El umbral se compara con los rendimientos íntegros, no con el neto reducido. Dos pagadores no obligan siempre: por debajo de 15.876 € no habría obligación.
+    > Art. 96.3.a.1.º LIRPF: el límite general de 22.000 € baja a 15.876 € cuando hay más de un pagador y la suma de lo cobrado del segundo y siguientes supera 1.500 €. La empresa B le paga 8.400 €, y sus rendimientos del trabajo (18.200 € íntegros brutos previos a la reducción del art. 18.2, que es la magnitud de contraste según criterio AEAT/DGT, o 17.600 € tras el 30 %) superan los 15.876 €, así que está obligada. El umbral se compara con los rendimientos íntegros, no con el neto reducido. Dos pagadores no obligan siempre: por debajo de 15.876 € no habría obligación.
 
 <!-- Caso 7: individualización en gananciales, privativo arrendado, donación -->
 
@@ -250,7 +250,7 @@
     - (x) 1.760,00 €
     - ( ) 1.904,00 €
 
-    > Ingresos: 600 × 12 = 7.200 €. Amortización (art. 23.1.b LIRPF y art. 14 RIRPF): el 3 % sobre el mayor entre el coste de adquisición y el valor catastral, excluido el suelo. Construcción por coste: 100.000 × 60 % = 60.000 €; por valor catastral: 80.000 × 60 % = 48.000 €; se toma el mayor, 60.000 € × 3 % = 1.800 €. Rendimiento neto: 7.200 − 400 − 600 − 1.800 = 4.400 €. Como el contrato es anterior a la reforma de la Ley 12/2023, se aplica el régimen transitorio del 60 % (art. 23.2 LIRPF en la redacción anterior): 4.400 × 40 % = 1.760,00 €. Con un 50 % saldrían 2.200 €. Amortizando sobre el valor catastral, 1.904 €.
+    > Ingresos: 600 × 12 = 7.200 €. Amortización (art. 23.1.b LIRPF y art. 14 RIRPF): el 3 % sobre el mayor entre el coste de adquisición (valor declarado en el ISD en adquisiciones lucrativas ex STS 1130/2021, de 15 de septiembre) y el valor catastral, excluido el suelo. Construcción por coste: 100.000 × 60 % = 60.000 €; por valor catastral: 80.000 × 60 % = 48.000 €; se toma el mayor, 60.000 € × 3 % = 1.800 €. Rendimiento neto: 7.200 − 400 − 600 − 1.800 = 4.400 €. Como el contrato es anterior al 26-5-2023 (Ley 12/2023), se aplica el régimen transitorio del 60 % (Disposición Transitoria 38.ª LIRPF): 4.400 × 40 % = 1.760,00 €. Con un 50 % saldrían 2.200 €. Amortizando sobre el valor catastral, 1.904 €.
 
 27. Caso 7 (matrimonio Molina-Cuevas). Si Sofía tributa individualmente, ¿qué importe total de rentas inmobiliarias (rendimiento del piso privativo más imputación) integra en su base general?
 
@@ -288,7 +288,7 @@
     - ( ) 11.100 €; los 700 € de 2025 se pierden.
     - ( ) 11.400 €; los 400 € restantes se pierden, porque el exceso no se arrastra.
 
-    > Art. 23.1.a LIRPF y art. 13 RIRPF: los intereses de capitales ajenos y los gastos de reparación y conservación, sumados, no pueden superar los ingresos íntegros del inmueble. El exceso se deduce en los cuatro años siguientes, con el mismo límite. Total que se quiere deducir: 3.900 + 7.200 + 700 = 11.800 € > 11.400 €. Se deducen 11.400 € y quedan 400 € pendientes para 2027-2030. Los 700 € de 2025 siguen dentro de su plazo de cuatro años.
+    > Art. 23.1.a LIRPF y art. 13 RIRPF: los intereses de capitales ajenos y los gastos de reparación y conservación, sumados, no pueden superar los ingresos íntegros del inmueble. El exceso se deduce en los cuatro años siguientes, con el mismo límite. Total que se quiere deducir: 3.900 + 7.200 + 700 = 11.800 € > 11.400 €. Se deducen 11.400 € y quedan 400 € pendientes para 2027-2030, que corresponden a 2026 porque por orden cronológico (criterio AEAT) se deducen primero los 700 € arrastrados de 2025 (dentro de su plazo de cuatro años).
 
 31. Caso 8 (D. Fermín). Teniendo en cuenta además el IBI (420 €), la comunidad (720 €), el seguro (260 €), la amortización del inmueble (2.673 €) y la del mobiliario, ¿cuál es el rendimiento neto del capital inmobiliario de 2026?
 
@@ -297,7 +297,7 @@
     - (x) −4.673,00 €
     - ( ) 0,00 €
 
-    > Mobiliario: 10 % × 6.000 = 600 € (art. 14 RIRPF). Gastos no limitados: 420 + 720 + 260 + 2.673 + 600 = 4.673 €. Rendimiento neto: 11.400 − 11.400 (intereses y reparación, hasta el límite) − 4.673 = −4.673,00 €. El límite solo afecta a intereses y reparaciones, así que el resto de gastos puede dar un rendimiento negativo, que se integra en la base general. Sin límite saldrían −5.073 €; sin los 700 € de 2025, −4.373 €.
+    > Mobiliario: 10 % × 6.000 = 600 € (art. 14.2.b RIRPF y tabla simplificada del art. 30.1.ª RIRPF). Gastos no limitados: 420 + 720 + 260 + 2.673 + 600 = 4.673 €. Rendimiento neto: 11.400 − 11.400 (intereses y reparación, hasta el límite) − 4.673 = −4.673,00 €. El límite solo afecta a intereses y reparaciones, así que el resto de gastos puede dar un rendimiento negativo, que se integra en la base general. Sin límite saldrían −5.073 €; sin los 700 € de 2025, −4.373 €.
 
 32. Caso 8 (D. Fermín: rendimiento neto de −4.673 €; contrato de vivienda habitual de 2024 fuera de zona tensionada). ¿Qué reducción del art. 23.2 LIRPF se aplica?
 
@@ -310,7 +310,7 @@
 
 <!-- Caso 9: art. 24 (sobrina vs amiga vs primo), alquiler de temporada e imputación prorrateada, garaje anexo -->
 
-33. **Caso 9 (Dña. Amparo Rosales).** Dña. Amparo es propietaria de: (a) un piso en Jaén alquilado todo 2026 a su sobrina (hija de su hermano) por 200 €/mes; se compró en 2010 por 70.000 €, su valor catastral es de 75.000 € (revisado en 2021, con un 40 % de suelo), y paga IBI de 350 € y comunidad de 480 €; (b) un piso idéntico en el mismo edificio, con los mismos datos, alquilado todo el año a una amiga por 200 €/mes mediante un contrato de temporada (la amiga trabaja allí unos meses), no como vivienda habitual; (c) un apartamento en Mojácar (valor catastral de 120.000 €, sin revisar desde 2008; coste de 150.000 €, con un 30 % de suelo) alquilado en julio y agosto por 2.600 € y a su disposición el resto del año, con gastos anuales de IBI 600 €, comunidad 900 € e intereses 1.200 €, más 150 € de comisión de la agencia por el alquiler de verano; (d) la plaza de garaje comprada junto con su vivienda habitual (valor catastral de 9.000 €). ¿Qué rendimiento computa por el piso alquilado a la sobrina?
+33. **Caso 9 (Dña. Amparo Rosales).** Dña. Amparo es propietaria de: (a) un piso en Jaén alquilado todo 2026 a su sobrina (hija de su hermano) por 200 €/mes mediante un contrato de temporada para el curso académico (no como vivienda habitual); se compró en 2010 por 70.000 €, su valor catastral es de 75.000 € (revisado en 2021, con un 40 % de suelo), y paga IBI de 350 € y comunidad de 480 €; (b) un piso idéntico en el mismo edificio, con los mismos datos, alquilado todo el año a una amiga por 200 €/mes mediante un contrato de temporada (la amiga trabaja allí unos meses), no como vivienda habitual; (c) un apartamento en Mojácar (valor catastral de 120.000 €, sin revisar desde 2008; coste de 150.000 €, con un 30 % de suelo) alquilado en julio y agosto por 2.600 € y a su disposición el resto del año, con gastos anuales de IBI 600 €, comunidad 900 € e intereses 1.200 €, más 150 € de comisión de la agencia por el alquiler de verano; (d) la plaza de garaje comprada junto con su vivienda habitual (valor catastral de 9.000 €). ¿Qué rendimiento computa por el piso alquilado a la sobrina?
 
     - ( ) 220,00 €
     - ( ) 1.500,00 €
@@ -326,7 +326,7 @@
     - ( ) 88 € por la amiga, tras la reducción del 60 %; 825 € por el primo.
     - ( ) 0 € por la amiga, porque una renta tan baja hace presumir la gratuidad; 825 € por el primo.
 
-    > El art. 24 LIRPF solo se aplica si el arrendatario es el cónyuge o un pariente, incluidos los afines, hasta el tercer grado inclusive. Una amiga no lo es, y un primo está en cuarto grado colateral. En ambos casos se computa el rendimiento neto ordinario de 220 €, sin suelo. Para la amiga tampoco hay reducción del art. 23.2, porque el contrato de temporada no cubre una necesidad permanente de vivienda. La renta baja pero real no convierte la cesión en gratuita.
+    > El art. 24 LIRPF solo se aplica si el arrendatario es el cónyuge o un pariente, incluidos los afines, hasta el tercer grado inclusive. Una amiga no lo es, y un primo está en cuarto grado colateral. En ambos casos se computa el rendimiento neto ordinario de 220 €, sin suelo. Tampoco procede la reducción del art. 23.2 LIRPF ni para la amiga ni para el primo porque ambos contratos son de temporada y no cubren una necesidad permanente de vivienda habitual. La renta baja pero real no convierte la cesión en gratuita.
 
 35. Caso 9 (Dña. Amparo: apartamento de Mojácar alquilado 2 meses por 2.600 €; gastos anuales IBI 600 €, comunidad 900 €, intereses 1.200 €; comisión de agencia de 150 €; coste de 150.000 € con un 30 % de suelo; VC de 120.000 €). ¿Cuál es el rendimiento neto del alquiler de verano?
 
@@ -344,7 +344,7 @@
     - (x) 2.000,00 €
     - ( ) 2.180,00 €
 
-    > Art. 85 LIRPF: el apartamento está a su disposición los 10 meses en que no está alquilado. Como el valor catastral no se ha revisado en los diez periodos anteriores, se aplica el 2 %: 120.000 × 2 % × 10/12 = 2.000,00 €. La plaza de garaje comprada con la vivienda habitual (hasta dos plazas) forma parte de la vivienda habitual y no imputa. Con el 1,1 % saldrían 1.100 €; sin prorratear, 2.400 €; imputando el garaje (9.000 × 2 % = 180 €), 2.180 €.
+    > Art. 85 LIRPF: el apartamento está a su disposición los 10 meses en que no está alquilado (prorrateo mensual según criterio de clase: 10/12; el art. 85.1 LIRPF prevé cómputo por días: 303/365 = 1.992,33 €). Como el valor catastral no se ha revisado en los diez periodos anteriores, se aplica el 2 %: 120.000 × 2 % × 10/12 = 2.000,00 €. La plaza de garaje comprada con la vivienda habitual (hasta dos plazas, criterio AEAT / art. 55.2.b RIRPF) forma parte de la vivienda habitual y no imputa. Con el 1,1 % saldrían 1.100 €; sin prorratear, 2.400 €; imputando el garaje (9.000 × 2 % = 180 €), 2.180 €.
 
 <!-- Caso 10: zona tensionada (Ley 12/2023, 90 %), periodo vacío, mobiliario -->
 
@@ -355,7 +355,7 @@
     - ( ) 1.760,00 €
     - (x) 440,00 €
 
-    > Art. 85 LIRPF: mientras está vacío y a disposición del titular, el piso imputa renta en proporción al tiempo. Valor catastral revisado en 2019, dentro de los diez años, así que se aplica el 1,1 %: 160.000 × 1,1 % × 3/12 = 440,00 €. Con el 2 % saldrían 800 €; sin prorratear, 1.760 €. Haber estado alquilado parte del año no evita la imputación del resto.
+    > Art. 85 LIRPF: mientras está vacío y a disposición del titular, el piso imputa renta en proporción al tiempo (prorrateo mensual según criterio de clase: 3/12; el art. 85.1 LIRPF prevé días: 90/365 = 433,97 €). Valor catastral revisado en 2019, dentro de los diez años, así que se aplica el 1,1 %: 160.000 × 1,1 % × 3/12 = 440,00 €. Con el 2 % saldrían 800 €; sin prorratear, 1.760 €. Haber estado alquilado parte del año no evita la imputación del resto.
 
 38. Caso 10 (Dña. Leonor: alquilado de abril a diciembre; coste de 180.000 € y VC de 160.000 €, ambos con un 50 % de suelo; mobiliario de 4.000 € comprado el 1-4-2026). ¿Cuál es la amortización total deducible en 2026 (inmueble más mobiliario)?
 
@@ -364,7 +364,7 @@
     - ( ) 2.100,00 €
     - ( ) 2.025,00 €
 
-    > Inmueble (art. 14 RIRPF): construcción por coste 180.000 × 50 % = 90.000 €; por valor catastral 160.000 × 50 % = 80.000 €; mayor, 90.000 € × 3 % = 2.700 € anuales × 9/12 = 2.025 €. Mobiliario: 4.000 × 10 % × 9/12 = 300 €. Total: 2.025 + 300 = 2.325,00 €. Sin prorratear saldrían 3.100 €; con el valor catastral, 2.100 €; olvidando el mobiliario, 2.025 €.
+    > Inmueble (art. 14 RIRPF): construcción por coste 180.000 × 50 % = 90.000 €; por valor catastral 160.000 × 50 % = 80.000 €; mayor, 90.000 € × 3 % = 2.700 € anuales × 9/12 = 2.025 € (prorrateo mensual según criterio de clase; el cómputo estricto por días sobre 275/365 daría 2.034,25 € + 301,37 € = 2.335,62 €). Mobiliario (art. 14.2.b RIRPF): 4.000 × 10 % × 9/12 = 300 €. Total: 2.025 + 300 = 2.325,00 €. Sin prorratear saldrían 3.100 €; con el valor catastral, 2.100 €; olvidando el mobiliario, 2.025 €.
 
 39. Caso 10 (Dña. Leonor: ingresos de 9 × 1.000 = 9.000 €; gastos prorrateados IBI 600 €, comunidad 900 € y seguro 225 €; caldera 450 €; inmobiliaria 500 €; amortizaciones 2.325 €). ¿Cuál es el rendimiento neto reducido que integra?
 
@@ -373,7 +373,7 @@
     - (x) 400,00 €
     - ( ) 1.200,00 €
 
-    > Gastos: 600 + 900 + 225 + 450 + 500 + 2.325 = 5.000 € (intereses y reparación: 450 € ≤ 9.000 €, sin límite). Neto: 9.000 − 5.000 = 4.000 €. Art. 23.2.a LIRPF (Ley 12/2023): nuevo contrato en zona tensionada con una renta inicial rebajada en más del 5 % frente a la última del contrato anterior. Rebaja: (1.100 − 1.000) / 1.100 = 9,09 % > 5 %, así que la reducción es del 90 %. Integra 4.000 × 10 % = 400,00 €. Con el 50 % general saldrían 2.000 €; con el 70 % (no aplicable, porque el inquilino no tiene entre 18 y 35 años), 1.200 €.
+    > Gastos: 600 + 900 + 225 + 450 + 500 + 2.325 = 5.000 € (intereses y reparación: 450 € ≤ 9.000 €, sin límite). Neto: 9.000 − 5.000 = 4.000 €. Art. 23.2.a LIRPF (Ley 12/2023): nuevo contrato en zona tensionada con una renta inicial rebajada en más del 5 % frente a la última del contrato anterior (y sin superar la renta del contrato anterior, cumpliendo el límite del art. 17.6 LAU exigido en el último párrafo del art. 23.2 LIRPF). Rebaja: (1.100 − 1.000) / 1.100 = 9,09 % > 5 %, así que la reducción es del 90 %. Integra 4.000 × 10 % = 400,00 €. Con el 50 % general saldrían 2.000 €; con el 70 % (no aplicable, porque el inquilino no tiene entre 18 y 35 años), 1.200 €.
 
 40. Caso 10 (Dña. Leonor). Si la nueva renta hubiera sido de **1.060 €/mes** (resto de datos igual, gastos de 5.000 €), ¿qué rendimiento neto reducido integraría?
 
@@ -382,4 +382,4 @@
     - ( ) 4.540,00 €
     - (x) 2.270,00 €
 
-    > Ingresos: 9 × 1.060 = 9.540 €; neto: 9.540 − 5.000 = 4.540 €. Rebaja: (1.100 − 1.060) / 1.100 = 3,64 %, que no supera el 5 % y no da derecho al 90 %. No hay inquilino joven ni rehabilitación, así que se aplica la reducción general del 50 % para contratos posteriores a la Ley 12/2023 (art. 23.2 LIRPF): 4.540 × 50 % = 2.270,00 €. Con el 90 % saldrían 454 €; con el 70 %, 1.362 €.
+    > Ingresos: 9 × 1.060 = 9.540 €; neto: 9.540 − 5.000 = 4.540 €. Rebaja: (1.100 − 1.060) / 1.100 = 3,64 %, que no supera el 5 % y no da derecho al 90 %. Cumple igualmente el límite del art. 17.6 LAU (1.060 € ≤ 1.100 €); al no haber inquilino joven ni rehabilitación, se aplica la reducción general del 50 % para contratos posteriores a la Ley 12/2023 (**art. 23.2.d LIRPF**): 4.540 × 50 % = 2.270,00 €. Con el 90 % saldrían 454 €; con el 70 %, 1.362 €.
