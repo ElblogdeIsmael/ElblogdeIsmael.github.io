@@ -1,0 +1,30 @@
+% Mapa del sistema de actividades de Honda en EE. UU., al estilo de Porter (1996)
+\begin{tikzpicture}[scale=0.74, transform shape, y=0.7cm,
+    tema/.style={circle, fill=acento, text=white, font=\scriptsize\bfseries, text width=1.75cm, align=center, inner sep=1pt},
+    act/.style={rounded corners=2pt, fill=grisclaro!70, font=\scriptsize, text width=2.5cm, align=center, inner sep=3pt, text=tinta},
+    une/.style={gris!70, line width=0.5pt},
+  ]
+  % Temas centrales
+  \node[tema] (t1) at (-2.2,0.7) {Moto fácil para el no motorista};
+  \node[tema] (t2) at (2.6,0.7) {Coste bajo por volumen};
+  \node[tema] (t3) at (0.2,-1.6) {Canal y mensaje propios};
+
+  % Actividades
+  \node[act] (sc)  at (-6.4,1.6)  {Supercub: embrague automático, una mano};
+  \node[act] (fil) at (-2.4,2.6)  {Filial propia, sin distribuidores};
+  \node[act] (mot) at (0.9,2.6)   {Motor de cuatro tiempos de competición};
+  \node[act] (pla) at (5.6,2.2)   {Planta automatizada de 30.000 motos/mes};
+  \node[act] (pre) at (6.6,0.2)   {Precio de 250\,\$ frente a 1.000-1.500\,\$};
+  \node[act] (dis) at (5.4,-1.7)  {Modelos nuevos en 18 meses};
+  \node[act] (pub) at (-6.4,-0.6) {«En una Honda se conoce a la gente más agradable»};
+  \node[act] (tie) at (-4.4,-2.4) {Tiendas de deporte};
+  \node[act] (red) at (2.4,-2.9)  {Mayor red de concesionarios y cobro a la entrega};
+
+  \begin{scope}[on background layer]
+    \foreach \a/\b in {t1/t2, t2/t3, t1/t3,
+        sc/t1, mot/t1, mot/t2, pla/t2, pre/t2, pre/t1, dis/t2,
+        pub/t1, pub/t3, tie/t3, tie/t1, red/t3, red/t2, fil/t3, fil/t1, sc/mot, pla/pre, pub/tie} {
+      \draw[une] (\a) -- (\b);
+    }
+  \end{scope}
+\end{tikzpicture}

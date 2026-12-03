@@ -1,0 +1,14 @@
+% Círculo virtuoso según el BCG: cuota -> volumen -> experiencia -> coste -> precio
+\begin{tikzpicture}[
+    paso/.style={font=\footnotesize, text=tinta, fill=papel, inner sep=2pt},
+    flecha/.style={-{Stealth[length=4pt]}, gris, line width=0.6pt},
+  ]
+  \def\rx{2.3}\def\ry{1.1}
+  \foreach \ang/\txt [count=\i] in {90/{Más cuota}, 18/{Más volumen}, -54/{Más experiencia}, -126/{Menos coste}, 162/{Precio más bajo}} {
+    \node[paso] (n\i) at ({\rx*cos(\ang)},{\ry*sin(\ang)}) {\txt};
+  }
+  \foreach \a/\b in {1/2, 2/3, 3/4, 4/5, 5/1} {
+    \draw[flecha] (n\a) to[bend left=18] (n\b);
+  }
+  \node[font=\scriptsize, text=acento, align=center] at (0,0) {curva de\\experiencia};
+\end{tikzpicture}

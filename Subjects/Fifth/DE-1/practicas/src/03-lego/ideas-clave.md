@@ -1,6 +1,6 @@
 # Ideas clave · LEGO
 
-Lo mínimo para el debate. El desarrollo está en [resumen.md](/viewer/?file=Subjects/Fifth/DE-1/practicas/casos/03-lego/resumen.md).
+Lo mínimo para el debate. El desarrollo está en [resumen.md](/viewer/?file=Subjects/Fifth/DE-1/practicas/src/03-lego/resumen.md).
 
 ## El caso en tres frases
 

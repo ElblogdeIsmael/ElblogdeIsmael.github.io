@@ -1,0 +1,21 @@
+% Curvas de experiencia ilustrativas con las pendientes que cita el BCG
+\begin{tikzpicture}
+  \begin{axis}[editorial,
+      width=\linewidth, height=0.62\textheight,
+      xmode=log, ymode=log, log basis x=2,
+      xmin=1, xmax=64, ymin=10, ymax=110,
+      xtick={1,2,4,8,16,32,64}, xticklabels={1,2,4,8,16,32,64},
+      ytick={10,20,50,100}, yticklabels={10,20,50,100},
+      xlabel={Producción acumulada (veces la inicial)},
+      ylabel={Precio real (inicio = 100)},
+      domain=1:64, samples=40,
+      clip=false,
+    ]
+    \addplot[acento, line width=1.4pt] {100*x^(ln(0.76)/ln(2))};
+    \addplot[tinta!70, line width=1pt] {100*x^(ln(0.81)/ln(2))};
+    \addplot[gris, line width=1pt] {100*x^(ln(0.88)/ln(2))};
+    \node[font=\scriptsize, text=acento, anchor=west] at (axis cs:64,{100*64^(ln(0.76)/ln(2))}) {76\,\%};
+    \node[font=\scriptsize, text=tinta, anchor=west] at (axis cs:64,{100*64^(ln(0.81)/ln(2))}) {81\,\%};
+    \node[font=\scriptsize, text=gris, anchor=west] at (axis cs:64,{100*64^(ln(0.88)/ln(2))}) {88\,\%};
+  \end{axis}
+\end{tikzpicture}

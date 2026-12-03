@@ -1,0 +1,20 @@
+% Precio en Japón frente a EE. UU., 1974 (tabla C de Honda A)
+\begin{tikzpicture}
+  \begin{axis}[editorial,
+      width=\linewidth, height=0.62\textheight,
+      xbar=0pt, bar width=4.5pt,
+      xmin=0, xmax=2400,
+      ytick=data, yticklabels from table={\precios}{modelo}, ytick style={draw=none},
+      y dir=reverse,
+      y tick label style={font=\scriptsize, color=tinta},
+      ymajorgrids=false, xmajorgrids,
+      xtick={0,500,1000,1500,2000},
+      enlarge y limits=0.08,
+      legend style={at={(0,1.02)}, anchor=south west}, legend columns=2,
+      reverse legend,
+    ]
+    \addplot[fill=acento, draw=none] table[x=eeuu_usd, y expr=\coordindex] {\precios};
+    \addplot[fill=grisclaro, draw=none] table[x=japon_usd, y expr=\coordindex] {\precios};
+    \legend{EE.\,UU., Japón}
+  \end{axis}
+\end{tikzpicture}

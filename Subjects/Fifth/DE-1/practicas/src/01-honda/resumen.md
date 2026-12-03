@@ -158,7 +158,7 @@ Honda sigue con su agencia inicial de LA y anuncios para todo el mundo. Un estud
 | Explicación del éxito | Cuota, volumen, curva de experiencia, red de distribución | Tecnología de motor, tenacidad, aprender de los errores, azar |
 | Lo que no cuenta | Las dudas, los errores y las casualidades | La lógica económica que hizo duradera la ventaja |
 
-En una frase: el caso A explica bien **por qué** Honda se quedó con el mercado y por qué los británicos no pudieron reaccionar. El B explica mejor **cómo** entró. El debate sobre cuál de los dos tiene razón tiene nombre: el "efecto Honda" (Pascale, 1984; Mintzberg et al., 1996). Está desarrollado en [respuestas.md](/viewer/?file=Subjects/Fifth/DE-1/practicas/casos/01-honda/respuestas.md).
+En una frase: el caso A explica bien **por qué** Honda se quedó con el mercado y por qué los británicos no pudieron reaccionar. El B explica mejor **cómo** entró. El debate sobre cuál de los dos tiene razón tiene nombre: el "efecto Honda" (Pascale, 1984; Mintzberg et al., 1996). Está desarrollado en [respuestas.md](/viewer/?file=Subjects/Fifth/DE-1/practicas/src/01-honda/respuestas.md).
 
 
 

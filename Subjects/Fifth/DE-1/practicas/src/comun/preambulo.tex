@@ -1,0 +1,42 @@
+% Preámbulo común a todos los casos. Se carga desde casos/NN-nombre/main.tex
+% después de \documentclass y antes de \usetheme{editorial}.
+\usepackage[spanish, es-noshorthands, es-tabla]{babel}
+\usepackage{csquotes}
+\usepackage{booktabs, tabularx, array, multirow}
+\usepackage{pgfplots, pgfplotstable}
+\pgfplotsset{compat=1.18}
+\usepgfplotslibrary{fillbetween}
+\usepackage{tikz}
+\usetikzlibrary{positioning, calc, arrows.meta, shapes.misc, fit, backgrounds}
+\usepackage{xcolor}
+\usepackage{siunitx}
+\sisetup{group-separator={.}, output-decimal-marker={,}, group-minimum-digits=4}
+\usepackage{fontawesome5}
+\usepackage{ragged2e}
+\usepackage{appendixnumberbeamer}
+\usepackage[backend=biber, style=apa, natbib=false]{biblatex}
+\addbibresource{../comun/referencias.bib}
+\AtBeginBibliography{\setlength{\bibitemsep}{0pt}}
+
+% Estilo por defecto de las gráficas: limpio, sin marco, con la paleta del tema.
+\pgfplotsset{
+  editorial/.style={
+    axis lines*=left,
+    axis line style={gris},
+    tick style={gris},
+    tick label style={font=\scriptsize, color=gris},
+    label style={font=\scriptsize, color=gris},
+    every axis title/.style={font=\small\bfseries, at={(0,1.05)}, anchor=south west},
+    legend style={draw=none, fill=none, font=\scriptsize, text=tinta},
+    legend cell align=left,
+    ymajorgrids, grid style={grisclaro, line width=0.3pt},
+    % Los números de los ejes en la fuente del texto, no en la matemática
+    xticklabel={\pgfmathprintnumber[assume math mode=true]{\tick}},
+    yticklabel={\pgfmathprintnumber[assume math mode=true]{\tick}},
+    /pgf/number format/.cd, use comma, 1000 sep={.},
+  },
+  % Para ejes con etiquetas de texto (symbolic coords)
+  etiquetas texto y/.style={yticklabel={\tick}},
+}
+% Columna de tabla en bandera
+\newcolumntype{L}{>{\RaggedRight\arraybackslash}X}

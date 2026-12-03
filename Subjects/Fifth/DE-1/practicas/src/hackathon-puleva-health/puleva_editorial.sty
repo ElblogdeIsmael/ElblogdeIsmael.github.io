@@ -1,0 +1,179 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{puleva_editorial}[2026/10/29 Puleva Health - estilo editorial "nevera fresca"]
+
+% --- Geometría ---
+\RequirePackage[a4paper, top=2.3cm, bottom=2.0cm, left=2.0cm, right=2.4cm, headheight=24pt, headsep=16pt, footskip=1.0cm]{geometry}
+
+% --- Idioma ---
+\RequirePackage[spanish, es-noshorthands, es-tabla]{babel}
+\RequirePackage{csquotes}
+\DeclareQuoteStyle{spanish}{\textquotedblleft}{\textquotedblright}{\textquoteleft}{\textquoteright}
+\providecommand{\euro}{€}
+
+% --- Tipografía: Lato (texto), Inter Display (titulares), EB Garamond (citas) ---
+\RequirePackage{amssymb}
+\RequirePackage{fontspec}
+\RequirePackage{microtype}
+\setmainfont{Lato}[Scale=0.94, BoldFont={Lato Bold}, ItalicFont={Lato Italic}, BoldItalicFont={Lato Bold Italic}]
+\setsansfont{Inter}[Scale=0.92]
+\newfontfamily\displayfont{Inter Display}[UprightFont={* Black}, BoldFont={* Black}, ItalicFont={* Black Italic}]
+\newfontfamily\displaybold{Inter Display}[UprightFont={* Bold}, BoldFont={* ExtraBold}]
+\newfontfamily\displaysemi{Inter Display}[UprightFont={* SemiBold}, BoldFont={* Bold}]
+\newfontfamily\quotefont{EB Garamond}[ItalicFont={* Italic}]
+
+\newcommand{\titular}{\displaybold}
+\newcommand{\media}{\displaysemi}
+\newcommand{\interregular}{\sffamily}
+
+\linespread{1.12}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.42em}
+
+% --- Paleta "nevera fresca" (mismos nombres, nuevos valores) ---
+\RequirePackage[table]{xcolor}
+\definecolor{pulevablue}{HTML}{002A6E}     % azul Puleva profundo (tinta)
+\definecolor{pulevaroyal}{HTML}{003086}    % azul Puleva (logo)
+\definecolor{pulevaroyallight}{HTML}{2A5DB0}% azul Puleva claro (degradado)
+\definecolor{pulevagreen}{HTML}{007C45}    % verde prado Puleva (logo)
+\definecolor{pulevamedium}{HTML}{1E6FD9}   % azul cielo (línea Active)
+\definecolor{pulevacoral}{HTML}{E63946}    % rojo Puleva (LactoCold / acento)
+\definecolor{pulevateal}{HTML}{00965A}     % verde Puleva vivo (línea Daily)
+\definecolor{pulevasun}{HTML}{FFB703}      % amarillo leche dorada (detalles)
+\definecolor{pulevalight}{HTML}{F6F3EE}    % crema
+\definecolor{pulevabox}{HTML}{EFEAE1}      % crema oscuro
+\definecolor{pulevaborder}{HTML}{E2DCD0}   % arena
+\definecolor{pulevatext}{HTML}{1F2937}     % grafito
+\definecolor{pulevagrey}{HTML}{6B7280}     % gris
+\color{pulevatext}
+
+% --- Gráficos ---
+\RequirePackage{pgfplots}
+\pgfplotsset{compat=1.18}
+\RequirePackage{tikz}
+\usetikzlibrary{calc,positioning,shapes.geometric,arrows.meta,decorations.pathreplacing,shadows}
+\RequirePackage{graphicx}
+\RequirePackage{float}
+\RequirePackage{etoolbox}
+
+% Icono de shot (botellita): \shoticon[escala]{color}
+\newcommand{\shoticon}[2][1]{%
+  \begin{tikzpicture}[scale=#1, baseline=0.1cm]
+    \fill[#2!25] (0,0) rectangle (0.42,0.78);
+    \fill[#2, rounded corners=1.2pt] (0,0) rectangle (0.42,0.5);
+    \draw[#2, line width=0.7pt, rounded corners=2pt] (0,0) -- (0,0.78) -- (0.08,0.9) -- (0.34,0.9) -- (0.42,0.78) -- (0.42,0) -- cycle;
+    \fill[#2] (0.08,0.92) rectangle (0.34,1.08);
+    \fill[white, opacity=0.55] (0.07,0.08) rectangle (0.12,0.42);
+  \end{tikzpicture}}
+
+% --- Cabecera, pie y pestañas laterales ---
+\RequirePackage{fancyhdr}
+\RequirePackage{lastpage}
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\newcommand{\thumbtab}{%
+  \ifnum\value{section}>0
+  \begin{tikzpicture}[remember picture, overlay]
+    \fill[pulevablue, rounded corners=5pt] ($(current page.north east)+(0.25,-3.0-\value{section}*1.55)$) rectangle ++(-0.95,-1.3);
+    \node[font=\displayfont\fontsize{15}{15}\selectfont, text=white] at ($(current page.north east)+(-0.28,-3.65-\value{section}*1.55)$) {\ifnum\value{section}<10 0\fi\arabic{section}};
+  \end{tikzpicture}%
+  \fi}
+\fancyhead[L]{\thumbtab\tikz[baseline=-0.6ex]\node[fill=pulevablue, text=white, rounded corners=6pt, inner xsep=6pt, inner ysep=2.5pt, font=\displaybold\fontsize{7}{8}\selectfont]{PULEVA\,HEALTH};%
+  \hspace{6pt}{\sffamily\fontsize{7.5}{9}\selectfont\color{pulevagrey}Hackathon Lactalis Puleva 2026 \,·\, Grupo 6}}
+\fancyhead[R]{{\displaysemi\fontsize{7.5}{9}\selectfont\color{pulevagrey}\MakeUppercase{\leftmark}}}
+\fancyfoot[L]{{\sffamily\fontsize{7}{9}\selectfont\color{pulevagrey}Cátedra Lactalis Puleva \,·\, Universidad de Granada}}
+\fancyfoot[R]{\tikz[baseline=-0.6ex]\node[circle, fill=pulevateal, text=white, inner sep=1.5pt, minimum size=17pt, font=\displaybold\fontsize{8}{8}\selectfont]{\thepage};\hspace{3pt}{\sffamily\fontsize{7}{9}\selectfont\color{pulevagrey}de \pageref{LastPage}}}
+\fancypagestyle{plain}{\fancyhf{}\renewcommand{\headrulewidth}{0pt}}
+\fancypagestyle{empty}{\fancyhf{}\renewcommand{\headrulewidth}{0pt}}
+
+% --- Secciones: aperturas con número gigante ---
+\RequirePackage{titlesec}
+\RequirePackage{caption}
+\captionsetup{font={small,sf}, labelfont={bf,color=pulevacoral}, textfont={color=pulevagrey}, skip=5pt, labelsep=period}
+
+\newcommand{\secnumber}{\tikz[baseline=(n.base)]\node[inner sep=0pt, font=\displayfont\fontsize{38}{38}\selectfont, text=pulevacoral](n){\ifnum\value{section}<10 0\fi\arabic{section}};\hspace{10pt}}
+\titleformat{\section}[block]
+  {\displayfont\fontsize{21}{24}\selectfont\color{pulevablue}}
+  {\secnumber}{0pt}{\raggedright}
+  [{\vspace{-6pt}\color{pulevacoral}\rule{2.2cm}{2.5pt}}]
+\titleformat{\subsection}
+  {\displaybold\fontsize{11.5}{14}\selectfont\color{pulevablue}}
+  {\tikz[baseline=-0.1ex]\fill[pulevateal, rounded corners=1pt] (0,0) rectangle (0.2,0.2);\hspace{2pt}{\color{pulevagrey}\thesubsection}\hspace{0.5em}}
+  {0pt}{\raggedright}
+\titlespacing*{\section}{0pt}{1.1em}{0.8em}
+\titlespacing*{\subsection}{0pt}{0.9em}{0.3em}
+\renewcommand{\sectionmark}[1]{\markboth{#1}{}}
+
+% --- Tablas: cabecera oscura y filas cebreadas ---
+\RequirePackage{booktabs}
+\RequirePackage{tabularx}
+\RequirePackage{array}
+\RequirePackage{multirow}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\newcolumntype{Z}{>{\centering\arraybackslash}X}
+\newcolumntype{R}{>{\raggedleft\arraybackslash}X}
+\setlength{\aboverulesep}{0pt}
+\setlength{\belowrulesep}{0pt}
+\setlength{\heavyrulewidth}{0pt}
+\setlength{\lightrulewidth}{0.6pt}
+\arrayrulecolor{pulevaborder}
+\renewcommand{\arraystretch}{1.3}
+\newcommand{\thead}{\rowcolor{pulevablue}}
+\newcommand{\thc}[1]{\textcolor{white}{\sffamily\bfseries\footnotesize #1}}
+\AtBeginEnvironment{tabularx}{\rowcolors{2}{white}{pulevalight}}
+
+% --- Listas ---
+\RequirePackage{enumitem}
+\setlist[itemize]{leftmargin=1.2em, topsep=0.15em, itemsep=0.15em,
+  label={\protect\reddot}}
+\newcommand{\circnum}[1]{\tikz[baseline=-0.6ex]\node[circle, fill=pulevablue, text=white, inner sep=0pt, minimum size=11pt, font=\displaybold\fontsize{7}{7}\selectfont]{#1};}
+\newcommand{\reddot}{\tikz[baseline=-0.55ex]\fill[pulevacoral] (0,0) circle (2.1pt);}
+\setlist[enumerate]{leftmargin=1.7em, topsep=0.15em, itemsep=0.15em, label={\protect\circnum{\arabic*}}}
+
+% --- Cajas ---
+\RequirePackage{tcolorbox}
+\tcbuselibrary{skins,breakable,raster}
+
+% Insight: cita editorial con comilla gigante
+\newtcolorbox{insightbox}[1][]{
+  enhanced, breakable, colback=pulevalight, boxrule=0pt, frame hidden, arc=8pt,
+  top=10pt, bottom=20pt, left=46pt, right=14pt,
+  fontupper=\quotefont\itshape\fontsize{12}{15.5}\selectfont\color{pulevablue},
+  overlay={\node[anchor=north west, font=\quotefont\fontsize{70}{70}\selectfont, text=pulevacoral] at ($(frame.north west)+(8pt,4pt)$) {\textquotedblleft};
+           \node[anchor=south east, font=\displaybold\fontsize{6.5}{7}\selectfont, text=pulevagrey] at ($(frame.south east)+(-10pt,4pt)$) {INSIGHT DEL CONSUMIDOR};},
+  #1}
+
+% Caja estratégica: tarjeta oscura
+\newtcolorbox{strategicbox}[2][]{
+  enhanced, breakable, colback=pulevablue, coltext=white, boxrule=0pt, frame hidden, arc=8pt,
+  top=8pt, bottom=8pt, left=12pt, right=12pt,
+  fonttitle=\displaybold\fontsize{9}{11}\selectfont, coltitle=pulevasun, colbacktitle=pulevablue,
+  title={#2}, titlerule=0pt, #1}
+
+% Ficha de producto: color de la línea con pcolor=<color>
+\tcbset{pcolor/.style={colbacktitle=#1, colframe=#1, colback=#1!4}}
+\newtcolorbox{productcard}[2][]{
+  enhanced, breakable, arc=7pt, boxrule=0.8pt, titlerule=0pt,
+  coltitle=white, fonttitle=\displaybold\fontsize{10}{12}\selectfont,
+  title={#2}, toptitle=4pt, bottomtitle=4pt,
+  top=5pt, bottom=5pt, left=9pt, right=9pt,
+  overlay={\node[anchor=north east, inner sep=0pt] at ($(title.north east)+(-7pt,-3pt)$) {\shoticon[0.62]{white}};},
+  #1}
+
+% Cifra clave
+\newtcolorbox{metricbox}[2][]{
+  enhanced, colback=white, boxrule=0pt, frame hidden, arc=6pt,
+  borderline north={3pt}{0pt}{pulevateal},
+  top=6pt, bottom=5pt, left=6pt, right=6pt, halign=center,
+  fontupper=\sffamily,
+  overlay={\draw[pulevaborder, line width=0.6pt, rounded corners=6pt] (frame.south west) rectangle (frame.north east);},
+  before upper={{\displaybold\fontsize{6.5}{8}\selectfont\color{pulevagrey}#2}\par\vspace{2pt}},
+  #1}
+
+\RequirePackage{siunitx}
+\sisetup{group-separator={.}, output-decimal-marker={,}, group-minimum-digits=4}
+\RequirePackage{qrcode}
+\RequirePackage{hyperref}
+\hypersetup{colorlinks=true, linkcolor=pulevacoral, citecolor=pulevateal, urlcolor=pulevamedium}
+
+\endinput

@@ -1,6 +1,6 @@
 # Ideas clave · Unilever
 
-Lo mínimo para el debate. El desarrollo está en [resumen.md](/viewer/?file=Subjects/Fifth/DE-1/practicas/casos/02-unilever/resumen.md).
+Lo mínimo para el debate. El desarrollo está en [resumen.md](/viewer/?file=Subjects/Fifth/DE-1/practicas/src/02-unilever/resumen.md).
 
 ## El caso en tres frases
 

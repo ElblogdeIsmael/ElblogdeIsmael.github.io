@@ -1,0 +1,25 @@
+% Cuota de mercado y gasto en venta y distribución (tabla B de Honda A)
+\begin{tikzpicture}
+  \begin{axis}[editorial, etiquetas texto y,
+      width=\linewidth, height=0.4\textheight,
+      xbar, bar width=8pt, bar shift=0pt,
+      xmin=0, xmax=80,
+      ytick=data, symbolic y coords={Suzuki,Kawasaki,Yamaha,Honda},
+      y tick label style={font=\scriptsize, color=tinta},
+      xmajorgrids=false, ymajorgrids=false,
+      axis x line=none, axis y line*=left,
+      enlarge y limits=0.2,
+      nodes near coords={\pgfmathprintnumber[assume math mode=true]{\pgfplotspointmeta}\,\%},
+      nodes near coords style={font=\scriptsize, color=tinta},
+      title={\footnotesize Cuota en EE.\,UU. y gasto en V\&D, 1974},
+      every axis title/.style={font=\footnotesize\bfseries, at={(-0.22,1.04)}, anchor=south west},
+      clip=false,
+    ]
+    \addplot[fill=grisclaro, draw=none] coordinates {(11,Suzuki) (13,Kawasaki) (20,Yamaha)};
+    \addplot[fill=acento, draw=none] coordinates {(43,Honda)};
+    \foreach \m/\g in {Suzuki/25-30, Kawasaki/30-35, Yamaha/40-45, Honda/90-100} {
+      \edef\tmp{\noexpand\node[font=\noexpand\scriptsize, text=gris, anchor=east] at (axis cs:80,\m) {\g\noexpand\,M\noexpand\$};}
+      \tmp
+    }
+  \end{axis}
+\end{tikzpicture}

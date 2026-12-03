@@ -1,0 +1,21 @@
+% Producción japonesa de motos por fabricante, 1950-1981 (anexo 1 de Honda B)
+\begin{tikzpicture}
+  \begin{axis}[editorial,
+      width=\linewidth, height=0.5\textheight,
+      stack plots=y, area style,
+      xmin=1950, xmax=1981, ymin=0,
+      xticklabel style={/pgf/number format/1000 sep={}},
+      scaled y ticks=false,
+      ytick={0,2000000,4000000,6000000,8000000},
+      yticklabels={0, 2\,M, 4\,M, 6\,M, 8\,M},
+      legend pos=north west, legend columns=5, legend style={at={(0,1.02)}, anchor=south west},
+      axis on top=false,
+    ]
+    \addplot[fill=acento, draw=none] table[x=anio, y=honda] {\produccion} \closedcycle;
+    \addplot[fill=tinta!70, draw=none] table[x=anio, y=yamaha] {\produccion} \closedcycle;
+    \addplot[fill=gris, draw=none] table[x=anio, y=suzuki] {\produccion} \closedcycle;
+    \addplot[fill=gris!55, draw=none] table[x=anio, y=kawasaki] {\produccion} \closedcycle;
+    \addplot[fill=grisclaro, draw=none] table[x=anio, y=otros] {\produccion} \closedcycle;
+    \legend{Honda, Yamaha, Suzuki, Kawasaki, Otros}
+  \end{axis}
+\end{tikzpicture}

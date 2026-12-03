@@ -2,7 +2,7 @@
 
 Grupo 1 · Dirección Estratégica 1 · 6 de octubre de 2026
 
-Cada pregunta empieza con la **idea clave** (lo que hay que tener en la cabeza para el debate) y sigue con el desarrollo. Los hechos del caso están resumidos en [resumen.md](/viewer/?file=Subjects/Fifth/DE-1/practicas/casos/01-honda/resumen.md).
+Cada pregunta empieza con la **idea clave** (lo que hay que tener en la cabeza para el debate) y sigue con el desarrollo. Los hechos del caso están resumidos en [resumen.md](/viewer/?file=Subjects/Fifth/DE-1/practicas/src/01-honda/resumen.md).
 
 | Pregunta | Ponente | Diapositivas |
 |---|---|---|

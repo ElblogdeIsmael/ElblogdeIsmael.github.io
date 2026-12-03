@@ -1,0 +1,161 @@
+% beamerthemeeditorial.sty
+% Tema para los casos de Dirección Estratégica 1. Se apoya en Moloch y cambia
+% colores, tipografía, portada, títulos y pie. Cada caso fija su color de
+% acento con \acento{RRGGBB} y su etiqueta de pie con \pie{...}.
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{beamerthemeeditorial}[2026/10/04 Tema editorial DE1]
+
+\usetheme[sectionpage=none, progressbar=none]{moloch}
+
+\RequirePackage{tikz}
+\RequirePackage{fontspec}
+\usetikzlibrary{positioning, calc, arrows.meta, shapes.misc}
+
+% ---------------------------------------------------------------- colores
+\definecolor{papel}{HTML}{F6F1E7}
+\definecolor{tinta}{HTML}{1C1C1C}
+\definecolor{gris}{HTML}{8A8378}
+\definecolor{grisclaro}{HTML}{D9D2C5}
+\definecolor{acento}{HTML}{CC0000}
+
+\newcommand{\acento}[1]{\definecolor{acento}{HTML}{#1}}
+
+\setbeamercolor{normal text}{fg=tinta, bg=papel}
+\setbeamercolor{background canvas}{bg=papel}
+\setbeamercolor{alerted text}{fg=acento}
+\setbeamercolor{example text}{fg=gris}
+\setbeamercolor{frametitle}{fg=tinta, bg=papel}
+\setbeamercolor{footline}{fg=gris}
+\setbeamercolor{page number in head/foot}{fg=gris}
+\setbeamercolor{itemize item}{fg=acento}
+\setbeamercolor{itemize subitem}{fg=gris}
+\setbeamercolor{enumerate item}{fg=acento}
+\setbeamercolor{block title}{fg=tinta, bg=grisclaro!60}
+\setbeamercolor{block body}{fg=tinta, bg=grisclaro!25}
+
+% ---------------------------------------------------------------- fuentes
+% Inter viene con TeX Live; si no estuviera, se usa Fira Sans.
+\IfFontExistsTF{Inter}{%
+  \setsansfont{Inter}[Scale=0.95]
+  \newfontfamily\titular{Inter}[UprightFont=*-Bold, Scale=0.95]
+  \newfontfamily\ligera{Inter}[UprightFont=*-Light, Scale=0.95]
+}{%
+  \setsansfont{Fira Sans}
+  \newfontfamily\titular{Fira Sans}[UprightFont=* SemiBold]
+  \newfontfamily\ligera{Fira Sans}[UprightFont=* Light]
+}
+% Fuente japonesa solo para el detalle decorativo de la portada.
+\newif\ifkanji
+\IfFontExistsTF{IPAexMincho}{%
+  \newfontfamily\kanji{IPAexMincho}\kanjitrue
+}{%
+  \IfFontExistsTF{Noto Serif CJK JP}{%
+    \newfontfamily\kanji{Noto Serif CJK JP}\kanjitrue
+  }{\kanjifalse}%
+}
+
+\setbeamerfont{frametitle}{size=\Large}
+\setbeamerfont{footline}{size=\scriptsize}
+\setbeamerfont{page number in head/foot}{size=\scriptsize}
+\setbeamerfont{itemize/enumerate subbody}{size=\small}
+
+\setbeamertemplate{itemize item}{\raisebox{0.15ex}{\rule{0.9ex}{0.9ex}}}
+\setbeamertemplate{itemize subitem}{\textendash}
+\setbeamertemplate{bibliography item}{}
+\setbeamertemplate{bibliography entry title}{}
+\setbeamertemplate{bibliography entry location}{}
+\setbeamertemplate{bibliography entry note}{}
+% Beamer se come el espacio antes del título de cada entrada (\unspace en su
+% parche de biblatex); la fuente del título lo vuelve a poner.
+\setbeamerfont{bibliography entry title}{size=\scriptsize, series=\mdseries\space}
+\setbeamerfont{bibliography entry author}{size=\scriptsize, series=\mdseries}
+\setbeamerfont{bibliography entry location}{size=\scriptsize}
+\setbeamerfont{bibliography entry note}{size=\scriptsize}
+\setbeamertemplate{frametitle continuation}{}
+% Autores en una lista separada por puntos medios
+\renewcommand{\beamer@andtitle}{\quad·\quad}
+
+% ------------------------------------------------- etiqueta de pregunta
+% \etiqueta{P1} se queda puesta en las diapositivas siguientes hasta que se
+% cambie; \etiqueta{} la quita.
+\def\editorial@etiqueta{}
+\newcommand{\etiqueta}[1]{\gdef\editorial@etiqueta{#1}}
+
+\setbeamertemplate{frametitle}{%
+  \nointerlineskip
+  \begin{beamercolorbox}[wd=\paperwidth, sep=0pt, leftskip=2.2em, rightskip=2.2em]{frametitle}%
+    \rule{0pt}{5.2ex}%
+    \begin{minipage}[t]{\dimexpr\paperwidth-4.4em-3.6em\relax}
+      \raggedright{\titular\insertframetitle}\par
+      \vspace{0.7ex}%
+      {\color{acento}\rule{2.4em}{1.6pt}}%
+    \end{minipage}%
+    \hfill
+    \begin{minipage}[t]{3.6em}
+      \raggedleft
+      \ifx\editorial@etiqueta\@empty\else
+        {\titular\fontsize{20}{20}\selectfont\color{acento}\editorial@etiqueta}%
+      \fi
+    \end{minipage}%
+  \end{beamercolorbox}%
+  \vspace*{0.4ex}%
+}
+
+% ---------------------------------------------------------------- pie
+\def\editorial@pie{}
+\newcommand{\pie}[1]{\gdef\editorial@pie{#1}}
+
+\setbeamertemplate{footline}{%
+  \begin{beamercolorbox}[wd=\paperwidth, leftskip=2.2em, rightskip=2.2em]{footline}%
+    \usebeamerfont{footline}%
+    \editorial@pie\hfill
+    \insertframenumber\,/\,\inserttotalframenumber
+    \vspace*{2.2ex}%
+  \end{beamercolorbox}%
+}
+
+% ---------------------------------------------------------------- portada
+% \kanjiportada{本田}: carácter grande y tenue a la derecha de la portada.
+\def\editorial@kanji{}
+\newcommand{\kanjiportada}[1]{\gdef\editorial@kanji{#1}}
+
+\setbeamertemplate{title page}{%
+  \begin{tikzpicture}[remember picture, overlay]
+    \ifkanji\ifx\editorial@kanji\@empty\else
+      \node[anchor=east, text=grisclaro, font=\kanji\fontsize{130}{130}\selectfont]
+        at ($(current page.east)+(-0.6,0.15)$) {\shortstack{\editorial@kanji}};
+    \fi\fi
+    \fill[acento] ($(current page.north west)+(0,0)$) rectangle ++(0.35,-\paperheight);
+  \end{tikzpicture}%
+  \begin{minipage}[t]{0.66\textwidth}
+    \raggedright
+    \vspace*{0.9cm}
+    {\usebeamercolor[fg]{example text}\small\insertsubtitle\par}
+    \vspace{1.2ex}
+    {\titular\fontsize{26}{29}\selectfont\inserttitle\par}
+    \vspace{1.6ex}
+    {\color{acento}\rule{3em}{2pt}}\par
+    \vspace{2.2ex}
+    {\small\insertauthor\par}
+    \vspace{1.2ex}
+    {\usebeamercolor[fg]{example text}\footnotesize\insertinstitute\par}
+    \vspace{0.6ex}
+    {\usebeamercolor[fg]{example text}\footnotesize\insertdate\par}
+  \end{minipage}%
+}
+
+% ------------------------------------------------------------- utilidades
+% Cifra destacada: \dato{227.308}{motos vendidas en EE. UU. en 1965}
+\newcommand{\dato}[2]{%
+  \begin{minipage}[t]{\linewidth}\raggedright
+    {\titular\fontsize{22}{24}\selectfont\color{acento}#1}\par
+    \vspace{0.4ex}{\footnotesize\color{gris}#2}
+  \end{minipage}}
+
+% Texto secundario
+\newcommand{\nota}[1]{{\footnotesize\color{gris}#1}}
+
+% Fuente al pie de una gráfica o tabla
+\newcommand{\fuente}[1]{\par\vspace{0.4ex}{\scriptsize\color{gris}Fuente: #1}}
+
+\endinput

@@ -1,0 +1,76 @@
+% 00_portada.tex - Portada (inspirada en la identidad Puleva: azul, ola de leche y verde prado)
+\begin{titlepage}
+\thispagestyle{empty}
+\begin{tikzpicture}[remember picture, overlay, x=1cm, y=1cm, shift={(current page.south west)}]
+    % --- Cielo azul Puleva con degradado y borde inferior en ola ---
+    \shade[top color=pulevaroyallight, bottom color=pulevaroyal]
+      (0,29.7) -- (21,29.7) -- (21,12.2)
+      .. controls (18.2,11.2) and (15.6,12.9) .. (12.6,12.5)
+      .. controls (9.4,12.1) and (7.6,10.6) .. (4.4,11.0)
+      .. controls (2.4,11.25) and (1.0,11.9) .. (0,12.3) -- cycle;
+    % Brillos suaves
+    \fill[white, opacity=0.06] (17.5,26.5) circle (5.2);
+    \fill[white, opacity=0.05] (3.0,19.0) circle (3.4);
+
+    % --- Gota de leche con estela (gesto del logo Puleva) ---
+    \fill[white] (5.05,13.25)
+      .. controls (4.95,12.55) and (5.85,12.3) .. (6.7,12.62)
+      .. controls (7.9,13.05) and (9.1,13.75) .. (10.6,13.95)
+      .. controls (9.2,14.15) and (7.6,14.05) .. (6.4,13.95)
+      .. controls (5.6,13.9) and (5.12,13.7) .. (5.05,13.25) -- cycle;
+
+    % --- Prado verde con ola superior ---
+    \fill[pulevagreen] (0,0) -- (21,0) -- (21,3.6)
+      .. controls (17.5,4.6) and (14.5,3.0) .. (10.5,3.4)
+      .. controls (6.5,3.8) and (3.2,2.4) .. (0,3.1) -- cycle;
+    \fill[pulevateal, opacity=0.35] (0,0) -- (21,0) -- (21,2.6)
+      .. controls (16,3.4) and (12,1.9) .. (7,2.5)
+      .. controls (4,2.8) and (2,2.0) .. (0,2.2) -- cycle;
+
+    % --- Cabecera institucional ---
+    \node[anchor=north west, align=left, font=\sffamily\fontsize{8}{11}\selectfont, text=white!85] at (2.0,28.4)
+      {UNIVERSIDAD DE GRANADA \,·\, FACULTAD DE CC. ECONÓMICAS Y EMPRESARIALES\\
+       {\displaybold CÁTEDRA LACTALIS PULEVA} \,·\, DIRECCIÓN ESTRATÉGICA I};
+    \node[anchor=north east, fill=white, text=pulevaroyal, rounded corners=8pt, inner xsep=9pt, inner ysep=3.5pt,
+          font=\displaybold\fontsize{7.5}{9}\selectfont] at (19.0,28.35) {IV HACKATHON DE INNOVACIÓN \,·\, 2026};
+
+    % --- Rótulo PULEVA + HEALTH ---
+    \node[anchor=south west, inner sep=0pt, text=white, font=\displayfont\itshape\fontsize{78}{78}\selectfont] (pul) at (1.85,22.0) {PULEVA};
+    \node[anchor=north west, fill=pulevagreen, text=white, rounded corners=9pt, inner xsep=12pt, inner ysep=5pt,
+          font=\displayfont\itshape\fontsize{26}{26}\selectfont] (hea) at ($(pul.south west)+(0.15,-0.35)$) {HEALTH};
+    \node[anchor=west, text=white!90, font=\sffamily\fontsize{8.5}{10}\selectfont, align=left] at ($(hea.east)+(0.35,0)$)
+      {Propuesta de nueva unidad de\\complementos alimenticios};
+
+    % --- Lema y resumen ---
+    \node[anchor=north west, text=white, font=\quotefont\itshape\fontsize{25}{28}\selectfont] at (2.0,18.6) {Salud que se bebe.};
+    \node[anchor=north west, text width=8.4cm, align=left, text=white!88, font=\sffamily\fontsize{9.3}{13.4}\selectfont] at (2.0,17.2)
+      {Complementos naturales para cuidarte y prevenir cada día: monodosis líquidas al estilo de Actimel, con ingredientes lácteos y claims autorizados por la EFSA, en el lineal de hipermercados y supermercados.};
+
+    % --- Los cinco productos (fotos recortadas) apoyados sobre la ola ---
+    \foreach \cx/\by/\hh/\img in {11.85/12.42/5.2/puleva_care, 13.7/12.28/5.2/puleva_now, 15.55/12.1/5.2/puleva_shield, 17.5/11.82/4.5/creatina, 19.62/11.72/4.25/proteina}
+      \node[anchor=south, inner sep=0pt] at (\cx,\by) {\includegraphics[height=\hh cm]{img/prod_\img.png}};
+    % Leche por delante de la base de los shots
+    \fill[white] (10.6,13.05) .. controls (11.6,12.68) .. (12.6,12.42) .. controls (15.6,12.82) and (18.2,11.12) .. (21,12.12) -- (21,10) -- (10.6,10) -- cycle;
+    % Salpicaduras
+    \foreach \bx/\by/\r in {12.6/18.2/0.06, 20.2/17.4/0.09, 20.6/16.6/0.05, 16.4/18.5/0.07, 18.3/17.9/0.05}
+      \fill[white, opacity=0.85] (\bx,\by) circle (\r);
+
+    % --- Equipo (zona blanca) ---
+    \node[anchor=north west, inner sep=0pt] at (2.0,9.2) {\begin{minipage}[t]{8.5cm}
+      {\displaybold\fontsize{7.5}{9}\selectfont\color{pulevagreen}EQUIPO \,·\, GRUPO 6}\\[6pt]
+      {\displaysemi\fontsize{13}{17}\selectfont\color{pulevaroyal}David Bacas Posadas\\Ismael Sallami Moreno\\Jesús Rodríguez González}\end{minipage}};
+    \draw[pulevaborder, line width=0.8pt] (11.1,9.1) -- (11.1,6.4);
+    \node[anchor=north west, inner sep=0pt] at (11.8,9.2) {\begin{minipage}[t]{7.5cm}
+      {\displaybold\fontsize{7.5}{9}\selectfont\color{pulevagreen}DATOS ACADÉMICOS}\\[6pt]
+      {\sffamily\fontsize{9}{14}\selectfont\color{pulevagrey}Doble Grado en Ing. Informática y ADE\\Dirección Estratégica I \,·\, Campus de Cartuja\\Entrega: {\bfseries\color{pulevaroyal}29 de octubre de 2026}}\end{minipage}};
+
+    % --- Cifras clave ---
+    \foreach \cx/\num/\lab/\col in {2.0/{119,5\,M\euro}/{mercado súper/híper · +13,2\,\%}/pulevaroyal, 7.8/{3 + 2}/{Daily + Active, dos líneas complementarias}/pulevagreen, 13.6/{Mes 29}/{break-even operativo · EBITDA + en año 3}/pulevacoral}{
+      \node[anchor=north west, inner sep=0pt] at (\cx,5.6) {\begin{minipage}[t]{5.3cm}{\displayfont\fontsize{22}{24}\selectfont\color{\col}\num}\par\vspace{2pt}{\sffamily\fontsize{8}{10}\selectfont\color{pulevagrey}\lab}\end{minipage}};
+      \fill[\col] (\cx,5.85) rectangle ++(0.9,0.09);}
+
+    % --- Pie en el prado ---
+    \node[anchor=south west, text=white, font=\displaybold\fontsize{8}{10}\selectfont] at (2.0,0.95) {LACTALIS PULEVA \,·\, BEYOND DAIRY};
+    \node[anchor=south east, text=white!90, font=\sffamily\fontsize{8}{10}\selectfont] at (19.0,0.95) {Hackathon UGR \,·\, Incubadora de Talento};
+\end{tikzpicture}
+\end{titlepage}
