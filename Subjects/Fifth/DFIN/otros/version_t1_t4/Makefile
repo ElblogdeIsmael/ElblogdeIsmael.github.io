@@ -10,7 +10,7 @@ PROJECT = DFIN
 
 # Cuántos niveles hay hasta la raíz del repositorio. Con la asignatura en
 # Subjects/<Curso>/<CODIGO>/ son tres. Si la mueves, ajusta esto.
-TEMPLATE_DIR = ../../../extraFiles
+TEMPLATE_DIR = ../../../../../extraFiles
 
 TEX_TEMPLATE = $(TEMPLATE_DIR)/preambulos_oficiales/estilo.latex
 METADATA = $(TEMPLATE_DIR)/preambulos_oficiales/metadata.yaml

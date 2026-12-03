@@ -6,7 +6,7 @@
 # TEMPLATE_DIR. Todo lo demás vale tal cual.
 
 # El código de la asignatura. Da nombre al PDF: build/<PROJECT>.pdf
-PROJECT = DFIN_Problemas_Tipo_Parcial1
+PROJECT = DFIN_Casos
 
 # Cuántos niveles hay hasta la raíz del repositorio. Con la asignatura en
 # Subjects/<Curso>/<CODIGO>/ son tres. Si la mueves, ajusta esto.

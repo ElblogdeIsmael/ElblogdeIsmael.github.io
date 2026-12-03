@@ -4,7 +4,7 @@
 
 PROJECT = DFIN_Parcial2
 
-TEMPLATE_DIR = ../../../../extraFiles
+TEMPLATE_DIR = ../../../../../extraFiles
 
 TEX_TEMPLATE = $(TEMPLATE_DIR)/preambulos_oficiales/estilo.latex
 METADATA = $(TEMPLATE_DIR)/preambulos_oficiales/metadata.yaml

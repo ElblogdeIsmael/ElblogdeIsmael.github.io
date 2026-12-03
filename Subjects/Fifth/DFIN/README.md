@@ -1,27 +1,24 @@
-# Dirección Financiera (DFIN)
+# Dirección Financiera (DFIN) — 5.º Doble Grado Informática y ADE (UGR)
 
-Material de Dirección Financiera correspondiente al quinto curso del Doble Grado en Ingeniería Informática y Administración y Dirección de Empresas (Universidad de Granada).
+Material de **Dirección Financiera** organizado en piezas independientes.
 
-## Estructura del directorio
+## Estructura
 
-- `src/` y `Makefile`: relación de problemas oficial (`build/DFIN.pdf`).
-- `libro/`: manual completo de la asignatura, Temas 1 a 8 (`libro/build/DFIN_Libro.pdf`).
-- `parcial1/`: apuntes, problemas resueltos y exámenes del Parcial 1, Temas 1 a 4 (`parcial1/build/DFIN_Parcial1.pdf`).
-- `parcial2/`: apuntes consolidados de teoría y ejercicios resueltos del Parcial 2, Temas 5 a 8 (`parcial2/build/DFIN_Parcial2.pdf`).
-- `problemas1/`: colección de problemas tipo del Parcial 1 (`problemas1/build/DFIN_Problemas_Tipo_Parcial1.pdf`).
-- `formulario1/`: formulario resumen del Parcial 1 (`formulario1/build/DFIN_Formulario_Parcial1.pdf`).
-- `test/`: cuestionario interactivo de autoevaluación del Parcial 1 (`test/test-parcial1.html`).
+- `libro/`: manual completo de teoría y casos (Temas 1 al 8 y ampliaciones) en `libro/build/DFIN_Libro.pdf`.
+- `resumen/`:
+  - `resumen/parcial1/`: síntesis, problemas y exámenes del Parcial 1 (`resumen/parcial1/build/DFIN_Parcial1.pdf`).
+  - `resumen/parcial2/`: síntesis, ejercicios y formulario del Parcial 2 (`resumen/parcial2/build/DFIN_Parcial2.pdf`).
+  - `resumen/formulario1/`: formulario esquemático del Parcial 1 (`resumen/formulario1/build/DFIN_Formulario_Parcial1.pdf`).
+- `casos/`: problemas tipo resueltos paso a paso del Parcial 1 (`casos/build/DFIN_Casos.pdf`).
+- `test/`: cuestionario interactivo del Parcial 1 (`test/test-parcial1.md` -> `test/test-parcial1.html`).
+- `otros/version_t1_t4/`: versión inicial anterior (Temas 1–4) conservada sin enlace activo.
 
 ## Compilación
 
-En cualquiera de los subdirectorios con `Makefile` (o en la raíz de `DFIN/`):
-
 ```bash
-make all
+make -C libro clean all
+make -C resumen clean all
+make -C casos clean all
 ```
 
-Para limpiar archivos auxiliares conservando los PDF generados:
-
-```bash
-make clean
-```
+@author Ismael Sallami Moreno
