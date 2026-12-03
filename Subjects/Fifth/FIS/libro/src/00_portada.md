@@ -2,7 +2,7 @@
 subject: "Derecho Fiscal"
 tema: arsclassica
 type: ade
-about: "Apuntes y Casos Prácticos"
+about: "Teoría — Tema 1 (LGT) y Temas 2–4.1 (IRPF)"
 header-includes:
   - \raggedbottom
   - \AtBeginDocument{\setlength{\headheight}{30pt}}

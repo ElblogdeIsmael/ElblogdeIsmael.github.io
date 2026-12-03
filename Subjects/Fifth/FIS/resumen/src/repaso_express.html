@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Repaso express FIS · Parcial 1</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,700;1,8..60,400&family=IBM+Plex+Sans+Condensed:wght@600&family=IBM+Plex+Mono:wght@500&display=block" rel="stylesheet">
+<style>
+  @page { size: A4; margin: 34pt 38pt 36pt 38pt; }
+  html { background: #ffffff; }
+  body {
+    margin: 0; padding: 0 4pt; background: #fffdf8; color: #17191e;
+    font-family: "Source Serif 4", serif; font-size: 9.5pt; line-height: 1.4;
+    text-align: left;
+  }
+  h1 { font-family: "Fraunces", serif; font-weight: 600; color: #0c5c48; font-size: 19pt; margin: 0 0 1pt; }
+  .sub { font-family: "IBM Plex Mono", monospace; font-size: 7.6pt; color: #5f6672; text-transform: uppercase; letter-spacing: .4pt; margin: 0 0 8pt; }
+  h2 { font-family: "Fraunces", serif; font-weight: 600; color: #0c5c48; font-size: 12.5pt; margin: 9pt 0 4pt; border-bottom: .8pt solid #0c5c48; padding-bottom: 1pt; break-after: avoid; }
+  h3 { font-family: "Fraunces", serif; font-weight: 600; color: #0c5c48; font-size: 10.4pt; margin: 6pt 0 3pt; break-after: avoid; }
+  p { margin: 0 0 4pt; }
+  ul, ol { margin: 0 0 4pt; padding-left: 13pt; }
+  li { margin: 0 0 1.5pt; }
+  table { width: 100%; border-collapse: collapse; margin: 2pt 0 6pt; font-size: 8.7pt; line-height: 1.3; }
+  tr { break-inside: avoid; }
+  th { font-family: "IBM Plex Mono", monospace; font-weight: 500; font-size: 7.1pt; color: #5f6672; text-transform: uppercase; letter-spacing: .3pt; text-align: left; padding: 2pt 3pt; border-bottom: 1.1pt solid #17191e; }
+  td { font-family: "IBM Plex Sans Condensed", sans-serif; font-weight: 600; padding: 2.4pt 3pt; border-bottom: .5pt solid #dcdad3; vertical-align: top; }
+  td.n { font-family: "Source Serif 4", serif; font-weight: 400; }
+  .ojo { background: #faf3e4; border-left: 3pt solid #c98a00; padding: 4pt 7pt; margin: 4pt 0 6pt; break-inside: avoid; }
+  .ojo b { color: #8a5d00; }
+  .flujo { font-family: "IBM Plex Mono", monospace; font-size: 8.2pt; background: #eef5f2; border-left: 3pt solid #0c5c48; padding: 4pt 7pt; margin: 3pt 0 6pt; line-height: 1.5; break-inside: avoid; }
+  .salto { break-before: page; }
+  .mark { background: #fff1a8; padding: 0 1pt; }
+</style>
+</head>
+<body>
+
+<h1>Repaso express · Parcial 1</h1>
+<p class="sub">Derecho Fiscal · Tema 1 · IRPF: hecho imponible, contribuyente, devengo · Trabajo · Capital inmobiliario e imputación</p>
+
+<h2>1. Tema 1 (de memoria)</h2>
+<table>
+  <thead><tr><th style="width:22%">Concepto</th><th>Lo que tienes que saber</th></tr></thead>
+  <tbody>
+    <tr><td>Tributo</td><td class="n">Prestación patrimonial a <strong>un ente público</strong>, exigida <strong>por ley</strong> (nunca por contrato), para sostener el gasto público. Solo tres clases: <strong>impuestos, tasas y contribuciones especiales</strong>. El precio público <strong>no</strong> es tributo.</td></tr>
+    <tr><td>Tasa</td><td class="n">Uso privativo del dominio público (la copistería en un local de la Universidad) o servicio público obligatorio o que no presta el sector privado (el DNI).</td></tr>
+    <tr><td>Contribución especial</td><td class="n">Beneficio o aumento de valor de tus bienes por una obra o servicio público.</td></tr>
+    <tr><td>Principios</td><td class="n">Art. 31.1 CE: generalidad, capacidad económica, igualdad, progresividad y no confiscatoriedad. <strong>Reserva de ley</strong>: art. 31.3 y 133 CE. Un decreto-ley no puede tocar los elementos esenciales del tributo.</td></tr>
+    <tr><td>Poder tributario</td><td class="n">Originario el <strong>Estado</strong> (133.1 CE); derivado las <strong>CCAA y corporaciones locales</strong> (133.2). La Universidad no tiene. Hacienda General: art. 149.1.14.ª CE. Financiación de las CCAA por <strong>ley orgánica</strong> (LOFCA, art. 157.3 CE).</td></tr>
+    <tr><td>Tributos propios de las CCAA</td><td class="n">No pueden gravar hechos imponibles ya gravados por el Estado <strong>ni por los entes locales</strong> (art. 6.2 y 6.3 LOFCA). Recargos solo sobre tributos estatales <strong>susceptibles de cesión</strong> (art. 12 LOFCA): nunca sobre el IS.</td></tr>
+    <tr><td>Ayuntamientos</td><td class="n">Obligatorios: <strong>IBI, IAE, IVTM</strong>. Potestativos: <strong>ICIO, plusvalía</strong>, tasas y contribuciones especiales. Viviendas vacías: recargo en el IBI, no un impuesto nuevo.</td></tr>
+  </tbody>
+</table>
+
+<h3>Cesión a las CCAA (art. 11 LOFCA; alcance en la Ley 22/2009)</h3>
+<table>
+  <thead><tr><th style="width:22%">Porcentaje</th><th>Tributos</th></tr></thead>
+  <tbody>
+    <tr><td>50 %</td><td class="n"><strong>IRPF</strong> e <strong>IVA</strong></td></tr>
+    <tr><td>58 %</td><td class="n">Impuestos especiales de fabricación: cerveza, vino, productos intermedios, alcohol, labores del tabaco, hidrocarburos (tipo general)</td></tr>
+    <tr><td>100 %</td><td class="n"><strong>ISD, ITPAJD, Patrimonio</strong>, tributos sobre el juego, electricidad, determinados medios de transporte, tipo estatal especial de hidrocarburos y depósito de residuos (este es indirecto)</td></tr>
+    <tr><td>No cedibles</td><td class="n"><strong>Sociedades, IRNR, Primas de Seguros</strong> y aranceles (UE). Grandes Fortunas: estatal y no cedido</td></tr>
+  </tbody>
+</table>
+
+<h3>ISD, IRPF, IVA o ITP</h3>
+<table>
+  <thead><tr><th style="width:22%">Situación</th><th>Quien recibe</th><th>Quien da</th></tr></thead>
+  <tbody>
+    <tr><td>Herencia</td><td class="n"><strong>ISD</strong>. Nada de IRPF (art. 6.4 LIRPF)</td><td class="n">Nada: plusvalía del muerto (art. 33.3.b)</td></tr>
+    <tr><td>Donación</td><td class="n"><strong>ISD</strong></td><td class="n"><strong>IRPF</strong>, si gana: ganancia patrimonial. Las pérdidas no se computan</td></tr>
+    <tr><td>Seguro de vida</td><td class="n" colspan="2">Si el beneficiario es quien lo contrató: IRPF. Si es otra persona: ISD. <strong>Plan de pensiones del fallecido: siempre IRPF (trabajo)</strong></td></tr>
+    <tr><td>Lotería, ONCE</td><td class="n" colspan="2">IRPF con gravamen especial del 20 %, fuera de la base. Exentos los primeros 40.000 € (DA 33.ª)</td></tr>
+    <tr><td>IVA o TPO</td><td class="n" colspan="2">Empresario en su actividad: IVA. Las operaciones inmobiliarias exentas de IVA y lo que hace un particular (alquiler de vivienda) van a TPO</td></tr>
+  </tbody>
+</table>
+
+<h2>2. IRPF: hecho imponible, contribuyente y devengo</h2>
+<table>
+  <tbody>
+    <tr><td style="width:22%">Naturaleza</td><td class="n">Impuesto directo, personal, subjetivo, progresivo y periódico. Grava la <strong>renta mundial</strong> de los residentes (arts. 1-3).</td></tr>
+    <tr><td>Renta (art. 6)</td><td class="n">Trabajo, capital (mobiliario e inmobiliario), actividades económicas, ganancias y pérdidas patrimoniales e imputaciones. <strong>No sujeto lo sujeto al ISD</strong> (6.4).</td></tr>
+    <tr><td>Exenciones (art. 7)</td><td class="n">Despido hasta la indemnización obligatoria del ET, con tope de <strong>180.000 €</strong> (e). Incapacidad permanente absoluta o gran invalidez. Alimentos de los padres fijados por un juez (k). Paro en pago único para hacerse autónomo, con 5 años de actividad (n). Trabajos en el extranjero hasta <strong>60.100 €</strong> (p).</td></tr>
+    <tr><td>Residencia (art. 9)</td><td class="n">Más de <strong>183 días</strong> en España, o el <strong>núcleo de intereses económicos</strong> en España. Se <strong>presume</strong> si residen aquí el cónyuge no separado y los hijos menores. Traslado a un paraíso fiscal: sigue siendo contribuyente <strong>ese año y 4 más</strong> (art. 8.2).</td></tr>
+    <tr><td>Individualización (art. 11)</td><td class="n">El trabajo es de <strong>quien trabaja</strong>, aunque esté casado en gananciales. El capital es del <strong>titular</strong>: en gananciales, el 50 % para cada cónyuge.</td></tr>
+    <tr><td>Período y devengo (arts. 12-13)</td><td class="n">Año natural; devengo el <strong>31-12</strong>. Si fallece, el período acaba y se devenga en la <strong>fecha de la muerte</strong>.</td></tr>
+    <tr><td>Imputación temporal (art. 14)</td><td class="n">Trabajo y capital se imputan cuando son <strong>exigibles</strong>, se cobren o no. Los atrasos van al año que corresponden, con declaración complementaria (14.2.b).</td></tr>
+    <tr><td>Obligación de declarar (art. 96)</td><td class="n">22.000 € de trabajo con un pagador; 15.876 € si hay varios pagadores y el segundo y siguientes pagan más de 1.500 €.</td></tr>
+  </tbody>
+</table>
+
+<h2>3. Rendimientos del trabajo</h2>
+<div class="flujo">
+  <b>ÍNTEGRO</b> = sueldo bruto (las retenciones ya están dentro: no se tocan)<br>
+  &nbsp;+ dietas no exentas (lo que paga la empresa − lo exento del art. 9 RIRPF)<br>
+  &nbsp;+ especie sujeta (valorada con el art. 43) + ingreso a cuenta si NO se repercute<br>
+  &nbsp;+ contribución de la empresa al plan de pensiones (sin ingreso a cuenta)<br>
+  &nbsp;+ irregular × 70 % (art. 18.2)<br>
+  <b>− GASTOS</b> art. 19.2: a)-e) (SS, sindicato, colegio, abogado) + f) 2.000 € SIEMPRE<br>
+  <b>= NETO</b> &nbsp;− reducción del art. 20 (tramo con el neto SIN la letra f) &nbsp;<b>= NETO REDUCIDO</b> (nunca negativo)
+</div>
+
+<table>
+  <thead><tr><th style="width:22%">Pieza</th><th>Regla y cifras</th></tr></thead>
+  <tbody>
+    <tr><td>Dietas (17.1.d → art. 9 RIRPF)</td><td class="n">Exento: hotel <strong>justificado</strong>; transporte justificado o <strong>0,26 €/km</strong>; manutención fija sin justificar: España <strong>53,34 €</strong> con pernocta o <strong>26,67 €</strong> sin pernocta; extranjero <strong>91,35 €</strong> o <strong>48,08 €</strong>. 3 días y 2 noches = 2 días con pernocta + 1 sin. Las facturas de restaurante no cuentan. Más de 9 meses en el mismo municipio: no es dieta. El trayecto de casa al trabajo tributa entero.</td></tr>
+    <tr><td>Irregular (art. 18.2 → art. 12 RIRPF)</td><td class="n">Reducción del <strong>30 %</strong> si se ha generado en <strong>más de 2 años</strong> y no es periódico (premio por antigüedad, parte no exenta del despido), o si está en la lista del art. 12 RIRPF. Tope de 300.000 €. No se aplica a planes de pensiones ni a atrasos.</td></tr>
+    <tr><td>Gastos (art. 19.2)</td><td class="n">Colegio obligatorio hasta <strong>500 €</strong>; defensa jurídica frente a la empresa hasta <strong>300 €</strong>; letra f): <strong>2.000 €</strong> + <strong>2.000 €</strong> por movilidad geográfica + <strong>3.500 €</strong> por discapacidad del 33-65 % o <strong>7.750 €</strong> desde el 65 %. Se <strong>suman</strong>. La aportación propia al plan de pensiones no es gasto: reduce la base (art. 51).</td></tr>
+    <tr><td>Reducción (art. 20)</td><td class="n">Ve al artículo. Hay que recordar dos cosas: el tramo se elige con el neto <strong>sin la letra f)</strong> y la reducción se resta del neto <strong>con</strong> la letra f).</td></tr>
+  </tbody>
+</table>
+
+<h3>Especie (art. 42): lo que te dan en lugar de dinero</h3>
+<table>
+  <thead><tr><th style="width:22%">Exenta (42.3)</th><th>Límite</th></tr></thead>
+  <tbody>
+    <tr><td>Comedor</td><td class="n"><strong>11 €</strong> al día laborable (art. 45 RIRPF)</td></tr>
+    <tr><td>Seguro de enfermedad</td><td class="n"><strong>500 €</strong> por persona: trabajador, cónyuge e hijos (1.500 € con discapacidad). El exceso es especie sujeta</td></tr>
+    <tr><td>Transporte público</td><td class="n"><strong>1.500 €</strong> al año, si la empresa paga directamente al transportista</td></tr>
+    <tr><td>Acciones de la empresa</td><td class="n"><strong>12.000 €</strong> al año</td></tr>
+  </tbody>
+</table>
+<table>
+  <thead><tr><th style="width:22%">Valoración (art. 43)</th><th>Cuánto se suma</th></tr></thead>
+  <tbody>
+    <tr><td>Vivienda de la empresa</td><td class="n"><strong>10 %</strong> del catastral (<strong>5 %</strong> si está revisado), con tope del <strong>10 % del resto</strong> de retribuciones del trabajo</td></tr>
+    <tr><td>Coche</td><td class="n">Si se lo entregan: <strong>coste de adquisición</strong>. Si le ceden el uso: <strong>20 %</strong> del coste al año. Si es un uso con entrega posterior: el valor de mercado menos lo ya imputado</td></tr>
+    <tr><td>Préstamo barato</td><td class="n">Diferencia con el <strong>interés legal del dinero</strong></td></tr>
+    <tr><td>Ingreso a cuenta (43.2)</td><td class="n">Tipo de retención × especie sujeta. <strong>Si no se repercute, se suma</strong>; si se repercute, no. En los dos casos se resta al final como pago a cuenta. El tipo de retención no se usa para nada más</td></tr>
+  </tbody>
+</table>
+
+<h2>4. Capital inmobiliario e imputación de rentas</h2>
+<div class="flujo">
+  <b>INGRESOS</b> (art. 22) = todo lo exigible en el año, cobrado o no (sin IVA)<br>
+  <b>− GASTOS</b> (art. 23.1): intereses + reparación (juntos ≤ ingresos; el exceso, 4 años) · IBI, tasas · comunidad · seguro ·<br>
+  &nbsp;&nbsp;dudoso cobro · amortización 3 % del edificio + 10 % de los muebles<br>
+  <b>= NETO</b> &nbsp;→ si es VIVIENDA y sale positivo: reducción del art. 23.2 &nbsp;→ irregular × 70 % (23.3)
+</div>
+<table>
+  <thead><tr><th style="width:22%">Pieza</th><th>Regla y cifras</th></tr></thead>
+  <tbody>
+    <tr><td>Amortización (art. 14 RIRPF)</td><td class="n"><strong>3 %</strong> sobre el <strong>mayor</strong> entre el coste de adquisición (si es herencia, el valor del ISD) y el <strong>valor catastral</strong>, <strong>sin el suelo</strong>. Si no te dan el suelo, se reparte con la proporción del recibo del IBI. Muebles al <strong>10 %</strong>. Solo los meses alquilado.</td></tr>
+    <tr><td>Impago (art. 13.e RIRPF)</td><td class="n">Siempre es ingreso. También es gasto si pasan <strong>más de 6 meses</strong> entre la primera reclamación y el 31-12. Impago de junio o antes: ingreso y gasto; de julio en adelante: solo ingreso.</td></tr>
+    <tr><td>Reducción (art. 23.2)</td><td class="n">Solo para <strong>vivienda</strong> y neto positivo. Contratos desde el 26-5-2023: <strong>90 %</strong> si es zona tensionada con rebaja de más del 5 % · <strong>70 %</strong> si es joven de 18-35 en zona tensionada o vivienda social · <strong>60 %</strong> si hubo obras de rehabilitación · <strong>50 %</strong> el resto. Contratos anteriores: <strong>60 %</strong>. Un local no tiene reducción.</td></tr>
+    <tr><td>Irregular (23.3 → art. 15 RIRPF)</td><td class="n">30 % si se generó en más de 2 años o es notoriamente irregular: <strong>traspaso</strong> (solo si el propietario participa en el precio) o indemnización por daños.</td></tr>
+    <tr><td>Familiares (art. 24)</td><td class="n">Cónyuge o parientes, incluidos los afines, hasta el <strong>3.er grado</strong>: el neto no puede ser inferior a la imputación del art. 85.</td></tr>
+    <tr><td>Imputación (art. 85)</td><td class="n">Inmueble urbano vacío o a disposición (apartamento de playa, segunda vivienda): <strong>2 %</strong> del catastral, o <strong>1,1 %</strong> si está revisado en los últimos 10 años. Prorrateo por los días no alquilado. Va a la base general y no tiene gastos. Excluidos la vivienda habitual (y hasta 2 plazas de garaje anexas), el suelo sin edificar, los rústicos y los afectos a una actividad.</td></tr>
+    <tr><td>No es inmobiliario</td><td class="n">Arrendamiento de <strong>negocio</strong> y subarriendo: capital mobiliario. Traspaso cobrado por el inquilino: ganancia. Alquiler con una persona empleada a jornada completa: actividad económica.</td></tr>
+  </tbody>
+</table>
+
+<div class="ojo"><b>Datos trampa habituales.</b> Retenciones y tipo de retención aplicados al sueldo · estado civil y gananciales en el trabajo · edad · facturas de restaurante · fecha de la herencia · “en gananciales” en el capital (sí cuenta: 50 % para cada cónyuge).</div>
+
+<h2 class="salto">5. Qué subrayar en el código</h2>
+<p>Pasa una sola vez con el fluorescente por estas cifras. Si algo no está en el texto (el 0,26), escríbelo a mano al lado.</p>
+<table>
+  <thead><tr><th style="width:18%">Artículo</th><th>Subraya</th></tr></thead>
+  <tbody>
+    <tr><td>LIRPF 6.4</td><td class="n">“no estará sujeta… la renta que se encuentre sujeta al ISD”</td></tr>
+    <tr><td>LIRPF 7</td><td class="n">e) <span class="mark">180.000 €</span> · n) pago único, <span class="mark">5 años</span> · p) <span class="mark">60.100 €</span></td></tr>
+    <tr><td>LIRPF 8.2 y 9</td><td class="n"><span class="mark">ese año y los 4 siguientes</span> · <span class="mark">183 días</span> · núcleo de intereses · presunción por cónyuge e hijos menores</td></tr>
+    <tr><td>LIRPF 11, 12, 13, 14</td><td class="n">trabajo a quien lo genera · titular · <span class="mark">31 de diciembre</span> · fallecimiento · “exigibles” · atrasos</td></tr>
+    <tr><td>LIRPF 17.1.d y e</td><td class="n">dietas “con los límites que reglamentariamente se establezcan” · contribuciones del promotor a planes de pensiones</td></tr>
+    <tr><td>LIRPF 18.2</td><td class="n"><span class="mark">30 %</span> · <span class="mark">más de dos años</span> · <span class="mark">300.000 €</span></td></tr>
+    <tr><td>LIRPF 19.2</td><td class="n">letras a) a e) · <span class="mark">2.000 €</span> · <span class="mark">+2.000</span> movilidad · <span class="mark">3.500 €</span> · <span class="mark">7.750 €</span> · “no podrá resultar negativo”</td></tr>
+    <tr><td>LIRPF 20</td><td class="n"><strong>Solo pósit en el artículo.</strong> Anota al margen: “tramo SIN letra f)”</td></tr>
+    <tr><td>LIRPF 22</td><td class="n">“importe que por todos los conceptos deba satisfacer el arrendatario” · traspaso</td></tr>
+    <tr><td>LIRPF 23</td><td class="n">1.a) límite de intereses + reparación y <span class="mark">cuatro años</span> · 2) <span class="mark">90 %</span> · <span class="mark">70 %</span> · <span class="mark">60 %</span> · <span class="mark">50 %</span> y <span class="mark">5 %</span> de rebaja · 3) <span class="mark">30 %</span></td></tr>
+    <tr><td>LIRPF 24</td><td class="n"><span class="mark">tercer grado</span> · “no podrá ser inferior al que resulte de las reglas del artículo 85”</td></tr>
+    <tr><td>LIRPF 42.3</td><td class="n">a) comedor · c) <span class="mark">500 €</span> / <span class="mark">1.500 €</span> · e) transporte <span class="mark">1.500 €</span> · f) acciones <span class="mark">12.000 €</span></td></tr>
+    <tr><td>LIRPF 43</td><td class="n">vivienda <span class="mark">10 %</span> / <span class="mark">5 %</span> y tope del <span class="mark">10 %</span> · vehículo <span class="mark">20 %</span> · interés legal · 43.2 ingreso a cuenta</td></tr>
+    <tr><td>LIRPF 85</td><td class="n"><span class="mark">2 %</span> · <span class="mark">1,1 %</span> · “diez períodos impositivos” · exclusión de la vivienda habitual</td></tr>
+    <tr><td>LIRPF 96</td><td class="n"><span class="mark">22.000 €</span> · <span class="mark">15.876 €</span> · <span class="mark">1.500 €</span></td></tr>
+    <tr><td>LIRPF DA 33.ª</td><td class="n"><span class="mark">20 %</span> · <span class="mark">40.000 €</span></td></tr>
+    <tr><td>RIRPF 9</td><td class="n">A.2 <span class="mark">0,19 €/km</span> → escribe al lado <strong>0,26</strong> · A.3.a <span class="mark">53,34 €</span> / <span class="mark">91,35 €</span> · A.3.b <span class="mark">26,67 €</span> / <span class="mark">48,08 €</span> · <span class="mark">nueve meses</span></td></tr>
+    <tr><td>RIRPF 10 y 12</td><td class="n">colegio <span class="mark">500 €</span> · lista de rendimientos notoriamente irregulares</td></tr>
+    <tr><td>RIRPF 13 y 14</td><td class="n">13.e dudoso cobro, <span class="mark">seis meses</span> · 14.2.a <span class="mark">3 %</span>, “mayor de”, “excluido el valor del suelo” · muebles <span class="mark">10 %</span> (tabla)</td></tr>
+    <tr><td>RIRPF 15, 45 y 102.2</td><td class="n">traspaso irregular · comedor <span class="mark">11 €</span> · planes de pensiones sin ingreso a cuenta</td></tr>
+  </tbody>
+</table>
+
+<div class="ojo"><b>Orden en el examen.</b> 1) Lee la pregunta antes que el caso y busca qué piden: íntegro, neto o neto reducido. 2) Tacha los datos trampa. 3) Monta el esquema de arriba. 4) Si dos opciones se parecen, la diferencia suele ser un paso olvidado: el ingreso a cuenta, el 30 % o la letra f).</div>
+
+</body>
+</html>

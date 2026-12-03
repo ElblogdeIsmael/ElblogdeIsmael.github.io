@@ -6,11 +6,11 @@
 # TEMPLATE_DIR. Todo lo demás vale tal cual.
 
 # El código de la asignatura. Da nombre al PDF: build/<PROJECT>.pdf
-PROJECT = FIS
+PROJECT = FIS_Libro
 
 # Cuántos niveles hay hasta la raíz del repositorio. Con la asignatura en
 # Subjects/<Curso>/<CODIGO>/ son tres. Si la mueves, ajusta esto.
-TEMPLATE_DIR = ../../../extraFiles
+TEMPLATE_DIR = ../../../../extraFiles
 
 TEX_TEMPLATE = $(TEMPLATE_DIR)/preambulos_oficiales/estilo.latex
 METADATA = $(TEMPLATE_DIR)/preambulos_oficiales/metadata.yaml

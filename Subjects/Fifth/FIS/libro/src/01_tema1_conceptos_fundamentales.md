@@ -537,7 +537,7 @@ Un trabajador con una antigüedad de 10 años en una empresa percibe un salario 
 
 ### Caso numérico guiado de liquidación tributaria
 
-Para consolidar la mecánica cuantitativa explicada en el aula ([fis-vistoenclase.md](file:///home/ismael-sallami/Escritorio/Doble-Grado/5-curso/FIS/fis-vistoenclase.md), líneas 79-86), se plantea el supuesto de liquidación de un contribuyente individual:
+Para consolidar la mecánica cuantitativa explicada en el aula (notas de clase, líneas 79-86), se plantea el supuesto de liquidación de un contribuyente individual:
 
 #### Datos de partida
 - Base Imponible general declarada: $\text{BI} = 28.000\ \text{€}$.
