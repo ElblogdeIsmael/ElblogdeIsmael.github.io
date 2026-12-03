@@ -2,8 +2,8 @@
 # Makefile — Libro de Nuevos Paradigmas de Interacción (NPI)
 # ==========================
 
-PROJECT = NPI
-TEMPLATE_DIR = ../../../extraFiles
+PROJECT = NPI_Libro
+TEMPLATE_DIR = ../../../../extraFiles
 TEX_TEMPLATE = estilo_libro_npi.latex
 METADATA = $(TEMPLATE_DIR)/preambulos_oficiales/metadata.yaml
 
