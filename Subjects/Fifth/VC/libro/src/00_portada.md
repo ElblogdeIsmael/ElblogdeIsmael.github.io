@@ -8,5 +8,5 @@ tema: springer
 type: info
 
 # Una línea bajo el título. «Apuntes de la asignatura», «Temario», «Prácticas».
-about: "Temario y Cuestiones de Examen — Temas 1, 2 y 3"
+about: "Manual de Teoría — Temas 1 y 2"
 ---
