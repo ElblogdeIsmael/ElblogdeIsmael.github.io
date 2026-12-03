@@ -25,4 +25,6 @@ repaso: src/repaso_express.html
 clean:
 	@echo "Sin temporales que limpiar en FIS/resumen."
 
-.PHONY: all repaso clean
+clean-all: clean
+
+.PHONY: all repaso clean clean-all

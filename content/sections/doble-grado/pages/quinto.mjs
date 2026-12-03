@@ -34,7 +34,7 @@ export default {
                 },
                 {
                   name: "Libro de teoría y casos (Temas 1–10)",
-                  href: "/Subjects/Fifth/CE/build/CE.pdf",
+                  href: "/Subjects/Fifth/CE/libro/build/CE_Libro.pdf",
                   kind: "PDF",
                 },
               ],
@@ -53,8 +53,13 @@ export default {
                   kind: "GUIA",
                 },
                 {
-                  name: "Apuntes y casos prácticos",
-                  href: "/Subjects/Fifth/FIS/build/FIS.pdf",
+                  name: "Libro de teoría (Tema 1 y Temas 2–4.1)",
+                  href: "/Subjects/Fifth/FIS/libro/build/FIS_Libro.pdf",
+                  kind: "PDF",
+                },
+                {
+                  name: "Cuestiones T1 y supuestos prácticos de IRPF (1–28)",
+                  href: "/Subjects/Fifth/FIS/casos/build/FIS_Casos.pdf",
                   kind: "PDF",
                 },
               ],
@@ -64,17 +69,17 @@ export default {
               resources: [
                 {
                   name: "Guía de estudio (Temas 1–4.1 y Prácticas 1–16)",
-                  href: "/Subjects/Fifth/FIS/guias/guia-estudio-primer-parcial.pdf",
+                  href: "/Subjects/Fifth/FIS/resumen/build/guia-estudio-primer-parcial.pdf",
                   kind: "PDF",
                 },
                 {
                   name: "Repaso breve y guía de subrayado",
-                  href: "/Subjects/Fifth/FIS/guias/repaso-express-primer-parcial.pdf",
+                  href: "/Subjects/Fifth/FIS/resumen/build/repaso-express-primer-parcial.pdf",
                   kind: "PDF",
                 },
                 {
                   name: "Hoja de ruta de LIRPF y RIRPF",
-                  href: "/Subjects/Fifth/FIS/guias/hoja-de-ruta-codigo-primer-parcial.pdf",
+                  href: "/Subjects/Fifth/FIS/resumen/build/hoja-de-ruta-codigo-primer-parcial.pdf",
                   kind: "PDF",
                 },
               ],
@@ -115,12 +120,12 @@ export default {
                 },
                 {
                   name: "Actividades prácticas y casos de debate",
-                  href: "/Subjects/Fifth/DE-1/build/DE-1.pdf",
+                  href: "/Subjects/Fifth/DE-1/casos/build/DE-1_Casos.pdf",
                   kind: "PDF",
                 },
                 {
                   name: "Hackathon Puleva Health",
-                  href: "/Subjects/Fifth/DE-1/practicas/hackathon-puleva-health.pdf",
+                  href: "/Subjects/Fifth/DE-1/practicas/build/hackathon-puleva-health.pdf",
                   kind: "PDF",
                 },
               ],
@@ -130,27 +135,27 @@ export default {
               resources: [
                 {
                   name: "Enunciado oficial",
-                  href: "/Subjects/Fifth/DE-1/practicas/01-honda.pdf",
+                  href: "/Subjects/Fifth/DE-1/practicas/build/01-honda.pdf",
                   kind: "PDF",
                 },
                 {
                   name: "Resumen de estudio",
-                  href: "/viewer/?file=Subjects/Fifth/DE-1/practicas/casos/01-honda/resumen.md",
+                  href: "/viewer/?file=Subjects/Fifth/DE-1/practicas/src/01-honda/resumen.md",
                   kind: "MD",
                 },
                 {
                   name: "Respuestas trabajadas",
-                  href: "/viewer/?file=Subjects/Fifth/DE-1/practicas/casos/01-honda/respuestas.md",
+                  href: "/viewer/?file=Subjects/Fifth/DE-1/practicas/src/01-honda/respuestas.md",
                   kind: "MD",
                 },
                 {
                   name: "Respuestas entregadas",
-                  href: "/Subjects/Fifth/DE-1/practicas/01-honda-respuestas.pdf",
+                  href: "/Subjects/Fifth/DE-1/practicas/build/01-honda-respuestas.pdf",
                   kind: "PDF",
                 },
                 {
                   name: "Notas adicionales",
-                  href: "/Subjects/Fifth/DE-1/practicas/01-honda-notas.pdf",
+                  href: "/Subjects/Fifth/DE-1/practicas/build/01-honda-notas.pdf",
                   kind: "PDF",
                 },
               ],
@@ -160,22 +165,22 @@ export default {
               resources: [
                 {
                   name: "Enunciado oficial",
-                  href: "/Subjects/Fifth/DE-1/practicas/02-unilever.pdf",
+                  href: "/Subjects/Fifth/DE-1/practicas/build/02-unilever.pdf",
                   kind: "PDF",
                 },
                 {
                   name: "Resumen y análisis",
-                  href: "/viewer/?file=Subjects/Fifth/DE-1/practicas/casos/02-unilever/resumen.md",
+                  href: "/viewer/?file=Subjects/Fifth/DE-1/practicas/src/02-unilever/resumen.md",
                   kind: "MD",
                 },
                 {
                   name: "Ideas clave del debate",
-                  href: "/viewer/?file=Subjects/Fifth/DE-1/practicas/casos/02-unilever/ideas-clave.md",
+                  href: "/viewer/?file=Subjects/Fifth/DE-1/practicas/src/02-unilever/ideas-clave.md",
                   kind: "MD",
                 },
                 {
                   name: "Respuestas del grupo",
-                  href: "/Subjects/Fifth/DE-1/practicas/02-unilever-respuestas.pdf",
+                  href: "/Subjects/Fifth/DE-1/practicas/build/02-unilever-respuestas.pdf",
                   kind: "PDF",
                 },
               ],
@@ -185,17 +190,17 @@ export default {
               resources: [
                 {
                   name: "Resumen del caso",
-                  href: "/viewer/?file=Subjects/Fifth/DE-1/practicas/casos/03-lego/resumen.md",
+                  href: "/viewer/?file=Subjects/Fifth/DE-1/practicas/src/03-lego/resumen.md",
                   kind: "MD",
                 },
                 {
                   name: "Ideas clave y análisis",
-                  href: "/viewer/?file=Subjects/Fifth/DE-1/practicas/casos/03-lego/ideas-clave.md",
+                  href: "/viewer/?file=Subjects/Fifth/DE-1/practicas/src/03-lego/ideas-clave.md",
                   kind: "MD",
                 },
                 {
                   name: "Respuestas entregadas",
-                  href: "/Subjects/Fifth/DE-1/practicas/03-lego-respuestas.pdf",
+                  href: "/Subjects/Fifth/DE-1/practicas/build/03-lego-respuestas.pdf",
                   kind: "PDF",
                 },
               ],
@@ -218,11 +223,6 @@ export default {
                   href: "/Subjects/Fifth/DFIN/libro/build/DFIN_Libro.pdf",
                   kind: "PDF",
                 },
-                {
-                  name: "Relación de problemas",
-                  href: "/Subjects/Fifth/DFIN/build/DFIN.pdf",
-                  kind: "PDF",
-                },
               ],
             },
             {
@@ -230,17 +230,17 @@ export default {
               resources: [
                 {
                   name: "Apuntes completos y exámenes resueltos",
-                  href: "/Subjects/Fifth/DFIN/parcial1/build/DFIN_Parcial1.pdf",
+                  href: "/Subjects/Fifth/DFIN/resumen/parcial1/build/DFIN_Parcial1.pdf",
                   kind: "PDF",
                 },
                 {
                   name: "Formulario",
-                  href: "/Subjects/Fifth/DFIN/formulario1/build/DFIN_Formulario_Parcial1.pdf",
+                  href: "/Subjects/Fifth/DFIN/resumen/formulario1/build/DFIN_Formulario_Parcial1.pdf",
                   kind: "PDF",
                 },
                 {
                   name: "Problemas tipo resueltos",
-                  href: "/Subjects/Fifth/DFIN/problemas1/build/DFIN_Problemas_Tipo_Parcial1.pdf",
+                  href: "/Subjects/Fifth/DFIN/casos/build/DFIN_Casos.pdf",
                   kind: "PDF",
                 },
                 {
@@ -255,7 +255,7 @@ export default {
               resources: [
                 {
                   name: "Apuntes consolidados: teoría y ejercicios resueltos",
-                  href: "/Subjects/Fifth/DFIN/parcial2/build/DFIN_Parcial2.pdf",
+                  href: "/Subjects/Fifth/DFIN/resumen/parcial2/build/DFIN_Parcial2.pdf",
                   kind: "PDF",
                 },
               ],
@@ -275,7 +275,7 @@ export default {
                 },
                 {
                   name: "Libro de teoría (Temas 1–6)",
-                  href: "/Subjects/Fifth/NPI/build/NPI.pdf",
+                  href: "/Subjects/Fifth/NPI/libro/build/NPI_Libro.pdf",
                   kind: "PDF",
                 },
               ],
@@ -294,8 +294,18 @@ export default {
                   kind: "GUIA",
                 },
                 {
-                  name: "Temario, métodos y exámenes (Temas 1–6)",
-                  href: "/Subjects/Fifth/PL/build/PL.pdf",
+                  name: "Libro de teoría (Temas 1–6)",
+                  href: "/Subjects/Fifth/PL/libro/build/PL_Libro.pdf",
+                  kind: "PDF",
+                },
+                {
+                  name: "Hoja esquemática y guía práctica LR (Temas 1–6)",
+                  href: "/Subjects/Fifth/PL/resumen/build/PL_Resumen.pdf",
+                  kind: "PDF",
+                },
+                {
+                  name: "Relaciones y ejercicios de examen (Temas 1–6)",
+                  href: "/Subjects/Fifth/PL/casos/build/PL_Casos.pdf",
                   kind: "PDF",
                 },
               ],
@@ -314,8 +324,13 @@ export default {
                   kind: "GUIA",
                 },
                 {
-                  name: "Temario y cuestiones de examen (Temas 1–3)",
-                  href: "/Subjects/Fifth/VC/build/VC.pdf",
+                  name: "Libro de teoría (Temas 1–2)",
+                  href: "/Subjects/Fifth/VC/libro/build/VC_Libro.pdf",
+                  kind: "PDF",
+                },
+                {
+                  name: "Cuestiones y problemas resueltos (Temas 2–3)",
+                  href: "/Subjects/Fifth/VC/casos/build/VC_Casos.pdf",
                   kind: "PDF",
                 },
                 {

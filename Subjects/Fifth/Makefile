@@ -1,6 +1,23 @@
 # Makefile para compilar todos los proyectos de Quinto (Fifth)
 
-SUBJECTS = CE DE-1 DFIN DFIN/libro DFIN/parcial1 DFIN/parcial2 DFIN/problemas1 DFIN/formulario1 FIS NPI PL VC
+SUBJECTS = \
+	CE/libro \
+	DE-1/casos \
+	DE-1/practicas \
+	DFIN/libro \
+	DFIN/resumen/parcial1 \
+	DFIN/resumen/parcial2 \
+	DFIN/resumen/formulario1 \
+	DFIN/casos \
+	FIS/libro \
+	FIS/casos \
+	FIS/resumen \
+	NPI/libro \
+	PL/libro \
+	PL/resumen \
+	PL/casos \
+	VC/libro \
+	VC/casos
 
 .PHONY: all clean clean-all $(SUBJECTS) $(addprefix clean-,$(SUBJECTS))
 
