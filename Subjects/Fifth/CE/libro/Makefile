@@ -2,8 +2,8 @@
 # Makefile de Creación de Empresas (CE)
 # ==========================
 
-PROJECT = CE
-TEMPLATE_DIR = ../../../extraFiles
+PROJECT = CE_Libro
+TEMPLATE_DIR = ../../../../extraFiles
 TEX_TEMPLATE = ce_book.latex
 METADATA = $(TEMPLATE_DIR)/preambulos_oficiales/metadata.yaml
 

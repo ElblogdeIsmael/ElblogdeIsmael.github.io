@@ -9,12 +9,17 @@ Libro completo de teoría, modelos visuales y supuestos cuantitativos resueltos 
 3. **Parte III · Mercado, Estrategia Competitiva y Validación:** análisis de entorno (PESTEL, Fuerzas de Porter), DAFO/CAME, *Océanos Azules*, *Customer Development*, *Lean Startup* (BML y AARRR), cruce del abismo (Moore) e innovación disruptiva.
 4. **Parte IV · Planificación Operativa, Jurídica, Económico-Financiera y Casos:** Cuatro Viabilidades, operaciones/RRHH (TGSS y MEI 2026), formas jurídicas y ayudas (CIRCE/PAE, Ley 18/2022, Ley 28/2022 de Startups, ENISA, CDTI, CADE), análisis de inversiones (Punto Muerto, VAN, TIR, Devengo vs. Caja, *Valley of Death*), modelos e-business (Weill y Vitale) y cinco supuestos prácticos resueltos.
 
+## Estructura
+
+- `libro/`: manual completo de teoría y casos cuantitativos (`libro/src/`, `libro/build/CE_Libro.pdf`).
+- `otros/`: marcadores y ficheros auxiliares retirados.
+
 ## Compilación
 
 ```bash
-make clean all
+make -C libro clean all
 ```
 
-Genera `build/CE.pdf` enlazado desde la sección de Quinto Curso de la web.
+Genera `libro/build/CE_Libro.pdf` enlazado desde la sección de Quinto Curso de la web.
 
 @author Ismael Sallami Moreno
