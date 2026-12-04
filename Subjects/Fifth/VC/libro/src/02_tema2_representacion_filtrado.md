@@ -240,3 +240,70 @@ Para satisfacer estas condiciones de forma rigurosa, el algoritmo de Canny se ej
   - Los píxeles con magnitud $M_{\text{NMS}} \ge T_{\text{alto}}$ se declaran bordes firmes (*aristas fuertes*).
   - Los píxeles con $M_{\text{NMS}} < T_{\text{bajo}}$ se descartan definitivamente como ruido.
   - Los píxeles con $T_{\text{bajo}} \le M_{\text{NMS}} < T_{\text{alto}}$ (*aristas débiles*) solo se aceptan como bordes legítimos si se encuentran conectados topológicamente (mediante vecindad de 8) con algún píxel perteneciente a una arista fuerte.
+
+\vspace{0.4cm}
+
+### 7. Pirámides de Imágenes, Dominio de Fourier e Interpolación
+
+Las operaciones espaciales anteriores trabajan a una única escala fija, pero las estructuras reales de una escena aparecen a tamaños muy distintos (Witkin, 1984; `2.3.Pyramids`, diapo. 4). El estudio multiescala conecta directamente la resolución espacial con el análisis en frecuencia.
+
+\vspace{0.3cm}
+
+#### Submuestreo, Aliasing y Pirámides Gaussianas
+
+Si reducimos una imagen a la mitad descartando una de cada dos filas y columnas sin filtrar antes, las frecuencias espaciales superiores al límite de Nyquist ($f_s > 2 f_{\max}$) se pliegan y aparecen como frecuencias bajas espurias (*aliasing* y patrones de Moiré; `2.3.Pyramids`, diapos. 7-15). Para evitarlo, se aplica un filtro paso bajo gaussiano antes de cada diezmado por un factor de 2.
+
+La **pirámide gaussiana** (Burt y Adelson, 1983) parte del nivel $G_0 = I$ (imagen original) y genera cada nivel siguiente suavizando y submuestreando a la mitad en cada eje. Por convención de la asignatura (`2.3.Pyramids`, diapo. 21), una pirámide gaussiana de $L$ niveles consta de $L+1$ imágenes ($G_0, G_1, \dots, G_L$), incluida la base original.
+
+El almacenamiento total de la pirámide converge a una serie geométrica de razón $1/4$ (en cada nivel el área cae a la cuarta parte):
+
+$$\sum_{k=0}^{\infty} \left(\frac{1}{4}\right)^k = \frac{1}{1 - 1/4} = \frac{4}{3} \approx 1.333$$
+
+Es decir, almacenar toda la pirámide añade a lo sumo un 33 % de memoria sobre la imagen original (`2.3.Pyramids`, diapo. 22).
+
+\vspace{0.3cm}
+
+#### Pirámides Laplacianas y Reconstrucción Exacta
+
+La pirámide gaussiana guarda versiones suavizadas, mientras que la **pirámide laplaciana** almacena las bandas de detalle (altas frecuencias) perdidas entre escalas consecutivas (`2.3.Pyramids`, diapos. 25-29). Si $\text{Expand}(G_{k+1})$ denota la operación de interpolación hasta el tamaño de $G_k$:
+
+$$L_k = G_k - \text{Expand}(G_{k+1}), \quad k = 0, \dots, N-1, \qquad L_N = G_N$$
+
+Cada nivel $L_k$ (salvo la cima $L_N$) equivale a restar a un nivel gaussiano una versión más suavizada de ese mismo nivel, funcionando como una diferencia de gaussianas paso banda. Sus valores se concentran cerca de cero, lo que permite comprimir la imagen reduciendo su entropía (de $7.57$ bpp a $1.58$ bpp con cuantización en Burt y Adelson, 1983; `2.3.Pyramids`, diapos. 33-36).
+
+La reconstrucción inversa es exacta en aritmética entera si se aplica la misma operación $\text{Expand}$ usada al construirla, partiendo de la cima $G_N$:
+
+$$G_k = L_k + \text{Expand}(G_{k+1})$$
+
+Un detalle evaluable importante: incluso si no se aplica suavizado gaussiano antes de submuestrear la pirámide gaussiana, la reconstrucción a partir de la pirámide laplaciana sigue siendo exacta ($\text{RMSE} = 0.0$), porque al sumar se deshace exactamente lo restado (`Examen 24-25`, P20; `Examen 25-26`, P5). En cambio, a partir solo de una pirámide gaussiana sin la base $G_0$ es imposible reconstruir exactamente la imagen original (`Examen 23-24`, P12).
+
+Entre las aplicaciones directas destacan el mezclado suave de imágenes (*image blending* ponderando las pirámides laplacianas $L_A$ y $L_B$ con la pirámide gaussiana de una máscara binaria $G_R$) y las **imágenes híbridas** (Oliva, Torralba y Schyns, 2006), donde las frecuencias altas dominan a corta distancia y las bajas a larga distancia (`2.3.Pyramids`, diapos. 31-37).
+
+\vspace{0.3cm}
+
+#### Análisis en el Dominio de Fourier
+
+La Transformada de Fourier (FT) descompone una señal $f(x, y)$ en suma de sinusoides complejas sin pérdida de información (`2.3.Pyramids`, diapos. 40-44; Szeliski, 2022, §3.4). Para cada frecuencia $(u, v)$, $F(u, v) = R(u, v) + j I(u, v) = |F(u, v)| e^{j\varphi(u,v)}$ codifica:
+
+- **Magnitud** $|F(u, v)| = \sqrt{R^2 + I^2}$: indica cuánta energía de esa frecuencia está presente. En un espectro centrado (`fftshift`), la componente central $(0, 0)$ es el término DC (brillo medio), las bajas frecuencias rodean el centro y las altas se alejan hacia los bordes. Las franjas espaciales generan pares simétricos de picos perpendiculares a la orientación de las franjas y a una distancia del centro proporcional a la frecuencia (`2.3.Pyramids`, diapos. 47-54).
+- **Fase** $\varphi(u, v) = \arctan(I/R)$: codifica dónde se sitúan espacialmente las estructuras. Si se reconstruye una imagen conservando solo la fase (con magnitud normalizada a 1), los contornos siguen siendo reconocibles; si se conserva solo la magnitud con fase nula, la estructura espacial se destruye (`2.3.Pyramids`, diapos. 66-71).
+
+El **Teorema de la Convolución** establece que la convolución en el dominio espacial equivale a la multiplicación punto a punto en el dominio de la frecuencia, y viceversa:
+
+$$\mathcal{F}\{f * h\} = \mathcal{F}\{f\} \cdot \mathcal{F}\{h\}$$
+
+Para implementar convolución lineal (y no circular periódica) mediante FFT sobre una imagen $H \times W$ y un filtro $M \times M$, se aplica *zero-padding* hasta tamaño mínimo $(H + M - 1) \times (W + M - 1)$ (`2.3.Pyramids`, diapo. 55). OpenCV (`cv2.filter2D`) cambia al algoritmo DFT cuando el kernel alcanza un tamaño de $\sim 11 \times 11$ o mayor (diapo. 44).
+
+En frecuencia, la transformada de una gaussiana de desviación $\sigma$ es otra gaussiana con anchura inversamente proporcional a $\sigma$: un $\sigma$ espacial grande produce una gaussiana estrecha en frecuencia que atenúa con fuerza las altas frecuencias (sin eliminarlas nunca de golpe a cero, ni en teoría ni al truncar el kernel con una ventana rectangular cuya FT es una $\text{sinc}$). Por el contrario, un filtro de caja (*box filter*) es un pulso rectangular cuya FT es $\text{sinc}(u)\text{sinc}(v)$, con lóbulos secundarios que dejan pasar altas frecuencias residuales y causan artefactos (`2.3.Pyramids`, diapos. 58-64). Los operadores LoG y DoG restan dos filtros paso bajo de distinta anchura, por lo que actúan como **filtros paso banda** (`2.3.Pyramids`, diapo. 62).
+
+\vspace{0.3cm}
+
+#### Upsampling e Interpolación
+
+Ampliar una imagen requiere estimar los valores entre muestras discretas mediante un filtro de reconstrucción $h$ (`2.3.Pyramids`, diapos. 74-81):
+
+- **Vecino más cercano (*nearest neighbor*):** replica el píxel más próximo (kernel rectangular). Es rápido, pero genera efecto de bloques.
+- **Interpolación lineal / bilineal:** combina los $2\times 2$ vecinos más próximos con un kernel triangular. Si se insertan ceros entre píxeles para duplicar tamaño, el kernel $3\times 3$ separable
+  $$h_{\text{bilin}} = \begin{bmatrix} 1/4 & 1/2 & 1/4 \\ 1/2 & 1 & 1/2 \\ 1/4 & 1/2 & 1/4 \end{bmatrix} = \begin{bmatrix} 1/2 \\ 1 \\ 1/2 \end{bmatrix} \begin{bmatrix} 1/2 & 1 & 1/2 \end{bmatrix}$$
+  implementa interpolación bilineal (nótese que sus coeficientes suman 4, no 1, porque tres de cada cuatro entradas insertadas valen cero; `2.3.Pyramids`, diapo. 81; `Examen 23-24`, P1).
+- **Interpolación bicúbica:** utiliza los $4\times 4 = 16$ vecinos más cercanos mediante polinomios cúbicos, produciendo transiciones más suaves. La reconstrucción teórica ideal en frecuencia correspondería a la función $\text{sinc}$.
