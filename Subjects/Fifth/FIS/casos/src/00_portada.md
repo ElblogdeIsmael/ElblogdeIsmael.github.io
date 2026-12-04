@@ -2,7 +2,7 @@
 subject: "Derecho Fiscal — Casos y Cuestiones"
 tema: arsclassica
 type: ade
-about: "Cuestiones Teóricas del Tema 1 y Supuestos Prácticos de IRPF (Prácticas 1 a 28)"
+about: "Cuestiones T1, Prácticas Oficiales (1–28) y Exámenes Reales Resueltos"
 header-includes:
   - \raggedbottom
   - \AtBeginDocument{\setlength{\headheight}{30pt}}
