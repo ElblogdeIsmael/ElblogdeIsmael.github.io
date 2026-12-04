@@ -2,7 +2,7 @@
 
 ## Tema 3: Introducción al Aprendizaje Automático
 
-Este capítulo recoge la resolución analítica, matemática y conceptual de la batería oficial de autoevaluación correspondiente al bloque temático 3.1 (*(A Very Brief) Introduction to Machine Learning*) de la asignatura Visión por Computador, impartida por el profesor Pablo Mesejo en el Departamento de Ciencias de la Computación e Inteligencia Artificial de la Universidad de Granada.
+Este capítulo recoge la resolución de la batería oficial de autoevaluación correspondiente al bloque temático 3.1 (*(A Very Brief) Introduction to Machine Learning*) de la asignatura Visión por Computador, impartida por el profesor Pablo Mesejo en el Departamento de Ciencias de la Computación e Inteligencia Artificial de la Universidad de Granada.
 
 El aprendizaje automático proporciona las herramientas para que un sistema aprenda patrones complejos directamente a partir de datos visuales. La colección de 32 cuestiones aborda los fundamentos de la disciplina: paradigmas de supervisión, formulación de modelos lineales y redes neuronales, dinámica del descenso de gradiente, prevención del sobreajuste mediante regularización, protocolos de validación rigurosos y fenómenos contemporáneos como el doble descenso. Las deducciones se apoyan en los manuales de referencia del curso: Abu-Mostafa et al. (2012), Bishop (2006), Hastie et al. (2009), Murphy (2022) y Szeliski (2022).
 
@@ -994,7 +994,7 @@ Monitorizar el conjunto de test para tomar la decisión de frenar convertiría e
 
 \vspace{0.3cm}
 
-**QUIZ 22: Propósito fundamental del escalado de variables (Diapositivas 47 y 48)**
+**QUIZ 22: Propósito del escalado de variables (Diapositivas 47 y 48)**
 
 *Enunciado:*
 

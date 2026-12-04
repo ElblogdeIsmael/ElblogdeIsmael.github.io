@@ -3,7 +3,7 @@
 \epigraph{\textit{``Los usuarios no utilizan una sola modalidad porque sea elegante; combinan voz, mirada y gesto porque el lenguaje humano distribuye la carga cognitiva entre varios canales en paralelo.''}}{Sharon Oviatt, \textit{Ten Myths of Multimodal Interaction} (1999)}
 
 \begin{objetivos}
-Al finalizar este capítulo sabrás situar los nuevos paradigmas de interacción en su evolución histórica desde el procesamiento por lotes hasta las interfaces naturales (NUI), distinguir estilos y tipos de interacción según Dix y Rogers, diseñar fusiones multimodales evitando los mitos clásicos documentados por Oviatt, y explotar las propiedades psicofísicas y hardware de pantallas multitáctiles, actuadores hápticos, audio no verbal, seguimiento ocular e interfaces cerebro-computador (BCI).
+Este capítulo sitúa los nuevos paradigmas de interacción en su evolución histórica desde el procesamiento por lotes hasta las interfaces naturales (NUI), distingue estilos y tipos de interacción según Dix y Rogers, explica cómo diseñar fusiones multimodales evitando los mitos clásicos documentados por Oviatt, y describe las propiedades psicofísicas y hardware de pantallas multitáctiles, actuadores hápticos, audio no verbal, seguimiento ocular e interfaces cerebro-computador (BCI).
 \end{objetivos}
 
 \inicial{D}{urante} más de cuatro décadas, la metáfora del escritorio fue el estándar casi indiscutible de la informática personal. Sentado frente a un monitor rectangular, con un teclado y un ratón mecánico sobre una mesa horizontal, el usuario ejecutaba acciones puntuales sobre ventanas, iconos y menús. Ese modelo funciona extraordinariamente bien para tareas sedentarias de edición de texto o cálculo, pero se derrumba en cuanto salimos a caminar por una calle luminosa, manipulamos instrumental médico con las manos ocupadas o intentamos orientar un volumen anatómico en tres dimensiones.
@@ -42,7 +42,7 @@ Para analizar o diseñar una interfaz concreta conviene separar dos planos compl
 
 ### Cuatro tipos de interacción según Rogers, Sharp y Preece
 
-Desde la perspectiva de la psicología de la actividad, \textcite{rogers2023interaction} proponen organizar cualquier experiencia interactiva en torno a cuatro modos fundamentales:
+Desde la perspectiva de la psicología de la actividad, \textcite{rogers2023interaction} proponen organizar cualquier experiencia interactiva en torno a cuatro modos:
 
 - **Instruir (*Instructing*):** el usuario emite órdenes explícitas al sistema (pulsar "Imprimir", decir "Pon una alarma a las siete", ejecutar `git commit`). Es rápido y predecible para acciones repetitivas.
 - **Conversar (*Conversing*):** diálogo bidireccional con turnos sucesivos en lenguaje natural, ya sea texto o voz. El sistema actúa como interlocutor que mantiene estado e intenta aclarar intenciones ambiguas.

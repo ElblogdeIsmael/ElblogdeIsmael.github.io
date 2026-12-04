@@ -3,7 +3,7 @@
 \epigraph{\textit{``Las tecnologías más profundas son aquellas que desaparecen. Se entretejen en el tejido de la vida cotidiana hasta resultar indistinguibles de ella.''}}{Mark Weiser, \textit{The Computer for the 21st Century} (1991)}
 
 \begin{objetivos}
-Al terminar este capítulo conocerás el programa fundacional de Mark Weiser sobre computación ubicua y tecnología calma, los \textit{Tangible Bits} de Ishii y Ullmer y la definición formal de computación consciente del contexto de Dey; dominarás la arquitectura del \texttt{SensorManager} en Android (ejes físicos, sensores de hardware frente a compuestos, bloqueo cardánico frente a cuaterniones y detección de planta por barómetro), el funcionamiento matemático de la trilateración GNSS (WGS84 y sesgo de reloj) y la localización interior por RSSI de balizas BLE, NFC y códigos QR, así como la implementación robusta de geocercas con histéresis espacial y temporal.
+Este capítulo presenta el programa fundacional de Mark Weiser sobre computación ubicua y tecnología calma, los \textit{Tangible Bits} de Ishii y Ullmer y la definición formal de computación consciente del contexto de Dey; describe la arquitectura del \texttt{SensorManager} en Android (ejes físicos, sensores de hardware frente a compuestos, bloqueo cardánico frente a cuaterniones y detección de planta por barómetro), el funcionamiento matemático de la trilateración GNSS (WGS84 y sesgo de reloj) y la localización interior por RSSI de balizas BLE, NFC y códigos QR, así como la implementación de geocercas con histéresis espacial y temporal.
 \end{objetivos}
 
 \inicial{U}{n} ordenador portátil obliga al usuario a detener lo que está haciendo, sentarse, abrir la tapa y trasladar toda su atención visual hacia una ventana rectangular. La **computación ubicua (*Ubicomp*)** invierte por completo esa relación: en lugar de obligar a la persona a entrar en el mundo cerrado de la máquina, distribuye centenares de nodos de cómputo, sensores y actuadores discretos por todo el entorno físico para que el sistema colabore en segundo plano mientras vivimos en el mundo real \parencite{weiser1991computer,krumm2018ubiquitous}.
@@ -21,7 +21,7 @@ En el ámbito universitario de la ETSIIT o en una ciudad conectada, este paradig
 
 ### Mark Weiser: escalas de dispositivo y Tecnología Calma
 
-En su ensayo visionario de 1991, \textcite{weiser1991computer} describió la convivencia natural de dispositivos de tres escalas espaciales distintas dentro de una misma habitación, anticipando con décadas el ecosistema actual:
+En su ensayo visionario de 1991, \textcite{weiser1991computer} describió la convivencia natural de dispositivos de tres escalas espaciales distintas dentro de una misma habitación, anticipando con décadas el entorno actual:
 
 - **Tabs (escala de centímetros):** dispositivos portátiles de bolsillo equivalentes a notas adhesivas activas, identificadores personales o *smartwatches* que acompañan a cada individuo.
 - **Pads (escala de decímetros):** superficies manipulables análogas a libretas o hojas de papel (*smartphones* grandes, tabletas, lectores de tinta electrónica) que cualquiera toma, usa sobre la mesa y presta sin "sesión personal fija".
@@ -57,7 +57,7 @@ Cuando se sostiene un teléfono móvil en su orientación natural (vertical en t
 
 El sistema distingue entre **sensores de hardware** (lectura física directa de un chip MEMS) y **sensores compuestos o virtuales** (calculados por el HAL o el sistema operativo combinando varias fuentes):
 
-- **Sensores de movimiento:** acelerómetro (`TYPE_ACCELEROMETER`, incluye la gravedad $g \approx 9.81\text{ m/s}^2$), giróscopo (`TYPE_GYROSCOPE`) y tres sensores derivados clave: `TYPE_GRAVITY` (aisla el vector gravedad), `TYPE_LINEAR_ACCELERATION` (aceleración lineal neta $\mathbf{a} - \mathbf{g}$) y `TYPE_STEP_DETECTOR` / `TYPE_STEP_COUNTER` (ejecutados en coprocesador de ultra bajo consumo).
+- **Sensores de movimiento:** acelerómetro (`TYPE_ACCELEROMETER`, incluye la gravedad $g \approx 9.81\text{ m/s}^2$), giróscopo (`TYPE_GYROSCOPE`) y tres sensores derivados: `TYPE_GRAVITY` (aisla el vector gravedad), `TYPE_LINEAR_ACCELERATION` (aceleración lineal neta $\mathbf{a} - \mathbf{g}$) y `TYPE_STEP_DETECTOR` / `TYPE_STEP_COUNTER` (ejecutados en coprocesador de ultra bajo consumo).
 - **Sensores de posición:** magnetómetro (`TYPE_MAGNETIC_FIELD`, campo en $\mu\text{T}$), sensor de proximidad (`TYPE_PROXIMITY`, infrarrojo corto cerca del auricular superior) y **vector de rotación (`TYPE_ROTATION_VECTOR`)**, que fusiona acelerómetro, giróscopo y magnetómetro en un cuaternión unitario sin deriva acumulada.
 - **Sensores ambientales:** luz ambiental (`TYPE_LIGHT`, en lux para adaptar contraste y brillo), temperatura y **barómetro (`TYPE_PRESSURE`, en hectopascales $\text{hPa}$)**.
 
@@ -71,7 +71,7 @@ El GPS se degrada con facilidad dentro de edificios y suele ofrecer errores vert
 
 $$h = 44330 \left[ 1 - \left(\frac{P}{P_0}\right)^{1/5.255} \right]$$
 
-Dado que la presión meteorológica $P_0$ cambia lentamente a lo largo del día al paso de borrascas o anticiclones, un sistema robusto en edificios nunca asume $P_0 = 1013.25\text{ hPa}$ fijo: calibra continuamente $P_0$ con una estación de referencia en el vestíbulo o compara solo diferencias relativas $\Delta h$ frente al último punto de entrada registrado (por ejemplo, al cruzar una baliza BLE en la puerta principal).
+Dado que la presión meteorológica $P_0$ cambia lentamente a lo largo del día al paso de borrascas o anticiclones, un sistema fiable en edificios nunca asume $P_0 = 1013.25\text{ hPa}$ fijo: calibra continuamente $P_0$ con una estación de referencia en el vestíbulo o compara solo diferencias relativas $\Delta h$ frente al último punto de entrada registrado (por ejemplo, al cruzar una baliza BLE en la puerta principal).
 
 ### Gestión energética y batching por FIFO
 
@@ -114,7 +114,7 @@ donde $n \in [2.0, 4.0]$ es el exponente de atenuación del entorno (pasillos fr
 
 ## Geocercas (Geofencing) y control de histéresis
 
-Una **geocerca (*geofence*)** delimita un perímetro virtual alrededor de una coordenada geográfica $(lat, lon, R)$ para disparar eventos automáticos cuando el usuario cruza la frontera. En Android, la API `GeofencingClient` soporta tres transiciones fundamentales:
+Una **geocerca (*geofence*)** delimita un perímetro virtual alrededor de una coordenada geográfica $(lat, lon, R)$ para disparar eventos automáticos cuando el usuario cruza la frontera. En Android, la API `GeofencingClient` soporta tres transiciones:
 
 - `GEOFENCE_TRANSITION_ENTER`: el usuario entra en el círculo de radio $R$.
 - `GEOFENCE_TRANSITION_DWELL`: el usuario permanece dentro del área al menos un tiempo configurado $\tau_d$ (`loiteringDelay`).
@@ -122,7 +122,7 @@ Una **geocerca (*geofence*)** delimita un perímetro virtual alrededor de una co
 
 \input{src/tex/gps_geofencing.tex}
 
-Un error clásico de implementación consiste en reaccionar al evento `ENTER` o `EXIT` inmediato con un radio demasiado pequeño ($R < 50\text{ m}$ en exteriores GPS). La dispersión normal de la posición cerca del borde provoca **efecto ping-pong**: el móvil dispara falsamente `ENTER-EXIT-ENTER` cinco veces seguidas mientras la persona camina paralela a la valla del edificio. Como muestra el panel derecho de la Figura \ref{fig:gps_geofencing}, el diseño robusto aplica simultáneamente **histéresis espacial** (exigir salir más allá de $R_{\mathrm{in}} + \Delta R$) e **histéresis temporal** (sustituir el disparo instantáneo por `DWELL` con ventana $\tau_d \ge 30\text{--}60\text{ s}$ o confirmar el cruce mediante balizas BLE en accesos interiores).
+Un error clásico de implementación consiste en reaccionar al evento `ENTER` o `EXIT` inmediato con un radio demasiado pequeño ($R < 50\text{ m}$ en exteriores GPS). La dispersión normal de la posición cerca del borde provoca **efecto ping-pong**: el móvil dispara falsamente `ENTER-EXIT-ENTER` cinco veces seguidas mientras la persona camina paralela a la valla del edificio. Como muestra el panel derecho de la Figura \ref{fig:gps_geofencing}, el diseño aplica simultáneamente **histéresis espacial** (exigir salir más allá de $R_{\mathrm{in}} + \Delta R$) e **histéresis temporal** (sustituir el disparo instantáneo por `DWELL` con ventana $\tau_d \ge 30\text{--}60\text{ s}$ o confirmar el cruce mediante balizas BLE en accesos interiores).
 
 ## Arquitecturas multi-dispositivo y privacidad en Ubicomp
 

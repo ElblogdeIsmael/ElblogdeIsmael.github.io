@@ -3,10 +3,10 @@
 \epigraph{\textit{``Hablar es la forma más rápida de expresar una intención compleja, pero escuchar es la forma más lenta y frágil de explorar un catálogo lleno de opciones desconocidas.''}}{Philip Kortum, \textit{HCI Beyond the GUI} (2008)}
 
 \begin{objetivos}
-Al finalizar este capítulo comprenderás las asimetrías cognitivas del canal vocal frente al canal visual según Kortum y Hempel, seguirás paso a paso el flujo de un sistema de diálogo hablado (ASR, NLU, Gestor de Diálogo, NLG y TTS) documentado por McTear, Callejas, Griol y López-Cózar, dominarás las políticas de iniciativa, gestión de errores con doble umbral de confianza, \textit{barge-in} y recuperación robusta de Suendermann y Liscombe, diseñarás diálogos multilingües y multimodales con habla y texto, y evaluarás la calidad global de un sistema conversacional mediante el modelo PARADISE y escalas subjetivas como SASSI.
+Este capítulo describe las asimetrías cognitivas del canal vocal frente al canal visual según Kortum y Hempel, sigue paso a paso el flujo de un sistema de diálogo hablado (ASR, NLU, Gestor de Diálogo, NLG y TTS) documentado por McTear, Callejas, Griol y López-Cózar, domina las políticas de iniciativa, gestión de errores con doble umbral de confianza, \textit{barge-in} y recuperación de errores de Suendermann y Liscombe, diseña diálogos multilingües y multimodales con habla y texto, y evalúa la calidad global de un sistema conversacional mediante el modelo PARADISE y escalas subjetivas como SASSI.
 \end{objetivos}
 
-\inicial{E}{n} la imaginación popular alimentada por décadas de cine, hablar con un ordenador parece el fin de todas las barreras tecnológicas. Sin embargo, cualquiera que haya peleado con un contestador telefónico automático sabe lo frustrante que resulta una interfaz oral mal planteada. El motivo no reside solo en que el reconocedor falle alguna palabra; radica en una **asimetría cognitiva profunda entre producir habla y procesar audio**.
+\inicial{E}{n} la imaginación popular alimentada por décadas de cine, hablar con un ordenador parece el fin de todas las barreras tecnológicas. Sin embargo, cualquiera que haya peleado con un contestador telefónico automático sabe lo frustrante que resulta una interfaz oral mal planteada. El motivo va más allá de que el reconocedor falle alguna palabra; radica en una **asimetría cognitiva profunda entre producir habla y procesar audio**.
 
 Para el ser humano, hablar resulta rapidísimo ($\sim 150\text{--}200$ palabras por minuto) y prácticamente gratuito en esfuerzo físico. En cambio, **escuchar es estrictamente secuencial y efímero** \parencite{kortum2008hci,hempel2008usability}. Una pantalla permite escanear veinte filas en un segundo, volver la vista atrás si olvidamos el nombre de un aula y comparar precios en paralelo. El audio desaparece conforme suena, obligando al oyente a sostener en memoria de trabajo cada opción que dicta el sistema mientras espera la siguiente. Si el sistema recita un menú de ocho elementos, al llegar al séptimo el usuario ya ha olvidado el segundo (capacidad de trabajo acotada de Cowan, $4 \pm 1$ unidades).
 
@@ -56,7 +56,7 @@ El **Gestor de Diálogo (DM)** es el cerebro interactivo del sistema \parencite{
 
 ### Estrategias de iniciativa conversacional
 
-Quién lleva las riendas de la conversación define la naturalidad y robustez de la experiencia \parencite{lopezcozar2005spoken}:
+Quién lleva las riendas de la conversación define la naturalidad y fiabilidad de la experiencia \parencite{lopezcozar2005spoken}:
 
 | Tipo de iniciativa | Comportamiento típico | Cuándo conviene emplearla |
 | :--- | :--- | :--- |
@@ -72,7 +72,7 @@ Mientras el DM decide *qué* comunicar (un acto de diálogo abstracto), el módu
 
 Para controlar la prosodia en respuestas críticas, la NLG anota las frases con el estándar **SSML (*Speech Synthesis Markup Language*)**: etiqueta `<say-as interpret-as="characters">` para deletrear códigos de aula sin leerlos como decimales extraños, `<break time="350ms"/>` para separar pasos de una ruta y `<prosody rate="92%">` para ralentizar ligeramente datos complejos como un horario o un teléfono.
 
-## Robustez comercial y recuperación ante errores
+## Fiabilidad comercial y recuperación ante errores
 
 Los usuarios no hablan como locutores de estudio en silencio absoluto; dudan, tosen, corrigen a mitad de frase (*"llévame al aula tres... no, perdón, al laboratorio dos"*) y sufren ruido de pasillo. \textcite{suendermann2011advances} documentan las técnicas que separan una maqueta académica frágil de un sistema desplegado en producción.
 

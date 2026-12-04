@@ -14,7 +14,7 @@ La capacidad comercial disponible se agrupó en tres paquetes de surcos horarios
 * **Paquete B:** concebido para un segundo operador con escala intermedia (16 circulaciones diarias por corredor, aproximadamente el 25% de la capacidad). Se asignó a ILSA (Intermodalidad de Levante S.A.), consorcio integrado por los accionistas de la aerolínea regional Air Nostrum (55%) y el operador público estatal italiano Trenitalia (45%), que compite bajo la marca comercial Iryo.
 * **Paquete C:** diseñado para un modelo de entrada rápida y rotación intensiva (5 circulaciones diarias por corredor, en torno al 10% de la capacidad). Fue adjudicado a Rielsfera, filial española controlada al 100% por la compañía estatal francesa SNCF Voyageurs, que opera con la marca Ouigo.
 
-El monopolio estatal dio paso así a un oligopolio donde tres empresas despliegan modelos de negocio marcadamente dispares para capturar demanda en las principales rutas del país.
+El monopolio estatal dio paso así a un oligopolio donde tres empresas despliegan modelos de negocio dispares para capturar demanda en las principales rutas del país.
 
 ## Cuestiones del caso y análisis estratégico
 
@@ -39,10 +39,10 @@ Apoyándonos en la tipología de estrategias genéricas de Porter (1980, 1985) y
 
 > ¿Cuál es la principal fuente de ventaja competitiva de cada una de las propuestas?
 
-La ventaja competitiva representa la característica diferencial de una empresa frente a sus rivales que le permite obtener rendimientos superiores o sostenerse en el mercado (Porter, 1985; Guerras Martín y Navas López, 2020). Las fuentes que originan dicha ventaja difieren sustancialmente entre los tres operadores:
+La ventaja competitiva representa la característica diferencial de una empresa frente a sus rivales que le permite obtener rendimientos superiores o sostenerse en el mercado (Porter, 1985; Guerras Martín y Navas López, 2020). Las fuentes que originan dicha ventaja difieren entre los tres operadores:
 
 * **Fuentes de ventaja en Ouigo (arquitectura operativa y economías de volumen):**
-  * **Material rodante de alta densidad (Euroduplex de dos pisos):** los convoyes Alstom Euroduplex de Ouigo disponen de 509 plazas en composición simple y hasta 1.018 plazas en composición doble, lo que supone entre un 20% y un 35% más de capacidad que los trenes monocapa habituales de Renfe o Iryo. Al dividir los costes fijos de canon de circulación que cobra Adif por surco y el coste de tracción eléctrica entre un número mucho mayor de billetes vendidos, el coste medio por pasajero desciende drásticamente.
+  * **Material rodante de alta densidad (Euroduplex de dos pisos):** los convoyes Alstom Euroduplex de Ouigo disponen de 509 plazas en composición simple y hasta 1.018 plazas en composición doble, lo que supone entre un 20% y un 35% más de capacidad que los trenes monocapa habituales de Renfe o Iryo. Al dividir los costes fijos de canon de circulación que cobra Adif por surco y el coste de tracción eléctrica entre un número mucho mayor de billetes vendidos, el coste medio por pasajero desciende.
   * **Mayor tiempo de rotación diaria del material:** los trenes de Ouigo circulan una media de 13 a 14 horas al día, frente a las 8 horas promedio del material rodante histórico de Renfe. Esta utilización intensiva reduce el coste de amortización unitario por kilómetro recorrido y exige paradas técnicas muy breves en las estaciones terminales.
   * **Desagregación del servicio (*unbundling*):** la tarifa base incluye únicamente el asiento estándar y una bolsa de cabina. Cualquier extra (equipaje adicional, selección de asiento, enchufe individual o billete flexible) se factura como ingreso accesorio (*ancillary revenue*), permitiendo a la firma cubrir costes operativos con suplementos de alto margen.
 
@@ -71,7 +71,7 @@ La segmentación del mercado ferroviario atiende a la sensibilidad al precio de 
 * **Renfe AVE: Cliente corporativo tradicional fidelizado y turistas de renta media-alta.**
   Concentra a empresas del IBEX 35, administraciones públicas y corporaciones con contratos marco de viaje de largo plazo, así como usuarios habituales que valoran la regularidad horaria y la cercanía de las salas club. También absorbe a viajeros particulares que prefieren la solvencia de una marca conocida frente a operadores recién llegados.
 
-* **Renfe AVLO: Viajeros de ocio del ecosistema Renfe sensibles al precio.**
+* **Renfe AVLO: Viajeros de ocio de Renfe sensibles al precio.**
   Dirigido a evitar la fuga de usuarios de Renfe hacia Ouigo. Su perfil coincide con el del viajero recreativo individual o familiar que desea precios económicos pero decide viajar con la infraestructura pública por confianza en la puntualidad o por conveniencia horaria en los surcos asignados a esta marca.
 
 ### Cuestión 4. Recursos y capacidades que sustentan cada estrategia
@@ -130,4 +130,4 @@ En el transporte ferroviario español, Renfe aplica este principio estructurando
 3. **Gestión deliberada del riesgo de canibalización:**
    El mayor peligro de una estrategia multimarca reside en que los clientes corporativos o de alto poder adquisitivo de AVE migren hacia AVLO atraídos por el descuento, destruyendo el margen unitario de la compañía. Para contener esta canibalización, Renfe asigna los convoyes de AVLO a franjas horarias de baja demanda ejecutiva (mediodías, tardes o fines de semana) y concentra los trenes AVE en las horas punta matinales y de cierre de jornada laboral, blindando sus ingresos prémium.
 
-En definitiva, una empresa puede gestionar estrategias competitivas opuestas a través de marcas diferenciadas siempre que preserve la coherencia interna de cada propuesta. Si la compañía relaja las fronteras entre marcas, rebaja la calidad del servicio prémium o subsidia el servicio barato con recursos del negocio troncal, el riesgo de quedar atrapado en el medio reaparece con fuerza, minando la rentabilidad global de la firma.
+Una empresa puede gestionar estrategias competitivas opuestas a través de marcas diferenciadas siempre que preserve la coherencia interna de cada propuesta. Si la compañía relaja las fronteras entre marcas, rebaja la calidad del servicio prémium o subsidia el servicio barato con recursos del negocio troncal, el riesgo de quedar atrapado en el medio reaparece con fuerza, minando la rentabilidad global de la firma.

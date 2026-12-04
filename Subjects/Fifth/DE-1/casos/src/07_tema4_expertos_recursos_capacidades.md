@@ -4,7 +4,7 @@
 
 El análisis interno permite determinar el potencial de una empresa para generar y mantener ventajas competitivas a partir de su dotación propia de recursos y capacidades (Guerras Martín y Navas López, 2020). La teoría de recursos y capacidades (*Resource-Based View*, RBV), iniciada por Wernerfelt (1984) y consolidada por Barney (1991), desplaza el foco analítico desde la estructura del sector industrial hacia la heterogeneidad y la imperfecta movilidad de los recursos entre organizaciones. Mientras el análisis del entorno competitivo explica por qué ciertas industrias presentan rentabilidades medias superiores, la perspectiva de recursos y capacidades explica por qué empresas que compiten dentro de un mismo sector obtienen tasas de retorno sobre el capital persistentemente dispares.
 
-A continuación se desarrolla el análisis conceptual y aplicado de las seis dimensiones clave del diagnóstico interno que vertebran la actividad, respondiendo para cada una de ellas a la definición técnica con palabras propias, su diferenciación frente al concepto más cercano, su justificación empírica con datos corporativos contrastados y la evaluación de impacto estratégico ante una hipotética pérdida del activo.
+A continuación se desarrolla el análisis conceptual y aplicado de las seis dimensiones del diagnóstico interno que estructuran la actividad, respondiendo para cada una de ellas a la definición técnica con palabras propias, su diferenciación frente al concepto más cercano, su justificación empírica con datos corporativos contrastados y la evaluación de impacto estratégico ante una hipotética pérdida del activo.
 
 ## 1. Capacidades dinámicas
 
@@ -25,7 +25,7 @@ Las capacidades operativas (o de nivel cero) permiten "ganarse la vida" en el pr
 Por el contrario, las capacidades dinámicas (o de orden superior) permiten "cambiar el modo en que la empresa se gana la vida": deciden si la compañía debe desmantelar líneas de motores de explosión para fabricar módulos de baterías de litio, o si debe abandonar la venta de software bajo licencia física para transformarse en un proveedor de servicios en la nube. La capacidad operativa persigue la eficiencia estática; la capacidad dinámica garantiza la adaptación evolutiva y la supervivencia ante cambios de ciclo.
 
 ### 1.3. Caso empresarial contrastado: Fujifilm Holdings
-Fujifilm Holdings encarna de forma paradigmática el despliegue de capacidades dinámicas frente a la obsolescencia radical de su actividad original.
+Fujifilm Holdings es un caso claro de despliegue de capacidades dinámicas frente a la obsolescencia radical de su actividad original.
 
 Hacia el año 2000, los carretes de película fotográfica aportaban el 60% de los ingresos de Fujifilm y concentraban dos tercios de su beneficio operativo (Komori, 2015). La popularización de las cámaras digitales y de los teléfonos móviles con sensor óptico provocó un desplome del mercado de película a un ritmo superior al 20% anual. Mientras su histórico competidor Eastman Kodak postergó la reconversión para proteger sus márgenes y terminó declarándose en quiebra en 2012, el consejero delegado de Fujifilm, Shigetaka Komori, impulsó una metamorfosis organizativa basada en su catálogo interno de 200.000 compuestos químicos:
 
@@ -46,7 +46,7 @@ Si Fujifilm perdiera sus capacidades dinámicas, quedaría atrapada en la trampa
 ## 2. Competencia nuclear (*core competence*)
 
 ### 2.1. Conceptualización
-Una competencia nuclear es una combinación armonizada de conocimientos tecnológicos, habilidades operativas y aprendizaje colectivo acumulado en la organización que actúa como tronco común alimentando múltiples líneas de producto y unidades de negocio (Prahalad y Hamel, 1990). No describe un producto terminado concreto ni un activo fijo aislado, sino la maestría técnica que permite a una empresa diseñar y elaborar componentes clave con prestaciones superiores a las del resto del mercado.
+Una competencia nuclear es una combinación armonizada de conocimientos tecnológicos, habilidades operativas y aprendizaje colectivo acumulado en la organización que actúa como tronco común alimentando múltiples líneas de producto y unidades de negocio (Prahalad y Hamel, 1990). Describe la maestría técnica que permite a una empresa diseñar y elaborar componentes con prestaciones superiores a las del resto del mercado.
 
 Prahalad y Hamel formulan tres condiciones analíticas para verificar si una competencia es verdaderamente nuclear:
 
@@ -55,7 +55,7 @@ Prahalad y Hamel formulan tres condiciones analíticas para verificar si una com
 * Resulta muy difícil de imitar por los competidores al combinar tecnologías complejas y rutinas de trabajo perfeccionadas durante décadas.
 
 ### 2.2. Diferenciación frente al concepto más próximo: competencia funcional
-La distinción crítica se da entre una *competencia nuclear* y una *competencia funcional*.
+La distinción se da entre una *competencia nuclear* y una *competencia funcional*.
 
 Una competencia funcional está confinada dentro de un departamento específico o una actividad concreta de la cadena de valor: por ejemplo, diseñar campañas publicitarias de gran alcance en marketing, negociar descuentos por volumen en aprovisionamientos o gestionar tesorería en finanzas. Estas destrezas son valiosas, pero operan de manera local y no pueden trasladarse para crear líneas de negocio enteramente nuevas.
 
@@ -64,7 +64,7 @@ En cambio, una competencia nuclear atraviesa horizontalmente las fronteras divis
 ### 2.3. Caso empresarial contrastado: Honda Motor Company
 Honda Motor Company es el ejemplo de referencia en el desarrollo de competencias nucleares en torno al diseño, termodinámica y fabricación de motores de combustión interna compactos, ligeros, fiables y de altas revoluciones.
 
-Honda no concibe su negocio como una empresa de automóviles que ocasionalmente fabrica motocicletas, sino como un especialista en sistemas de propulsión mecánica que aplica esa maestría transversal a diferentes sectores:
+Honda se define como un especialista en sistemas de propulsión mecánica que aplica esa maestría transversal a diferentes sectores, en lugar de como una empresa de automóviles que ocasionalmente fabrica motocicletas:
 
 * **Motocicletas:** es el mayor fabricante del mundo, con una producción de 18,7 millones de unidades en el ejercicio fiscal 2023 (Honda Motor Co., 2023), liderando tanto en ciclomotores utilitarios de bajo consumo (Honda Super Cub, el vehículo de motor más vendido de la historia con más de 100 millones de unidades) como en motos de alta cilindrada.
 * **Automóviles:** aplicó su ingeniería de distribución variable (motores VTEC) para alcanzar altos niveles de potencia por litro sin turbocompresor, vendiendo 3,68 millones de turismos en 2023 (modelos Civic, Accord, CR-V).
@@ -72,7 +72,7 @@ Honda no concibe su negocio como una empresa de automóviles que ocasionalmente 
 * **Motores marinos:** traslada sus bloques mecánicos a fuerabordas de cuatro tiempos (gama Honda Marine BF), reconocidos por su bajo nivel de emisiones sonoras y consumo contenido.
 * **Aeronáutica ligera:** desarrolló junto a General Electric el turbofan HF120 que equipa al reactor ejecutivo ligero HondaJet, integrando su conocimiento de aerotermodinámica en turbinas de aviación.
 
-El elemento común en todos estos mercados no es el chasis, la carrocería ni la red de distribución comercial, sino el bloque del motor.
+El elemento común en todos estos mercados es el bloque del motor, por encima del chasis, la carrocería o la red de distribución comercial.
 
 ### 2.4. Impacto estratégico ante una hipotética pérdida
 Si Honda perdiera su maestría en ingeniería de propulsión, su modelo corporativo carecería de sentido económico. Al diluirse su ventaja en motores frente a fabricantes de componentes estandarizados (como Cummins o Bosch), cada una de sus divisiones se convertiría en un ensamblador convencional compitiendo en solitario. La empresa perdería las economías de alcance cognitivas que comparte su equipo central de ingeniería de I+D, sus márgenes brutos se reducirían al tener que subcontratar o licenciar motores de terceros y los accionistas exigirían la escisión (*spin-off*) de las divisiones de motos, automóviles y generadores en compañías separadas.
@@ -87,7 +87,7 @@ Si Honda perdiera su maestría en ingeniería de propulsión, su modelo corporat
 ### 3.1. Conceptualización
 La distinción entre recursos umbral y recursos únicos proviene del marco de recursos y capacidades formulado por Johnson, Scholes y Whittington (2014) y conectado con la teoría de rentas ricardianas de Barney (1991):
 
-* **Recursos umbral (*threshold resources*):** son los activos tangibles, financieros o humanos imprescindibles para poder competir y atender los requerimientos básicos de los clientes en una industria concreta. Carecer de ellos imposibilita la entrada o permanencia en el mercado, pero su simple posesión no otorga ninguna ventaja competitiva: genera únicamente *paridad competitiva*, ya que todos los participantes consolidados los poseen o pueden adquirirlos en el mercado de factores.
+* **Recursos umbral (*threshold resources*):** son los activos tangibles, financieros o humanos necesarios para poder competir y atender los requerimientos básicos de los clientes en una industria concreta. Carecer de ellos imposibilita la entrada o permanencia en el mercado, pero su simple posesión no otorga ninguna ventaja competitiva: genera únicamente *paridad competitiva*, ya que todos los participantes consolidados los poseen o pueden adquirirlos en el mercado de factores.
 * **Recursos únicos (*unique resources*):** son activos diferenciales, singulares y escasos que una empresa controla de forma exclusiva o en condiciones de acceso muy superiores al resto de sus rivales. Los competidores no pueden comprarlos ni replicarlos con facilidad, por lo que constituyen el soporte de una ventaja competitiva duradera y permiten cosechar rentas económicas superiores al coste de capital.
 
 ### 3.2. Diferenciación frente al concepto más próximo: recurso tangible vs. intangible
@@ -168,7 +168,7 @@ Por el contrario, la inimitabilidad profunda asentada en la complejidad social, 
 ### 5.3. Caso empresarial contrastado: TSMC (Taiwan Semiconductor Manufacturing Company)
 TSMC es el mayor fabricante de semiconductores por contrato del mundo (*pure-play foundry*), con una cuota global superior al 60% en el mercado general de fundición y más del 90% en la fabricación de chips avanzados por debajo de los 5 nanómetros (Miller, 2022).
 
-Gigantes tecnológicos con presupuestos de inversión ilimitados (como Intel y Samsung Foundry), respaldados por decenas de miles de millones de dólares en subvenciones públicas a través del *US CHIPS Act* y programas equivalentes en Corea del Sur, han intentado igualar los procesos avanzados de TSMC sin lograrlo. La inimitabilidad de TSMC no se debe a patentes aisladas, sino a los mecanismos descritos por Dierickx y Cool:
+Gigantes tecnológicos con presupuestos de inversión ilimitados (como Intel y Samsung Foundry), respaldados por decenas de miles de millones de dólares en subvenciones públicas a través del *US CHIPS Act* y programas equivalentes en Corea del Sur, han intentado igualar los procesos avanzados de TSMC sin lograrlo. La inimitabilidad de TSMC se explica por los mecanismos descritos por Dierickx y Cool:
 
 * **Compresión temporal de deseconomías:** TSMC ha acumulado tres décadas de ajustes microfísicos continuados, procesando millones de obleas de silicio para cientos de clientes diversos. Esa curva de rendimiento (*yield learning curve*) no se puede replicar en dos años inyectando miles de millones de dólares: requiere miles de ciclos empíricos de calibración y corrección de defectos a escala nanométrica.
 * **Complejidad social del distrito tecnológico del *Hsinchu Science Park*:** en la costa noroeste de Taiwán, TSMC opera dentro de un conglomerado hiperdenso de proveedores de gases ultrapuros, productos químicos de grabado, envases y soporte mecánico ubicados a menos de media hora de trayecto. A ello se une una plantilla de ingenieros con disciplina técnica para cubrir turnos rotativos continuos de 24 horas los 365 días del año.

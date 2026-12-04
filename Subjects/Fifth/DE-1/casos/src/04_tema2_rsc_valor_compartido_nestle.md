@@ -6,7 +6,7 @@ La multinacional suiza Nestlé, fundada en 1866 a partir de la harina lacteada d
 
 Para analizar este planteamiento, se estudian las iniciativas de Nestlé organizadas en torno a las tres áreas clásicas de la responsabilidad social formuladas por Guerras Martín y Navas López (2020) y sus correspondencias con la cadena de valor: el desarrollo rural (área económico-funcional), la nutrición (área de calidad de vida) y el agua junto al empleo juvenil (área de inversión o acción social).
 
-A continuación se resuelven de forma crítica y analítica las siete cuestiones formuladas para el debate estratégico.
+A continuación se resuelven las siete cuestiones formuladas para el debate estratégico.
 
 ## Cuestiones de debate y análisis estratégico
 
@@ -14,7 +14,7 @@ A continuación se resuelven de forma crítica y analítica las siete cuestiones
 
 > ¿Nestlé hace RSC o está haciendo estrategia empresarial? ¿Dónde termina la responsabilidad social y empieza la búsqueda de ventaja competitiva?
 
-Nestlé no concibe ambas realidades como compartimentos estancos: integra la responsabilidad social en el núcleo de su estrategia de negocio. Bajo el modelo de Porter y Kramer (2006, 2011), las necesidades del entorno y los retos agrarios no se tratan como cargas filantrópicas ajenas, sino como oportunidades directas para reforzar la cadena de valor y asegurar el suministro futuro de materias primas.
+Nestlé no concibe ambas realidades como compartimentos estancos: integra la responsabilidad social en el núcleo de su estrategia de negocio. Bajo el modelo de Porter y Kramer (2006, 2011), las necesidades del entorno y los retos agrarios se tratan como oportunidades directas para reforzar la cadena de valor y asegurar el suministro futuro de materias primas.
 
 Cuando Nestlé invierte en formación para campesinos, viveros de esquejes seleccionados en centros de I+D o canalizaciones de agua en zonas rurales de África y América Latina, persigue un objetivo operativo claro: garantizar cosechas regulares, reducir mermas y asegurar la trazabilidad de su producción de cacao y café frente a rivales que compran en mercados de futuros impersonales. Por consiguiente, se trata de estrategia de negocio ejecutada mediante proyectos sociales.
 
@@ -115,7 +115,7 @@ Por tanto, la ventaja competitiva sostenible de Nestlé radica en el control mat
 > ¿Puede una actuación ser beneficiosa para la sociedad y perjudicial para la empresa? Si un proyecto de RSC genera costes elevados sin retorno en ventas, reputación o eficiencia, ¿debe mantenerse?
 
 Sí, existen divergencias objetivas entre el óptimo social y la rentabilidad privada derivadas de fallos de mercado y externalidades ambientales:
-* **Costes de sustitución de materiales:** reemplazar los envases plásticos multicapa por materiales compostables certificados encarece notablemente los costes unitarios de envasado. Si los consumidores no aceptan pagar un recargo por el envase ecológico y la ley permite el plástico convencional, la compañía que adopte la medida voluntariamente soporta una desventaja en costes frente a competidores que no asumen ese gasto.
+* **Costes de sustitución de materiales:** reemplazar los envases plásticos multicapa por materiales compostables certificados encarece los costes unitarios de envasado. Si los consumidores no aceptan pagar un recargo por el envase ecológico y la ley permite el plástico convencional, la compañía que adopte la medida voluntariamente soporta una desventaja en costes frente a competidores que no asumen ese gasto.
 * **Gestión de recursos comunes:** reducir por iniciativa propia la captación de agua en acuíferos sometidos a estrés hídrico salvaguarda el nivel freático regional, pero merma el volumen de litros embotellados comercializables, contrayendo la facturación de la división.
 
 Ante un proyecto social que genera desembolsos abultados sin mejorar ventas, costes, eficiencia ni reputación, la respuesta debe desdoblarse en dos planos:

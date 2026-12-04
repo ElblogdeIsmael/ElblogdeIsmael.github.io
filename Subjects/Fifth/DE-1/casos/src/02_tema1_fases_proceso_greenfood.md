@@ -6,7 +6,7 @@ GreenFOOD S.L. es una empresa andaluza dedicada a la elaboración y distribució
 
 A partir de este supuesto práctico se estudian de manera secuencial e interactiva las tres grandes fases del proceso directivo: el análisis estratégico, la formulación y selección de opciones, y la implantación junto al control de la estrategia.
 
-## Desarrollo sistemático del proceso
+## Desarrollo del proceso
 
 ### 1. Análisis estratégico: orientación y diagnóstico de la situación
 
@@ -47,7 +47,7 @@ Para valorar estas alternativas, la dirección debe sopesar tres magnitudes:
 
 Esta decisión corresponde a la fase de **Formulación estratégica**, concretamente a la subfase de **Evaluación y Selección de la estrategia**.
 
-Resulta indispensable distinguir conceptualmente dos momentos analíticos:
+Conviene distinguir conceptualmente dos momentos analíticos:
 * **Diseño de alternativas:** fase creativa de identificación y configuración de las distintas vías de crecimiento viables que emergen del diagnóstico DAFO.
 * **Selección de la estrategia:** proceso formal de juicio y decisión donde se aplican criterios normativos de adecuación (ajuste al diagnóstico), factibilidad (recursos disponibles) y aceptabilidad (retorno financiero y riesgo) para escoger la combinación idónea (en este caso, un modelo mixto de acuerdos con supermercados y plataforma de suscripción digital propia).
 
@@ -75,7 +75,7 @@ La función del control estratégico consiste en medir desviaciones respecto a l
 
 Esta actuación se localiza en la fase de **Control Estratégico**, específicamente en la etapa de **Adopción de medidas correctoras y retroalimentación**.
 
-La dirección estratégica es un proceso dinámico, interactivo y circular, no una secuencia lineal cerrada. Cuando los datos de control señalan desviaciones persistentes, la dirección revisa y ajusta las políticas de implantación (por ejemplo, renegociando las rutas con empresas de logística capilar o fijando cestas mínimas de compra) e incluso, si las condiciones del mercado cambian, puede reevaluar los objetivos originales formulados.
+La dirección estratégica es un proceso dinámico y circular, no una secuencia lineal cerrada. Cuando los datos de control señalan desviaciones persistentes, la dirección revisa y ajusta las políticas de implantación (por ejemplo, renegociando las rutas con empresas de logística capilar o fijando cestas mínimas de compra) e incluso, si las condiciones del mercado cambian, puede reevaluar los objetivos originales formulados.
 
 ### 7. Síntesis y correspondencia del modelo directivo
 

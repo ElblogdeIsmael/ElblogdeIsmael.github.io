@@ -311,7 +311,7 @@ Su hermana, María, es estudiante de 4º curso de Derecho. La Universidad Intern
 
   1. **Criterio de clase y Guía de estudio (exención por convalidación ECTS):** Aunque un curso de verano o seminario de extensión universitaria de 30 horas no constituye por sí solo un título universitario oficial, otorga **3 créditos**. En el planteamiento docente de aula se entiende que, al ser estudiante de 4.º curso de Derecho, María incorpora esos 3 créditos a su expediente académico como **créditos optativos o reconocidos (sistema ECTS del RD 822/2021)** dentro del plan de estudios oficial de su Grado, asimilándose así a estudios reglados (art. 7.j LIRPF). Al ser 600 € inferior al límite general de 6.000 €/año (art. 2.2.1.º RIRPF), en clase se concluyó que está **TOTALMENTE EXENTA de IRPF**.
 
-  2. **Criterio normativo estricto (doctrina DGT — no exenta, 600 €):** Bajo interpretación estricta de la Dirección General de Tributos, un curso de extensión universitaria de 30 horas **no conduce a la obtención de un título oficial reglado** del sistema educativo español (Grado, Máster o Doctorado), ni María es personal investigador en formación del RD 63/2006 ni funcionaria/PDI (art. 7.j, último inciso). Con arreglo a este criterio estricto, los **600,00 €** (matrícula y alojamiento) **NO estarían exentos** y tributarían como **rendimiento del trabajo en especie** conforme al artículo 17.2.h LIRPF (becas que no cumplan los requisitos de exención).
+  2. **Criterio normativo estricto (doctrina DGT, no exenta, 600 €):** Bajo interpretación estricta de la Dirección General de Tributos, un curso de extensión universitaria de 30 horas **no conduce a la obtención de un título oficial reglado** del sistema educativo español (Grado, Máster o Doctorado), ni María es personal investigador en formación del RD 63/2006 ni funcionaria/PDI (art. 7.j, último inciso). Con arreglo a este criterio estricto, los **600,00 €** (matrícula y alojamiento) **NO estarían exentos** y tributarían como **rendimiento del trabajo en especie** conforme al artículo 17.2.h LIRPF (becas que no cumplan los requisitos de exención).
 
 
 \vspace{0.4cm}
@@ -409,7 +409,7 @@ Se pide: Determinar los distintos componentes de la renta obtenida por Dña. Fra
 **1. Rendimientos del Trabajo personal (Bufete HH, S.L.)**
 
 
-- **Resolución:** Percibe 12 mensualidades de 4.500 € más 1 paga extraordinaria de 4.500 € (total 13 pagas). Retribución dineraria bruta $= 13 \times 4.500 = 58.500\ \text{€}$. Califica como **Rendimiento Íntegro del Trabajo** (art. 17.1 LIRPF), integrable en la base imponible general. *(Nota de liquidación: para pasar a Rendimiento Neto del Trabajo habría que deducir al menos los 2.000 € de otros gastos del art. 19.2.f LIRPF —resultando 56.500 €—, además de las cotizaciones sociales del art. 19.2.a si figurasen en el enunciado).*
+- **Resolución:** Percibe 12 mensualidades de 4.500 € más 1 paga extraordinaria de 4.500 € (total 13 pagas). Retribución dineraria bruta $= 13 \times 4.500 = 58.500\ \text{€}$. Califica como **Rendimiento Íntegro del Trabajo** (art. 17.1 LIRPF), integrable en la base imponible general. *(Nota de liquidación: para pasar a Rendimiento Neto del Trabajo habría que deducir al menos los 2.000 € de otros gastos del art. 19.2.f LIRPF (resultando 56.500 €), además de las cotizaciones sociales del art. 19.2.a si figurasen en el enunciado).*
 
 \vspace{0.4cm}
 
@@ -620,7 +620,7 @@ En el mes de septiembre, durante siete días (seis noches) se le envía a efectu
     Al situarse en el tramo c) ($17.673,52\ \text{€} < 19.063,29\ \text{€} < 19.747,50\ \text{€}$) y no constar otras rentas no exentas superiores a 6.500 €, procede la reducción siguiente:
     $$\text{Reducción art. 20} = 2.364,34 - 1,14 \times (19.063,29 - 17.673,52) = 2.364,34 - 1.584,34 = \mathbf{780,00\ \text{€}}$$
     $$\text{RNTP Reducido Final} = 17.063,29 - 780,00 = \mathbf{16.283,29\ \text{€}}$$
-    *(En la hipótesis simplificada con 7 días a 53,34 € —exceso de dietas de 276,62 € y RNTP previo de 17.036,62 €—, la base del art. 20 sería 19.036,62 €, la reducción 810,41 € y el RNTP reducido final **16.226,21 €**).*
+    *(En la hipótesis simplificada con 7 días a 53,34 € (exceso de dietas de 276,62 € y RNTP previo de 17.036,62 €), la base del art. 20 sería 19.036,62 €, la reducción 810,41 € y el RNTP reducido final **16.226,21 €**).*
 
 
 \vspace{0.4cm}
@@ -842,7 +842,7 @@ El 01/07/2026 es contratado en Málaga por la empresa VHF en las siguientes cond
       $$\text{Exceso sujeto} = 12.000,00 - 6.651,81 = \mathbf{5.348,19\ \text{€}}$$
     - Reducción del 30% por irregularidad (art. 18.2 LIRPF): Al haberse generado en 3 años (> 2 años) y cobrarse de una sola vez, tributa únicamente el **70%**:
       $$\text{Indemnización computable en RITP} = 5.348,19 \times 70\% = \mathbf{3.743,73\ \text{€}}$$
-      *(Nota comparativa de cálculo: si no se redondea el salario diario intermedio $2.083/31$, resulta $99 \times (2.083/31) = 6.652,16\ \text{€}$ exentos, exceso de $5.347,84\ \text{€}$ y computable reducido de $3.743,49\ \text{€}$. Por otro lado, si se calculase el salario diario sobre la cifra teórica anual de 25.000 € entre 365 días, con la fracción exacta $99 \times (25.000/365)$ el límite exento sería **6.780,82 €** y el exceso gravable reducido **3.653,43 €** —o 6.780,51 € y 3.653,64 € redondeando antes a 68,49 €/día—. En clase se aplicó la nómina real de enero redondeada a 67,19 €/día, con 6.651,81 € exentos y **3.743,73 €** computables).*
+      *(Nota comparativa de cálculo: si no se redondea el salario diario intermedio $2.083/31$, resulta $99 \times (2.083/31) = 6.652,16\ \text{€}$ exentos, exceso de $5.347,84\ \text{€}$ y computable reducido de $3.743,49\ \text{€}$. Por otro lado, si se calculase el salario diario sobre la cifra teórica anual de 25.000 € entre 365 días, con la fracción exacta $99 \times (25.000/365)$ el límite exento sería **6.780,82 €** y el exceso gravable reducido **3.653,43 €** (o 6.780,51 € y 3.653,64 € redondeando antes a 68,49 €/día). En clase se aplicó la nómina real de enero redondeada a 67,19 €/día, con 6.651,81 € exentos y **3.743,73 €** computables).*
 
   - Prestación por desempleo: **2.000,00 €** (sujeta plenamente como rendimiento dinerario al no percibirse en pago único ex art. 7.n).
 
@@ -860,7 +860,7 @@ El 01/07/2026 es contratado en Málaga por la empresa VHF en las siguientes cond
   - **Vehículo Ford Focus cedido para uso personal (13.000 €):**
     - *Distinción de los dos porcentajes legales (20% legal vs 100% privado):*
       1. **Primer porcentaje (el 20% legal anual):** Procede del artículo 43.1.1º.b de la LIRPF. La norma fija por ley que la cesión del uso de un vehículo equivale anualmente al 20% de su coste de adquisición. (Solo si la empresa le transmitiera la plena propiedad del coche se computaría el 100% del coste, es decir, los 13.000 €).
-      2. **Segundo porcentaje (el 100% de uso particular frente al criterio de la Práctica 10):** A diferencia de la Práctica 10 (donde el vehículo era para desplazamientos comerciales —computado a 0 € en clase como herramienta de trabajo, y con una hipótesis alternativa de uso mixto al 80%—), aquí el enunciado señala expresamente que el vehículo se entrega *"para su uso personal"*. Su disponibilidad privada es total (**100%**), por lo que no procede reducción de afectación laboral.
+      2. **Segundo porcentaje (el 100% de uso particular frente al criterio de la Práctica 10):** A diferencia de la Práctica 10 (donde el vehículo era para desplazamientos comerciales, computado a 0 € en clase como herramienta de trabajo, y con una hipótesis alternativa de uso mixto al 80%), aquí el enunciado señala expresamente que el vehículo se entrega *"para su uso personal"*. Su disponibilidad privada es total (**100%**), por lo que no procede reducción de afectación laboral.
     - *Prorrateo temporal por 6 meses:* Se aplica la tarifa legal del 20% anual para uso 100% personal durante los 6 meses de contrato:
       $$\text{Base de valoración legal} = 13.000 \times 20\% \times 100\% \times \frac{6}{12} = \mathbf{1.300,00\ \text{€}}$$
     - *Ingreso a cuenta (art. 102 RIRPF al tipo de retención del 12%):*
@@ -913,7 +913,7 @@ El 01/07/2026 es contratado en Málaga por la empresa VHF en las siguientes cond
       \end{aligned}$$
     - *Rendimiento Neto Reducido final (criterio de clase):*
       $$\text{RNTP Reducido Final} = 12.740,73 - 3.996,72 = \mathbf{8.744,01\ \text{€}}$$
-      *(Notas comparativas de sensibilidad: (1) Con la cuota colegial anual íntegra de 300,00 €, la base del art. 20 baja a $16.465,73\ \text{€}$, la reducción del art. 20 sube a $4.477,97\ \text{€}$ y el RNTP reducido final es **7.987,76 €**; (2) Si no se dedujeran los 25,00 € del colegio, la base del art. 20 subiría a $16.765,73\ \text{€}$, la reducción bajaría a $3.952,97\ \text{€}$ y el RNTP reducido final sería **8.812,76 €**; (3) Si no se prorrateara la Seguridad Social de Málaga y se dedujeran los 750,00 € íntegros —SS total 892,00 €—, la base del art. 20 sería $16.365,73\ \text{€}$, la reducción $4.652,97\ \text{€}$, el RNTP previo $12.365,73\ \text{€}$ y el RNTP reducido final **7.712,76 €**).*
+      *(Notas comparativas de sensibilidad: (1) Con la cuota colegial anual íntegra de 300,00 €, la base del art. 20 baja a $16.465,73\ \text{€}$, la reducción del art. 20 sube a $4.477,97\ \text{€}$ y el RNTP reducido final es **7.987,76 €**; (2) Si no se dedujeran los 25,00 € del colegio, la base del art. 20 subiría a $16.765,73\ \text{€}$, la reducción bajaría a $3.952,97\ \text{€}$ y el RNTP reducido final sería **8.812,76 €**; (3) Si no se prorrateara la Seguridad Social de Málaga y se dedujeran los 750,00 € íntegros (SS total 892,00 €), la base del art. 20 sería $16.365,73\ \text{€}$, la reducción $4.652,97\ \text{€}$, el RNTP previo $12.365,73\ \text{€}$ y el RNTP reducido final **7.712,76 €**).*
 
 \vspace{0.4cm}
 
@@ -1114,7 +1114,7 @@ Durante 2026 el local presenta dos situaciones jurídicas sucesivas:
 - Imputación de rentas local comercial (desocupado 6 meses): **1.045,00 €**.
 - **Total a integrar en la Base Imponible General:**
   $$990,00 + 1.100,00 + 4.731,58 + 1.045,00 = \mathbf{7.866,58\ \text{€}}$$
-  *(Notas de precisión: (1) En pizarra se usó el redondeo operativo de 157.890,00 € para la construcción, que daba 2.368,35 € de amortización, 4.731,65 € de RNCI y **7.866,65 €** de total; (2) Aplicando el prorrateo estricto por días naturales que prevé el art. 85.1 LIRPF —181/365 días arrendado y 184/365 días a disposición—, la amortización sería 2.348,95 €, el RNCI 4.751,05 € y la imputación 1.053,59 €, arrojando un total de **7.894,64 €**).*
+  *(Notas de precisión: (1) En pizarra se usó el redondeo operativo de 157.890,00 € para la construcción, que daba 2.368,35 € de amortización, 4.731,65 € de RNCI y **7.866,65 €** de total; (2) Aplicando el prorrateo estricto por días naturales que prevé el art. 85.1 LIRPF (181/365 días arrendado y 184/365 días a disposición), la amortización sería 2.348,95 €, el RNCI 4.751,05 € y la imputación 1.053,59 €, arrojando un total de **7.894,64 €**).*
 
 \vspace{0.4cm}
 
@@ -1162,7 +1162,7 @@ El Sr. Álvarez no percibe el precio del traspaso (el cual es satisfecho entre l
 - **Rendimiento neto del capital inmobiliario:**
   $$\text{Rendimiento Neto} = 15.937,50 - 9.750 = \mathbf{6.187,50 \text{ €}}$$
 
-Este rendimiento neto se integra en la **Base Imponible General** del Sr. Álvarez. No procede reducción alguna por arrendamiento de vivienda ni por irregularidad. *(Variante comentada en clase: si el Sr. Álvarez percibiera el 30% del traspaso —15.000 €—, los ingresos totales subirían a 30.937,50 € y el RNCI previo a 21.187,50 €; conforme al art. 23.3 LIRPF y art. 15.a RIRPF, el 30% de reducción recaería sobre la parte neta proporcional del traspaso —$21.187,50 \times 15.000 / 30.937,50 = 10.272,73\ \text{€}$—, con una reducción de $3.081,82\ \text{€}$ y un RNCI reducido de **18.105,68 €**).*
+Este rendimiento neto se integra en la **Base Imponible General** del Sr. Álvarez. No procede reducción alguna por arrendamiento de vivienda ni por irregularidad. *(Variante comentada en clase: si el Sr. Álvarez percibiera el 30% del traspaso (15.000 €), los ingresos totales subirían a 30.937,50 € y el RNCI previo a 21.187,50 €; conforme al art. 23.3 LIRPF y art. 15.a RIRPF, el 30% de reducción recaería sobre la parte neta proporcional del traspaso ($21.187,50 \times 15.000 / 30.937,50 = 10.272,73\ \text{€}$), con una reducción de $3.081,82\ \text{€}$ y un RNCI reducido de **18.105,68 €**).*
 
 \vspace{0.4cm}
 
@@ -1253,7 +1253,7 @@ La Sra. D posee:
 
 $$\text{Renta Imputada} = 1,1\% \times 80.000 \times \frac{10}{12} = \mathbf{733,33 \text{ €}}$$
 
-*(Nota de criterio estricto por días ex art. 85.1 LIRPF: el prorrateo por meses enteros —2/12 y 10/12— responde al criterio simplificado de clase. Aplicando el cómputo literal en días naturales de la AEAT para 2026 —62/365 días arrendado y 303/365 días a disposición—, los gastos prorrateados serían 203,84 € de intereses, 302,36 € de pintura, 64,55 € de IBI, 67,95 € de seguro y 321,04 € de amortización —total 1.019,74 € con los 60 € de plataforma—, arrojando un RNCI de **1.980,26 €** y una Imputación de Rentas de **730,52 €**; en una resolución previa de pizarra figuraba 1.980,84 € de RNCI).*
+*(Nota de criterio estricto por días ex art. 85.1 LIRPF: el prorrateo por meses enteros (2/12 y 10/12) responde al criterio simplificado de clase. Aplicando el cómputo literal en días naturales de la AEAT para 2026 (62/365 días arrendado y 303/365 días a disposición), los gastos prorrateados serían 203,84 € de intereses, 302,36 € de pintura, 64,55 € de IBI, 67,95 € de seguro y 321,04 € de amortización (total 1.019,74 € con los 60 € de plataforma), arrojando un RNCI de **1.980,26 €** y una Imputación de Rentas de **730,52 €**; en una resolución previa de pizarra figuraba 1.980,84 € de RNCI).*
 
 \vspace{0.4cm}
 
@@ -1330,7 +1330,7 @@ El contrato se renegocia al vencimiento el 30 de junio con rebaja de renta a 6.8
     $$\text{Rebaja real aplicada en contrato} = 7.200,00 - 6.800,00 = \mathbf{400,00\ \text{€}}$$
     Como $400,00\ \text{€} > 360,00\ \text{€}$ (la rebaja efectiva es del 5,56%), el nuevo contrato vigente desde el 1 de julio de 2025 cumple la condición para aplicar la **reducción reforzada del 90%**.
   - *Cálculo del Rendimiento Neto Reducido:*
-    - **Ejercicio 2025 (criterio simplificado de clase —90% a todo el ejercicio—):**
+    - **Ejercicio 2025 (criterio simplificado de clase, 90% a todo el ejercicio):**
       $$\text{Reducción del 90\%} = 5.730,00 \times 90\% = \mathbf{5.157,00\ \text{€}}$$
       $$\text{RNCI Reducido (2025, clase)} = 5.730,00 \times 10\% = \mathbf{573,00\ \text{€}}$$
     - **Ejercicio 2025 (criterio legal estricto por tramos semestrales):** El primer semestre (1 de enero a 30 de junio de 2025: ingresos $3.600,00\ \text{€}$, mitad de gastos $635,00\ \text{€}$, neto $2.965,00\ \text{€}$) aún se regía por el contrato anterior (reducción del **60%** si era anterior al 26-05-2023 ex DT 38.ª LIRPF, o del **50%** si era posterior), mientras que solo el segundo semestre (ingresos $3.400,00\ \text{€}$, mitad de gastos $635,00\ \text{€}$, neto $2.765,00\ \text{€}$) goza del **90%**: con contrato anterior al 26-05-2023, $2.965 \times 40\% + 2.765 \times 10\% = 1.186,00 + 276,50 = \mathbf{1.462,50\ \text{€}}$ (o $2.965 \times 50\% + 2.765 \times 10\% = \mathbf{1.759,00\ \text{€}}$ si era posterior).
@@ -1600,7 +1600,7 @@ $$\text{Rendimiento Neto Final} = 32.680 - 1.634 = \mathbf{31.046 \text{ €}}$$
 
 Este rendimiento se integra en la **Base Imponible General** de D. JLP.
 
-*(Nota sobre individualización en gananciales — arts. 11.3, 11.4 y 11.5 LIRPF: Aunque los rendimientos de la actividad profesional se atribuyen íntegramente a D. JLP por el art. 11.4 LIRPF —31.046,00 € en su BIG—, la transmisión del local ganancial se individualiza según la titularidad jurídica ex **art. 11.5 LIRPF**: los 120.000,00 € de ganancia patrimonial corresponden por mitad a cada cónyuge —**60.000,00 € a D. JLP** y **60.000,00 € a Doña ESM** en tributación individual—. Asimismo, la pérdida de 7.000,00 € por el equipo de rayos X se imputa al 50% —**-3.500,00 € cada uno**, dando una BIA de 56.500,00 € para D. JLP en ganancias/pérdidas— si fue adquirido con fondos gananciales, o íntegramente a D. JLP —BIA 53.000,00 €— si fuese privativo. Solo en tributación conjunta se acumulan los 113.000,00 €).*
+*(Nota sobre individualización en gananciales, arts. 11.3, 11.4 y 11.5 LIRPF: Aunque los rendimientos de la actividad profesional se atribuyen íntegramente a D. JLP por el art. 11.4 LIRPF (31.046,00 € en su BIG), la transmisión del local ganancial se individualiza según la titularidad jurídica ex **art. 11.5 LIRPF**: los 120.000,00 € de ganancia patrimonial corresponden por mitad a cada cónyuge (**60.000,00 € a D. JLP** y **60.000,00 € a Doña ESM** en tributación individual). Asimismo, la pérdida de 7.000,00 € por el equipo de rayos X se imputa al 50% (**-3.500,00 € cada uno**, dando una BIA de 56.500,00 € para D. JLP en ganancias/pérdidas) si fue adquirido con fondos gananciales, o íntegramente a D. JLP (BIA 53.000,00 €) si fuese privativo. Solo en tributación conjunta se acumulan los 113.000,00 €).*
 
 \vspace{0.4cm}
 
@@ -1608,7 +1608,7 @@ Este rendimiento se integra en la **Base Imponible General** de D. JLP.
 
 *Fundamentación jurídica y normativa aplicable:*
 
-1. **Límites de exclusión de la Estimación Objetiva (art. 31 LIRPF, art. 34 RIRPF y Orden de Módulos —Orden HAC/1347/2024 y Orden HAC/1425/2025—):**
+1. **Límites de exclusión de la Estimación Objetiva (art. 31 LIRPF, art. 34 RIRPF y Orden de Módulos: Orden HAC/1347/2024 y Orden HAC/1425/2025):**
    - Límites cuantitativos generales: los límites legales ordinarios del artículo 31.1.3.ª LIRPF son 150.000 € de rendimientos íntegros (75.000 € en operaciones con empresarios o profesionales) y 150.000 € de compras en bienes y servicios, elevados transitoriamente a **250.000 €** (y 125.000 €) mediante prórrogas sucesivas (DT 32.ª LIRPF, RDL 9/2024 y RDL 16/2025).
    - Límite específico por magnitud de empleo para el **Epígrafe IAE 653.2**: máximo **3 personas empleadas** (sumando personal asalariado y no asalariado del año inmediato anterior, art. 3.1.d de la Orden de Módulos).
    - La superación de cualquiera de estos límites determina la exclusión obligatoria del régimen de estimación objetiva y la inclusión en estimación directa simplificada a partir del ejercicio inmediato siguiente (art. 34.1 RIRPF).
@@ -1664,7 +1664,7 @@ Se sabe que se viene amortizando a coeficientes máximos y que en concepto de sa
   - Gastos de personal (salarios): 90.000 €.
   - Subtotal gastos corrientes inmediatos: $125.000 + 90.000 = 215.000 \text{ €}$.
 - **Amortizaciones deducibles a coeficientes máximos (tabla EDS):**
-  - Maquinaria de corte (50.000 € al coeficiente máximo de tabla ordinaria, 12%): 6.000 €. *(Nota técnica: como empresa de reducida dimensión en 2026 —cifra de negocios 2025 de 100.000 € $< 10\text{M €}$—, si la maquinaria de 2024 hubiera sido nueva podría haber aplicado amortización acelerada del art. 103 LIS al 24%, pero el enunciado remite a los coeficientes máximos de tabla ordinaria).*
+  - Maquinaria de corte (50.000 € al coeficiente máximo de tabla ordinaria, 12%): 6.000 €. *(Nota técnica: como empresa de reducida dimensión en 2026 (cifra de negocios 2025 de 100.000 € $< 10\text{M €}$), si la maquinaria de 2024 hubiera sido nueva podría haber aplicado amortización acelerada del art. 103 LIS al 24%, pero el enunciado remite a los coeficientes máximos de tabla ordinaria).*
   - Local comercial (construcción: $150.000 \times 70\% = 105.000 \text{ €}$ al 3%): 3.150 €.
   - Herramientas de 2026 (10 unidades a 250 €): Al tratarse de elementos con un valor unitario inferior a 300 € (y dentro del límite anual de 25.000 €), gozan de libertad de amortización para bienes de escaso valor (**art. 12.3.e LIS**): $10 \times 250 = 2.500 \text{ €}$ deducibles íntegramente en el año de adquisición.
   - Total amortizaciones: $6.000 + 3.150 + 2.500 = 11.650 \text{ €}$.
@@ -1678,14 +1678,14 @@ En Estimación Directa la actividad arroja un **rendimiento neto negativo de $-2
 
 Aplicando los módulos de la Orden HAC/1425/2025 (bajo la hipótesis supletoria de local independiente y entendiendo "15.000 KW" del enunciado como consumo de **15.000 kWh**, es decir, 150 unidades de 100 kWh):
 
-- **1.ª Fase — Rendimiento neto previo:**
+- **1.ª Fase: Rendimiento neto previo:**
   - Personal asalariado: $3,00 \times 2.884,77 = 8.654,31\ \text{€}$.
   - Personal no asalariado (titular): $1,00 \times 14.656,86 = 14.656,86\ \text{€}$.
   - Consumo de energía eléctrica: $150 \times 100,78 = 15.117,00\ \text{€}$.
   - Superficie del local (independiente): $30 \times 36,53 = 1.095,90\ \text{€}$.
   - **Total Rendimiento Neto Previo:** $8.654,31 + 14.656,86 + 15.117,00 + 1.095,90 = \mathbf{39.524,07\ \text{€}}$.
 
-- **2.ª Fase — Minoraciones por incentivos al empleo y a la inversión (tabla específica EO):**
+- **2.ª Fase: Minoraciones por incentivos al empleo y a la inversión (tabla específica EO):**
   - *Incentivos al empleo:* Incremento de plantilla de 2 a 3 asalariados ($1,00 \times 0,40 = 0,40$) más tramos sobre 2,00 ($1,00 \times 0,10 + 1,00 \times 0,15 = 0,25$); coeficiente total $0,65 \times 2.884,77 = \mathbf{1.875,10\ \text{€}}$.
   - *Amortizaciones en tabla de Estimación Objetiva (distinta de la de EDS):*
     - Local comercial (2020, $105.000\ \text{€}$ construcción): **5%** (Grupo 1 EO, edificios y otras construcciones) = **5.250,00 €**.
@@ -1694,7 +1694,7 @@ Aplicando los módulos de la Orden HAC/1425/2025 (bajo la hipótesis supletoria 
     - Total amortizaciones EO = **20.250,00 €**.
   - **Rendimiento Neto Minorado:** $39.524,07 - 1.875,10 - 20.250,00 = \mathbf{17.398,97\ \text{€}}$ *(no aplica índice corrector de pequeña dimensión al tener 3 asalariados $> 2$, ni índice de exceso al no superar $26.189,61\ \text{€}$)*.
 
-- **3.ª Fase — Reducción general del 5%:**
+- **3.ª Fase: Reducción general del 5%:**
   $$\text{Rendimiento Neto de Módulos (EO)} = 17.398,97 \times 0,95 = \mathbf{16.529,02\ \text{€}}$$
 
 *Conclusión sobre la opción más ventajosa:*
@@ -1794,24 +1794,24 @@ D. Antonio amortiza al coeficiente máximo lineal permitido en la tabla oficial 
 
 Para completar el cálculo se explicitan tres hipótesis supletorias sobre datos omitidos en el enunciado: (a) **30% de suelo** en el inmueble del hostal, (b) **1 trabajador en 2025** a media jornada (`0,50` unidades) que da lugar a incremento absoluto de plantilla al pasar a `2` personas contratadas en 2026, y (c) furgoneta con capacidad de carga **$\le 1.000\ \text{kg}$** (el enunciado solo indica `15 CVF`).
 
-1. **1.ª Fase — Rendimiento neto previo:**
+1. **1.ª Fase: Rendimiento neto previo:**
    - Personal asalariado: $0,88 \times 5.145,96 = 4.528,44\ \text{€}$.
    - Personal no asalariado: $1,00 \times 17.541,62 = 17.541,62\ \text{€}$.
    - Número de plazas: $20 \times 270,85 = 5.417,00\ \text{€}$.
    - **Total Rendimiento Neto Previo:** $4.528,44 + 17.541,62 + 5.417,00 = \mathbf{27.487,06\ \text{€}}$.
 
-2. **2.ª Fase — Minoraciones por incentivos al empleo y a la inversión:**
+2. **2.ª Fase: Minoraciones por incentivos al empleo y a la inversión:**
    - *Incentivos al empleo:* Incremento de plantilla de `0,50` (1 trabajador en 2025) a `0,88` (2 trabajadores en 2026): diferencia $0,38 \times 0,40 = 0,152$, más tramo inicial sobre `0,50` ($0,50 \times 0,10 = 0,050$); coeficiente total $0,202 \times 5.145,96 = \mathbf{1.039,48\ \text{€}}$. *(Si en 2025 hubiese tenido 2 o más trabajadores a tiempo parcial sin incremento absoluto en número de personas, solo aplicaría el tramo del 10%: $0,88 \times 0,10 \times 5.145,96 = 452,84\ \text{€}$).*
    - *Incentivos a la inversión (amortizaciones EO):* **5.450,00 €**.
    - **Rendimiento Neto Minorado:** $27.487,06 - 1.039,48 - 5.450,00 = \mathbf{20.997,58\ \text{€}}$.
 
-3. **3.ª Fase — Índices correctores:**
+3. **3.ª Fase: Índices correctores:**
    - No aplica índice corrector de exceso (no supera $32.840,94\ \text{€}$).
    - No procede índice por población (Granada supera los 5.000 habitantes), pero sí aplica el **índice corrector para empresas de pequeña dimensión (0,90)** cualquiera que sea la población cuando concurran sus 4 requisitos (persona física, un único local, hasta 2 asalariados y un único vehículo afecto cuya capacidad de carga **no supere 1.000 kg**).
    - Con índice `0,90` (furgoneta $\le 1.000\ \text{kg}$): $20.997,58 \times 0,90 = \mathbf{18.897,82\ \text{€}}$.
    - Sin índice `0,90` (si la furgoneta superase 1.000 kg de carga): se mantiene en **20.997,58 €**.
 
-4. **4.ª Fase — Reducción general del 5% (Orden HAC/1425/2025):**
+4. **4.ª Fase: Reducción general del 5% (Orden HAC/1425/2025):**
    - **Con índice 0,90 (hipótesis carga $\le 1.000\ \text{kg}$):** $18.897,82 \times 0,95 = \mathbf{17.952,93\ \text{€}}$.
    - **Sin índice 0,90 (alternativa carga $> 1.000\ \text{kg}$):** $20.997,58 \times 0,95 = \mathbf{19.947,70\ \text{€}}$.
 
@@ -1864,7 +1864,7 @@ D. Juan Pérez, abogado en ejercicio transmite dos inmuebles en 2026:
     - El enunciado indica el valor catastral total (140.000 €) pero omite el valor o porcentaje del suelo y el régimen de estimación directa en 2017. Adoptando las hipótesis supletorias habituales de clase (**70% construcción** y **Estimación Directa Simplificada** al coeficiente lineal máximo del **3%** anual, período máximo 68 años):
       $$\text{Construcción amortizable} = (150.000 + 5.000) \times 70\% = 108.500,00\ \text{€}$$
       $$\text{Amortización del año 2017 (EDS máx. 3\%)} = 3\% \times 108.500 = 3.255,00\ \text{€}$$
-      *(Alternativa reglamentaria si no amortizó o se aplica la **amortización mínima** del art. 40.1 RIRPF —$1/68 \approx 1,4706\%$ en EDS—: $108.500 / 68 = 1.595,59\ \text{€}$, resultando $\text{VA}_1 = 160.404,41\ \text{€}$ y $\text{GP}_1 = 12.595,59\ \text{€}$; si tributaba en Estimación Directa Normal para edificios administrativos/despachos, el coeficiente máximo LIS es 2%, mínima 1%).*
+      *(Alternativa reglamentaria si no amortizó o se aplica la **amortización mínima** del art. 40.1 RIRPF ($1/68 \approx 1,4706\%$ en EDS): $108.500 / 68 = 1.595,59\ \text{€}$, resultando $\text{VA}_1 = 160.404,41\ \text{€}$ y $\text{GP}_1 = 12.595,59\ \text{€}$; si tributaba en Estimación Directa Normal para edificios administrativos/despachos, el coeficiente máximo LIS es 2%, mínima 1%).*
     - Durante los años 2018 a 2026 el inmueble permaneció desafectado sin estar arrendado, por lo que no genera amortización deducible en esos ejercicios.
   - Valor de adquisición neto:
     $$\text{VA} = 150.000 + 5.000 + 7.000 - 3.255 = \mathbf{158.745 \text{ €}}$$
@@ -1953,11 +1953,11 @@ Determine las consecuencias fiscales de las siguientes situaciones:
 
 La tributación en la Dirección General de Tributos depende de si la campaña comercial se instrumenta mediante póliza de seguro a nombre del ganador o mediante pago directo por el promotor:
 
-- **Vía A — Con contratación de póliza de renta vitalicia a favor del ganador (criterio principal de clase):**
+- **Vía A: Con contratación de póliza de renta vitalicia a favor del ganador (criterio principal de clase):**
   - *En la concesión (año 2026):* El valor normal de mercado del derecho constituido (prima única abonada a la aseguradora) es una **ganancia patrimonial en especie** no derivada de transmisión, integrable en la **Base Imponible General** (arts. 33.1 y 43.1 LIRPF). Al tratarse de un premio en especie, **no soporta retención sino ingreso a cuenta del 19%** (arts. 99 y 101.7 LIRPF), calculado sobre el coste de adquisición incrementado en un 20% (**art. 105.1 RIRPF**); salvo repercusión al ganador, dicho ingreso a cuenta se suma al valor de mercado del premio.
   - *En la percepción de las mensualidades (2.000 €/mes desde mayo = 8 meses = 16.000 € en 2026):* Las mensualidades tributan como **rendimientos del capital mobiliario** procedentes de una renta vitalicia inmediata (**art. 25.3.a.2.º LIRPF**) en la **Base Imponible del Ahorro**, integrando el porcentaje que corresponda a la edad del perceptor al constituirse la renta (dato no facilitado en el enunciado): **40%** si tiene menos de 40 años; **35%** entre 40 y 49; **28%** entre 50 y 59; **24%** entre 60 y 65; **20%** entre 66 y 69; y **8%** si tiene 70 o más años.
 
-- **Vía B — Pago directo mensual por el promotor sin póliza de seguro (alternativa DGT):**
+- **Vía B: Pago directo mensual por el promotor sin póliza de seguro (alternativa DGT):**
   Si la marca abona directamente los 2.000 €/mes sin contratar una póliza a nombre de D. Luis, no existe renta vitalicia del art. 25.3.a LIRPF: cada mensualidad percibida (**16.000,00 €** en 2026) tributa íntegramente como **ganancia patrimonial dineraria** en la **Base Imponible General** (arts. 33.1 y 14.1.c LIRPF), sometida a **retención del 19%** (art. 101.7 LIRPF y **art. 99.1 RIRPF**).
 
 \vspace{0.4cm}
@@ -2125,7 +2125,7 @@ Realiza una aportación a un plan de pensiones de 10.500 €. Y realiza donacion
 
 \vspace{0.4cm}
 
-**Resolución (procedimiento en 6 pasos, art. 15 LIRPF — criterio de clase):**
+**Resolución (procedimiento en 6 pasos, art. 15 LIRPF, criterio de clase):**
 
 Los 6 pasos de liquidación del artículo 15 LIRPF son: (1) calificación y cuantificación de rentas, (2) clasificación en renta general (RG) y del ahorro (RA), (3) integración y compensación en bases imponibles (BIG y BIA), (4) reducciones para obtener bases liquidables (BLG y BLA), (5) determinación del Mínimo Personal y Familiar (MPF) estatal y autonómico en orden legal, y (6) aplicación de escalas/tipos para hallar las Cuotas Íntegras (y posteriores deducciones para las Cuotas Líquidas).
 
@@ -2204,14 +2204,14 @@ Aunque el enunciado pide la Cuota Íntegra, incluye donaciones a Médicos Sin Fr
 - Tramo prioritario (primeros 250 € al 80%): $200,00\ \text{€}$.
 - Resto ($350\ \text{€}$ al 40%, sin reiteración): $140,00\ \text{€}$.
 - **Deducción total por donativos:** **340,00 €** (repartidos al 50%: **170,00 €** en cuota estatal y **170,00 €** en cuota autonómica, arts. 67.1 y 77.1 LIRPF).
-- *(Deducción autonómica art. 16 Ley 5/2021 de Andalucía —150 € por contribuyente con discapacidad—: no resulta aplicable porque la suma $\text{BIG} + \text{BIA} = 30.250 + 3.450 = 33.700\ \text{€} > 25.000\ \text{€}$).*
-- **Cuota Líquida Resultante (arts. 67.2 y 77.2 LIRPF — nunca negativa):**
+- *(Deducción autonómica art. 16 Ley 5/2021 de Andalucía (150 € por contribuyente con discapacidad): no resulta aplicable porque la suma $\text{BIG} + \text{BIA} = 30.250 + 3.450 = 33.700\ \text{€} > 25.000\ \text{€}$).*
+- **Cuota Líquida Resultante (arts. 67.2 y 77.2 LIRPF, nunca negativa):**
 
   - **Cuota Líquida Estatal:** $\max(0;\ 61,75 - 170,00) = \mathbf{0,00\ \text{€}}$.
   - **Cuota Líquida Autonómica:** $\max(0;\ 0,00 - 170,00) = \mathbf{0,00\ \text{€}}$.
   - **Cuota Líquida Total:** **0,00 €**.
 
-*(Nota alternativa — si el plan de pensiones fuese ordinario bajo arts. 51 y 52 LIRPF en lugar del art. 53.1.b: el límite financiero máximo sería 1.500,00 €, sin posibilidad de trasladar los 9.000 € de exceso ex art. 52.2 LIRPF, resultando $\text{BLG} = 23.750,00\ \text{€}$ y $\text{BLA} = 3.450,00\ \text{€}$. Bajo estatal + Andalucía se obtendría $\text{CIE} = (2.645,25 - 1.794,75) + 327,75 = 1.178,25\ \text{€}$, $\text{CIA} = (2.604,50 - 1.872,20) + 327,75 = 1.060,05\ \text{€}$, **Cuota Íntegra Total = 2.238,30 €** y, tras la deducción de 340,00 € por donativos, **Cuota Líquida Total = 1.898,30 €**; bajo escala combinada `2 × estatal`, Cuota Íntegra = 2.356,50 € y Cuota Líquida = 2.016,50 €).*
+*(Nota alternativa: si el plan de pensiones fuese ordinario bajo arts. 51 y 52 LIRPF en lugar del art. 53.1.b: el límite financiero máximo sería 1.500,00 €, sin posibilidad de trasladar los 9.000 € de exceso ex art. 52.2 LIRPF, resultando $\text{BLG} = 23.750,00\ \text{€}$ y $\text{BLA} = 3.450,00\ \text{€}$. Bajo estatal + Andalucía se obtendría $\text{CIE} = (2.645,25 - 1.794,75) + 327,75 = 1.178,25\ \text{€}$, $\text{CIA} = (2.604,50 - 1.872,20) + 327,75 = 1.060,05\ \text{€}$, **Cuota Íntegra Total = 2.238,30 €** y, tras la deducción de 340,00 € por donativos, **Cuota Líquida Total = 1.898,30 €**; bajo escala combinada `2 × estatal`, Cuota Íntegra = 2.356,50 € y Cuota Líquida = 2.016,50 €).*
 
 \vspace{0.4cm}
 
@@ -2336,7 +2336,7 @@ El dinero obtenido lo invierte en un plan de pensiones (25.000 €), Letras del 
   - *Prorrateo legal estricto por días (art. 85.1 LIRPF, 120 días de enero a abril de 2026 sobre 365):*
     $$\text{Renta Imputada (120 días, 1,1\%)} = 1,1\% \times 90.000 \times \frac{120}{365} = \mathbf{325,48\ \text{€}}$$
   - *Aproximación mensual de clase (`4/12`):* $1,1\% \times 90.000 \times \frac{4}{12} = \mathbf{330,00\ \text{€}}$.
-  - *(Nota si el valor catastral no estuviese revisado, 2%: $2\% \times 90.000 \times \frac{120}{365} = \mathbf{591,78\ \text{€}}$ —o 600,00 € en `4/12`—. Como cada euro de BLG reduce el remanente de mínimo aplicado al tramo del 21% de la BLA, la diferencia respecto al 1,1% altera la cuota final en 0,21 € por euro).*
+  - *(Nota si el valor catastral no estuviese revisado, 2%: $2\% \times 90.000 \times \frac{120}{365} = \mathbf{591,78\ \text{€}}$ (o 600,00 € en `4/12`). Como cada euro de BLG reduce el remanente de mínimo aplicado al tramo del 21% de la BLA, la diferencia respecto al 1,1% altera la cuota final en 0,21 € por euro).*
   Se integra en la **Base Imponible General**.
 
 - **Ganancia patrimonial por la enajenación del inmueble el 1 de mayo:**
