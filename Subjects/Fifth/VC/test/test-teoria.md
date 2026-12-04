@@ -98,7 +98,7 @@
     - (x) c) Sharpening (realce de detalles).
     - ( ) d) Ninguna de las anteriores.
 
-    > Correcta: c. El filtro equivale a $I + (I - \bar{I})$ o $2I - \text{media}$: en concreto, $I$ menos la Laplaciana discreta de 4 vecinos, es decir $[0,0,0;0,1,0;0,0,0] + [0,-1,0;-1,4,-1;0,-1,0]$, cuya suma es 1 y refuerza las altas frecuencias manteniendo el nivel medio. Fuente: Examen Oficial 2023-24 Tipo A (P5).
+    > Correcta: c. El filtro es $I$ menos la Laplaciana discreta de 4 vecinos, es decir $[0,0,0;0,1,0;0,0,0] + [0,-1,0;-1,4,-1;0,-1,0]$, cuya suma es 1 y refuerza las altas frecuencias manteniendo el nivel medio. Fuente: Examen Oficial 2023-24 Tipo A (P5).
 
 11. Considere un pseudocódigo de convolución separable sobre una imagen $I$ ya acolchada (padding incluido, modo valid) con $w$ impar, $\tilde{w} = (w-1)/2$, y filtros 1D horizontal $gh$ y vertical $gv$: primero recorre cada fila y calcula `tmp[r, c] = sum_{k=-w~}^{w~} I[r, c + w~ + k] * gh[k + w~]`, y en un segundo bucle calcula `out[r, c] = sum_{k=-w~}^{w~} tmp[r + w~ + k, c] * gv[k + w~]`. ¿Es correcto este algoritmo?
 
@@ -125,7 +125,7 @@
     - ( ) c) (II) y (IV) son directamente separables en dos kernels 1D.
     - ( ) d) Solo los kernels (I) y (II) son directamente separables en dos kernels 1D.
 
-    > Correcta: a. En (I) Sobel horizontal es $[1, 2, 1]^\top [-1, 0, 1] / 8$ (rango 1); en (II) Gaussiano es $[1, 2, 1]^\top [1, 2, 1] / 16$ (rango 1); en (IV) Box es $[1, 1, 1]^\top [1, 1, 1] / 9$ (rango 1). En cambio, (III) el Laplaciano tiene tres filas linealmente independientes (rango 3), por lo que no puede factorizarse en un único producto exterior 1D. Fuente: Examen Oficial 2025-26 Tipo A (P16).
+    > Correcta: a. En (I) Sobel horizontal es $[1, 2, 1]^\top [-1, 0, 1] / 8$ (rango 1); en (II) Gaussiano es $[1, 2, 1]^\top [1, 2, 1] / 16$ (rango 1); en (IV) Box es $[1, 1, 1]^\top [1, 1, 1] / 9$ (rango 1). En cambio, (III) el Laplaciano tiene rango 2 (las filas 1 y 3 son iguales; es la suma de dos filtros separables), por lo que no puede factorizarse en un único producto exterior 1D. Fuente: Examen Oficial 2025-26 Tipo A (P16).
 
 14. Tenemos una imagen tricanal (RGB) y queremos escalarla al intervalo $[0, 1]$ conservando los colores, es decir, conservando la relación entre los valores de cada canal (rojo, verde, azul). ¿Cómo deberíamos operar?
 
@@ -420,11 +420,11 @@
 46. Señale cuál de las siguientes afirmaciones sobre transformaciones geométricas 2D y homografías es correcta:
 
     - ( ) a) Para calcular una homografía basta detectar 4 keypoints en total entre las dos imágenes.
-    - ( ) b) Una transformación afín tiene la última fila igual a $[0, 0, 1]$, pero la traslación va en la tercera fila.
+    - (x) b) Una transformación afín tiene la última fila igual a $[0, 0, 1]$ y la traslación $(t_x, t_y)^\top$ en las dos primeras filas de la tercera columna.
     - ( ) c) Una homografía relaciona siempre dos vistas de cualquier escena 3D aunque la cámara se traslade libremente por la escena.
-    - (x) d) Todas las anteriores son incorrectas.
+    - ( ) d) Todas las anteriores son incorrectas.
 
-    > Correcta: d. Para estimar 8 grados de libertad hacen falta al menos 4 *parejas* de puntos en correspondencia (8 ecuaciones), no 4 puntos aislados; en una matriz afín $3\times 3$, la última fila es $[0, 0, 1]$ y la traslación $(t_x, t_y)^\top$ ocupa las dos primeras filas de la tercera columna; y ante traslación sobre una escena 3D con distinta profundidad aparece paralaje que una sola homografía no puede modelar. Fuente: Examen Oficial 2025-26 Tipo A (P2).
+    > Correcta: b. Para estimar 8 grados de libertad hacen falta al menos 4 *parejas* de puntos en correspondencia (8 ecuaciones), no 4 puntos aislados, así que (a) es falsa; (b) describe bien la matriz afín $3\times 3$; y ante traslación sobre una escena 3D con distinta profundidad aparece paralaje que una sola homografía no puede modelar. Fuente: Examen Oficial 2025-26 Tipo A (P2).
 
 47. Considere una cámara estática que gira sobre su centro óptico para capturar $10$ imágenes solapadas consecutivas y construir un mosaico. ¿Cuántas parejas de puntos en correspondencia se necesitan como mínimo en proyección planar frente a proyección esférica o cilíndrica?
 
@@ -734,14 +734,14 @@
 
     > Correcta: b. Promediar cada mapa de características completo evita capas densas masivas y aporta cierta invarianza espacial global; intercalar huecos (tasa de dilatación $d > 1$) expande el campo receptivo manteniendo solo $k\times k$ pesos activos por filtro. Fuente: Quiz oficial 4.2.DL (Q37, Q42 y Q48).
 
-81. ¿Por qué en redes modernas (como VGG) se prefiere apilar varias capas $3\times 3$ en lugar de una capa con kernel grande $9\times 9$, y por qué conviene usar MAE frente a MSE cuando existen valores atípicos (outliers)?
+81. ¿Por qué en redes modernas (como VGG) se prefiere apilar varias capas $3\times 3$ en lugar de una capa con kernel grande $7\times 7$, y por qué conviene usar MAE frente a MSE cuando existen valores atípicos (outliers)?
 
     - (x) a) Apilar bloques $3\times 3$ es computacionalmente más eficiente en parámetros/FLOPs e introduce más no linealidades aumentando la capacidad expresiva; además, MAE crece linealmente con el error reduciendo la influencia de outliers frente al crecimiento cuadrático de MSE.
     - ( ) b) Los kernels $3\times 3$ evitan tener que usar descenso por gradiente y MSE es completamente insensible a outliers.
-    - ( ) c) Los kernels $9\times 9$ no son diferenciables en frameworks modernos y MAE siempre converge más rápido al ser cuadrática.
+    - ( ) c) Los kernels $7\times 7$ no son diferenciables en frameworks modernos y MAE siempre converge más rápido al ser cuadrática.
     - ( ) d) Apilar capas $3\times 3$ reduce la profundidad de la red y MAE impide realizar regresión sobre imágenes.
 
-    > Correcta: a. Tres capas $3\times 3$ alcanzan un campo receptivo $7\times 7$ con $3(9C^2)=27C^2$ pesos frente a $49C^2$ en una sola $7\times 7$ (y más aún respecto a $81C^2$ en $9\times 9$), intercalando ReLUs; y la penalización lineal $|y - \hat{y}|$ sufre menos ante residuos extremos que $(y - \hat{y})^2$. Fuente: Quiz oficial 4.2.DL (Q44 y Q45).
+    > Correcta: a. Tres capas $3\times 3$ alcanzan un campo receptivo $7\times 7$ con $3(9C^2)=27C^2$ pesos frente a $49C^2$ en una sola $7\times 7$ (para igualar un $9\times 9$ harían falta 4 capas: $36C^2$ frente a $81C^2$), intercalando ReLUs; y la penalización lineal $|y - \hat{y}|$ sufre menos ante residuos extremos que $(y - \hat{y})^2$. Fuente: Quiz oficial 4.2.DL (Q44 y Q45).
 
 82. ¿En qué consisten los learning rates discriminativos en fine-tuning y cómo ayuda el Learning Rate Finder antes de entrenar?
 
