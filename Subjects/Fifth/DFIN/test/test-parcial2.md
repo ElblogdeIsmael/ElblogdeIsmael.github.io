@@ -343,7 +343,7 @@
     - ( ) c) 6,45 %
     - (x) d) Ninguna de las respuestas anteriores es correcta.
 
-    > Correcta: d. El cálculo del $CMPC^{\ast}$ exige ponderaciones **a valores de mercado**, no contables. Con los pesos contables dados saldría $(4.095/9.100)\cdot 3\% \cdot 0{,}65 + (2.002/9.100)\cdot 8\% + (3.003/9.100)\cdot 12\% = 0{,}8775\% + 1{,}76\% + 3{,}96\% = 6{,}60\%$ (distractor de la opción a), pero sin la capitalización bursátil y el valor de mercado de la deuda y preferentes no se puede determinar el $CMPC^{\ast}$. Examen Enero 2022, pregunta 5.
+    > Correcta: d. El cálculo del $CMPC^{\ast}$ exige ponderaciones **a valores de mercado**, no contables. Con los pesos contables dados saldría $(4.095/9.100)\cdot 3\% \cdot 0{,}65 + (2.002/9.100)\cdot 8\% + (3.003/9.100)\cdot 12\% = 0{,}8775\% + 1{,}76\% + 3{,}96\% = 6{,}60\%$ (distractor de la opción a), pero sin la capitalización bursátil y el valor de mercado de la deuda y preferentes no se puede determinar el $CMPC^{\ast}$. Examen Enero 2022, pregunta 5 (no hay clave oficial en las fuentes; la pista del enunciado es que la empresa cotiza y aun así da valores contables).
 
 1. A una empresa financiada al 50 % con deuda y fondos propios se le plantea un proyecto de idéntico riesgo económico, pero financiado en un 60 % con deuda. Indique la afirmación correcta para evaluar el proyecto incluyendo efectos financieros:
 
@@ -384,11 +384,11 @@
 1. Si una empresa asume un endeudamiento permanente de 10.000 € al 7 % de interés y la tasa impositiva es del 25 %, el valor actual de los ahorros fiscales por intereses será:
 
     - ( ) a) 175 €
-    - ( ) b) 2.500 €
+    - (x) b) 2.500 €
     - ( ) c) 700 €
-    - (x) d) La información suministrada es insuficiente para calcularlo.
+    - ( ) d) La información suministrada es insuficiente para calcularlo.
 
-    > Correcta: d. El ahorro fiscal anual es $10.000 \cdot 0{,}07 \cdot 0{,}25 = 175$ €. Si la deuda fuera fija a perpetuidad, $VA(AF) = 175 / 0{,}07 = 2.500$ €, pero si fuese deuda reequilibrada habría que descontar a $r_A$, dato que no se proporciona. Como no se especifica la política de deuda, la información es insuficiente. Banco Bloque 2, pregunta 68.
+    > Correcta: b. "Endeudamiento permanente" es deuda fija perpetua: el ahorro fiscal anual $10.000 \cdot 0{,}07 \cdot 0{,}25 = 175$ € es tan seguro como la deuda y se descuenta a $r_D$: $VA(AF) = 175 / 0{,}07 = t_c \cdot D = 0{,}25 \cdot 10.000 = 2.500$ € (fórmula $V_L = V_U + t_c D$ del Tema 7). La a) da solo el ahorro de un año y la c) son los intereses. La d) sería la respuesta si la deuda fuese reequilibrada (habría que descontar a $r_A$), pero el enunciado dice permanente. Banco Bloque 2, pregunta 68 (el banco no trae clave oficial).
 
 1. En un contexto de empresas con impuestos, un incremento en el coeficiente de endeudamiento manteniendo el mismo riesgo económico y la hipótesis de $D/V$ constante provoca:
 

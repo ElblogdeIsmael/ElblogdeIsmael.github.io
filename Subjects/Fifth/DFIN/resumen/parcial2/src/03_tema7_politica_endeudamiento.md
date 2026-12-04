@@ -157,7 +157,7 @@ Una empresa presenta en valor contable Activo $= 150$ (circulante 50, fijo 100) 
 Dado que el nominal adeudado al vencimiento es 100 \euro{} (y el valor de mercado total hoy apenas llega a 75 \euro), la empresa está en insolvencia técnica. Un proyecto con $VAN = -12$ \euro{} **destruye riqueza total** de la empresa ($V$ baja en 12 \euro).
 
 - Con ese flujo futuro casi seguro de apenas 10 \euro{} (95 \%) o 20 \euro{} (5 \%) y un VAN de $-12$ \euro, los obligacionistas pierden valor de garantía sobre la tesorería gastada hoy, y la probabilidad de cobrar los 100 \euro{} de deuda al vencimiento sigue comprometida.
-- En el enunciado del Problema 55 de la relación oficial, la respuesta **c** resume el caso clásico de traslado de riesgo (beneficia a los accionistas frente a los obligacionistas al apostar con la caja cuando la deuda vence al año y hay riesgo de impago), aunque conviene advertir que con un flujo máximo de 20 \euro{} ni siquiera basta para superar el umbral de 100 \euro{} de la deuda si no se suma al resto de activos, lo que confirma que el proyecto nunca es óptimo para el conjunto de la empresa ($VAN = -12 < 0$).
+- En el enunciado del Problema 55 de la relación oficial, la respuesta **c** resume el caso clásico de traslado de riesgo (beneficia a los accionistas frente a los obligacionistas al apostar con la caja cuando la deuda vence al año y hay riesgo de impago): el proyecto destruye valor para el conjunto de la empresa ($VAN = -12 < 0$), pero traslada riqueza de los obligacionistas a los accionistas.
 
 ## Trampas de test del Tema 7
 

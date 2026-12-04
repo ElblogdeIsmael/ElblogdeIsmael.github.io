@@ -180,7 +180,7 @@ $$EC_t = \frac{C_t}{(1+\delta)^t}$$
 
 #### Ejemplo: Ejemplo oficial de las diapositivas del Tema 6
 
-Un proyecto genera $C_t = 100\ \text{\$}$ anuales durante 3 años. Con $r_f = 6\,\text{\%}$, $\text{PRM} = 8\,\text{\%}$ y $\beta = 0{,}75$, el CAPM fija $r = 6\,\text{\%} + 0{,}75(8\,\text{\%}) = 12\,\text{\%}$. La tasa anual de deducción por riesgo vale $\frac{1{,}12}{1{,}06} - 1 = 0{,}0566$ (en las diapositivas aproximada por $1{,}12 - 1{,}06 \Rightarrow 5{,}4\,\text{\%}$, es decir, $94{,}6$ para el año 1, $89{,}6$ para el año 2 y $84{,}8$ para el año 3, usando $\frac{1{,}06}{1{,}12} = 0{,}9464$).
+Un proyecto genera $C_t = 100\ \text{\$}$ anuales durante 3 años. Con $r_f = 6\,\text{\%}$, $\text{PRM} = 8\,\text{\%}$ y $\beta = 0{,}75$, el CAPM fija $r = 6\,\text{\%} + 0{,}75(8\,\text{\%}) = 12\,\text{\%}$. La prima es $\delta = \frac{1{,}12}{1{,}06} - 1 = 5{,}66\,\text{\%}$ y la deducción anual por riesgo es $1 - \frac{1{,}06}{1{,}12} = 5{,}36\,\text{\%} \approx 5{,}4\,\text{\%}$ (es decir, $94{,}6$ para el año 1, $89{,}6$ para el año 2 y $84{,}8$ para el año 3, usando $\frac{1{,}06}{1{,}12} = 0{,}9464$).
 
 | Año $t$ | Flujo arriesgado $C_t$ | $VA$ al $12\,\text{\%}$ | Equivalente cierto $EC_t = C_t (1{,}06/1{,}12)^t$ | $VA$ de $EC_t$ al $6\,\text{\%}$ |
 | :---: | :---: | :---: | :---: | :---: |
