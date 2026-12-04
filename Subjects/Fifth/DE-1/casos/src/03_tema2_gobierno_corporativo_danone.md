@@ -4,7 +4,7 @@
 
 En 2020, Danone (multinacional francesa cotizada del sector de la alimentación, lácteos, aguas y nutrición médica) se convirtió en la primera gran compañía bursátil en acogerse a la figura legal de *entreprise à mission* regulada en la legislación mercantil francesa (Ley PACTE de 2019). Este estatus societario obliga a incorporar formalmente a los estatutos un propósito social y ambiental auditable junto a la obtención de beneficios mercantiles: "aportar salud a través de la alimentación al mayor número posible de personas".
 
-Emmanuel Faber ejercía de forma simultánea los cargos de presidente del consejo de administración y consejero delegado (CEO), erigiéndose en el abanderado corporativo de un capitalismo orientado a la sostenibilidad. Sin embargo, durante su gestión los márgenes de explotación de Danone se mantuvieron rezagados y la acción cotizó con un descuento significativo frente a rivales de la talla de Nestlé o Unilever. Diversos fondos de inversión activistas (como Artisan Partners y Bluebell Capital) denunciaron este desfase de rentabilidad y presionaron a los miembros del consejo de administración. En marzo de 2021, el consejo determinó separar las funciones de presidente y primer ejecutivo, forzando la salida inmediata de Faber.
+Emmanuel Faber ejercía de forma simultánea los cargos de presidente del consejo de administración y consejero delegado (CEO), como principal defensor corporativo de un capitalismo orientado a la sostenibilidad. Sin embargo, durante su gestión los márgenes de explotación de Danone se mantuvieron rezagados y la acción cotizó con un descuento significativo frente a rivales de la talla de Nestlé o Unilever. Diversos fondos de inversión activistas (como Artisan Partners y Bluebell Capital) denunciaron este desfase de rentabilidad y presionaron a los miembros del consejo de administración. En marzo de 2021, el consejo determinó separar las funciones de presidente y primer ejecutivo, forzando la salida inmediata de Faber.
 
 ## Análisis de las cuestiones estratégicas
 
@@ -39,7 +39,7 @@ Esta articulación demuestra que la sostenibilidad actúa como un criterio de ca
 
 En Danone se desencadenó un **problema de agencia de Tipo I** (accionistas frente a directivos). De acuerdo con Jensen y Meckling (1976), los accionistas (principales) delegan la gestión de los recursos en los directivos (agentes). Cuando los administradores priorizan visiones personales o proyectos de gasto social que deprimen la cotización sin rendir cuentas financieras, los propietarios soportan pérdidas de capital que constituyen costes de agencia directos.
 
-La acumulación de responsabilidades de **Presidente del Consejo de Administración y Consejero Delegado (CEO)** en Emmanuel Faber agravó de forma sustancial este problema:
+La acumulación de responsabilidades de **Presidente del Consejo de Administración y Consejero Delegado (CEO)** en Emmanuel Faber agravó este problema:
 1. **Quiebra del control interno:** la función básica del consejo de administración reside en supervisar, evaluar, exigir responsabilidades y remunerar al equipo ejecutivo. Si la misma persona que ejecuta el plan de negocio preside el consejo que debe controlarla, la neutralidad del órgano fiscalizador desaparece y se neutralizan los contrapesos organizativos (*checks and balances*).
 2. **Recomendaciones de buen gobierno societario:** el Código de Buen Gobierno de la CNMV (2020) en su Recomendación 34 prescribe expresamente la conveniencia de separar la presidencia del consejo de la dirección ejecutiva para evitar concentraciones de poder que distorsionen la toma de decisiones estratégicas.
 
@@ -48,7 +48,7 @@ La acumulación de responsabilidades de **Presidente del Consejo de Administraci
 > ¿Qué labor desempeñaron los consejeros independientes en la resolución del conflicto? ¿Fue adecuada la decisión final del consejo?
 
 Los consejeros independientes ejercieron de bisagra entre las demandas de los inversores activistas y la dirección ejecutiva:
-* Detectaron que el descontento accionarial no era una anécdota menor, sino una amenaza que ponía en riesgo la estabilidad accionarial de la compañía ante una eventual oferta pública de adquisición (OPA) hostil o una fuga de inversores institucionales.
+* Detectaron que el descontento accionarial era una amenaza que ponía en riesgo la estabilidad accionarial de la compañía ante una eventual oferta pública de adquisición (OPA) hostil o una fuga de inversores institucionales.
 * Promovieron inicialmente una solución de compromiso: deslindar los cargos de presidente y director general para salvaguardar la orientación a la misión pero profesionalizando la dirección operativa. No obstante, ante la incompatibilidad personal y la falta de respaldo interno, ejecutaron la destitución total de Faber.
 
 La actuación del consejo suscita valoraciones contrapuestas:
@@ -57,7 +57,7 @@ La actuación del consejo suscita valoraciones contrapuestas:
 
 ### 5. Dictamen final: ¿fracaso del modelo de misión o de la gestión operativa?
 
-El modelo de empresa con propósito y compromiso socioambiental no fracasó. Gigantes directos del sector alimentario como Nestlé y Unilever demuestran de forma empírica que es perfectamente factible mantener altos estándares de sostenibilidad ambiental y responsabilidad en el origen con márgenes operativos sólidos y una rentabilidad financiera atractiva.
+El modelo de empresa con propósito y compromiso socioambiental no fracasó. Gigantes directos del sector alimentario como Nestlé y Unilever demuestran que es factible mantener altos estándares de sostenibilidad ambiental y responsabilidad en el origen con márgenes operativos sólidos y una rentabilidad financiera atractiva.
 
 El fallo en Danone se debió a una **deficiencia de gestión directiva y diseño organizativo**:
 * Emmanuel Faber descuidó la disciplina en costes operativos, permitió estructuras administrativas sobredimensionadas y ralentizó el ritmo de lanzamiento de nuevos productos en segmentos dinámicos.

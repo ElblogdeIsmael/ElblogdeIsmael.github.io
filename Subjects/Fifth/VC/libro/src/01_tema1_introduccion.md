@@ -2,7 +2,7 @@
 
 ## Tema 1: Concepto, Disciplinas Afines y Estado del Arte
 
-La visión por computador constituye una de las disciplinas troncales de la inteligencia artificial. Su propósito formal consiste en dotar a sistemas computacionales de la capacidad de interpretar, modelar y reconstruir el mundo físico tridimensional a partir de señales visuales bidimensionales o secuencias de vídeo. Como señalan Russell y Norvig (2021), la visión no representa un módulo aislado, sino un componente indispensable para superar el test de Turing completo en entornos físicos, ya que exige interacción perceptiva directa con objetos y personas.
+La visión por computador es una de las disciplinas centrales de la inteligencia artificial. Su propósito formal consiste en dotar a sistemas computacionales de la capacidad de interpretar, modelar y reconstruir el mundo físico tridimensional a partir de señales visuales bidimensionales o secuencias de vídeo. Como señalan Russell y Norvig (2021), la visión es un componente necesario para superar el test de Turing completo en entornos físicos, ya que exige interacción perceptiva directa con objetos y personas.
 
 Desde una perspectiva operativa, el procesamiento visual invierte el flujo clásico de la computación gráfica. Mientras los gráficos por computador transforman representaciones geométricas y propiedades de iluminación en proyecciones bidimensionales de píxeles, la visión por computador se enfrenta al problema inverso: reconstruir la física, la geometría y el significado semántico de la escena a partir de una matriz discreta de mediciones ópticas.
 
@@ -93,25 +93,25 @@ Para los seres humanos, la visión resulta intuitiva y aparentemente inmediata, 
 
 \vspace{0.4cm}
 
-### 5. Hitos Históricos Fundamentales
+### 5. Hitos Históricos
 
 La disciplina ha transitado por diversas etapas conceptuales desde sus inicios a mediados del siglo XX:
 
 \vspace{0.3cm}
 
-- **1966 — El Proyecto de Verano de Marvin Minsky (MIT):**
+- **1966: El Proyecto de Verano de Marvin Minsky (MIT):**
   Al inicio de la IA, Minsky encargó al estudiante de grado Gerald Sussman *"conectar una cámara a un ordenador y hacer que describiera lo que veía"* como proyecto de verano de unas diez semanas. La anécdota ilustra cómo se subestimó profundamente la complejidad de la percepción biológica y la visión de bajo nivel.
-- **Década de 1970 — El Mundo de los Bloques y Procesado Primitivo:**
+- **Década de 1970: El Mundo de los Bloques y Procesado Primitivo:**
   Investigaciones centradas en entornos sintéticos controlados (*blocks world* de Roberts) y extracción de aristas lineales mediante operadores heurísticos (Roberts, Sobel, Prewitt).
-- **1982 — El Paradigma Computacional de David Marr:**
+- **1982: El Paradigma Computacional de David Marr:**
   Marr publica su obra seminal *Vision*, proponiendo que la visión es un sistema de procesamiento de información estructurado en tres niveles (computacional, algorítmico y de implementación física) que transita secuencialmente desde el esbozo primario (*primal sketch*), pasando por el esbozo 2.5D (orientación de superficies y profundidad relativa centrada en el observador), hasta el modelo 3D centrado en el objeto.
-- **Décadas de 1980 y 1990 — Madurez Geométrica y Filtros Óptimos:**
+- **Décadas de 1980 y 1990: Madurez Geométrica y Filtros Óptimos:**
   Formulación del detector de bordes óptimo de Canny (1986), espacios de escala (*scale-space theory*) de Witkin y Koenderink, la Laplaciana de Gaussiana y la consolidación de la visión multivista con Hartley, Zisserman y Faugeras.
-- **Años 2000 — Ingeniería de Características Locales Robustas:**
+- **Años 2000: Ingeniería de Características Locales Robustas:**
   Aparición de detectores invariantes a escala y rotación como SIFT (Lowe, 2004), SURF y descriptores de gradientes orientados HOG (Dalal y Triggs, 2005), combinados con modelos de bolsas de palabras visuales (*Bag of Visual Words*) y el detector en tiempo real de Viola-Jones (2001) para caras.
-- **2012 — La Revolución del Aprendizaje Profundo (AlexNet):**
-  Krizhevsky, Sutskever y Hinton reducen drásticamente el error de clasificación en el reto ImageNet mediante una red convolucional profunda entrenada en GPUs, desplazando los enfoques artesanales por representaciones aprendidas directamente de los datos.
-- **Actualidad — Modelos Fundacionales y Transformers Visuales:**
+- **2012: La Revolución del Aprendizaje Profundo (AlexNet):**
+  Krizhevsky, Sutskever y Hinton reducen el error de clasificación en el reto ImageNet mediante una red convolucional profunda entrenada en GPUs, desplazando los enfoques artesanales por representaciones aprendidas directamente de los datos.
+- **Actualidad: Modelos Fundacionales y Transformers Visuales:**
   Generalización de arquitecturas Vision Transformer (ViT), modelos multimodales contrastivos (CLIP), modelos de segmentación universales (Segment Anything - SAM) y modelos generativos de difusión probabilística.
 
 \vspace{0.4cm}
@@ -126,7 +126,7 @@ A pesar de que los modelos modernos superan con frecuencia el rendimiento medio 
    Los modelos actuales carecen de un modelo intuitivo del mundo físico (gravedad, soporte, permanencia de los objetos, masa o fricción). Se basan en correlaciones estadísticas de alta dimensión y pueden segmentar un objeto flotando en el vacío o predecir interpenetraciones de materia que violan las leyes físicas elementales.
 
 2. **Vulnerabilidad ante Ataques Adversarios (*Adversarial Perturbations*):**
-   Modificaciones imperceptibles para el ojo humano añadidas a una imagen pueden inducir a una red neuronal profunda a clasificar un vehículo escolar como un avestruz con una certidumbre superior al 99%, demostrando que las representaciones neuronales difieren notablemente de los mecanismos perceptivos de la corteza biológica.
+   Modificaciones imperceptibles para el ojo humano añadidas a una imagen pueden inducir a una red neuronal profunda a clasificar un vehículo escolar como un avestruz con una certidumbre superior al 99%, demostrando que las representaciones neuronales difieren de los mecanismos perceptivos de la corteza biológica.
 
 3. **Dependencia Extrema de Datos y Huella Energética:**
    El entrenamiento de redes profundas requiere millones de muestras etiquetadas y consumos energéticos considerables. Un ser humano es capaz de asimilar un concepto visual nuevo con uno o dos ejemplos (*few-shot learning*), mientras que un modelo de visión suele necesitar miles de iteraciones de optimización.

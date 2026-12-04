@@ -2,7 +2,7 @@
 
 ## Tema 1: Fundamentos y Estructura del Tributo
 
-Este capítulo recoge la resolución analítica, dogmática y jurisprudencial de las dieciséis cuestiones de autoevaluación teórica del Tema 1 (Fundamentos del Derecho Tributario y Estructura del Tributo) correspondientes al programa docente de la asignatura Derecho Fiscal en la Facultad de Ciencias Económicas y Empresariales de la Universidad de Granada.
+Este capítulo recoge la resolución de las dieciséis cuestiones de autoevaluación teórica del Tema 1 (Fundamentos del Derecho Tributario y Estructura del Tributo) correspondientes al programa docente de la asignatura Derecho Fiscal en la Facultad de Ciencias Económicas y Empresariales de la Universidad de Granada.
 
 Cada respuesta se fundamenta directamente en los preceptos de la Ley 58/2003, de 17 de diciembre, General Tributaria (LGT), la Ley Orgánica 8/1980 de Financiación de las Comunidades Autónomas (LOFCA), la Ley 22/2009 del sistema de financiación autonómica de régimen común, las leyes reguladoras de los tributos estatales e ilustrativa doctrina del Tribunal Constitucional y del Tribunal Supremo.
 
@@ -436,7 +436,7 @@ El artículo 50.2 de la LGT contempla tres métodos para cuantificar la base imp
 
 * **Régimen de aplicación:** Método potestativo y voluntario para el contribuyente. Solo procede cuando la ley propia de cada tributo lo prevea de forma expresa (por ejemplo, régimen de módulos en IRPF e IVA).
 * **Mecánica de determinación:** Prescinde del rendimiento contable real y cuantifica la base imponible aplicando índices, módulos o magnitudes objetivas predeterminadas por el legislador (número de empleados, superficie del local, potencia eléctrica instalada, número de mesas o vehículos afectos).
-* **Función del método:** Simplificación contable y administrativa radical para pequeñas empresas, autónomos y microempresas, aliviando drásticamente sus obligaciones formales y proporcionando a la Administración una vía de recaudación ágil y predecible.
+* **Función del método:** Simplificación contable y administrativa radical para pequeñas empresas, autónomos y microempresas, aliviando sus obligaciones formales y proporcionando a la Administración una vía de recaudación ágil y predecible.
 
 
 - **3. Estimación Indirecta (art. 53 LGT)**

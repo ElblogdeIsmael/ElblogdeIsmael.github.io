@@ -24,7 +24,7 @@ La doctrina del Tribunal Supremo y los criterios vinculantes de la Dirección Ge
 
 ### Delimitación frente a Rendimientos del Capital Mobiliario
 
-Resulta imprescindible distinguir el objeto material del contrato de arrendamiento:
+Conviene distinguir el objeto material del contrato de arrendamiento:
 
 - **Arrendamiento de inmueble (con o sin mobiliario):** Constituye rendimiento del capital inmobiliario (art. 22 LIRPF), con independencia de que la vivienda o el local se alquile amueblado.
 - **Arrendamiento de negocio o industria:** Cuando lo que se cede no es el mero local, sino una unidad económica organizada, un negocio en funcionamiento dotado de los elementos materiales, licencias y clientela necesarios para operar de forma inmediata, la renta obtenida califica en su totalidad como **Rendimiento del Capital Mobiliario** ex artículo 25.4.c de la LIRPF, integrándose en la base imponible general y quedando excluida de las reducciones propias del capital inmobiliario.

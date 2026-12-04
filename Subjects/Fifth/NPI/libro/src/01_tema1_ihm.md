@@ -3,7 +3,7 @@
 \epigraph{\textit{``El diseño de objetos cotidianos falla casi siempre por la misma razón: los ingenieros optimizan la máquina ignorando la arquitectura cognitiva y física de quien la opera.''}}{Donald A. Norman, \textit{The Design of Everyday Things} (2013)}
 
 \begin{objetivos}
-Al terminar este capítulo comprenderás por qué una interfaz interactiva rompe el modelo clásico de máquina de Turing, cómo modelar el bucle percepción-cognición-acción mediante el ciclo de Norman y el Procesador Humano de Información, y cómo predecir tiempos de operación con las leyes de Fitts, Hick-Hyman y dirección antes de escribir una sola línea de código.
+Este capítulo explica por qué una interfaz interactiva rompe el modelo clásico de máquina de Turing, cómo modelar el bucle percepción-cognición-acción mediante el ciclo de Norman y el Procesador Humano de Información, y cómo predecir tiempos de operación con las leyes de Fitts, Hick-Hyman y dirección antes de escribir una sola línea de código.
 \end{objetivos}
 
 \inicial{C}{uando} un programador diseña un algoritmo de ordenación, parte de una premisa cómoda: recibe un vector completo en memoria, ejecuta pasos deterministas sin interferencias externas, devuelve el resultado y se detiene. Un sistema interactivo hace exactamente lo contrario. Vive encendido mientras recibe interrupciones impredecibles de sensores, dedos, micrófonos o paquetes de red, y modifica su respuesta sobre la marcha en función de lo que acaba de hacer el usuario hace diez milisegundos.
@@ -59,7 +59,7 @@ Mientras Norman analiza el significado de las acciones, \textcite{card1983psycho
 
 El MHP divide el sistema humano en tres procesadores que operan en paralelo o en serie según la tarea, acoplados a memorias con parámetros empíricos bien acotados:
 
-- **Procesador perceptual ($\tau_P \approx 100\text{ ms}$, rango $50\text{--}200\text{ ms}$):** transduce estímulos físicos a representaciones simbólicas en los almacenes sensoriales. El almacén visual retiene trazas durante unos $\delta_V \approx 200\text{ ms}$, mientras que el eco auditivo persiste alrededor de $\delta_A \approx 1500\text{ ms}$, dato fundamental para entender por qué las confirmaciones orales breves son procesables sin apoyo en pantalla.
+- **Procesador perceptual ($\tau_P \approx 100\text{ ms}$, rango $50\text{--}200\text{ ms}$):** transduce estímulos físicos a representaciones simbólicas en los almacenes sensoriales. El almacén visual retiene trazas durante unos $\delta_V \approx 200\text{ ms}$, mientras que el eco auditivo persiste alrededor de $\delta_A \approx 1500\text{ ms}$, lo que explica por qué las confirmaciones orales breves son procesables sin apoyo en pantalla.
 - **Procesador cognitivo ($\tau_C \approx 70\text{ ms}$, rango $25\text{--}170\text{ ms}$):** conecta los perceptos con la **memoria de trabajo** (capacidad clásica de $7 \pm 2$ fragmentos o *chunks*, aunque \textcite{cowan2001magical} sitúa la retención activa sin repaso cerca de $4$ bloques) y recupera esquemas de la memoria a largo plazo.
 - **Procesador motor ($\tau_M \approx 70\text{ ms}$, rango $30\text{--}100\text{ ms}$):** traduce decisiones en impulsos musculares hacia dedos, manos, cuello o aparato fonador.
 
@@ -83,7 +83,7 @@ $$MT = a + b \cdot ID, \qquad ID = \log_2\left(\frac{D}{W} + 1\right)$$
 donde $ID$ es el \textbf{índice de dificultad} medido en bits, $a$ recoge la latencia fija de inicio/parada muscular (ms) y $b = 1/IP$ es la inversa del índice de rendimiento motor (ms/bit). El \textbf{throughput} efectivo del dispositivo se define como $TP = ID_e / MT$, calculado con la anchura efectiva $W_e = 4.133\,\sigma_x$ ajustada a la dispersión real de los impactos del usuario.
 \end{ley}
 
-¿Por qué importa tanto esta ecuación en Nuevos Paradigmas de Interacción? Porque los coeficientes $a$, $b$ y $W_e$ cambian drásticamente al abandonar el ratón de escritorio:
+¿Por qué importa tanto esta ecuación en Nuevos Paradigmas de Interacción? Porque los coeficientes $a$, $b$ y $W_e$ cambian al abandonar el ratón de escritorio:
 
 - **Pantallas táctiles:** el dedo carece de cursor de un píxel y ocluye parcialmente el objetivo al acercarse (problema del "dedo grueso"). Esto incrementa la dispersión $\sigma_x$ y obliga a diseñar áreas táctiles mínimas de $9\text{--}10\text{ mm}$ ($48\text{ dp}$ en Material Design) para mantener la tasa de error por debajo del $4\%$.
 - **Punteros aéreos (Leap Motion, mandos RV):** al desaparecer la superficie de apoyo mecánico para la muñeca, entra en juego el temblor fisiológico de la extremidad superior, elevando tanto $a$ como $b$ y reduciendo el *throughput* respecto al ratón clásico (de $\sim 4\text{--}5\text{ bits/s}$ en ratón a $\sim 1.5\text{--}2.5\text{ bits/s}$ en aire libre).
@@ -119,7 +119,7 @@ Para un túnel recto de longitud $A$ y anchura constante $W$, la expresión se s
 2. **Las diez heurísticas de Nielsen:** visibilidad del estado del sistema, correspondencia con el mundo real, control y libertad del usuario, consistencia y estándares, prevención de errores, reconocimiento antes que recuerdo, flexibilidad y eficiencia, diseño minimalista, ayuda clara ante errores y documentación contextual.
 3. **Los siete principios del Diseño Universal (Ronald Mace, NCSU):** uso equitativo, flexibilidad de uso, uso simple e intuitivo, información perceptible por varios canales, tolerancia al error, bajo esfuerzo físico y dimensiones espaciales apropiadas para el alcance y postura de cualquier persona.
 
-En la práctica de los nuevos paradigmas, la accesibilidad deja de ser un añadido tardío para convertirse en motor de diseño. Una interfaz de punto de información que solo ofrece una pantalla táctil alta margina a usuarios en silla de ruedas y a personas con baja visión; si añade interacción oral, guiado háptico por vibración y gestos aéreos configurables, no solo se vuelve inclusiva para la diversidad funcional, sino más cómoda para cualquier visitante que cargue bolsas o tenga las manos ocupadas.
+En la práctica de los nuevos paradigmas, la accesibilidad deja de ser un añadido tardío para convertirse en motor de diseño. Una interfaz de punto de información que solo ofrece una pantalla táctil alta margina a usuarios en silla de ruedas y a personas con baja visión; si añade interacción oral, guiado háptico por vibración y gestos aéreos configurables, la interfaz se vuelve inclusiva para la diversidad funcional y más cómoda para cualquier visitante que cargue bolsas o tenga las manos ocupadas.
 
 \begin{practica}[Puente con la ETSIIT: diseño inclusivo multimodal]
 Al concebir el punto de información de la ETSIIT, las leyes de este capítulo dictan decisiones concretas:

@@ -2,7 +2,7 @@
 
 ## Tema 2: Representación, Filtrado Espacial y Detección de Bordes
 
-Este capítulo recoge la resolución analítica, matemática y conceptual de las cuestiones teóricas, problemas de diseño de kernels y baterías de autoevaluación planteadas al cierre del Tema 2 (dividido en los bloques 2.1 *Image Representation and Filtering* y 2.2 *Gaussian Filtering and Edges*) del programa oficial de Visión por Computador en la Universidad de Granada.
+Este capítulo recoge la resolución de las cuestiones teóricas, problemas de diseño de kernels y baterías de autoevaluación planteadas al cierre del Tema 2 (dividido en los bloques 2.1 *Image Representation and Filtering* y 2.2 *Gaussian Filtering and Edges*) del programa oficial de Visión por Computador en la Universidad de Granada.
 
 Las deducciones se fundamentan en el tratamiento formal del procesado de señal bidimensional y la teoría clásica de visión computacional, referenciando las obras canónicas de Szeliski (2022), Gonzalez y Woods (2018), Birchfield (2018) y los artículos seminales de Otsu (1979) y Canny (1986).
 
@@ -138,7 +138,7 @@ Efectuando el cambio de índices mudos $u' = -u$ y $v' = -v$, la convolución se
 
 $$(I * K)(x, y) = \sum_{u'} \sum_{v'} I(x+u', y+v') K(-u', -v') = [I \otimes rotate180(K)](x, y)$$
 
-Esta es la relación canónica fundamental: **la convolución equivale a la correlación cruzada cuando se rota el kernel 180 grados antes de operar**.
+Esta es la relación canónica: **la convolución equivale a la correlación cruzada cuando se rota el kernel 180 grados antes de operar**.
 
 \vspace{0.3cm}
 
@@ -422,7 +422,7 @@ Existe una aparente discrepancia entre el resultado del Apartado 2 ($25 \times 2
 
 ### Bloque III: Cuestiones de Examen y Autoevaluación
 
-Resolución exhaustiva de los siete quizzes oficiales de examen correspondientes a las diapositivas 86 a 89 del bloque temático 2.2.
+Resolución de los siete quizzes oficiales de examen correspondientes a las diapositivas 86 a 89 del bloque temático 2.2.
 
 \vspace{0.4cm}
 
@@ -453,7 +453,7 @@ $$[I * K_1] * K_2 = I * [K_1 * K_2]$$
 
 Esta identidad permite convolucionar previamente los dos núcleos elementales entre sí para sintetizar un único operador compuesto $K_{comp} = K_1 * K_2$ de forma estática (*offline*). Al procesar la imagen, basta realizar una única convolución directa $I * K_{comp}$ en lugar de filtrar secuencialmente toda la escena en dos etapas sucesivas.
 
-El ejemplo fundamental en visión por computador es el operador de **Derivada de la Gaussiana** (DoG o gradiente suavizado): en lugar de suavizar la imagen completa con una Gaussiana $G$ y luego derivar numéricamente el resultado ($D * (G * I)$), la propiedad asociativa permite derivar analíticamente la función Gaussiana primero y aplicar directamente el kernel precalculado:
+El ejemplo principal en visión por computador es el operador de **Derivada de la Gaussiana** (DoG o gradiente suavizado): en lugar de suavizar la imagen completa con una Gaussiana $G$ y luego derivar numéricamente el resultado ($D * (G * I)$), la propiedad asociativa permite derivar analíticamente la función Gaussiana primero y aplicar directamente el kernel precalculado:
 
 $$\frac{\partial}{\partial x}(I * G) = I * \left(\frac{\partial G}{\partial x}\right)$$
 

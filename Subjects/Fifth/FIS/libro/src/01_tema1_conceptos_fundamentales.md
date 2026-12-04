@@ -32,7 +32,7 @@ El artículo 31.1 de la Constitución Española de 1978 establece el marco dogm�
 
 > "Todos contribuirán al sostenimiento de los gastos públicos de acuerdo con su capacidad económica mediante un sistema tributario justo inspirado en los principios de igualdad y progresividad que, en ningún caso, tendrá alcance confiscatorio."
 
-Este precepto consagra cinco principios de rango fundamental:
+Este precepto consagra cinco principios:
 
 - **Principio de generalidad:** El término "todos" veda cualquier privilegio o exención personal injustificada. Vincula tanto a personas físicas como jurídicas, nacionales o extranjeras que manifiesten capacidad económica en territorio español.
 - **Principio de capacidad económica:** Opera como presupuesto de la imposición (solo se grava donde existe una riqueza real o potencial) y como medida o límite cuantitativo (la carga debe guardar proporción directa con la aptitud económica del sujeto). La jurisprudencia del Tribunal Constitucional (entre otras, STC 27/1981, STC 182/1997 y STC 26/2017) califica este principio como regla estructural de justicia fiscal.
@@ -154,7 +154,7 @@ Sus rasgos característicos son:
 
 ### Potestad tributaria y competencia tributaria
 
-En la organización jurídica de la Hacienda Pública se distingue con precisión técnica entre dos nociones fundamentales:
+En la organización jurídica de la Hacienda Pública se distingue con precisión técnica entre dos nociones:
 
 - **Poder o potestad tributaria (art. 4 LGT y art. 133 CE):** Es la facultad constitucional que ostentan determinados entes públicos territoriales para crear, regular normativamente, modificar o suprimir tributos mediante normas con rango de ley.
 - **Competencia tributaria:** Es la facultad administrativa de gestionar, liquidar, inspeccionar y recaudar los tributos ya establecidos por el legislador.
@@ -190,7 +190,7 @@ En el ordenamiento español coexisten dos regímenes netamente diferenciados:
 
 Las entidades locales (municipios y provincias) carecen de potestad legislativa. No pueden crear tributos por ley, sino que su potestad se manifiesta a través de ordenanzas fiscales dictadas al amparo y dentro de los márgenes fijados por el Texto Refundido de la Ley Reguladora de las Haciendas Locales (TRLRHL, Real Decreto Legislativo 2/2004).
 
-El sistema tributario municipal se vertebra en torno a cinco figuras impositivas:
+El sistema tributario municipal se organiza en torno a cinco figuras impositivas:
 
 - **Impuestos obligatorios (de exigencia preceptiva por todo ayuntamiento):**
   1. *Impuesto sobre Bienes Inmuebles (IBI):* Grava el valor catastral de los bienes inmuebles rústicos, urbanos y de características especiales.
@@ -582,7 +582,7 @@ El signo positivo de la cuota diferencial ($+1.465,50\ \text{€}$) determina qu
 
 \vspace{0.6cm}
 
-## Batería Sistemática de Calificación Tributaria (Supuestos Clave de Aula)
+## Batería Sistemática de Calificación Tributaria (Supuestos de Aula)
 
 En la práctica docente y en las pruebas de evaluación objetiva de la Facultad de Ciencias Económicas y Empresariales (UGR), se plantean con frecuencia supuestos breves de subsunción y delimitación impositiva. Esta batería reúne los 26 casos esenciales analizados en el aula para dominar la interacción entre el IRPF, el IVA, el ITPAJD, el ISD y la imposición local.
 

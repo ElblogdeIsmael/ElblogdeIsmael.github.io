@@ -2,7 +2,7 @@
 subject: "Derecho Fiscal"
 tema: arsclassica
 type: ade
-about: "Manual completo — Tema 1 (LGT) y Temas 2–9 (IRPF)"
+about: "Manual completo: Tema 1 (LGT) y Temas 2–9 (IRPF)"
 header-includes:
   - \raggedbottom
   - \AtBeginDocument{\setlength{\headheight}{30pt}}

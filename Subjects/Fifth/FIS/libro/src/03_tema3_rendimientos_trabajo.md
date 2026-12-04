@@ -1,6 +1,6 @@
 # Tema 3: IRPF - Rendimientos del Trabajo
 
-El trabajo personal constituye la principal fuente de renta para la inmensa mayoría de los contribuyentes sometidos al IRPF. Su tratamiento jurídico combina una amplia definición inclusiva con un régimen exhaustivo de exenciones, especialidades de cuantificación en especie y partidas tasadas de gastos deducibles.
+El trabajo personal constituye la principal fuente de renta para la inmensa mayoría de los contribuyentes sometidos al IRPF. Su tratamiento jurídico combina una amplia definición inclusiva con un régimen amplio de exenciones, especialidades de cuantificación en especie y partidas tasadas de gastos deducibles.
 
 
 ## Concepto Legal y Delimitación Dogmática (Art. 17.1 LIRPF)

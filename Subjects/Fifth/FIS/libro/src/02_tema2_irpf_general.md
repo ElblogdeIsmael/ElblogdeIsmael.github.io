@@ -1,6 +1,6 @@
 # Tema 2: Impuesto sobre la Renta de las Personas Físicas (Conceptos Generales)
 
-El Impuesto sobre la Renta de las Personas Físicas (IRPF) constituye la columna vertebral de la imposición directa en el sistema tributario español. Grava la capacidad económica global generada por las personas físicas residentes a lo largo del año natural, modulando la carga impositiva en función de sus circunstancias personales y familiares.
+El Impuesto sobre la Renta de las Personas Físicas (IRPF) es el impuesto principal de la imposición directa en el sistema tributario español. Grava la capacidad económica global generada por las personas físicas residentes a lo largo del año natural, modulando la carga impositiva en función de sus circunstancias personales y familiares.
 
 
 ## Naturaleza y Caracteres Estructurales
