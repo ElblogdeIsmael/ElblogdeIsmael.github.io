@@ -8,7 +8,7 @@
 - **Softmax y calibración:** convierte *logits* en puntuaciones positivas que suman 1, pero **no** garantiza probabilidades calibradas. Calibración: *temperature scaling* (divide *logits* por $T$: $T>1$ suaviza sin cambiar la clase predicha) y *Platt scaling* (binaria).
 - **Convolución $1\times 1$:** mezcla canales en cada punto $(x, y)$ sin cambiar $H\times W$; reduce canales antes de filtros $3\times 3$ o $5\times 5$ (*bottleneck*) bajando multiplicaciones y parámetros.
 - **Convolución dilatada (*atrous*):** aumenta el campo receptivo sin aumentar parámetros.
-- **Pooling y Flatten:** reducen dimensión y aportan ligera invariancia a pequeñas traslaciones. Ambos tienen **0 parámetros**. **Global Average Pooling (GAP)** promedia cada canal completo ($H\times W\times C \to 1\times 1\times C$), sustituye grandes capas FC y admite resolución variable.
+- **Pooling y Flatten:** el pooling reduce la resolución espacial y aporta ligera invariancia a pequeñas traslaciones; Flatten solo reordena el tensor en un vector, no reduce nada. Ambos tienen **0 parámetros**. **Global Average Pooling (GAP)** promedia cada canal completo ($H\times W\times C \to 1\times 1\times C$), sustituye grandes capas FC y admite resolución variable.
 
 \vspace{0.4cm}
 

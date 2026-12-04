@@ -208,7 +208,6 @@
       .dark-mode .incorrect { background-color: #450a0a !important; border-color: #dc2626; }
       .dark-mode .instrucciones-extra ul { color: #bbb; }
 
-      .oculta-simulacro { display: none !important; }
       @media print {
         body { background: white; color: black; max-width: 100%; padding: 0; }
         .question { page-break-inside: avoid; border: none; box-shadow: none; padding: 0; margin-bottom: 20px; }
@@ -236,7 +235,6 @@
         <button onclick="toggleModo()" id="modoBtn">Modo oscuro</button>
         <button onclick="toggleMostrarIncorrectas()" id="toggleIncorrectasBtn">Mostrar fallos</button>
         <button onclick="activarModoExamen()">Modo examen</button>
-        <button onclick="activarSimulacro20()">Simulacro 20 preguntas</button>
         <button onclick="window.print()">Imprimir / PDF</button>
       </div>
     </div>
@@ -352,7 +350,7 @@
     <li><label class="opcion-linea"><input type="checkbox" name="q10" value="3"> d) Ninguna de las anteriores.</label></li>
   </ol>
   <button class="btn-explicacion" onclick="toggleExplicacion('q10')">Ver explicación</button>
-  <div class="explicacion" id="exp-q10" style="display:none">Correcta: c. El filtro equivale a $I + (I - \bar{I})$ o $2I - \text{media}$: en concreto, $I$ menos la Laplaciana discreta de 4 vecinos, es decir $[0,0,0;0,1,0;0,0,0] + [0,-1,0;-1,4,-1;0,-1,0]$, cuya suma es 1 y refuerza las altas frecuencias manteniendo el nivel medio. Fuente: Examen Oficial 2023-24 Tipo A (P5).</div>
+  <div class="explicacion" id="exp-q10" style="display:none">Correcta: c. El filtro es $I$ menos la Laplaciana discreta de 4 vecinos, es decir $[0,0,0;0,1,0;0,0,0] + [0,-1,0;-1,4,-1;0,-1,0]$, cuya suma es 1 y refuerza las altas frecuencias manteniendo el nivel medio. Fuente: Examen Oficial 2023-24 Tipo A (P5).</div>
 </div>
 <div class="question" id="q11" data-correct="0">
   <div class="enunciado"><strong>11.</strong> Considere un pseudocódigo de convolución separable sobre una imagen $I$ ya acolchada (padding incluido, modo valid) con $w$ impar, $\tilde{w} = (w-1)/2$, y filtros 1D horizontal $gh$ y vertical $gv$: primero recorre cada fila y calcula <code>tmp[r, c] = sum_{k=-w~}^{w~} I[r, c + w~ + k] * gh[k + w~]</code>, y en un segundo bucle calcula <code>out[r, c] = sum_{k=-w~}^{w~} tmp[r + w~ + k, c] * gv[k + w~]</code>. ¿Es correcto este algoritmo?</div>
@@ -385,7 +383,7 @@
     <li><label class="opcion-linea"><input type="checkbox" name="q13" value="3"> d) Solo los kernels (I) y (II) son directamente separables en dos kernels 1D.</label></li>
   </ol>
   <button class="btn-explicacion" onclick="toggleExplicacion('q13')">Ver explicación</button>
-  <div class="explicacion" id="exp-q13" style="display:none">Correcta: a. En (I) Sobel horizontal es $[1, 2, 1]^\top [-1, 0, 1] / 8$ (rango 1); en (II) Gaussiano es $[1, 2, 1]^\top [1, 2, 1] / 16$ (rango 1); en (IV) Box es $[1, 1, 1]^\top [1, 1, 1] / 9$ (rango 1). En cambio, (III) el Laplaciano tiene tres filas linealmente independientes (rango 3), por lo que no puede factorizarse en un único producto exterior 1D. Fuente: Examen Oficial 2025-26 Tipo A (P16).</div>
+  <div class="explicacion" id="exp-q13" style="display:none">Correcta: a. En (I) Sobel horizontal es $[1, 2, 1]^\top [-1, 0, 1] / 8$ (rango 1); en (II) Gaussiano es $[1, 2, 1]^\top [1, 2, 1] / 16$ (rango 1); en (IV) Box es $[1, 1, 1]^\top [1, 1, 1] / 9$ (rango 1). En cambio, (III) el Laplaciano tiene rango 2 (las filas 1 y 3 son iguales; es la suma de dos filtros separables), por lo que no puede factorizarse en un único producto exterior 1D. Fuente: Examen Oficial 2025-26 Tipo A (P16).</div>
 </div>
 <div class="question" id="q14" data-correct="2">
   <div class="enunciado"><strong>14.</strong> Tenemos una imagen tricanal (RGB) y queremos escalarla al intervalo $[0, 1]$ conservando los colores, es decir, conservando la relación entre los valores de cada canal (rojo, verde, azul). ¿Cómo deberíamos operar?</div>
@@ -740,16 +738,16 @@
   <button class="btn-explicacion" onclick="toggleExplicacion('q45')">Ver explicación</button>
   <div class="explicacion" id="exp-q45" style="display:none">Correcta: d. Una matriz proyectiva $H \in \mathbb{R}^{3\times 3}$ está definida salvo factor de escala global ($\lambda \neq 0$, lo que deja $9-1=8$ grados de libertad), debe ser invertible ($\det(H) \neq 0$) y mapea exactamente proyecciones de un mismo plano 3D o giros puros alrededor del centro óptico. Fuente: Examen Oficial 2023-24 Tipo A (P7) y variante 2024-25 (P6).</div>
 </div>
-<div class="question" id="q46" data-correct="3">
+<div class="question" id="q46" data-correct="1">
   <div class="enunciado"><strong>46.</strong> Señale cuál de las siguientes afirmaciones sobre transformaciones geométricas 2D y homografías es correcta:</div>
   <ol type="a">
     <li><label class="opcion-linea"><input type="checkbox" name="q46" value="0"> a) Para calcular una homografía basta detectar 4 keypoints en total entre las dos imágenes.</label></li>
-    <li><label class="opcion-linea"><input type="checkbox" name="q46" value="1"> b) Una transformación afín tiene la última fila igual a $[0, 0, 1]$, pero la traslación va en la tercera fila.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q46" value="1"> b) Una transformación afín tiene la última fila igual a $[0, 0, 1]$ y la traslación $(t_x, t_y)^\top$ en las dos primeras filas de la tercera columna.</label></li>
     <li><label class="opcion-linea"><input type="checkbox" name="q46" value="2"> c) Una homografía relaciona siempre dos vistas de cualquier escena 3D aunque la cámara se traslade libremente por la escena.</label></li>
     <li><label class="opcion-linea"><input type="checkbox" name="q46" value="3"> d) Todas las anteriores son incorrectas.</label></li>
   </ol>
   <button class="btn-explicacion" onclick="toggleExplicacion('q46')">Ver explicación</button>
-  <div class="explicacion" id="exp-q46" style="display:none">Correcta: d. Para estimar 8 grados de libertad hacen falta al menos 4 <em>parejas</em> de puntos en correspondencia (8 ecuaciones), no 4 puntos aislados; en una matriz afín $3\times 3$, la última fila es $[0, 0, 1]$ y la traslación $(t_x, t_y)^\top$ ocupa las dos primeras filas de la tercera columna; y ante traslación sobre una escena 3D con distinta profundidad aparece paralaje que una sola homografía no puede modelar. Fuente: Examen Oficial 2025-26 Tipo A (P2).</div>
+  <div class="explicacion" id="exp-q46" style="display:none">Correcta: b. Para estimar 8 grados de libertad hacen falta al menos 4 <em>parejas</em> de puntos en correspondencia (8 ecuaciones), no 4 puntos aislados, así que (a) es falsa; (b) describe bien la matriz afín $3\times 3$; y ante traslación sobre una escena 3D con distinta profundidad aparece paralaje que una sola homografía no puede modelar. Fuente: Examen Oficial 2025-26 Tipo A (P2).</div>
 </div>
 <div class="question" id="q47" data-correct="1">
   <div class="enunciado"><strong>47.</strong> Considere una cámara estática que gira sobre su centro óptico para capturar $10$ imágenes solapadas consecutivas y construir un mosaico. ¿Cuántas parejas de puntos en correspondencia se necesitan como mínimo en proyección planar frente a proyección esférica o cilíndrica?</div>
@@ -1127,15 +1125,15 @@
   <div class="explicacion" id="exp-q80" style="display:none">Correcta: b. Promediar cada mapa de características completo evita capas densas masivas y aporta cierta invarianza espacial global; intercalar huecos (tasa de dilatación $d &gt; 1$) expande el campo receptivo manteniendo solo $k\times k$ pesos activos por filtro. Fuente: Quiz oficial 4.2.DL (Q37, Q42 y Q48).</div>
 </div>
 <div class="question" id="q81" data-correct="0">
-  <div class="enunciado"><strong>81.</strong> ¿Por qué en redes modernas (como VGG) se prefiere apilar varias capas $3\times 3$ en lugar de una capa con kernel grande $9\times 9$, y por qué conviene usar MAE frente a MSE cuando existen valores atípicos (outliers)?</div>
+  <div class="enunciado"><strong>81.</strong> ¿Por qué en redes modernas (como VGG) se prefiere apilar varias capas $3\times 3$ en lugar de una capa con kernel grande $7\times 7$, y por qué conviene usar MAE frente a MSE cuando existen valores atípicos (outliers)?</div>
   <ol type="a">
     <li><label class="opcion-linea"><input type="checkbox" name="q81" value="0"> a) Apilar bloques $3\times 3$ es computacionalmente más eficiente en parámetros/FLOPs e introduce más no linealidades aumentando la capacidad expresiva; además, MAE crece linealmente con el error reduciendo la influencia de outliers frente al crecimiento cuadrático de MSE.</label></li>
     <li><label class="opcion-linea"><input type="checkbox" name="q81" value="1"> b) Los kernels $3\times 3$ evitan tener que usar descenso por gradiente y MSE es completamente insensible a outliers.</label></li>
-    <li><label class="opcion-linea"><input type="checkbox" name="q81" value="2"> c) Los kernels $9\times 9$ no son diferenciables en frameworks modernos y MAE siempre converge más rápido al ser cuadrática.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q81" value="2"> c) Los kernels $7\times 7$ no son diferenciables en frameworks modernos y MAE siempre converge más rápido al ser cuadrática.</label></li>
     <li><label class="opcion-linea"><input type="checkbox" name="q81" value="3"> d) Apilar capas $3\times 3$ reduce la profundidad de la red y MAE impide realizar regresión sobre imágenes.</label></li>
   </ol>
   <button class="btn-explicacion" onclick="toggleExplicacion('q81')">Ver explicación</button>
-  <div class="explicacion" id="exp-q81" style="display:none">Correcta: a. Tres capas $3\times 3$ alcanzan un campo receptivo $7\times 7$ con $3(9C^2)=27C^2$ pesos frente a $49C^2$ en una sola $7\times 7$ (y más aún respecto a $81C^2$ en $9\times 9$), intercalando ReLUs; y la penalización lineal $|y - \hat{y}|$ sufre menos ante residuos extremos que $(y - \hat{y})^2$. Fuente: Quiz oficial 4.2.DL (Q44 y Q45).</div>
+  <div class="explicacion" id="exp-q81" style="display:none">Correcta: a. Tres capas $3\times 3$ alcanzan un campo receptivo $7\times 7$ con $3(9C^2)=27C^2$ pesos frente a $49C^2$ en una sola $7\times 7$ (para igualar un $9\times 9$ harían falta 4 capas: $36C^2$ frente a $81C^2$), intercalando ReLUs; y la penalización lineal $|y - \hat{y}|$ sufre menos ante residuos extremos que $(y - \hat{y})^2$. Fuente: Quiz oficial 4.2.DL (Q44 y Q45).</div>
 </div>
 <div class="question" id="q82" data-correct="1">
   <div class="enunciado"><strong>82.</strong> ¿En qué consisten los learning rates discriminativos en fine-tuning y cómo ayuda el Learning Rate Finder antes de entrenar?</div>
@@ -1333,34 +1331,22 @@
         });
       }
 
-      let simulacroActivo = false;
-
       function resetAnswers() {
-        simulacroActivo = false;
-        document.querySelectorAll('#questions-container h2').forEach(h => {
-          h.classList.remove('oculta-simulacro');
-        });
         document.querySelectorAll('.question').forEach(q => {
           q.querySelectorAll('input').forEach(cb => cb.checked = false);
-          q.classList.remove('correct', 'partial', 'incorrect', 'oculta-simulacro');
-          q.style.display = 'block';
+          q.classList.remove('correct', 'partial', 'incorrect');
         });
-        showingIncorrect = false;
-        const incBtn = document.getElementById('toggleIncorrectasBtn');
-        if (incBtn) incBtn.textContent = 'Mostrar fallos';
         const resumen = document.getElementById('resumen-examen');
-        if (resumen) resumen.remove();
-        const banner = document.getElementById('simulacro-banner');
-        if (banner) banner.remove();
+        if(resumen) resumen.remove();
         document.body.classList.remove('modo-examen');
         const btnExam = document.getElementById('btn-corregir-examen');
-        if (btnExam) btnExam.remove();
+        if(btnExam) btnExam.remove();
       }
 
       let showingIncorrect = false;
       function toggleMostrarIncorrectas() {
         const btn = document.getElementById('toggleIncorrectasBtn');
-        const preguntas = document.querySelectorAll('.question:not(.oculta-simulacro)');
+        const preguntas = document.querySelectorAll('.question');
         
         const hayCorregidas = Array.from(preguntas).some(q => q.classList.contains('incorrect') || q.classList.contains('correct'));
         if(!hayCorregidas) {
@@ -1399,48 +1385,9 @@
         }
       }
 
-      function activarSimulacro20() {
-        resetAnswers();
-        simulacroActivo = true;
-        document.body.classList.add('modo-examen');
-
-        document.querySelectorAll('#questions-container h2').forEach(h => {
-          h.classList.add('oculta-simulacro');
-        });
-
-        const todas = Array.from(document.querySelectorAll('.question'));
-        const seleccionadas = todas.slice();
-        for (let i = seleccionadas.length - 1; i > 0; i--) {
-          const j = Math.floor(Math.random() * (i + 1));
-          [seleccionadas[i], seleccionadas[j]] = [seleccionadas[j], seleccionadas[i]];
-        }
-        const elegidas = new Set(seleccionadas.slice(0, Math.min(20, seleccionadas.length)));
-        todas.forEach(q => {
-          if (!elegidas.has(q)) q.classList.add('oculta-simulacro');
-        });
-
-        const bannerHTML = `
-          <div id="simulacro-banner" class="info-box" style="margin-top:16px; border-color: var(--primary-color);">
-            <strong>Simulacro de Examen Oficial (20 preguntas aleatorias)</strong><br>
-            Puntuación VC: +1 acierto, -0,333 fallo, 0 en blanco (mínimo 0). Pulsa "Finalizar y Corregir Simulacro" al terminar o "Reiniciar" para volver al banco completo.
-          </div>
-        `;
-        document.getElementById('questions-container').insertAdjacentHTML('beforebegin', bannerHTML);
-
-        const btn = document.createElement('button');
-        btn.id = 'btn-corregir-examen';
-        btn.textContent = "Finalizar y Corregir Simulacro";
-        btn.style.display = "block";
-        btn.style.margin = "30px auto";
-        btn.style.fontSize = "1.2em";
-        btn.onclick = finalizarExamen;
-        document.getElementById('questions-container').after(btn);
-        window.scrollTo(0, 0);
-      }
-
       function finalizarExamen() {
         let correctas = 0, incorrectas = 0, parciales = 0, sin_responder = 0;
-        const preguntas = document.querySelectorAll('.question:not(.oculta-simulacro)');
+        const preguntas = document.querySelectorAll('.question');
         
         preguntas.forEach(q => {
             const correct = q.dataset.correct.split(",").map(Number);
@@ -1470,19 +1417,17 @@
         });
 
         const total = preguntas.length;
-        const puntosRaw = correctas + (parciales * 0.5) - (incorrectas * 0.333);
-        const puntos = Math.max(0, puntosRaw);
-        const nota = total > 0 ? (puntos / total) * 10 : 0;
-        const titulo = simulacroActivo ? "Resultados del simulacro (20 preguntas)" : "Resultados del examen";
+        const nota = total > 0 ? ((correctas + (parciales * 0.5)) / total) * 10 : 0;
         
         const resumenHTML = `
             <div id="resumen-examen" class="info-box" style="margin-top:20px; border-color: var(--primary-color);">
-                <h3>${titulo}</h3>
-                <p><strong>Nota: ${nota.toFixed(2)} / 10</strong> (${puntos.toFixed(2)} / ${total} puntos netos)</p>
+                <h3>Resultados del examen</h3>
+                <p><strong>Nota: ${nota.toFixed(2)} / 10</strong></p>
                 <ul>
-                    <li>Correctas (+1): ${correctas}</li>
-                    <li>Incorrectas (-0,333): ${incorrectas}</li>
-                    <li>Sin responder (0): ${sin_responder}</li>
+                    <li>Correctas: ${correctas}</li>
+                    <li>Parciales: ${parciales}</li>
+                    <li>Incorrectas: ${incorrectas}</li>
+                    <li>Sin responder: ${sin_responder}</li>
                 </ul>
             </div>
         `;
@@ -1492,8 +1437,7 @@
         
         document.getElementById('questions-container').insertAdjacentHTML('beforebegin', resumenHTML);
         document.body.classList.remove('modo-examen');
-        const btn = document.getElementById('btn-corregir-examen');
-        if (btn) btn.remove();
+        document.getElementById('btn-corregir-examen').remove();
         window.scrollTo(0,0);
       }
     </script>
