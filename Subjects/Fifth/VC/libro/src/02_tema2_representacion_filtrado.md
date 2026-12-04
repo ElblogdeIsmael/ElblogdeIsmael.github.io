@@ -59,7 +59,7 @@ La convolución lineal invierte espacialmente el kernel en ambos ejes coordenado
 
 $$(I * h)(x, y) = \sum_{u=-k}^{k} \sum_{v=-k}^{k} I(x-u, y-v) \, h(u, v) = \sum_{u=-k}^{k} \sum_{v=-k}^{k} I(x+u, y+v) \, h(-u, -v)$$
 
-La inversión de índices dota a la convolución de propiedades algebraicas fundamentales en el análisis de sistemas lineales e invariantes a la traslación (LTI):
+La inversión de índices dota a la convolución de propiedades algebraicas fundamentales en el análisis de sistemas lineales e invariantes a la traslación (LTI (Linear Time-Invariant, lineal e invariante en el tiempo)):
 
 \vspace{0.3cm}
 

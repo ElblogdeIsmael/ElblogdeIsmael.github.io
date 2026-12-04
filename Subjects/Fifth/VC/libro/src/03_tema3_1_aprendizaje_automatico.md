@@ -16,7 +16,7 @@ La evolución inicial de las arquitecturas neuronales parte de tres hitos (`3.1`
 
 - **McCulloch y Pitts (1943):** primer modelo de neurona binaria con función umbral escalón y sin pesos entrenables.
 - **Arthur Samuel (1959):** acuña el término *machine learning* con un programa autoaprendido para jugar a las damas.
-- **Frank Rosenblatt (1957-1962) y Bernard Widrow (1960):** el Perceptrón incorpora pesos ajustables con regla de actualización discreta, mientras que ADALINE emplea activación lineal durante el entrenamiento.
+- **Frank Rosenblatt (1957-1962) y Bernard Widrow (1960):** el Perceptrón incorpora pesos ajustables con regla de actualización discreta, mientras que ADALINE (Adaptive Linear Neuron, neurona lineal adaptativa) emplea activación lineal durante el entrenamiento.
 
 Según la señal de supervisión disponible, se distinguen cuatro paradigmas principales (`3.1`, diapos. 8, 13-15):
 
@@ -27,13 +27,13 @@ Según la señal de supervisión disponible, se distinguen cuatro paradigmas pri
 
 Existen además configuraciones intermedias de etiquetado: *weakly supervised* (etiquetas gruesas, incompletas o ruidosas), *semi-supervised* (mezcla datos etiquetados y sin etiquetar) y *few-shot* (muy pocos ejemplos etiquetados por clase).
 
-Desde un enfoque probabilístico (`3.1`, diapo. 9; Ng y Jordan, 2001), los modelos **discriminativos** trazan fronteras entre clases modelando directamente la probabilidad condicional $p(Y \mid X)$ o una función de decisión sin estimar probabilidades explícitas (como una SVM estándar), mientras que los modelos **generativos** modelan la distribución conjunta $p(X, Y)$ o la marginal $p(X)$ y permiten muestrear datos nuevos.
+Desde un enfoque probabilístico (`3.1`, diapo. 9; Ng y Jordan, 2001), los modelos **discriminativos** trazan fronteras entre clases modelando directamente la probabilidad condicional $p(Y \mid X)$ o una función de decisión sin estimar probabilidades explícitas (como una SVM (Support Vector Machine, máquina de vectores de soporte) estándar), mientras que los modelos **generativos** modelan la distribución conjunta $p(X, Y)$ o la marginal $p(X)$ y permiten muestrear datos nuevos.
 
 \vspace{0.4cm}
 
 ### 2. Modelos Lineales, Sesgo y Optimización
 
-La mayoría de los modelos parametrizados aprenden sus pesos $\mathbf{w}$ planteando el entrenamiento como un problema de optimización que minimiza una función de pérdida $E_{\text{in}}$ (`3.1`, diapos. 10, 16-18). Una excepción clásica es *k-Nearest Neighbors* (k-NN), que no posee fase de entrenamiento propiamente dicha: se limita a memorizar los datos y votar por cercanía en predicción (`3.1`, diapo. 10).
+La mayoría de los modelos parametrizados aprenden sus pesos $\mathbf{w}$ planteando el entrenamiento como un problema de optimización que minimiza una función de pérdida $E_{\text{in}}$ (`3.1`, diapos. 10, 16-18). Una excepción clásica es *k-Nearest Neighbors* (k-NN (k-Nearest Neighbors, k vecinos más cercanos)), que no posee fase de entrenamiento propiamente dicha: se limita a memorizar los datos y votar por cercanía en predicción (`3.1`, diapo. 10).
 
 El **sesgo o intercepto** ($w_0$) desplaza la frontera de decisión fuera del origen (`3.1`, diapos. 19-21). Sin sesgo, un hiperplano $\mathbf{w}^T \mathbf{x} = 0$ pasa obligatoriamente por $(0, 0)$ y una sigmoide solo puede variar su pendiente sin desplazarse lateralmente.
 
@@ -45,7 +45,7 @@ Un modelo es **lineal** cuando es lineal respecto a sus **pesos entrenables** $\
 
 En optimización mediante descenso de gradiente ($\mathbf{w}_{t+1} = \mathbf{w}_t - \eta \nabla E_{\text{in}}(\mathbf{w}_t)$), la tasa de aprendizaje $\eta$ gobierna el paso (`3.1`, diapos. 28-33): si es muy baja, el entrenamiento avanza lento; si es demasiado alta, diverge. Los planificadores combinan un calentamiento inicial (*warm-up*, $\eta$ bajo que sube progresivamente para estabilizar los primeros pasos) con un decaimiento posterior (*decay*) para afinar los pesos.
 
-Cada pasada completa por el conjunto de entrenamiento es una **época** (*epoch*), cada subconjunto procesado es un **lote** (*batch*) y cada actualización de pesos es una **iteración** (`3.1`, diapo. 41). Si hay $N$ ejemplos y *batch size* $B$, se ejecutan $\lceil N/B \rceil$ iteraciones por época (con $B=N$ es *Batch GD*; con $B=1$, *SGD*; con $1 < B < N$, *Mini-Batch GD*).
+Cada pasada completa por el conjunto de entrenamiento es una **época** (*epoch*), cada subconjunto procesado es un **lote** (*batch*) y cada actualización de pesos es una **iteración** (`3.1`, diapo. 41). Si hay $N$ ejemplos y *batch size* $B$, se ejecutan $\lceil N/B \rceil$ iteraciones por época (con $B=N$ es *Batch GD (Gradient Descent, descenso de gradiente)*; con $B=1$, *SGD*; con $1 < B < N$, *Mini-Batch GD*).
 
 Las funciones de pérdida optimizadas durante el entrenamiento se distinguen de las métricas usadas para evaluar al modelo (`3.1`, diapo. 42):
 
@@ -67,11 +67,11 @@ La elección del protocolo de evaluación depende del volumen de datos y del cos
 - **Validación cruzada (K-fold CV):** divide el conjunto en $K$ pliegues cuando los datos son moderados o escasos. Si la validación cruzada se usa a la vez para ajustar hiperparámetros y estimar el rendimiento final, debe emplearse **validación cruzada anidada (*nested CV*)** (bucle interno para hiperparámetros y bucle externo sobre pliegues intactos para estimar el error fuera de muestra).
 - **Leave-One-Out (LOOCV):** caso extremo de $K$-fold con $K=N$ particiones, útil con muy pocos datos y entrenamiento barato.
 
-Cualquier filtración de información del conjunto de test hacia decisiones de modelado o preprocesado constituye **data snooping** (`3.1`, diapos. 45-46): por ejemplo, calcular la media y desviación típica de estandarización usando todo el conjunto antes de dividir en *train/test*, o elegir entre varios modelos (SVM, MLP, RF) mirando $E_{\text{test}}$. Los coeficientes de escalado deben calcularse exclusivamente sobre *train* y aplicarse después a *val* y *test*.
+Cualquier filtración de información del conjunto de test hacia decisiones de modelado o preprocesado constituye **data snooping** (`3.1`, diapos. 45-46): por ejemplo, calcular la media y desviación típica de estandarización usando todo el conjunto antes de dividir en *train/test*, o elegir entre varios modelos (SVM, MLP (Multi-Layer Perceptron, perceptrón multicapa), RF (Random Forest, bosque aleatorio)) mirando $E_{\text{test}}$. Los coeficientes de escalado deben calcularse exclusivamente sobre *train* y aplicarse después a *val* y *test*.
 
 En el preprocesado de variables (`3.1`, diapos. 39-40):
 
-- El escalado acelera la optimización en modelos sensibles a la escala (k-NN, k-Means, SVM, redes) frente a modelos basados en árboles (DT, RF).
+- El escalado acelera la optimización en modelos sensibles a la escala (k-NN, k-Means, SVM, redes) frente a modelos basados en árboles (DT (Decision Tree, árbol de decisión), RF).
 - Las variables categóricas nominales se codifican con *one-hot encoding* para no imponer un orden numérico artificial; las ordinales admiten codificación entera; las cíclicas (horas, meses) se transforman con seno y coseno.
 
 \vspace{0.4cm}
@@ -90,7 +90,7 @@ Para controlar el sobreajuste se emplean cinco técnicas habituales (`3.1`, diap
 4. **Batch Normalization** (Ioffe y Szegedy, 2015): normaliza activaciones por canal en cada mini-lote, acelerando el entrenamiento.
 5. **Dropout** (Hinton et al., 2012): anula aleatoriamente unidades durante el entrenamiento (habitualmente en capas densas) para evitar coadaptación.
 
-Por último, en datos tabulares heterogéneos los modelos basados en árboles (Random Forest, XGBoost, LightGBM, CatBoost) suelen superar a redes neuronales convencionales por su sesgo inductivo, aunque han surgido modelos fundacionales tabulares como TabPFN (`3.1`, diapo. 64). Para imágenes el modelo natural son las CNN o Vision Transformers; para secuencias, RNN o Transformers; para grafos, GNN (`3.1`, diapo. 65).
+Por último, en datos tabulares heterogéneos los modelos basados en árboles (Random Forest, XGBoost, LightGBM, CatBoost) suelen superar a redes neuronales convencionales por su sesgo inductivo, aunque han surgido modelos fundacionales tabulares como TabPFN (`3.1`, diapo. 64). Para imágenes el modelo natural son las CNN (Convolutional Neural Network, red neuronal convolucional) o Vision Transformers; para secuencias, RNN o Transformers; para grafos, GNN (`3.1`, diapo. 65).
 
 \vspace{0.4cm}
 
