@@ -47,7 +47,7 @@ Comprobación: $51.219{,}51 + 51.219{,}51/1{,}05 = 51.219{,}51 + 48.780{,}49 = 1
 
 $$P_0=\sum_{t=1}^{5}\frac{40}{(1{,}05)^t}+\frac{1.000}{(1{,}05)^5}=956{,}71\ \text{euros}.$$
 
-Los valores actuales de los flujos son 38,10, 36,28, 34,55, 32,91 y 817,87. La duración de Macaulay:
+Los valores actuales de los flujos son 38,10, 36,28, 34,55, 32,91 y 814,87. La duración de Macaulay:
 
 $$D=\frac{1\cdot38{,}10+2\cdot36{,}28+3\cdot34{,}55+4\cdot32{,}91+5\cdot817{,}87}{956{,}71}=4{,}6203\ \text{años}.$$
 
