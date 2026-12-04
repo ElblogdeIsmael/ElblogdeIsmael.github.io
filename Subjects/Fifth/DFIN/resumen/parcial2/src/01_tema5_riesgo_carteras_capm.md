@@ -155,7 +155,7 @@ La nueva cartera domina en sentido estricto a la inicial: ofrece **mayor rentabi
 
 Mínimo riesgo:
 $$x_1^{\min} = \frac{9 - (-4{,}5)}{25 + 9 - 2(-4{,}5)} = \frac{13{,}5}{43} = \mathbf{31{,}40\,\text{\%}}, \qquad x_2^{\min} = \mathbf{68{,}60\,\text{\%}}$$
-con $E(R_{\min}) = 0{,}314(12) + 0{,}686(10) = \mathbf{10{,}63\,\text{\%}}$ y $\sigma_{\min} = \mathbf{2{,}17\,\text{\%}}$.
+con $E(R_{\min}) = 0{,}314(12) + 0{,}686(10) = \mathbf{10{,}63\,\text{\%}}$ y $\sigma_{\min} = \mathbf{2{,}18\,\text{\%}}$.
 
 ### Carteras mixtas, Teorema de Separación de Tobin y CML
 

@@ -46,7 +46,7 @@ $$CMPC^* = 0{,}08(1 - 0{,}35)(0{,}40) + 0{,}146(0{,}60) = 0{,}0208 + 0{,}0876 = 
 Si invierte $12{,}5$ M\$ en una prensa perpetua que genera $2{,}085$ M\$/año antes de impuestos ($2{,}085 \times 0{,}65 = 1{,}35525 \approx 1{,}355$ M\$ después de impuestos): $VAN = -12{,}5 + \frac{1{,}355}{0{,}1084} = 0$.
 
 2. **Con acciones preferentes:** si el pasivo de 125 M\$ se compone de 50 M\$ deuda (8\,\text{\%}), 25 M\$ acciones preferentes (10 \%) y 50 M\$ capital ordinario (14,6\,\text{\%}):
-$$CMPC^* = 0{,}08(0{,}65)\frac{50}{125} + 0{,}10\frac{25}{125} + 0{,}146\frac{50}{125} = 0{,}0208 + 0{,}0200 + 0{,}0584 = \mathbf{11{,}04\,\text{\%}}$$
+$$CMPC^* = 0{,}08(0{,}65)\frac{50}{125} + 0{,}10\frac{25}{125} + 0{,}146\frac{50}{125} = 0{,}0208 + 0{,}0200 + 0{,}0584 = \mathbf{9{,}92\,\text{\%}}$$
 *(Nota: la expresión oficial aplica $(1-t_c)$ solo a la deuda, nunca a las acciones preferentes.)*
 
 3. **Cambio de ratio de endeudamiento (de $D/V = 40\,\text{\%}$ a $D'/V' = 20\,\text{\%}$, es decir $D'/E' = 0{,}20/0{,}80 = 0{,}25$):**
@@ -318,8 +318,8 @@ p &= \frac{580.650 - 415.000}{738.000 - 415.000} = \frac{165.650}{323.000} \appr
 - En éxito: $P_u = \max(500.000 - 738.000,\ 0) = 0$ \$.
 - En fracaso: $P_d = \max(500.000 - 415.000,\ 0) = 85.000$ \$.
 3. **Valor de la opción Put y valor ampliado hoy ($t=0$):**
-$$P_0 = \frac{0{,}51(0) + 0{,}49(85.000)}{1{,}05} = \frac{41.650}{1{,}05} \approx \mathbf{39.000\ \text{\$}}$$
-$$VA_{\text{ampliado}} = \frac{0{,}51(738.000) + 0{,}49(500.000)}{1{,}05} = 553.000 + 39.000 = \mathbf{592.000\ \text{\$}}$$
+$$P_0 = \frac{0{,}51(0) + 0{,}49(85.000)}{1{,}05} = \frac{41.650}{1{,}05} \approx \mathbf{39.667\ \text{\$}}$$
+$$VA_{\text{ampliado}} = \frac{0{,}51(738.000) + 0{,}49(500.000)}{1{,}05} = \frac{621.380}{1{,}05} \approx \mathbf{591.790\ \text{\$}} \;(\approx 553.000 + 39.667\text{; la pequeña diferencia viene de redondear } p \text{ a } 51\,\text{\%})$$
 
 \begin{figure}[H]
 \centering
