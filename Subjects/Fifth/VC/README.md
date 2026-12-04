@@ -4,11 +4,11 @@ Material de estudio de **Visión por Computador** organizado en piezas independi
 
 ## Estructura
 
-- `libro/`: manual de teoría de los Temas 1 a 5 (`libro/build/VC_Libro.pdf`), con el Tema 5 marcado como provisional hasta publicación de diapositivas oficiales en PRADO.
-- `resumen/`: resumen condensado orientado al examen teórico de los Temas 1 a 5 y formulario (`resumen/build/VC_Resumen.pdf`).
+- `libro/`: manual de teoría de los Temas 1 a 4 (`libro/build/VC_Libro.pdf`). El Tema 5 espera a las diapositivas del profesor (borrador en `otros/tema5_pendiente/`).
+- `resumen/`: resumen condensado orientado al examen teórico de los Temas 1 a 4 y formulario (`resumen/build/VC_Resumen.pdf`).
 - `casos/`: cuestiones teóricas y problemas resueltos de los Temas 2 y 3 (`casos/build/VC_Casos.pdf`).
 - `practicas/`: cuadernos Jupyter entregables (`practicas/practica1.ipynb`).
-- `test/`: banco completo de teoría con 90 preguntas tipo test de los Temas 1 a 5 y modo simulacro de 20 preguntas (`test/test-teoria.md` -> `test/test-teoria.html` con [`/md2html/`](../../../md2html/)).
+- `test/`: banco completo de teoría con 84 preguntas tipo test de los Temas 1 a 4 y modo simulacro de 20 preguntas (`test/test-teoria.md` -> `test/test-teoria.html` con [`/md2html/`](../../../md2html/)).
 - `otros/`: volumen combinado anterior (`VC_anterior.pdf`).
 
 ## Compilación

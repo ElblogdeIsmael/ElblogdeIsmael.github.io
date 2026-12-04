@@ -43,7 +43,7 @@ El análisis visual converge en una intersección multidisciplinar donde convive
 
 \vspace{0.3cm}
 
-- **Procesamiento Digital de Imágenes (*Digital Image Processing*):** Se centra en la manipulación de la señal de imagen para mejorar su calidad para observación humana o prepararla para almacenamiento y transmisión eficiente (filtrado, restauración, compresión JPEG).
+- **Procesamiento Digital de Imágenes (*Digital Image Processing*):** Se centra en la manipulación de la señal de imagen para mejorar su calidad para observación humana o prepararla para almacenamiento y transmisión eficiente (filtrado, restauración, compresión JPEG (Joint Photographic Experts Group, grupo de expertos fotográficos conjuntos)).
 - **Gráficos por Computador (*Computer Graphics*):** Proceso directo (*forward model*) que parte de modelos 3D matemáticos, cámaras virtuales y parámetros de reflectancia para sintetizar matrices de píxeles realistas.
 - **Visión por Computador (*Computer Vision*):** Proceso inverso (*inverse problem*) que toma las matrices de intensidad captadas por sensores físicos e infiere las configuraciones 3D, propiedades de los materiales y relaciones funcionales.
 - **Reconocimiento de Patrones y Aprendizaje Automático (*Pattern Recognition / Machine Learning*):** Proporciona el marco probabilístico, algebraico y estadístico para inferir modelos de decisión a partir de vectores de características visuales o directamente de tensores de datos crudos (*end-to-end*).
@@ -57,13 +57,13 @@ A lo largo del curso y de la práctica investigadora contemporánea, la visión 
 \vspace{0.3cm}
 
 - **La Vertiente Geométrica (Modelado Físico y Proyectivo):**
-  Se apoya en la geometría proyectiva, la óptica física y la estimación lineal y robusta. Formula la relación entre el espacio euclídeo $\mathbb{R}^3$ y el plano sensor $\mathbb{R}^2$ mediante coordenadas homogéneas y matrices de proyección de cámara. Resuelve problemas fundamentales como la geometría epipolar (matriz esencial $E$ y matriz fundamental $F$), la reconstrucción tridimensional a partir de múltiples vistas (*Structure from Motion*, SfM), el ajuste de haces (*Bundle Adjustment*) y la estimación robusta con RANSAC.
+  Se apoya en la geometría proyectiva, la óptica física y la estimación lineal y robusta. Formula la relación entre el espacio euclídeo $\mathbb{R}^3$ y el plano sensor $\mathbb{R}^2$ mediante coordenadas homogéneas y matrices de proyección de cámara. Resuelve problemas fundamentales como la geometría epipolar (matriz esencial $E$ y matriz fundamental $F$), la reconstrucción tridimensional a partir de múltiples vistas (*Structure from Motion*, SfM), el ajuste de haces (*Bundle Adjustment*) y la estimación robusta con RANSAC (Random Sample Consensus, consenso de muestra aleatoria).
 
 - **La Vertiente de Aprendizaje (*Data-Driven Vision*):**
-  Trata de inferir patrones visuales a partir de grandes volúmenes de datos empíricos. Abarca desde los clasificadores clásicos basados en descriptores artesanales (*handcrafted features* como SIFT, HOG o LBP) combinados con SVM o árboles de decisión, hasta los paradigmas modernos de aprendizaje profundo:
+  Trata de inferir patrones visuales a partir de grandes volúmenes de datos empíricos. Abarca desde los clasificadores clásicos basados en descriptores artesanales (*handcrafted features* como SIFT (Scale-Invariant Feature Transform, transformada de características invariante a escala), HOG (Histogram of Oriented Gradients, histograma de gradientes orientados) o LBP (Local Binary Patterns, patrones binarios locales)) combinados con SVM (Support Vector Machine, máquina de vectores de soporte) o árboles de decisión, hasta los paradigmas modernos de aprendizaje profundo:
   - *Supervised Learning:* Entrenamiento supervisado con etiquetas densas (*bounding boxes*, máscaras de segmentación).
   - *Self-Supervised Learning:* Extracción de representaciones visuales invariantes a partir de secuencias de vídeo o tareas pretextuales sin supervisión humana directa.
-  - *Fine-Tuning y RLHF:* Ajuste supervisado y alineación con refuerzo humano para modelos multimodales visión-lenguaje (VLMs).
+  - *Fine-Tuning y RLHF (Reinforcement Learning from Human Feedback, aprendizaje por refuerzo con retroalimentación humana):* Ajuste supervisado y alineación con refuerzo humano para modelos multimodales visión-lenguaje (VLMs).
   - *Modelos Generativos:* Difusión probabilística y redes antagónicas (GANs) para síntesis y restauración visual.
 
 Un elemento determinante en el éxito contemporáneo de la vertiente de aprendizaje ha sido la disponibilidad de conjuntos de datos masivos. Mientras ImageNet (Deng et al., 2009) supuso la chispa del aprendizaje profundo convolucional con más de 14 millones de imágenes anotadas, conjuntos a escala de internet como LAION-5B (Schuhmann et al., 2022), con más de 5.800 millones de pares de imagen y texto, han permitido el entrenamiento de modelos fundacionales multimodales capaces de generalización visual de disparo cero (*zero-shot*).
@@ -80,7 +80,7 @@ Para los seres humanos, la visión resulta intuitiva y aparentemente inmediata, 
    La proyección de una escena tridimensional sobre una superficie sensora bidimensional destruye la coordenada de profundidad. Infinitas configuraciones tridimensionales de distinta escala y distancia pueden proyectar exactamente la misma configuración de intensidades sobre la imagen (el principio del trampantojo o las ilusiones anamórficas de Ames).
 
 2. **Variabilidad Fotométrica y de Iluminación:**
-   El valor registrado en cada píxel es el producto de la radiancia de la fuente de luz incidente por la función de reflectancia bidireccional (BRDF) de la superficie del material. Variaciones en la posición del foco solar, sombras arrojadas o reflexiones especulares alteran los valores RGB de un mismo objeto de forma mucho más drástica que un cambio radical de categoría.
+   El valor registrado en cada píxel es el producto de la radiancia de la fuente de luz incidente por la función de reflectancia bidireccional (BRDF) de la superficie del material. Variaciones en la posición del foco solar, sombras arrojadas o reflexiones especulares alteran los valores RGB (Red Green Blue, rojo verde azul) de un mismo objeto de forma mucho más drástica que un cambio radical de categoría.
 
 3. **Variabilidad Geométrica y de Punto de Vista:**
    La pose de la cámara respecto al objeto introduce rotaciones fuera del plano, deformaciones afines y distorsiones de perspectiva que desalinean por completo la disposición de las intensidades en la matriz.
@@ -108,7 +108,7 @@ La disciplina ha transitado por diversas etapas conceptuales desde sus inicios a
 - **Décadas de 1980 y 1990: Madurez Geométrica y Filtros Óptimos:**
   Formulación del detector de bordes óptimo de Canny (1986), espacios de escala (*scale-space theory*) de Witkin y Koenderink, la Laplaciana de Gaussiana y la consolidación de la visión multivista con Hartley, Zisserman y Faugeras.
 - **Años 2000: Ingeniería de Características Locales Robustas:**
-  Aparición de detectores invariantes a escala y rotación como SIFT (Lowe, 2004), SURF y descriptores de gradientes orientados HOG (Dalal y Triggs, 2005), combinados con modelos de bolsas de palabras visuales (*Bag of Visual Words*) y el detector en tiempo real de Viola-Jones (2001) para caras.
+  Aparición de detectores invariantes a escala y rotación como SIFT (Lowe, 2004), SURF (Speeded Up Robust Features, características robustas aceleradas) y descriptores de gradientes orientados HOG (Dalal y Triggs, 2005), combinados con modelos de bolsas de palabras visuales (*Bag of Visual Words*) y el detector en tiempo real de Viola-Jones (2001) para caras.
 - **2012: La Revolución del Aprendizaje Profundo (AlexNet):**
   Krizhevsky, Sutskever y Hinton reducen el error de clasificación en el reto ImageNet mediante una red convolucional profunda entrenada en GPUs, desplazando los enfoques artesanales por representaciones aprendidas directamente de los datos.
 - **Actualidad: Modelos Fundacionales y Transformers Visuales:**

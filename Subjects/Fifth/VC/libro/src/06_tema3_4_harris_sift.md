@@ -1,6 +1,6 @@
 ## Tema 3.4: Detector de Harris, SIFT y Otros Descriptores Locales
 
-Este capítulo analiza los dos algoritmos clásicos más preguntados del Tema 3: el detector de esquinas de Harris (1988) y el detector y descriptor multiescala SIFT (Lowe, 2004), junto con una panorámica de descriptores alternativos (`3.4.Harris_SIFT`, diapos. 1-75; `3.4_eigenvalues`, diapos. 1-26).
+Este capítulo analiza los dos algoritmos clásicos más preguntados del Tema 3: el detector de esquinas de Harris (1988) y el detector y descriptor multiescala SIFT (Scale-Invariant Feature Transform, transformada de características invariante a escala) (Lowe, 2004), junto con una panorámica de descriptores alternativos (`3.4.Harris_SIFT`, diapos. 1-75; `3.4_eigenvalues`, diapos. 1-26).
 
 \vspace{0.4cm}
 
@@ -18,7 +18,7 @@ Es falso pensar que basta buscar píxeles donde $|I_x|$ e $|I_y|$ sean altos a l
 
 #### Formulación Matemática y Matriz de Segundos Momentos
 
-Al desplazar una ventana $W$ una cantidad pequeña $(u, v)$, el error cuadrático medio (SSD) respecto al parche original es:
+Al desplazar una ventana $W$ una cantidad pequeña $(u, v)$, el error cuadrático medio (SSD (Sum of Squared Differences, suma de diferencias al cuadrado)) respecto al parche original es:
 
 $$E(u, v) = \sum_{(x, y) \in W} w(x, y) \left[ I(x+u, y+v) - I(x, y) \right]^2$$
 
@@ -43,7 +43,7 @@ Las curvas de nivel $E(u, v) = c$ forman elipses cuyos ejes coinciden con los au
 - El autovector de $\lambda_{\max}$ marca la dirección de **máximo crecimiento** del error; su semieje mide $\sqrt{c/\lambda_{\max}}$ (**semieje corto**).
 - El autovector de $\lambda_{\min}$ marca la dirección de **menor crecimiento** del error; su semieje mide $\sqrt{c/\lambda_{\min}}$ (**semieje largo**).
 
-Nótese el contraste con PCA: en PCA el autovalor mayor corresponde al eje largo de la nube de datos porque la elipse es curva de nivel de $\mathbf{x}^T \Sigma^{-1} \mathbf{x}$, mientras que aquí es curva de nivel de $\mathbf{u}^T H \mathbf{u}$ (`3.4`, diapo. 33).
+Nótese el contraste con PCA (Principal Component Analysis, análisis de componentes principales): en PCA el autovalor mayor corresponde al eje largo de la nube de datos porque la elipse es curva de nivel de $\mathbf{x}^T \Sigma^{-1} \mathbf{x}$, mientras que aquí es curva de nivel de $\mathbf{u}^T H \mathbf{u}$ (`3.4`, diapo. 33).
 
 Según los autovalores $(\lambda_1, \lambda_2)$ se clasifica cada píxel:
 
@@ -71,7 +71,7 @@ En cuanto a propiedades (`3.4`, diapo. 40; `Examen 23-24`, P20):
 
 ### 2. SIFT (Scale-Invariant Feature Transform)
 
-Propuesto por David Lowe (2004) y analizado en detalle por Rey-Otero y Delbracio (2014), SIFT es simultáneamente un **detector multiescala** y un **descriptor local** diseñado para ser invariante a traslación, escala y rotación, y tolerante a variaciones de iluminación y cambios moderados de punto de vista (`3.4`, diapos. 42-44, 69-72). SIFT utiliza primeras derivadas para el descriptor y **diferencias de gaussianas (DoG)**, que aproximan segundas derivadas (LoG), únicamente en la fase de detección (`3.4`, diapo. 56; `Examen 24-25`, P2).
+Propuesto por David Lowe (2004) y analizado en detalle por Rey-Otero y Delbracio (2014), SIFT es simultáneamente un **detector multiescala** y un **descriptor local** diseñado para ser invariante a traslación, escala y rotación, y tolerante a variaciones de iluminación y cambios moderados de punto de vista (`3.4`, diapos. 42-44, 69-72). SIFT utiliza primeras derivadas para el descriptor y **diferencias de gaussianas (DoG (Difference of Gaussian, diferencia de gaussianas))**, que aproximan segundas derivadas (LoG (Laplacian of Gaussian, laplaciana de la gaussiana)), únicamente en la fase de detección (`3.4`, diapo. 56; `Examen 24-25`, P2).
 
 \vspace{0.3cm}
 
@@ -137,7 +137,7 @@ La diapositiva 75 de `3.4` recoge alternativas relevantes en la práctica (`3.4`
 | **KAZE / AKAZE** | Detector + Descriptor | Espacio de escalas no lineal mediante difusión no lineal (preserva mejor bordes) |
 | **LIFT** (Yi et al., 2016) | Detector + Descriptor | Alternativa aprendida extremo a extremo mediante Deep Learning |
 
-Para pruebas tipo test (`Examen 25-26`, P13): **LBP, BoW, HOG y SIFT** construyen representaciones basadas en histogramas; **Haralick** (estadísticos GLCM) y **Harris** (detector basado en SMM) no lo hacen.
+Para pruebas tipo test (`Examen 25-26`, P13): **LBP (Local Binary Patterns, patrones binarios locales), BoW (Bag of Visual Words, bolsa de palabras visuales), HOG (Histogram of Oriented Gradients, histograma de gradientes orientados) y SIFT** construyen representaciones basadas en histogramas; **Haralick** (estadísticos GLCM (Gray Level Co-occurrence Matrix, matriz de coocurrencia de niveles de gris)) y **Harris** (detector basado en SMM) no lo hacen.
 
 \vspace{0.4cm}
 

@@ -16,7 +16,7 @@ El emparejamiento de plantillas busca dentro de una imagen $F$ las posiciones do
    $$t' \otimes (p + \beta) = (t' \otimes p) + \beta \sum t' = t' \otimes p$$
    Esta normalización aporta invariancia a cambios aditivos de brillo $\beta$ y basta precalcularla una vez sobre el *template*, aunque sigue siendo sensible a cambios multiplicativos de escala $\alpha$ (`3.2`, diapos. 23-30). En pruebas sobre los $2^9 - 1 = 511$ parches binarios $3\times 3$ multiplicados por $5$, el 24,46 % sigue superando al parche correcto frente al 87,48 % de la correlación simple (`3.2`, diapo. 29).
 
-3. **Suma de Diferencias al Cuadrado (SSD):**
+3. **Suma de Diferencias al Cuadrado (SSD, Sum of Squared Differences):**
    Minimiza el error cuadrático entre la plantilla $H$ y el parche de imagen $F$:
    $$\text{SSD}(i, j) = \sum_{u=-k}^{k} \sum_{v=-k}^{k} \left(H(u, v) - F(i+u, j+v)\right)^2$$
    La coincidencia exacta da $\text{SSD} = 0$, pero tampoco es invariante a cambios aditivos ni multiplicativos de intensidad (`3.2`, diapos. 33-36). Desarrollando el cuadrado:
@@ -34,7 +34,7 @@ El *template matching* directo falla ante cambios de escala, rotación, perspect
 
 ### 2. Transformada de Hough
 
-La Transformada de Hough (Hough, 1962; Duda y Hart, 1972; Ballard, 1981) detecta formas geométricas a partir de puntos de borde (por ejemplo, de Canny) mediante un esquema de **votación en un espacio de parámetros** (`3.2`, diapos. 45-46; Forsyth y Ponce, 2012, §10.1; Szeliski, 2022, §7.4.2).
+La Transformada de Hough detecta formas geométricas a partir de puntos de borde (por ejemplo, de Canny) mediante un esquema de **votación en un espacio de parámetros** (`3.2`, diapos. 45-46; Forsyth y Ponce, 2012, §10.1; Szeliski, 2022, §7.4.2).
 
 \vspace{0.3cm}
 
@@ -63,7 +63,7 @@ Una circunferencia de centro $(a, b)$ y radio $r$ cumple $(a - x_i)^2 + (b - y_i
 
 #### Transformada de Hough Generalizada (GHT)
 
-Para formas arbitrarias sin ecuación cerrada, Dana Ballard (1981) propuso la GHT (`3.2`, diapos. 67-71):
+Para formas arbitrarias sin ecuación cerrada, Dana Ballard (1981) propuso la GHT (Generalized Hough Transform, transformada de Hough generalizada) (`3.2`, diapos. 67-71):
 
 1. Se elige un punto de referencia $(x_c, y_c)$ del objeto modelo (puede estar dentro o fuera de su contorno).
 2. Para cada punto de borde del modelo con orientación de gradiente $\phi_k$, se almacena el vector $(r, \alpha)$ desde el borde hasta $(x_c, y_c)$ en una tabla indexada por orientación llamada **$\phi$-table** (o *R-table*).
@@ -91,7 +91,7 @@ Las texturas se componen de elementos locales repetidos llamados **textones** (r
 
 Se convoluciona la imagen con un conjunto de $d$ filtros sensibles a bordes, barras y manchas en varias escalas y orientaciones, y se resumen sus respuestas en una ventana local (media, máximo, media cuadrática o valor absoluto medio), obteniendo un vector $d$-dimensional por región (`3.2`, diapos. 77-92):
 
-- **Banco de Leung y Malik (2001):** 48 filtros compuestos por 18 primeras derivadas de Gaussiana (6 orientaciones $\times$ 3 escalas), 18 segundas derivadas de Gaussiana (6 orientaciones $\times$ 3 escalas), filtros LoG isotrópicos a varias escalas y filtros gaussianos puros (`3.2`, diapos. 78-83).
+- **Banco de Leung y Malik (2001):** 48 filtros compuestos por 18 primeras derivadas de Gaussiana (6 orientaciones $\times$ 3 escalas), 18 segundas derivadas de Gaussiana (6 orientaciones $\times$ 3 escalas), filtros LoG (Laplacian of Gaussian, laplaciana de la gaussiana) isotrópicos a varias escalas y filtros gaussianos puros (`3.2`, diapos. 78-83).
 - **Bancos de Gabor:** filtros senoidales modulados por gaussiana para capturar frecuencias espaciales y orientaciones concretas (por ejemplo, 3 escalas $\times$ 8 orientaciones $= 24$ filtros; diapo. 85).
 
 La elección del tamaño de ventana busca el menor soporte a partir del cual las estadísticas de textura se estabilizan sin invadir regiones vecinas (`3.2`, diapo. 91).
@@ -118,4 +118,4 @@ La agregación de estos códigos sobre una región produce un **histograma de 25
 
 - Olvidar que NCC vale $-1$ cuando la escala de intensidad es negativa ($\alpha < 0$): no es invariante al signo del contraste (`3.2`, diapo. 38; `Examen 25-26`, P15).
 - Confundir la dimensionalidad de GHT con escalado uniforme ($4$: $x_c, y_c, \theta, s$) frente a escalado no uniforme ($5$: $x_c, y_c, \theta, s_x, s_y$) (`Examen 23-24`, P4 vs `Examen 25-26`, P1).
-- Incluir las características de Haralick entre los descriptores basados en histogramas: Haralick calcula estadísticos sobre la GLCM, mientras que LBP, BoW, HOG y SIFT sí agregan histogramas (`Examen 25-26`, P13).
+- Incluir las características de Haralick entre los descriptores basados en histogramas: Haralick calcula estadísticos sobre la GLCM, mientras que LBP, BoW (Bag of Visual Words, bolsa de palabras visuales), HOG (Histogram of Oriented Gradients, histograma de gradientes orientados) y SIFT (Scale-Invariant Feature Transform, transformada de características invariante a escala) sí agregan histogramas (`Examen 25-26`, P13).
