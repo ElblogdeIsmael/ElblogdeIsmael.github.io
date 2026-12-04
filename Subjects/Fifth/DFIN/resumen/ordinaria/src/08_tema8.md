@@ -31,7 +31,7 @@ Cuando el proyecto conserva el **mismo riesgo económico** que la empresa pero s
 1. **Paso 1 (Desapalancar):** hallar el coste de oportunidad económico $r_A$ con la estructura actual de la empresa:
 $$r_A = r_D\frac{D}{V} + r_E\frac{E}{V}$$
 
-2. **Paso 2 (Apalancar al nuevo ratio):** aplicar MM-II (sin $t_c$, según la convención continua seguida en las diapositivas de la UGR) para obtener el nuevo coste de los fondos propios $r'_E$:
+2. **Paso 2 (Apalancar al nuevo ratio):** aplicar MM-II **según la convención Miles-Ezzell (la usada en la UGR): sin $t_c$ en la fórmula de $r_E$** (difiere de MM con impuestos del Tema 7, donde $r_E = r_A + \frac{D}{E}(1-t_c)(r_A - r_D)$) para obtener el nuevo coste de los fondos propios $r'_E$:
 $$r'_E = r_A + \frac{D'}{E'}(r_A - r_D)$$
 
 3. **Paso 3 (Recalcular $CMPC^*$):** ponderar con las nuevas proporciones y el nuevo $r'_E$:
@@ -98,10 +98,10 @@ $$r_A = 0{,}20 \times 9\,\text{\%} + 0{,}80 \times 14\,\text{\%} = 1{,}80\,\text
 $$VAN_{\text{caso base}} = -15 + \frac{2{,}10}{0{,}13} = -15 + 16{,}1538 = \mathbf{1{,}1538\ \text{\euro}}$$
 
 (c) Descomposición de la creación de valor total ($1{,}8540$ \euro):
-
+ 
 - **Valor económico puro** (selección del activo): $VAN_{\text{caso base}} = \mathbf{1{,}1538\ \text{\euro}}$ ($62{,}23\,\text{\%}$ del valor creado).
 - **Valor financiero** (escudo fiscal bajo deuda reequilibrada): $VAN_{\text{total}} - VAN_{\text{caso base}} = 1{,}8540 - 1{,}1538 = \mathbf{0{,}7002\ \text{\euro}}$ ($37{,}77\,\text{\%}$).
-*(Comprobación: con $V = 16{,}854$, el $20\,\text{\%}$ de deuda reequilibrada es $3{,}3708$ \euro, cuyo ahorro fiscal anual $3{,}3708 \times 0{,}09 \times 0{,}30 = 0{,}09101$ \euro{} descontado a $r_A = 13\,\text{\%}$ da $0{,}09101/0{,}13 = 0{,}7001$ \euro.)*
+*(Comprobación: el enunciado da deuda del proyecto de 3 \euro, que es un 17,8 % de $V=16{,}854$. La comprobación siguiente **supone reequilibrio al 20 %** de deuda objetivo: $20\,\text{\%}$ de $16{,}854$ \euro $= 3{,}3708$ \euro, ahorro fiscal anual $3{,}3708 \times 0{,}09 \times 0{,}30 = 0{,}09101$ \euro{} descontado a $r_A = 13\,\text{\%}$ da $0{,}09101/0{,}13 = 0{,}7001$ \euro.)*
 
 (d) y (e) El valor de mercado total generado por el proyecto es $V = 15 + 1{,}854 = 16{,}854$ \euro. Si la deuda comprometida en el proyecto vale $3$ \euro, el valor de mercado de los fondos propios atribuibles al proyecto es $E = 16{,}854 - 3 = \mathbf{13{,}854\ \text{\euro}}$, superior en $\mathbf{1{,}854\ \text{\euro}}$ al desembolso inicial de capital ($FP = 12$ \euro). La diferencia coincide con el **VAN del proyecto**, que es capturado íntegramente por los accionistas como propietarios residuales.
 
@@ -270,12 +270,18 @@ La elección entre ambos criterios depende de la política de deuda que siga la 
 - Usa **$VAA$** cuando existe un **calendario de deuda fija** (préstamo bancario francés, alemán o americano asociado al proyecto), cuando el endeudamiento cambia año a año, o cuando hay comisiones de apertura y préstamos subvencionados.
 
 ### Descuento de flujos nominales y seguros (apartado 8.4 del programa)
-
-Un flujo de caja contractual y seguro (sin riesgo de incumplimiento, como el ahorro de alquiler por comprar un activo o el pago garantizado de un contrato estatal) genera un flujo después de impuestos equivalente al de una obligación segura. No tiene sentido descontarlo ni a $r_A$ ni al $CMPC^*$: **un flujo seguro después de impuestos se descuenta al tipo después de impuestos de la deuda sin riesgo, $r_D(1 - t_c)$**.
+ 
+Un flujo de caja contractual y seguro (sin riesgo de incumplimiento, como el ahorro de alquiler por comprar un activo o el pago garantizado de un contrato estatal) genera un flujo después de impuestos equivalente al de una obligación segura. No tiene sentido descontarlo ni a $r_A$ ni al $CMPC^*$: **un flujo seguro después de impuestos se descuenta al tipo después de impuestos de la deuda sin riesgo, $r_f(1 - t_c)$**.
 
 ## 8.4. Las opciones reales
-
+ 
 El análisis tradicional del VAN es estático: supone que la empresa decide en $t=0$ y permanece pasiva hasta el final. En la realidad, la dirección posee **flexibilidad estratégica** para ampliar, diferir o abandonar un proyecto cuando llega información nueva. Esa flexibilidad equivale a una opción financiera sobre activos reales, y eleva el valor del proyecto:
+ 
+### Paridad put-call (opciones europeas sobre acciones sin dividendos)
+ 
+$$C - P = S_0 - E e^{-r_f t}$$
+ 
+donde $C$ es el precio de la call, $P$ el de la put, $S_0$ el precio del subyacente, $E$ el precio de ejercicio y $r_f$ el tipo libre de riesgo. Permite valorar una put si se conoce la call (o viceversa) y detectar oportunidades de arbitraje.
 
 $$VAN_{\text{ampliado}} = VAN_{\text{estático}} + \text{Valor de la opción real}$$
 
@@ -314,12 +320,12 @@ p &= \frac{580.650 - 415.000}{738.000 - 415.000} = \frac{165.650}{323.000} \appr
 \end{aligned}$$
 
 2. **Pagos de la Put en $t=1$:**
-
+ 
 - En éxito: $P_u = \max(500.000 - 738.000,\ 0) = 0$ \$.
 - En fracaso: $P_d = \max(500.000 - 415.000,\ 0) = 85.000$ \$.
 3. **Valor de la opción Put y valor ampliado hoy ($t=0$):**
-$$P_0 = \frac{0{,}51(0) + 0{,}49(85.000)}{1{,}05} = \frac{41.650}{1{,}05} \approx \mathbf{39.000\ \text{\$}}$$
-$$VA_{\text{ampliado}} = \frac{0{,}51(738.000) + 0{,}49(500.000)}{1{,}05} = 553.000 + 39.000 = \mathbf{592.000\ \text{\$}}$$
+$$P_0 = \frac{0{,}51(0) + 0{,}49(85.000)}{1{,}05} = \frac{41.650}{1{,}05} \approx \mathbf{39.667\ \text{\$}}$$
+$$VA_{\text{ampliado}} = \frac{0{,}51(738.000) + 0{,}49(500.000)}{1{,}05} = \frac{621.380}{1{,}05} \approx \mathbf{591.790\ \text{\$}} \;(\approx 553.000 + 39.667\text{; la pequeña diferencia viene de redondear } p \text{ a } 51\,\text{\%})$$
 
 \begin{figure}[H]
 \centering

@@ -77,7 +77,7 @@ Forma general de la diapositiva: $Q_i^{di} = Q_i^{ai}(1-t_c) - I^* t_c + G^* t_c
 
 Juntándolo: $\text{Tesorería} = \text{Ingresos} - \text{Costes} - \Delta FM$, con $FM = \text{Existencias} + \text{Clientes} - \text{Proveedores} = AC - PC$ operativo.
 
-> **Cuidado con el signo de $\Delta FM$:** un aumento del FM ($\Delta FM > 0$) es una **salida** de caja; una reducción es una **entrada**. Si el FM de cada año es un porcentaje de las ventas de ese año, $\Delta FM_t = FM_t - FM_{t-1}$, y se suele invertir **al principio** del periodo (mira bien en qué momento lo sitúa el enunciado).
+> **Cuidado con el signo de $\Delta FM$:** un aumento del FM ($\Delta FM > 0$) es una **salida** de caja; una reducción es una **entrada**. Si el FM de cada año es un porcentaje de las ventas de ese año, $\Delta FM_t = FM_t - FM_{t-1}$.
 
 ## Valor residual
 
@@ -163,11 +163,11 @@ Pero **no se puede generalizar**. Con A = 15 más 5/año durante 6 años ($VA = 
 La máquina vieja se mantiene **mientras el coste de un año más con ella** (sus costes operativos más la pérdida de valor de reventa) **sea menor que el CAE de la nueva**.
 
 ### Fluctuaciones de la carga de trabajo (demanda estacional)
-
-Método de las diapositivas: demanda de 1.000 uc de octubre a junio y 500 uc en verano; capacidad de 1.000 uc/año por máquina; vida indefinida; $r = 10\,\text{\%}$.
-
+ 
+Método de las diapositivas: demanda de 1.000 uc de octubre a junio (9 meses) y 500 uc en verano (3 meses); capacidad de 1.000 uc/año por máquina; vida indefinida; $r = 10\,\text{\%}$.
+ 
 - Máquinas viejas: 2 um/copia. Máquinas nuevas: 1 um/copia y 6.000 um cada una.
-- **Demanda anual total = 1.500 uc**, y cada coste anual perpetuo vale $VA = \text{coste anual}/r$.
+- **Demanda anual total = 1.500 uc** (1.000 uc en periodo octubre-junio + 500 uc en verano), y cada coste anual perpetuo vale $VA = \text{coste anual}/r$.
 
 | Alternativa | Reparto de la producción | VA de los costes | Ahorro frente a I |
 | :--- | :--- | ---: | ---: |

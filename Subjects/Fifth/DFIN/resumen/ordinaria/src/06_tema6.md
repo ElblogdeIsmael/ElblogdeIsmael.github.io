@@ -120,7 +120,7 @@ La empresa X evalúa fabricar calderas de calefacción. La beta media de las acc
 **Resolución.**
 
 (a) Con $D/E = 0{,}4$, los pesos en el sector comparable son $E/V = \frac{1}{1 + 0{,}4} = \frac{1}{1{,}4}$ y $D/V = \frac{0{,}4}{1{,}4}$. Como $\beta_D = 0$, desapalancamos la beta del sector:
-$$\beta_A = \frac{1}{1{,}4}\,\beta_E^{\text{comp}} = \frac{1{,}6}{1{,}4} = 1{,}1429 \quad (\approx 1{,}142 \text{ redondeando a milésimas})$$
+$$\beta_A = \frac{1}{1{,}4}\,\beta_E^{\text{comp}} = \frac{1{,}6}{1{,}4} = 1{,}1429 \quad (\approx 1{,}143 \text{ redondeando a milésimas})$$
 Por CAPM, la tasa económica exigida al proyecto es:
 $$r_A = 5\,\text{\%} + 1{,}1429(10\,\text{\%}) = \mathbf{16{,}43\,\text{\%}} \quad (\text{con } \beta_A = 1{,}142 \text{ resulta la SOL oficial } \mathbf{16{,}42\,\text{\%}})$$
 
@@ -179,8 +179,8 @@ Si $\frac{1+r}{1+r_f} = 1 + \delta$, siendo $\delta = \frac{r - r_f}{1 + r_f}$ l
 $$EC_t = \frac{C_t}{(1+\delta)^t}$$
 
 #### Ejemplo: Ejemplo oficial de las diapositivas del Tema 6
-
-Un proyecto genera $C_t = 100\ \text{\$}$ anuales durante 3 años. Con $r_f = 6\,\text{\%}$, $\text{PRM} = 8\,\text{\%}$ y $\beta = 0{,}75$, el CAPM fija $r = 6\,\text{\%} + 0{,}75(8\,\text{\%}) = 12\,\text{\%}$. La tasa anual de deducción por riesgo vale $\frac{1{,}12}{1{,}06} - 1 = 0{,}0566$ (en las diapositivas aproximada por $1{,}12 - 1{,}06 \Rightarrow 5{,}4\,\text{\%}$, es decir, $94{,}6$ para el año 1, $89{,}6$ para el año 2 y $84{,}8$ para el año 3, usando $\frac{1{,}06}{1{,}12} = 0{,}9464$).
+ 
+Un proyecto genera $C_t = 100\ \text{\$}$ anuales durante 3 años. Con $r_f = 6\,\text{\%}$, $\text{PRM} = 8\,\text{\%}$ y $\beta = 0{,}75$, el CAPM fija $r = 6\,\text{\%} + 0{,}75(8\,\text{\%}) = 12\,\text{\%}$. La tasa anual de deducción por riesgo es $\delta = \frac{1{,}12}{1{,}06} - 1 = 0{,}0566$ (en las diapositivas aproximada por $1 - 1{,}06/1{,}12 \approx 5{,}4\,\text{\%}$, es decir, el factor de deducción es $1/(1+\delta) = 0{,}9464$; **no confundir $\delta$ con la deducción $1 - 1/(1+\delta)$**). Así, $EC_t = C_t / (1+\delta)^t = C_t (1{,}06/1{,}12)^t$, dando $94{,}64$ para el año 1, $89{,}57$ para el año 2 y $84{,}77$ para el año 3.
 
 | Año $t$ | Flujo arriesgado $C_t$ | $VA$ al $12\,\text{\%}$ | Equivalente cierto $EC_t = C_t (1{,}06/1{,}12)^t$ | $VA$ de $EC_t$ al $6\,\text{\%}$ |
 | :---: | :---: | :---: | :---: | :---: |

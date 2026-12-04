@@ -27,17 +27,18 @@ El director financiero es el **intermediario entre los mercados financieros y la
 \end{figure}
 
 
-Dentro de la dirección financiera se distinguen el **tesorero** (bancos, gestión de tesorería, obtención de financiación, créditos, dividendos, seguros, pensiones) y el **jefe de control de gestión o *controller*** (contabilidad, estados financieros, auditoría interna, nóminas, presupuestos, impuestos).
+Dentro de la dirección financiera se distinguen el **tesorero** (liquidez, bancos, descuento, tipo de cambio, seguros, emisión de títulos) y el **jefe de control de gestión o *controller*** (contabilidad financiera, costes, planificación fiscal, presupuestos) según el libro.
 
 ## El objetivo de la función financiera
 
 **Objetivo: maximizar el valor de mercado de las acciones** (equivale a acometer todos los proyectos con VAN > 0).
 
-Por qué **no** vale «maximizar beneficios» (las tres razones de la diapositiva):
-
+Por qué **no** vale «maximizar beneficios» (las cuatro razones del libro):
+ 
 - **¿Los beneficios de qué año?** El beneficio no tiene en cuenta *cuándo* se obtiene: ignora el valor temporal del dinero.
 - **¿Es bueno recortar los dividendos de un año para reinvertir?** Depende de si la reinversión crea valor (ROE frente a $r$, tema 2): el beneficio no lo dice. Tampoco recoge el **riesgo**.
 - **Diferentes contables pueden calcular el beneficio de formas distintas** (amortización, existencias, provisiones): no es objetivo.
+- **Miopía y manipulación contable:** el beneficio a corto plazo puede maximizarse recortando gastos necesarios (I+D, mantenimiento), y las normas contables permiten criterios que alteran el resultado.
 
 Posturas sobre el objetivo: **idealista** (los directivos no están obligados a actuar en interés egoísta de los accionistas) frente a **realista** (en la práctica cuidan más de sí mismos que de los accionistas). De aquí sale el problema de agencia.
 
