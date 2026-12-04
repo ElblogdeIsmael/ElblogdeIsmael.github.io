@@ -9,9 +9,14 @@ Material de **Dirección Financiera** organizado en piezas independientes.
   - `resumen/parcial1/`: síntesis, problemas y exámenes del Parcial 1 (`resumen/parcial1/build/DFIN_Parcial1.pdf`).
   - `resumen/parcial2/`: síntesis, ejercicios y formulario del Parcial 2 (`resumen/parcial2/build/DFIN_Parcial2.pdf`).
   - `resumen/formulario1/`: formulario esquemático del Parcial 1 (`resumen/formulario1/build/DFIN_Formulario_Parcial1.pdf`).
-- `casos/`: problemas tipo resueltos paso a paso del Parcial 1 (`casos/build/DFIN_Casos.pdf`).
-- `test/`: cuestionario interactivo del Parcial 1 (`test/test-parcial1.md` -> `test/test-parcial1.html`).
-- `otros/version_t1_t4/`: versión inicial anterior (Temas 1–4) conservada sin enlace activo.
+  - `resumen/formulario2/`: formulario esquemático del Parcial 2 en 1 página (`resumen/formulario2/build/DFIN_Formulario_Parcial2.pdf`).
+- `casos/`:
+  - `casos/build/DFIN_Casos.pdf`: problemas tipo resueltos paso a paso del Parcial 1.
+  - `casos/parcial2/build/DFIN_Casos_Parcial2.pdf`: problemas tipo resueltos paso a paso del Parcial 2 (Markowitz, CAPM/betas, fases y equivalentes ciertos, $CMPC^*$/VAA y bloque T7).
+- `test/`:
+  - `test/test-parcial1.md` -> `test/test-parcial1.html`: cuestionario interactivo del Parcial 1 (236 preguntas).
+  - `test/test-parcial2.md` -> `test/test-parcial2.html`: cuestionario interactivo del Parcial 2 (55 preguntas, Temas 5-6, WACC y bloque aparte Tema 7).
+- `otros/version_t1_t4/`: versión inicial anterior (Temas 1-4) conservada sin enlace activo.
 
 ## Compilación
 

@@ -1,6 +1,6 @@
 # Makefile — Resúmenes y Formularios de Dirección Financiera (DFIN)
 
-SUBDIRS = parcial1 parcial2 formulario1
+SUBDIRS = parcial1 parcial2 formulario1 formulario2
 
 .PHONY: all clean clean-all $(SUBDIRS)
 

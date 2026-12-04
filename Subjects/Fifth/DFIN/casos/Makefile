@@ -48,7 +48,10 @@ PDF_OPTIONS = -pdf -shell-escape -outdir=$(OUTDIR)
 # Reglas
 # -------------------------
 
-all: $(PDF)
+all: $(PDF) parcial2
+
+parcial2:
+	@$(MAKE) -C parcial2 all
 
 $(PDF): $(TEX)
 	@echo "Compilando $(PDF) con latexmk..."
@@ -80,9 +83,11 @@ clean:
 	find . -maxdepth 1 -type f ! -name 'Makefile' ! -name '*.bib' \
 		! -name '*.pdf' ! -name '*.tex' ! -name '*.md' -exec rm -f {} +
 	rm -rf _minted*
+	@$(MAKE) -C parcial2 clean
 
 clean-all: clean
 	@echo "Borrando TODO"
 	rm -f $(PDF) $(TEX)
+	@$(MAKE) -C parcial2 clean-all
 
-.PHONY: all clean clean-all
+.PHONY: all parcial2 clean clean-all
