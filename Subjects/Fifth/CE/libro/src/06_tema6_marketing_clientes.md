@@ -78,8 +78,8 @@ Si captar a un cliente cuesta 180 euros en anuncios y comerciales (`CAC`) y el m
 Publicar en un informe "hemos superado 25.000 descargas o 100.000 visitas" sin desglosar activación ni retención es exhibir \textbf{métricas de vanidad}. Una infraestructura digital seria instrumenta eventos reales desde el primer despliegue: tasa de registro completado, tiempo hasta el primer resultado de valor (\textit{Time-to-Value}), retención de cohortes al día 7 y al día 30, y conversión de prueba gratuita a plan de pago.
 \end{enfoqueti}
 
-\begin{casoreal}{SokraKids: marketing de doble interlocutor en tecnología educativa}
-En el desarrollo comercial de \textbf{SokraKids}, el usuario cotidiano de la aplicación es el niño, pero quien evalúa el riesgo pedagógico y paga la suscripción son las familias (y, en canal institucional, los colegios). Un plan de marketing eficaz no anuncia "gráficos 3D y gamificación" como reclamo principal hacia los padres; comunica seguridad libre de publicidad, hábitos breves de pensamiento lógico de quince minutos e informes semanales comprensibles para la familia, apoyándose en demostraciones gratuitas dentro de centros escolares como canal de prescripción de alta confianza.
+\begin{casoreal}{PetCare: marketing de doble interlocutor en servicios para mascotas}
+En el desarrollo comercial de \textbf{PetCare}, el usuario cotidiano del servicio es la mascota, pero quien evalúa el riesgo y paga la suscripción son los dueños (y, en canal institucional, las clínicas veterinarias). Un plan de marketing eficaz no anuncia "algoritmo de matching con IA" como reclamo principal hacia los dueños; comunica cuidador verificado con seguro RC, fotos en tiempo real durante el servicio y protocolo de emergencias 24/7, apoyándose en demostraciones gratuitas dentro de clínicas veterinarias y peluquerías caninas como canal de prescripción de alta confianza.
 \end{casoreal}
 
 \begin{sintesis}
