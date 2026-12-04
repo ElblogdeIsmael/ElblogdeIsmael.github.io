@@ -1,0 +1,26 @@
+% Arbol binomial del Caso 2 de Opciones Reales (motor de aerolinea, opcion Put de abandono)
+\begin{tikzpicture}[>=latex, font=\footnotesize]
+  % --- Arbol superior: Proyecto sin opcion ---
+  \node[draw=kbrule, fill=kbcream, rounded corners=2pt, align=center, inner sep=4pt] (p0) at (0,0)
+    {\textbf{Proyecto sin opción}\\$VA_0 = 553.000\ \$$\\($r = 10\,\text{\%}$, $q=60\,\text{\%}$)};
+
+  \node[draw=kbrule, fill=white, rounded corners=2pt, align=center, inner sep=4pt] (pu) at (4.8,1.15)
+    {\textbf{Éxito ($p = 51\,\text{\%}$)}\\$FNC_u = 738.000\ \$$};
+  \node[draw=kbrule, fill=white, rounded corners=2pt, align=center, inner sep=4pt] (pd) at (4.8,-1.15)
+    {\textbf{Fracaso ($1-p = 49\,\text{\%}$)}\\$FNC_d = 415.000\ \$$};
+
+  \draw[->, thick, kbink] (p0.east) -- (pu.west);
+  \draw[->, thick, kbink] (p0.east) -- (pd.west);
+
+  % --- Arbol inferior: Opcion Put de abandono (E = 500.000 $) ---
+  \node[draw=kbteal, fill=kbteal!7, rounded corners=2pt, align=center, inner sep=4pt] (o0) at (0,-3.8)
+    {\textbf{Proyecto + Put ($E=500.000$)}\\$VA_{\text{amp}} = 592.000\ \$$\\Valor Put $= 39.000\ \$$ ($r_f = 5\,\text{\%}$)};
+
+  \node[draw=kbteal, fill=white, rounded corners=2pt, align=center, inner sep=4pt] (ou) at (4.8,-2.75)
+    {\textbf{Éxito ($51\,\text{\%}$): no ejerce}\\$738.000 + 0 = 738.000\ \$$};
+  \node[draw=kbteal, fill=white, rounded corners=2pt, align=center, inner sep=4pt] (od) at (4.8,-4.85)
+    {\textbf{Fracaso ($49\,\text{\%}$): abandona}\\$415.000 + 85.000 = 500.000\ \$$};
+
+  \draw[->, thick, kbteal] (o0.east) -- (ou.west);
+  \draw[->, thick, kbteal] (o0.east) -- (od.west);
+\end{tikzpicture}

@@ -1,0 +1,30 @@
+% CMPC constante vs SML (CAPM): zonas de error al no ajustar por riesgo
+\begin{tikzpicture}[x=1.0cm, y=0.72cm, >=latex, font=\small]
+  % Ejes
+  \draw[->, thick] (0,0) -- (8.8,0) node[right] {$\beta_{\text{proy}}$};
+  \draw[->, thick] (0,0) -- (0,7.2) node[above] {Tasa exigida};
+
+  % SML: y = 1.4 + 0.72 * x. En beta_empresa (x=3.5), y = 3.92
+  \fill[red!12] (0.2,1.544) -- (3.5,3.92) -- (0.2,3.92) -- cycle;
+  \fill[red!12] (3.5,3.92) -- (7.2,6.584) -- (7.2,3.92) -- cycle;
+
+  % Recta horizontal CMPC
+  \draw[very thick, kbaccent] (0,3.92) -- (7.5,3.92) node[right, font=\footnotesize, kbaccent] {CMPC};
+
+  % Recta SML
+  \draw[very thick, kbteal] (0,1.4) -- (7.5,6.8) node[right, font=\footnotesize, kbteal] {SML};
+
+  % Punto rf y beta empresa
+  \node[left, font=\footnotesize, kbteal] at (0,1.4) {$r_f$};
+  \fill[kbink] (3.5,3.92) circle (2.4pt);
+  \draw[dashed, gray] (3.5,3.92) -- (3.5,0) node[below, font=\footnotesize] {$\beta_{\text{empresa}}$};
+
+  % Etiquetas alejadas del eje Y y de las rectas
+  \node[font=\footnotesize, red!70!black, align=center] at (2.1,5.35)
+    {Proyectos buenos\\rechazados (VAN $> 0$)};
+  \draw[->, red!70!black] (1.95,4.65) -- (1.65,3.2);
+
+  \node[font=\footnotesize, red!70!black, align=center] at (6.0,2.5)
+    {Proyectos malos\\aceptados (VAN $< 0$)};
+  \draw[->, red!70!black] (5.9,3.2) -- (5.8,4.65);
+\end{tikzpicture}
