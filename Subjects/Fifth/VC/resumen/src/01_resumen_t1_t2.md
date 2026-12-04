@@ -26,7 +26,7 @@
 
 ### Representación y normalización de color
 
-- Modelo radiométrico: $f(x, y) = i(x, y)\cdot r(x, y)$. Conversión RGB a luminancia (ITU-R BT.601): $Y = 0.299 R + 0.587 G + 0.114 B$.
+- Modelo radiométrico: $f(x, y) = i(x, y)\cdot r(x, y)$. Conversión RGB a gris: media ponderada con más peso al verde, $Y = 0.299 R + 0.587 G + 0.114 B$ (pesos de OpenCV `cvtColor`; el nombre de la norma, ITU-R BT.601, queda fuera de temario).
 - **Escalar RGB a $[0, 1]$ conservando el tono/relación entre canales:** escalar los 3 canales **conjuntamente** con mínimo global $0$ y máximo global $255$ ($I/255$). Escalar cada canal por su propio mínimo/máximo o media/desviación altera los colores (`Examen 24-25`, P3).
 - Cámaras digitales convencionales de 1 CCD con patrón Bayer capturan un canal por fotosito (8 bits por píxel en el sensor bruto antes del *demosaicing*).
 

@@ -31,7 +31,7 @@ En imágenes multicanal o a color, la señal se representa mediante una función
 
 $$\mathbf{I}(x, y) = \begin{bmatrix} I_R(x, y) \\ I_G(x, y) \\ I_B(x, y) \end{bmatrix}$$
 
-La conversión estándar a escala de grises combina los canales ponderando la sensibilidad fototópica de la fóvea humana según la recomendación ITU-R BT.601:
+La conversión habitual a escala de grises (la que usa OpenCV en `cvtColor`) es una media ponderada de los canales que da más peso al verde, porque el ojo humano es más sensible a él (los pesos vienen de la norma de televisión ITU-R BT.601, fuera de temario):
 
 $$Y(x, y) = 0.299 \cdot I_R(x, y) + 0.587 \cdot I_G(x, y) + 0.114 \cdot I_B(x, y)$$
 
