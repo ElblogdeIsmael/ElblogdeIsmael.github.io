@@ -297,7 +297,26 @@ export default {
                 },
               ],
             },
-            // Ordinaria: se publica cuando el material esté revisado
+            {
+              label: "Ordinaria (T1–8)",
+              resources: [
+                {
+                  name: "Resumen ordinaria",
+                  href: "/Subjects/Fifth/DFIN/resumen/ordinaria/build/DFIN_Ordinaria.pdf",
+                  kind: "PDF",
+                },
+                {
+                  name: "Problemas resueltos",
+                  href: "/Subjects/Fifth/DFIN/casos/ordinaria/build/DFIN_Casos_Ordinaria.pdf",
+                  kind: "PDF",
+                },
+                {
+                  name: "Test ordinaria (123)",
+                  href: "/Subjects/Fifth/DFIN/test/test-ordinaria.html",
+                  kind: "HTML",
+                },
+              ],
+            },
           ],
         },
         {
