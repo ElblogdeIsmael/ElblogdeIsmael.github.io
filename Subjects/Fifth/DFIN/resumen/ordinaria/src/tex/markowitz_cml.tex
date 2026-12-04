@@ -1,0 +1,52 @@
+% Frontera eficiente de Markowitz, cartera tangente M y recta CML
+\begin{tikzpicture}[x=0.76cm, y=0.66cm, >=latex, font=\small]
+  % Ejes
+  \draw[->, thick] (0,0) -- (10.6,0) node[right] {$\sigma(R_p)$};
+  \draw[->, thick] (0,0) -- (0,7.8) node[above] {$E(R_p)$};
+
+  % Region factible simetrica respecto a y=2.6 (y en [0.6, 4.6] => x termina igual arriba y abajo en x=3.06)
+  % Para llegar hasta y=5.9, usamos parabola x = 2.1 + 0.18*(y-2.6)^2: en y=5.8, x=3.94; en y=0.6, x=2.82
+  % Cerramos suavemente con dominio simetrico [-0.6, 5.8]? No, y en [0.4, 4.8] o rellenar entre curva y arco derecho:
+  \fill[gray!12, domain=0.6:5.8, samples=70]
+    plot ({2.1 + 0.22*(\x-2.6)*(\x-2.6)}, \x) -- (4.35,5.8) .. controls (4.65,3.8) and (4.3,1.5) .. (2.98,0.6) -- cycle;
+
+  % Rama inferior (ineficiente) punteada
+  \draw[thick, dashed, gray!80, domain=0.6:2.6, samples=40]
+    plot ({2.1 + 0.22*(\x-2.6)*(\x-2.6)}, \x);
+
+  % Frontera eficiente (rama superior)
+  \draw[very thick, kbink, domain=2.6:5.8, samples=60]
+    plot ({2.1 + 0.22*(\x-2.6)*(\x-2.6)}, \x);
+
+  % Cartera de varianza minima (CMV)
+  \fill[gray!80!black] (2.1,2.6) circle (2.2pt);
+  \node[anchor=east, font=\footnotesize, gray!70!black] at (1.92,2.45) {CMV};
+
+  % Tangencia en y=5.05: x = 2.1 + 0.22*(2.45)^2 = 3.42. dx/dy = 0.44*(2.45) = 1.078 => dy/dx = 0.9276
+  % Recta: y - 5.05 = 0.9276*(x - 3.42) => en x=0, y = 1.88; en x=6.3, y = 7.72
+  \draw[very thick, kbteal] (0,1.88) -- (6.3,7.72);
+
+  % Punto rf y punto M
+  \fill[kbteal] (0,1.88) circle (2.4pt);
+  \node[left, font=\footnotesize, kbteal] at (0,1.88) {$r_f$};
+
+  \fill[red!75!black] (3.42,5.05) circle (2.6pt);
+  \draw[dashed, gray] (3.42,5.05) -- (3.42,0) node[below, font=\footnotesize, kbink] {$\sigma(R_M)$};
+  \draw[dashed, gray] (3.42,5.05) -- (0,5.05) node[left, font=\footnotesize, kbink] {$E(R_M)$};
+  \node[anchor=north west, font=\footnotesize, red!75!black, fill=white, inner sep=1.2pt] at (3.55,4.85)
+    {\textbf{$M$} (mercado)};
+
+  % Etiquetas de tramos bien separadas de M
+  \node[font=\footnotesize, kbteal, rotate=37, anchor=south] at (1.55,3.55)
+    {Préstamo ($x_1 > 0$)};
+  \node[font=\footnotesize, kbteal, rotate=37, anchor=south] at (4.95,6.65)
+    {Endeudamiento ($x_1 < 0$)};
+
+  % Etiqueta Frontera Eficiente
+  \node[anchor=west, font=\footnotesize, kbink] (fe) at (5.3,5.3) {Frontera eficiente};
+  \draw[->, kbink] (fe.west) -- (4.35,5.65);
+
+  % Ecuacion CML en esquina inferior derecha, compacta y sin acercarse al eje
+  \node[anchor=south east, font=\scriptsize, kbteal, fill=kbcream, draw=kbrule, inner sep=3.5pt]
+    at (10.4,0.45) {$\text{CML: } E(R_P) = r_f + \dfrac{E(R_M)-r_f}{\sigma(R_M)}\,\sigma(R_P)$};
+\end{tikzpicture}

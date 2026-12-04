@@ -1,0 +1,39 @@
+% Comparativa en dos paneles: MM Proposicion II vs Posicion Tradicional
+\begin{tikzpicture}[>=latex, font=\small]
+  % --- Panel izquierdo: MM sin impuestos ---
+  \begin{scope}[xshift=0cm, x=0.77cm, y=0.66cm]
+    \draw[->, thick] (0,0) -- (6.0,0) node[right, font=\footnotesize] {$D/E$};
+    \draw[->, thick] (0,0) -- (0,6.6) node[left, font=\footnotesize] {Coste (\%)};
+    \node[font=\footnotesize\bfseries, kbink] at (3.0,7.35) {Modigliani--Miller (sin impuestos)};
+
+    % rA constante
+    \draw[very thick, kbteal] (0,3.2) -- (5.4,3.2) node[right, font=\footnotesize] {$r_A$};
+    % rD constante y luego sube
+    \draw[thick, blue!70!black] (0,1.5) -- (3.4,1.5) .. controls (4.2,1.5) and (4.8,1.9) .. (5.4,2.5)
+      node[right, font=\footnotesize] {$r_D$};
+    % rE lineal y luego se aplana levemente cuando sube rD
+    \draw[very thick, kbaccent] (0,3.2) -- (3.4,5.1) .. controls (4.2,5.5) and (4.8,5.65) .. (5.4,5.75)
+      node[right, font=\footnotesize] {$r_E$};
+  \end{scope}
+
+  % --- Panel derecho: Posicion Tradicional ---
+  \begin{scope}[xshift=7.1cm, x=0.77cm, y=0.66cm]
+    \draw[->, thick] (0,0) -- (6.0,0) node[right, font=\footnotesize] {$D/E$};
+    \draw[->, thick] (0,0) -- (0,6.6) node[left, font=\footnotesize] {Coste (\%)};
+    \node[font=\footnotesize\bfseries, kbink] at (3.0,7.35) {Posición Tradicional};
+
+    % rD constante y luego crece
+    \draw[thick, blue!70!black] (0,1.5) -- (2.7,1.5) .. controls (3.6,1.55) and (4.6,2.2) .. (5.4,3.4)
+      node[right, font=\footnotesize] {$r_D$};
+    % rA en U con minimo en x=2.7
+    \draw[very thick, kbteal] (0,3.4) .. controls (1.3,2.6) and (2.1,2.45) .. (2.7,2.45)
+      .. controls (3.5,2.45) and (4.5,3.05) .. (5.4,4.15) node[right, font=\footnotesize] {$r_A$};
+    % rE crece lento al principio y se dispara despues
+    \draw[very thick, kbaccent] (0,3.4) .. controls (1.5,3.55) and (2.5,3.9) .. (3.1,4.3)
+      .. controls (3.9,5.0) and (4.7,5.7) .. (5.4,6.3) node[right, font=\footnotesize] {$r_E$};
+
+    % Optimo (D/E)*
+    \fill[red!75!black] (2.7,2.45) circle (2.2pt);
+    \draw[dashed, red!75!black] (2.7,2.45) -- (2.7,0) node[below, font=\footnotesize, red!75!black] {$(D/E)^*$};
+  \end{scope}
+\end{tikzpicture}
