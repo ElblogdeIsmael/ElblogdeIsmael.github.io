@@ -72,11 +72,13 @@ Rentabilidad contable media:
 
 $$RCM=\frac{\text{beneficio contable medio}}{\text{inversión media o inicial}}.$$
 
-Coste anual equivalente:
-
-$$CAE=\frac{VAN}{\dfrac{1-(1+r)^{-n}}{r}}.$$
-
-Para proyectos mutuamente excluyentes de distinta duración se elige el menor CAE si son costes, o el mayor si son ingresos equivalentes.
+Valor anual equivalente (VAE) y Coste anual equivalente (CAE):
+ 
+$$VAE = \frac{VAN}{a_{\overline{n}|r}} = \frac{VAN}{\dfrac{1-(1+r)^{-n}}{r}}$$
+ 
+$$CAE = \frac{VA(\text{costes})}{a_{\overline{n}|r}}$$
+ 
+Para proyectos mutuamente excluyentes de distinta duración: si se comparan costes, se elige el menor CAE; si se comparan ingresos/beneficios, se elige el mayor VAE.
 
 ## Tema 4. Flujos de caja
 
@@ -125,9 +127,21 @@ Ley de la covarianza media con $N$ títulos equiponderados:
 $$\sigma^2(R_P)=\frac{VM}{N}+CM\left(1-\frac{1}{N}\right)\xrightarrow{N\to\infty}CM.$$
 
 Beta y CAPM:
-
+ 
 $$\beta_i=\frac{\operatorname{Cov}(R_i,R_M)}{\sigma^2(R_M)},\qquad r_i=r_f+\beta_i[E(R_M)-r_f].$$
-
+ 
+Descomposición de la varianza (modelo de índice único):
+ 
+$$\sigma^2_i = \beta_i^2 \sigma^2_M + \sigma^2_\varepsilon$$
+ 
+Coeficiente de determinación ($R^2$):
+ 
+$$R^2 = \frac{\beta_i^2 \sigma^2_M}{\sigma^2_i} = \frac{\text{riesgo sistemático}}{\text{riesgo total}}$$
+ 
+Alfa de Jensen:
+ 
+$$\alpha_i = E(R_i) - [r_f + \beta_i(E(R_M) - r_f)]$$
+ 
 CML (carteras eficientes):
 
 $$E(R_P)=r_f+\frac{E(R_M)-r_f}{\sigma(R_M)}\sigma(R_P).$$
@@ -161,18 +175,30 @@ $$EC_t=C_t\left(\frac{1+r_f}{1+r}\right)^t=\alpha_tC_t,\qquad VA=\sum_{t=1}^{n}\
 Proyectos por fases: descontar la fase madura a su tasa y traer el resultado al momento inicial a la tasa de la fase de mayor riesgo. No añadir primas subjetivas a la tasa: el riesgo específico se corrige en los flujos esperados.
 
 ## Tema 7. Política de endeudamiento
-
+ 
 MM sin impuestos:
-
+ 
 $$V_L=V_U,\qquad r_E=r_A+\frac{D}{E}(r_A-r_D),\qquad \beta_E=\beta_A+\frac{D}{E}(\beta_A-\beta_D).$$
-
+ 
 El CMPC es constante e igual a $r_A$; la estructura de capital es irrelevante.
-
+ 
 MM con impuestos (deuda perpetua):
-
+ 
 $$V_L=V_U+t_cD,\qquad r_E=r_A+\frac{D}{E}(1-t_c)(r_A-r_D).$$
-
+ 
+**Convención UGR (Miles-Ezzell, usada en Tema 8):** en el CMPC y los 3 pasos se usa MM-II **sin** $t_c$ en $r_E$ ($r_E = r_A + \frac{D}{E}(r_A - r_D)$), y solo el CMPC incorpora $(1-t_c)$ en la deuda. MM con impuestos (Tema 7) incluye $(1-t_c)$ en la fórmula de $r_E$.
+ 
 Escudo fiscal anual: $t_c\,r_DD$. Su valor actual con deuda perpetua y fija es $t_cD$.
+ 
+### Política de dividendos
+ 
+Irrelevancia MM: $V_L = V_U$ (mercados perfectos).
+ 
+Modelo de Lintner (ajuste parcial):
+ 
+$$Div_t = Div_{t-1} + s \cdot (payout_{objetivo} \cdot BPA_t - Div_{t-1})$$
+ 
+donde $s$ = velocidad de ajuste (0 < $s$ < 1).
 
 Trade-off:
 
@@ -181,10 +207,14 @@ $$V_L=V_U+VA(\text{ahorros fiscales})-VA(\text{costes de insolvencia}).$$
 El óptimo se alcanza cuando el ahorro fiscal marginal iguala el aumento del valor actual de los costes de insolvencia. En dificultades financieras, los accionistas prefieren proyectos arriesgados (traslación de riesgos) y los obligacionistas proyectos seguros.
 
 ## Tema 8. CMPC después de impuestos, VAA y opciones reales
-
+ 
 CMPC después de impuestos:
-
+ 
 $$CMPC^*=r_D(1-t_c)\frac{D}{V}+r_E\frac{E}{V}\quad\left(+\ r_P\frac{P}{V}\text{ si hay preferentes}\right).$$
+ 
+Paridad put-call (opciones europeas, sin dividendos):
+ 
+$$C - P = S_0 - E e^{-r_f t}$$
 
 Método de los tres pasos cuando cambia $D/V$:
 

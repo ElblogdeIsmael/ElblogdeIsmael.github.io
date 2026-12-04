@@ -134,7 +134,7 @@
     - ( ) c) $3{,}29\%$.
     - ( ) d) $4{,}10\%$.
 
-    > Correcta: a. $f_{1,2} = (1{,}0342)^2/(1{,}0329) - 1 = 0{,}03550$, es decir, $3{,}55\%$. El forward recoge el tipo a un año pactado hoy para dentro de un año. Relación oficial, tema 3.
+    > Correcta: a. $f_{1,2} = (1{,}0342)^2/(1{,}0329) - 1 = 0{,}03550$, es decir, $3{,}55\%$. El forward recoge el tipo a un año pactado hoy para dentro de un año. Relación oficial, tema 2.
 
 1. Con $Div_1 = 5$ euros, $g = 5\%$ y $r_E = 10\%$, el precio de la acción según Gordon-Shapiro es:
 
@@ -206,7 +206,7 @@
     - ( ) c) $-6{,}40\%$.
     - ( ) d) $+0{,}32\%$.
 
-    > Correcta: b. $\Delta P/P \approx -D^* \Delta y = -6{,}4 \cdot 0{,}005 = -0{,}032$, es decir, una caída del $3{,}2\%$. La convexidad corrige al alza esta estimación cuando el movimiento es grande. Libro, tema 3.
+    > Correcta: b. $\Delta P/P \approx -D^* \Delta y = -6{,}4 \cdot 0{,}005 = -0{,}032$, es decir, una caída del $3{,}2\%$. La convexidad corrige al alza esta estimación cuando el movimiento es grande. Libro, capítulo 3 (resumen, tema 2).
 
 1. La convexidad de un bono implica que, ante variaciones grandes de los tipos:
 
@@ -215,7 +215,7 @@
     - ( ) c) El precio se mueve de forma exactamente lineal.
     - ( ) d) La convexidad solo afecta a los bonos cupón cero.
 
-    > Correcta: a. La relación precio-rentabilidad es convexa: al bajar tipos el precio sube más de lo que predice la recta de duración y al subir cae menos. Por eso la convexidad siempre favorece al bonista. Libro, tema 3.
+    > Correcta: a. La relación precio-rentabilidad es convexa: al bajar tipos el precio sube más de lo que predice la recta de duración y al subir cae menos. Por eso la convexidad siempre favorece al bonista. Libro, capítulo 3 (resumen, tema 2).
 
 1. Con $Div_1 = 5{,}18$, $P_0 = 61{,}67$ y $r_E = 16{,}80\%$, la tasa de crecimiento implícita es:
 
@@ -410,14 +410,14 @@
 
     > Correcta: a. Los costes hundidos son desembolsos pasados que no cambian con la decisión de aceptar o rechazar el proyecto, por lo que no son incrementales. Examen ordinario 2025-2026.
 
-1. ¿Por qué deben ignorarse los costes irrecuperables?
+1. Un estudio de mercado de 50.000 € pagado el año pasado para evaluar un proyecto:
 
-    - ( ) a) Porque siempre se recuperan al final del proyecto.
-    - ( ) b) Porque no afectan al beneficio contable.
-    - (x) c) Porque son desembolsos pasados que no dependen de la decisión.
-    - ( ) d) Porque la ley prohíbe incluirlos.
+    - ( ) a) Se incluye en la inversión inicial como coste irrecuperable.
+    - ( ) b) Se añade a los flujos de caja del primer año.
+    - (x) c) No se incluye en el VAN porque es un coste hundido.
+    - ( ) d) Se capitaliza y amortiza durante la vida del proyecto.
 
-    > Correcta: c. La decisión solo debe considerar flujos futuros incrementales. Lo ya gastado es irrelevante para decidir si se sigue adelante. Examen ordinario 2025-2026.
+    > Correcta: c. Los costes hundidos (irrecuperables) no son incrementales y no deben afectar a la decisión de inversión. Solo importan los flujos futuros. Examen ordinario 2025-2026.
 
 1. En el cálculo de los flujos netos de caja de un proyecto:
 
@@ -455,7 +455,7 @@
 
     > Correcta: b. Para valorar el proyecto no se restan los intereses: $FCF = BAIT(1-t) + Amort = 100 \cdot 0{,}75 + 5 = 80$. Los 10 de intereses se incorporan en la tasa de descuento. Examen tipo test T4.
 
-1. Con ventas de 1.000, coste de ventas de 300, existencias finales de 100, clientes iniciales de 200 y proveedores finales de 400 (sin impuestos), el flujo de caja operativo en términos de tesorería es:
+1. Con ventas de 1.000, coste de ventas de 300, **existencias y proveedores iniciales = 0**, existencias finales de 100, clientes iniciales de 200, clientes finales nulos y proveedores finales de 400 (sin impuestos), el flujo de caja operativo en términos de tesorería es:
 
     - (x) a) 1.200 euros.
     - ( ) b) 700 euros.
@@ -482,14 +482,14 @@
 
     > Correcta: c. Vender por encima del valor contable genera un beneficio extraordinario que aumenta la base imponible. El flujo neto es el precio de venta menos el impuesto sobre la plusvalía. Examen ordinario 2023-2024.
 
-1. Una máquina de 10.000 euros se amortiza linealmente en 5 años con valor residual fiscal de 500 y se vende al año 6 por 450, con impuesto del 35 %. El valor residual neto es:
+1. Una máquina de 12.000 euros se amortiza linealmente en 4 años con valor residual fiscal de 800 y se vende al año 5 por 900, con impuesto del 30 %. El valor residual neto es:
 
-    - (x) a) 467,50 euros.
-    - ( ) b) 450,00 euros.
-    - ( ) c) 482,50 euros.
-    - ( ) d) 500,00 euros.
+    - ( ) a) 900,00 euros.
+    - ( ) b) 930,00 euros.
+    - (x) c) 870,00 euros.
+    - ( ) d) 800,00 euros.
 
-    > Correcta: a. El valor contable al año 5 es 500; la venta por 450 produce una pérdida de 50 y un ahorro fiscal de 17,5. El residual neto es $450 + 17{,}5 = 467{,}5$. Examen tipo test T4.
+    > Correcta: c. Amortización anual = $(12.000-800)/4 = 2.800$; al final del año 4 la máquina está totalmente amortizada y su VNC es 800; venta por 900 genera plusvalía de 100; impuesto = $100 \cdot 0{,}30 = 30$; residual neto = $900 - 30 = 870$. Examen tipo test T4.
 
 1. Para que la valoración de un proyecto sea coherente con la inflación:
 
@@ -503,11 +503,11 @@
 1. En un proyecto de inversión, la inversión inicial incremental debe incluir:
 
     - ( ) a) Solo el precio de compra del activo nuevo.
-    - (x) b) El coste del activo, la variación inicial del fondo de maniobra y el coste de oportunidad de recursos propios empleados.
+    - (x) b) El coste del activo, la variación inicial del fondo de maniobra y el coste de oportunidad de **activos propios (p. ej. un terreno)**.
     - ( ) c) Los costes hundidos y los intereses.
     - ( ) d) Solo los costes variables del primer año.
 
-    > Correcta: b. La inversión inicial recoge todos los desembolsos necesarios para poner el proyecto en marcha, incluido el capital circulante y el coste de oportunidad de activos propios como un terreno. Examen tipo test T4.
+    > Correcta: b. La inversión inicial recoge todos los desembolsos necesarios para poner el proyecto en marcha, incluido el capital circulante y el coste de oportunidad de activos propios (p. ej. un terreno que se podría vender). Examen tipo test T4.
 
 1. Si una empresa utiliza una nave propia en un nuevo proyecto, el flujo de caja incremental debe:
 
@@ -581,7 +581,7 @@
     - (x) c) Es más volátil que el mercado.
     - ( ) d) No tiene riesgo sistemático.
 
-    > Correcta: c. Si $\beta > 1$, la rentabilidad del activo amplifica las variaciones del mercado. Una beta entre 0 y 1 indica menor volatilidad y beta negativa indica movimiento contrario. Examen tipo test T5.
+    > Correcta: c. Si $\beta > 1$, la rentabilidad del activo amplifica las variaciones del mercado. Una beta entre 0 y 1 indica **menor sensibilidad al mercado (riesgo sistemático)** y beta negativa indica movimiento contrario. Examen tipo test T5.
 
 1. Una beta igual a 0 indica que el activo:
 
@@ -662,7 +662,7 @@
     - ( ) c) Su rentabilidad es mayor y su riesgo menor que los de S.
     - ( ) d) Su rentabilidad y riesgo son menores que los de S.
 
-    > Correcta: b. Para invertir más que su riqueza en S, el inversor pide prestado al tipo libre de riesgo; por eso tanto la rentabilidad esperada como el riesgo son mayores que los de S. Examen ordinario 2023-2024.
+    > Correcta: b. Para invertir más que su riqueza en S, el inversor pide prestado al tipo libre de riesgo; por eso **si $E(R_M) > r_f$** tanto la rentabilidad esperada como el riesgo son mayores que los de S. Examen ordinario 2023-2024.
 
 1. La CML y la SML se diferencian en que:
 
@@ -711,14 +711,14 @@
 
     > Correcta: c. Si el riesgo económico o financiero del proyecto difiere, hay que estimar la rentabilidad exigida a activos comparables, desapalancando y reapalancando betas si hace falta. Examen tipo test T6.
 
-1. La empresa Lauson se financia solo con recursos propios, con $r_E = 14\%$. Pasa a un 45 % de deuda al 9,5 % y un 55 % de capital propio, con impuesto del 25 %. El CMPC después de impuestos será aproximadamente:
+1. La empresa Lauson se financia solo con recursos propios, con $r_E = 14\%$. Pasa a un 45 % de deuda al 9,5 % y un 55 % de capital propio, con impuesto del 25 %. **Según la convención UGR (Miles-Ezzell: MM-II sin impuestos para $r_E$ y CMPC con $t_c$)**, el CMPC después de impuestos será aproximadamente:
 
     - ( ) a) 14,00 %.
     - (x) b) 12,93 %.
     - ( ) c) 17,68 %.
     - ( ) d) 11,25 %.
 
-    > Correcta: b. Sin impuestos en la proposición II, $r_E = 14\% + (45/55)(14\% - 9{,}5\%) = 17{,}68\%$. Entonces $CMPC = 0{,}45\cdot 9{,}5\%\cdot 0{,}75 + 0{,}55\cdot 17{,}68\% = 3{,}21\% + 9{,}72\% = 12{,}93\%$. Examen ordinario 2023-2024.
+    > Correcta: b. Sin impuestos en la proposición II (Miles-Ezzell/UGR), $r_E = 14\% + (45/55)(14\% - 9{,}5\%) = 17{,}68\%$. Entonces $CMPC = 0{,}45\cdot 9{,}5\%\cdot 0{,}75 + 0{,}55\cdot 17{,}68\% = 3{,}21\% + 9{,}72\% = 12{,}93\%$. Examen ordinario 2023-2024.
 
 1. El equivalente cierto de un flujo $C_t$ se calcula como:
 
@@ -772,7 +772,7 @@
     - ( ) c) Disminuye al aumentar la tasa de reparto.
     - ( ) d) Es mayor cuanto menor es la beta.
 
-    > Correcta: a. $r_E = Div_1/P_0 + g$: a igualdad del resto, una mayor $g$ eleva la rentabilidad exigida (o, visto al revés, un mayor crecimiento permite un precio mayor para la misma rentabilidad). Examen ordinario 2023-2024.
+    > Correcta: a. $r_E = Div_1/P_0 + g$: a igualdad del resto ($Div_1/P_0$ constante), una mayor $g$ eleva directamente la rentabilidad exigida $r_E$. Equivalentemente, para una $r_E$ dada, un mayor $g$ permite un precio $P_0$ mayor. Examen ordinario 2023-2024.
 
 1. Si una empresa tiene un CMPC del 12 % y evalúa un proyecto de riesgo inferior al promedio, debería:
 
@@ -864,7 +864,7 @@
     - ( ) c) El coste del capital propio es constante.
     - ( ) d) La deuda no tiene riesgo.
 
-    > Correcta: a. MM asume que la deuda es libre de riesgo o que su tipo no cambia con el apalancamiento; por eso todo el aumento de riesgo se refleja en $r_E$. Examen tipo test T7.
+    > Correcta: a. MM asume que la deuda es libre de riesgo (sin riesgo de impago) o que su tipo no cambia con el apalancamiento; por eso todo el aumento de riesgo se refleja en $r_E$. **En el modelo sin riesgo de impago, $r_D$ se mantiene constante.** Examen tipo test T7.
 
 1. Sin impuestos, el CMPC de una empresa:
 
@@ -920,14 +920,14 @@
 
     > Correcta: a. Por el efecto señalización, los directivos usan el dividendo para comunicar expectativas favorables; por eso el mercado suele reaccionar al alza. Examen tipo test T7.
 
-1. Sobre las conclusiones de Lintner, indique la respuesta falsa:
+1. Sobre las conclusiones de Lintner, indique la respuesta **verdadera**:
 
-    - ( ) a) Las empresas dan más importancia a las variaciones relativas que a los niveles absolutos.
-    - ( ) b) No suben el dividendo si el aumento de beneficios se considera transitorio.
-    - ( ) c) Suelen fijar ratios de reparto objetivo a largo plazo.
-    - (x) d) Ninguna de las anteriores es falsa.
+    - (x) a) Las empresas dan más importancia a las variaciones relativas que a los niveles absolutos.
+    - ( ) b) Suben el dividendo aunque el aumento de beneficios se considere transitorio.
+    - ( ) c) No suelen fijar ratios de reparto objetivo a largo plazo.
+    - ( ) d) El dividendo se ajusta inmediatamente al beneficio de cada año.
 
-    > Correcta: d. Las tres afirmaciones a), b) y c) son correctas según Lintner, luego la falsa es la que dice que ninguna lo es. Examen ordinario 2024-2025.
+    > Correcta: a. Según Lintner, las empresas suavizan el dividendo: fijan un objetivo a largo plazo, solo cambian el dividendo si el cambio de beneficios se percibe como permanente, y reaccionan a variaciones relativas, no a niveles absolutos. Las opciones b), c) y d) son falsas. Examen ordinario 2024-2025.
 
 <!-- Tema 8 · CMPC, VAA y opciones reales -->
 
@@ -1093,14 +1093,14 @@
 
     > Correcta: b. Los intereses son $r_D D$ y la deducción fiscal es $t_c$ veces esos intereses. Si la deuda es perpetua, su valor actual a $r_D$ es $t_c D$. Examen tipo test T8.
 
-1. Si una empresa tiene $V_U = 500$, $t_c = 25\%$ y $D = 200$ en un contexto MM con impuestos, su valor es:
+1. Si una empresa tiene $V_U = 800$, $t_c = 30\%$ y $D = 300$ en un contexto MM con impuestos, su valor es:
 
-    - ( ) a) 500.
-    - ( ) b) 525.
-    - (x) c) 550.
-    - ( ) d) 600.
+    - ( ) a) 800.
+    - ( ) b) 860.
+    - (x) c) 890.
+    - ( ) d) 950.
 
-    > Correcta: c. $V_L = V_U + t_c D = 500 + 0{,}25\cdot 200 = 550$. El escudo fiscal añade 50 de valor. Examen tipo test T8.
+    > Correcta: c. $V_L = V_U + t_c D = 800 + 0{,}30\cdot 300 = 890$. El escudo fiscal añade 90 de valor. Examen tipo test T8.
 
 1. Al valorar un proyecto con VAA, la comisión de apertura del préstamo:
 

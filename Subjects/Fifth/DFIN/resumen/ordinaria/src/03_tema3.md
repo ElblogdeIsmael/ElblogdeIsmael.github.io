@@ -45,8 +45,8 @@ Para un proyecto **simple** (desembolso inicial y después todo cobros) evaluado
 \end{figure}
 
 
-## Defectos de la TIR (los cuatro de las diapositivas)
-
+## Defectos de la TIR (los cinco del libro, cap. 4)
+ 
 **1. Préstamo frente a inversión.** Para que la TIR funcione, el VAN tiene que **aumentar al disminuir la tasa de descuento**.
 
 | | Proyecto A | Proyecto B |
@@ -65,7 +65,7 @@ A es una **financiación**: quien se endeuda quiere hacerlo a la tasa **más baj
 \end{figure}
 
 
-**2. Múltiples cambios de signo.** Con los flujos $-22, 15, 15, 15, 15, -40$ hay dos cambios de signo y **dos TIR**: aproximadamente **5,6 % y 27,8 %**, calculadas resolviendo el polinomio. El VAN solo es positivo entre ambas. La TIR **no tiene sentido económico**. Por la regla de Descartes, puede haber tantas TIR como cambios de signo, o ninguna.
+**2. Múltiples cambios de signo.** Con los flujos $-22, 15, 15, 15, 15, -40$ hay dos cambios de signo y **dos TIR**: aproximadamente **5,6 % y 27,8 %**, calculadas resolviendo el polinomio. El VAN solo es positivo entre ambas. La TIR **no tiene sentido económico**. Por la regla de Descartes, el número de TIR positivas reales es igual al número de cambios de signo o menor en un número par.
 
 \begin{figure}[H]
 \centering
@@ -95,6 +95,8 @@ La TIR prefiere A, pero el VAN prefiere B. Los perfiles del VAN se cruzan en la 
 
 **4. Proyectos mutuamente excluyentes con desembolsos distintos (escala).** La TIR es un porcentaje y no mide euros. Ejemplo: $-10 \to +25$ (TIR 150 %) frente a $-100.000 \to +140.000$ (TIR 40 %). Al 10 %, el VAN del primero es 12,73 € y el del segundo 27.272,73 €.
 
+**5. No existencia de TIR real / ETTI no plana.** Cuando la estructura temporal de tipos de interés (ETTI) no es plana, no hay una única TIR que descuente todos los flujos; el concepto de TIR única pierde sentido y debe usarse la ETTI directamente (valoración por tipos spot). También puede ocurrir que el polinomio de la TIR no tenga raíces reales (ninguna TIR real).
+
 **Cómo salvar la TIR con excluyentes:** se calcula la **TIR incremental** del proyecto grande menos el pequeño. Si $TIR_\Delta > r$, compensa el incremento y se elige el grande. Equivale a comprobar si $VAN(B-A) > 0$; **es más rápido calcular los dos VAN**.
 
 **Otro defecto conceptual:** la TIR supone que los flujos intermedios se **reinvierten a la propia TIR**; el VAN supone que se reinvierten a $r$, que es lo coherente con el mercado. Una forma de corregirlo es la **TIR modificada (TIRM)**: se capitalizan los flujos positivos al año $n$ con la tasa de reinversión $r$ y se resuelve:
@@ -121,6 +123,6 @@ Las diapositivas recogen tres decisiones de este tipo:
 
 > «En cualquier circunstancia VAN y TIR llevan a la misma decisión»: **falso**. Solo coinciden en proyectos simples y aislados.
 
-> «El plazo de recuperación descontado tiene en cuenta todos los flujos del proyecto»: **falso**. Ignora los posteriores al plazo.
+> «El plazo de recuperación descontado **ignora los flujos posteriores al plazo de recuperación**»: **verdadero**. Aunque descuenta los flujos, sigue sin considerar los que ocurren después del payback.
 
 > Si en un proyecto de financiación (cobro inicial) la TIR es mayor que $r$, **se rechaza**.

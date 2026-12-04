@@ -93,14 +93,38 @@ Datos: presupuesto 12.000 €, $r = 4\,\text{\%}$. Se invierten 4.000 € en act
 - **Comprobación:** sin invertir podría consumir $12.000 \times 1{,}04 = 12.480$ en $t=1$. Invirtiendo, consume $6.240 + 8.000 \times 1{,}04 = 14.560$, que son $2.080$ más.
 
 ## Valoración de obligaciones
-
+ 
 Una **obligación** es un título de deuda de renta fija, sometido a **riesgo de tipo de interés** y **riesgo de insolvencia** del emisor. Sus elementos:
-
+ 
 - **Cupón:** el pago periódico de intereses.
 - **Valor nominal (VN):** el principal, que se devuelve al vencimiento.
 - **Tipo del cupón:** el cupón expresado como fracción del nominal.
-
+ 
 $$VA = \frac{C}{(1+r)} + \frac{C}{(1+r)^2} + \cdots + \frac{C + VN}{(1+r)^n} = C \cdot a_{\overline{n}|r} + \frac{VN}{(1+r)^n}, \qquad a_{\overline{n}|r} = \frac{1-(1+r)^{-n}}{r}$$
+ 
+### Estructura Temporal de Tipos de Interés (ETTI), tipos forward, duración y convexidad
+ 
+**ETTI (curva spot):** relación entre el vencimiento $t$ y la rentabilidad al vencimiento $r_t$ de bonos cupón cero (o *strips*). Permite valorar cada flujo a su tipo spot:
+ 
+$$P_0 = \sum_{t=1}^{T} \frac{FC_t}{(1+r_t)^t}$$
+ 
+**Tipos forward (implícitos):** tipo a un periodo pactado hoy para dentro de $t-1$ periodos:
+ 
+$$f_{t-1,t} = \frac{(1+r_t)^t}{(1+r_{t-1})^{t-1}} - 1$$
+ 
+**Duración de Macaulay:** vida media ponderada por los valores actuales de los flujos:
+ 
+$$D = \frac{\sum_{t=1}^{T} t \frac{FC_t}{(1+y)^t}}{P_0}$$
+ 
+**Duración modificada:** sensibilidad del precio ante cambios en la rentabilidad $y$:
+ 
+$$D^* = \frac{D}{1+y}$$
+ 
+**Convexidad:** corrige la estimación lineal de la duración modificada para variaciones grandes de $y$:
+ 
+$$C_{vex} = \frac{1}{P_0(1+y)^2} \sum_{t=1}^{T} t(t+1) \frac{FC_t}{(1+y)^t}$$
+ 
+$$\frac{\Delta P}{P} \approx -D^* \Delta y + \frac{1}{2} C_{vex} (\Delta y)^2$$
 
 **Precio frente a nominal:**
 

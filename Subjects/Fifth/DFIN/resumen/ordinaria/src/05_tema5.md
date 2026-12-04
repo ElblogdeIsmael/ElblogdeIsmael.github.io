@@ -155,7 +155,7 @@ La nueva cartera domina en sentido estricto a la inicial: ofrece **mayor rentabi
 
 Mínimo riesgo:
 $$x_1^{\min} = \frac{9 - (-4{,}5)}{25 + 9 - 2(-4{,}5)} = \frac{13{,}5}{43} = \mathbf{31{,}40\,\text{\%}}, \qquad x_2^{\min} = \mathbf{68{,}60\,\text{\%}}$$
-con $E(R_{\min}) = 0{,}314(12) + 0{,}686(10) = \mathbf{10{,}63\,\text{\%}}$ y $\sigma_{\min} = \mathbf{2{,}17\,\text{\%}}$.
+con $E(R_{\min}) = 0{,}314(12) + 0{,}686(10) = \mathbf{10{,}63\,\text{\%}}$ y $\sigma_{\min} = \mathbf{2{,}18\,\text{\%}}$.
 
 ### Carteras mixtas, Teorema de Separación de Tobin y CML
 
@@ -224,7 +224,7 @@ En equilibrio, todo inversor mantiene una cartera bien diversificada. Como el ri
 
 $$\text{SML:} \quad r_i = E(R_i) = r_f + \beta_i\,[E(R_M) - r_f]$$
 
-Es clave distinguir CML frente a SML:
+Conviene distinguir CML frente a SML:
 
 | Característica | CML (Línea del Mercado de Capitales) | SML (Línea del Mercado de Títulos) |
 | :--- | :--- | :--- |
@@ -261,6 +261,14 @@ Sustituyendo en A: $r_f = 7\,\text{\%} - 0{,}5(8\,\text{\%}) = 3\,\text{\%}$, lu
 2. $r = 7\,\text{\%} + 1{,}25(8\,\text{\%}) = \mathbf{17\,\text{\%}}$.
 3. $11\,\text{\%} = 7\,\text{\%} + \beta(8\,\text{\%}) \implies \beta = 4/8 = \mathbf{0{,}5}$.
 4. Para $\beta = 1{,}5$, el CAPM exige $7\,\text{\%} + 1{,}5(8\,\text{\%}) = 19\,\text{\%}$. Como el proyecto rinde el $20\,\text{\%} > 19\,\text{\%}$, su **$\text{VAN} > 0$** (opción d).
+
+### Modelo de mercado: riesgo sistemático, $R^2$ y alfa de Jensen
+
+$$\sigma^2_i = \beta_i^2 \sigma^2_M + \sigma^2_\varepsilon \qquad R^2 = \frac{\beta_i^2 \sigma^2_M}{\sigma^2_i} = \frac{\text{riesgo sistemático}}{\text{riesgo total}}$$
+
+$$\alpha_i = E(R_i) - [r_f + \beta_i(E(R_M) - r_f)]$$
+
+El primer sumando es el riesgo sistemático (no diversificable) y $\sigma^2_\varepsilon$ el específico. Un alfa positivo indica que el título rinde más de lo que exige el CAPM para su beta.
 
 ### Inconvenientes empíricos y teóricos del CAPM
 

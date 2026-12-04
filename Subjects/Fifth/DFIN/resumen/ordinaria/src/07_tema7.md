@@ -14,7 +14,7 @@ Introducir deuda en el pasivo altera la sensibilidad del beneficio por acción (
 
 $$\text{ROE} = r_A + \frac{D}{E}(r_A - r_D)$$
 
-donde $r_A = \text{BAIT}/(D+E)$ es la rentabilidad económica de los activos y $r_D$ el coste de la deuda. Cuando $r_A > r_D$, el endeudamiento **multiplica** el $\text{BPA}$ y la $\text{ROE}$; cuando $r_A < r_D$, los hunde por debajo de los de una empresa sin deuda. El punto de indiferencia en $\text{BPA}$ entre dos estructuras de capital se alcanza exactamente cuando $\text{BAIT}/V = r_D$.
+donde $r_A = \text{BAIT}/(D+E)$ es la rentabilidad económica de los activos y $r_D$ el coste de la deuda. Cuando $r_A > r_D$, el endeudamiento **multiplica** el $\text{BPA}$ y la $\text{ROE}$; cuando $r_A < r_D$, los hunde por debajo de los de una empresa sin deuda. El **punto de indiferencia en $\text{BPA}$ entre una estructura con deuda y otra sin deuda** se alcanza exactamente cuando $\text{BAIT}/V = r_D$ (es decir, cuando la rentabilidad económica $r_A$ iguala al coste de la deuda $r_D$).
 
 El error intuitivo consiste en creer que, como la deuda aumenta el $\text{BPA}$ esperado cuando la economía va bien, el precio de la acción debería subir. Modigliani y Miller demostraron que en mercados perfectos ese efecto es un espejismo.
 
@@ -38,7 +38,7 @@ La demostración de clase se apoya en la **ley de conservación del valor** y en
 2. **Inversor arriesgado (prefiere la empresa $L$ endeudada):** compra una fracción $\alpha$ de las acciones de $L$, invirtiendo $\alpha E_L = \alpha(V_L - D_L)$ para percibir $\alpha(\text{BAIT} - r_D D_L)$.
    *Réplica sobre $U$ (apalancamiento casero):* compra $\alpha$ de las acciones de $U$ y se endeuda personalmente por $\alpha D_L$ al tipo $r_D$. Su desembolso neto propio es $\alpha V_U - \alpha D_L$ y su flujo neto es $\alpha\,\text{BAIT} - r_D(\alpha D_L) = \alpha(\text{BAIT} - r_D D_L)$. Al generar exactamente el mismo resultado futuro, $\alpha(V_L - D_L) = \alpha(V_U - D_L)$, luego **$V_L = V_U$**.
 
-La conclusión práctica para el director financiero es contundente: la empresa no crea valor endeudándose porque cualquier accionista puede replicar o deshacer el apalancamiento por su cuenta en el mercado financiero.
+La conclusión práctica para el director financiero es clara: la empresa no crea valor endeudándose porque cualquier accionista puede replicar o deshacer el apalancamiento por su cuenta en el mercado financiero.
 
 \begin{ejercicio}[Problema 52 de la relación oficial: Modigliani S.A. y Miller S.A.]
 Modigliani S.A. y Miller S.A. son idénticas salvo en su pasivo y operan en un mercado perfecto sin impuestos. Ambas esperan ganar 150 \euro{} en boom económico (50 \%) y 50 \euro{} en crisis (50 \%). Modigliani S.A. no tiene deuda y sus acciones valen $E_{\text{Mo}} = 500$ \euro. Miller S.A. tiene 400 \euro{} de deuda libre de riesgo al 10 \% (intereses anuales de 40 \euro). Se pide: (a) valor del capital propio de Miller S.A.; (b) si inviertes 20 \euro{} en acciones de Modigliani S.A., qué inversión alternativa en Miller S.A. replica exactamente tus pagos en boom y crisis.
@@ -148,16 +148,50 @@ Frente al *Trade-Off*, Myers (1984) propuso la **Teoría de la Jerarquía Financ
 
 Esta teoría explica por qué muchas empresas muy rentables mantienen poca deuda: generan caja suficiente para financiar su crecimiento sin acudir al exterior.
 
-\begin{ejercicio}[Problema 55 de la relación oficial: juego de traslación de riesgos]
-Una empresa presenta en valor contable Activo $= 150$ (circulante 50, fijo 100) frente a Deuda $= 100$ y Capital propio $= 50$; y en valor de mercado Activo $= 75$ (circulante 50, fijo 25) frente a Deuda $= 50$ y Capital propio $= 25$. La deuda vence en un año (nominal 100 \euro). El director financiero decide emprender un proyecto muy arriesgado que cuesta caja circulante hoy y dentro de un año dará 20 \euro{} (5 \%) o 10 \euro{} (95 \%), con $VAN = -12$ \euro. Dictamina a quién favorece o perjudica esta decisión.
+## 7.5. Política de dividendos
+
+### Irrelevancia de Modigliani y Miller (mercados perfectos)
+
+En mercados perfectos (sin impuestos, costes de transacción, asimetría de información ni costes de agencia), la política de dividendos **no afecta al valor de la empresa**:
+
+$$V_L = V_U$$
+
+Lo que la empresa no reparte se reinvierte y sube el precio de la acción; lo que reparte cae el precio en la misma cantidad. El accionista puede crear su "dividendo casero" vendiendo acciones si la empresa no reparte, o comprando más si reparte demasiado.
+
+### Efecto señalización (*signaling*)
+
+En mercados con asimetría de información, los directivos conocen mejor las perspectivas que el mercado. Un **aumento inesperado del dividendo** se interpreta como **señal de confianza** en beneficios futuros (los directivos no subirían el dividendo si esperan caer). Por el contrario, una **reducción** suele verse como señal negativa. Esto explica por qué las empresas suavizan el dividendo y el mercado reacciona a los anuncios.
+
+### Modelo de Lintner (ajuste parcial)
+
+Las empresas tienen un **ratio de reparto objetivo** a largo plazo pero ajustan el dividendo gradualmente:
+
+$$Div_t = Div_{t-1} + s \cdot (payout_{objetivo} \cdot BPA_t - Div_{t-1})$$
+
+donde $s$ (0 < $s$ < 1) es la **velocidad de ajuste**. Implica:
+- Las empresas suavizan el dividendo (no siguen el beneficio año a año).
+- Solo suben el dividendo si el aumento de beneficios se percibe como **permanente**.
+- Dan más importancia a la **variación relativa** que al nivel absoluto.
+
+La fórmula de Lintner en forma de tasa de crecimiento del dividendo:
+
+$$g_{Div} = s \cdot (payout_{objetivo} \cdot \frac{BPA_t}{Div_{t-1}} - 1)$$
+
+\begin{ejercicio}[Problema 55 de la relación oficial: juego de traslación de riesgos (risk shifting)]
+Una empresa presenta en valor contable: Activo $= 150$ (circulante 50, fijo 100), Deuda $= 100$, Capital propio $= 50$. En valor de mercado: Activo $= 75$ (circulante 50, fijo 25), Deuda $= 50$, Capital propio $= 25$. La deuda vence en un año (nominal 100 \euro). El director financiero decide emprender un proyecto muy arriesgado que cuesta caja circulante hoy y dentro de un año dará 20 \euro{} (probabilidad 5 \%) o 10 \euro{} (probabilidad 95 \%), con $VAN = -12$ \euro. Dictamina a quién favorece o perjudica esta decisión.
 \end{ejercicio}
 
 **Resolución.**
 
-Dado que el nominal adeudado al vencimiento es 100 \euro{} (y el valor de mercado total hoy apenas llega a 75 \euro), la empresa está en insolvencia técnica. Un proyecto con $VAN = -12$ \euro{} **destruye riqueza total** de la empresa ($V$ baja en 12 \euro).
+1. **Situación inicial:** La empresa está en **insolvencia técnica** (valor de mercado de activos 75 \euro $<$ nominal de deuda 100 \euro). Los obligacionistas son los verdaderos dueños residuales; los accionarios tienen una opción *call* sobre los activos con precio de ejercicio 100 \euro.
 
-- Con ese flujo futuro casi seguro de apenas 10 \euro{} (95 \%) o 20 \euro{} (5 \%) y un VAN de $-12$ \euro, los obligacionistas pierden valor de garantía sobre la tesorería gastada hoy, y la probabilidad de cobrar los 100 \euro{} de deuda al vencimiento sigue comprometida.
-- En el enunciado del Problema 55 de la relación oficial, la respuesta **c** resume el caso clásico de traslado de riesgo (beneficia a los accionistas frente a los obligacionistas al apostar con la caja cuando la deuda vence al año y hay riesgo de impago), aunque conviene advertir que con un flujo máximo de 20 \euro{} ni siquiera basta para superar el umbral de 100 \euro{} de la deuda si no se suma al resto de activos, lo que confirma que el proyecto nunca es óptimo para el conjunto de la empresa ($VAN = -12 < 0$).
+2. **Efecto del proyecto:** El proyecto tiene $VAN = -12$ \euro $\Rightarrow$ **destruye valor total** de la empresa ($V$ baja de 75 a 63 \euro). El flujo esperado es $0,05 \times 20 + 0,95 \times 10 = 10,5$ \euro, muy por debajo del nominal de la deuda (100 \euro).
+
+3. **Traslación de riesgos (asset substitution):** 
+   - **Accionistas:** se benefician. El proyecto les da una pequeña probabilidad (5 %) de un resultado alto que se quedan ellos (su opción *call* gana valor por la mayor volatilidad), mientras que en el caso malo (95 %) la pérdida recae sobre los obligacionistas, cuya garantía se reduce.
+   - **Obligacionistas:** perjudicados. Su valor de garantía disminuye porque la empresa gasta caja hoy en un proyecto de VAN negativo que aumenta la volatilidad de los activos sin compensar con mayor valor esperado.
+
+**Conclusión:** El proyecto **favorece a los accionistas y perjudica a los obligacionistas**. Es el caso clásico de *risk shifting* o traslación de riesgos: en situación de insolvencia, los accionarios incentivan proyectos arriesgados (incluso con VAN negativo) porque ganan en el escenario favorable y la pérdida la asumen los acreedores. La empresa nunca debería aceptarlo ($VAN < 0$ destruye valor total).
 
 ## Trampas de test del Tema 7
 
