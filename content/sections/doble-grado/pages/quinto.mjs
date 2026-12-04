@@ -58,6 +58,21 @@ export default {
                   kind: "PDF",
                 },
                 {
+                  name: "Resumen (Temas 1–9)",
+                  href: "/Subjects/Fifth/FIS/resumen/build/FIS_Resumen.pdf",
+                  kind: "PDF",
+                },
+                {
+                  name: "Hoja de ruta del código",
+                  href: "/Subjects/Fifth/FIS/resumen/build/FIS_Hoja_Ruta_Codigo.pdf",
+                  kind: "PDF",
+                },
+                {
+                  name: "Test de la ordinaria (90 preguntas)",
+                  href: "/Subjects/Fifth/FIS/test/test-ordinaria.html",
+                  kind: "HTML",
+                },
+                {
                   name: "Cuestiones T1 y supuestos prácticos de IRPF (1–28)",
                   href: "/Subjects/Fifth/FIS/casos/build/FIS_Casos.pdf",
                   kind: "PDF",
@@ -122,6 +137,21 @@ export default {
                   name: "Actividades prácticas y casos de debate",
                   href: "/Subjects/Fifth/DE-1/casos/build/DE-1_Casos.pdf",
                   kind: "PDF",
+                },
+                {
+                  name: "Libro de teoría (Temas 1–7)",
+                  href: "/Subjects/Fifth/DE-1/libro/build/DE-1_Libro.pdf",
+                  kind: "PDF",
+                },
+                {
+                  name: "Resumen (Temas 1–7)",
+                  href: "/Subjects/Fifth/DE-1/resumen/build/DE-1_Resumen.pdf",
+                  kind: "PDF",
+                },
+                {
+                  name: "Test de la ordinaria (94 preguntas)",
+                  href: "/Subjects/Fifth/DE-1/test/test-ordinaria.html",
+                  kind: "HTML",
                 },
                 {
                   name: "Hackathon Puleva Health",
@@ -258,6 +288,21 @@ export default {
                   href: "/Subjects/Fifth/DFIN/resumen/parcial2/build/DFIN_Parcial2.pdf",
                   kind: "PDF",
                 },
+                {
+                  name: "Formulario",
+                  href: "/Subjects/Fifth/DFIN/resumen/formulario2/build/DFIN_Formulario_Parcial2.pdf",
+                  kind: "PDF",
+                },
+                {
+                  name: "Problemas de examen resueltos",
+                  href: "/Subjects/Fifth/DFIN/casos/parcial2/build/DFIN_Casos_Parcial2.pdf",
+                  kind: "PDF",
+                },
+                {
+                  name: "Test de autoevaluación (55 preguntas)",
+                  href: "/Subjects/Fifth/DFIN/test/test-parcial2.html",
+                  kind: "HTML",
+                },
               ],
             },
           ],
@@ -308,6 +353,11 @@ export default {
                   href: "/Subjects/Fifth/PL/casos/build/PL_Casos.pdf",
                   kind: "PDF",
                 },
+                {
+                  name: "Test de teoría, segunda parte (40 preguntas)",
+                  href: "/Subjects/Fifth/PL/test/test-teoria-p2.html",
+                  kind: "HTML",
+                },
               ],
             },
           ],
@@ -327,6 +377,16 @@ export default {
                   name: "Libro de teoría (Temas 1–2)",
                   href: "/Subjects/Fifth/VC/libro/build/VC_Libro.pdf",
                   kind: "PDF",
+                },
+                {
+                  name: "Resumen de teoría",
+                  href: "/Subjects/Fifth/VC/resumen/build/VC_Resumen.pdf",
+                  kind: "PDF",
+                },
+                {
+                  name: "Test de teoría (90 preguntas)",
+                  href: "/Subjects/Fifth/VC/test/test-teoria.html",
+                  kind: "HTML",
                 },
                 {
                   name: "Cuestiones y problemas resueltos (Temas 2–3)",
