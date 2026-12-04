@@ -2,7 +2,7 @@
 subject: "Procesadores de Lenguajes"
 tema: elegantbook
 type: info
-about: "Manual de Teoría — Temas 1 al 6"
+about: "Manual de Teoría, Temas 1 al 12"
 header-includes: |
   \usepackage{pdflscape}
   \usepackage{multicol}

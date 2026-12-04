@@ -1,0 +1,164 @@
+% Lámina apaisada en 3 columnas para la hoja esquemática de la segunda parte (Temas 7-12)
+\newgeometry{margin=0.85cm}
+\begin{landscape}
+\thispagestyle{empty}
+\begingroup
+\fontsize{8.1pt}{9.5pt}\selectfont
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{1.4pt}
+\setlength{\columnsep}{0.4cm}
+\setlength{\columnseprule}{0.35pt}
+\setlength{\tabcolsep}{2.4pt}
+\renewcommand{\arraystretch}{1.05}
+\setlength{\abovedisplayskip}{3pt}
+\setlength{\belowdisplayskip}{3pt}
+\setlength{\abovedisplayshortskip}{2pt}
+\setlength{\belowdisplayshortskip}{2pt}
+\let\olditemize\itemize
+\def\itemize{\olditemize\setlength{\itemsep}{0.5pt}\setlength{\parskip}{0pt}\setlength{\topsep}{1.5pt}\setlength{\partopsep}{0pt}}
+\let\oldenumerate\enumerate
+\def\enumerate{\oldenumerate\setlength{\itemsep}{0.5pt}\setlength{\parskip}{0pt}\setlength{\topsep}{1.5pt}\setlength{\partopsep}{0pt}}
+\newcommand{\hsecB}[1]{\par\vspace{4pt}\noindent{\fontsize{9.3pt}{11pt}\bfseries #1}\par\vspace{2pt}}
+\makeatletter
+\renewcommand{\subsection}{\@ifstar\hsecB\hsecB}
+\makeatother
+
+\begin{center}
+{\large\bfseries Procesadores de Lenguajes · Hoja Esquemática Segunda Parte (Temas 7 y 8)}\\[1pt]
+{\scriptsize Análisis semántico, Tabla de Símbolos, gramáticas atribuidas, YACC, código de tres direcciones y Código P.}
+\end{center}
+\vspace{-4pt}
+
+\begin{multicols*}{3}
+
+\subsection*{1. Tabla de Símbolos (Tema 7)}
+\textbf{Rasgos:} volátil y dinámica; simplifica el sintáctico y asiste al semántico y generación de código.\\
+\textbf{Operaciones:} \texttt{CREAR}, \texttt{INSERTAR}, \texttt{CONSULTAR}, \texttt{MODIFICAR}, \texttt{CREAR SUBTABLAS}.
+\begin{itemize}
+\item Declaración explícita: declaraciones solo \texttt{INSERTAR}; referencias solo \texttt{CONSULTAR}.
+\item Declaración implícita: \texttt{CONSULTAR}; si no está, \texttt{INSERTAR}.
+\end{itemize}
+\textbf{Campos:} nombre (formato fijo o variable: puntero \emph{Inicio} + \emph{Longitud} al área auxiliar), dirección (consecutiva sin bloques; par \emph{bloque + dir.} con bloques), tipo, num.\ dim./parám., lista cruzada de referencias, puntero de orden.\\
+\textbf{Organización:} sin bloques $\to$ lista desordenada u ordenada (árbol binario, hash con encadenamiento); con bloques $\to$ pila de subtablas con \texttt{Set} (marca inicio) y \texttt{Reset} (desapila hasta marca).
+
+\subsection*{2. Gramáticas con atributos (Tema 7)}
+\begin{itemize}
+\item \textbf{Sintetizado:} en parte izq.\ ($A$); calculado desde hijos ($\alpha$).
+\item \textbf{Heredado:} en parte der.\ ($\alpha$); depende del padre $A$ o hermanos a su izquierda.
+\item \textbf{S-atribuida:} solo sintetizados; evaluación directa al reducir en ascendente LR.
+\item \textbf{L-atribuida:} en $A\to X_1\cdots X_n$, heredados de $X_j$ solo dependen de $X_1\cdots X_{j-1}$ y de $A$. Toda L-atribuida se evalúa en ascendente.
+\end{itemize}
+\textbf{Esquemas de traducción:} (1) sintetizado de $A$ al final o tras sus dependencias; (2) prohibido leer sintetizados a la derecha de la acción; (3) heredado de $X_j$ se calcula antes de $X_j$.
+
+\columnbreak
+
+\subsection*{3. Tipos y equivalencia (Tema 7)}
+\textbf{Comprobaciones:} estáticas (compilación: tipo, unicidad, relación de nombres) y dinámicas (ejecución).\\
+\textbf{Constructores:} \texttt{array(I,T)}, producto $T_1\times T_2$, \texttt{record}, \texttt{pointer(T)}, función $D\to R$.\\
+\textbf{Representación:} GDA de tipos (comparte hojas) o mapa de bits de Ritchie (\texttt{0000} bool, \texttt{0001} char, \texttt{0010} int, \texttt{0011} real; prefijos \texttt{01} pointer, \texttt{10} array, \texttt{11} freturn).\\
+\textbf{Equivalencia:}
+\begin{itemize}
+\item \textbf{Estructural:} mismo tipo básico o mismos constructores sobre subtipos equivalentes (sustituyendo nombres por sus definiciones). Algoritmo \texttt{equivest(s,t)}.
+\item \textbf{De nombre:} idéntico identificador de tipo (\texttt{type A = ...; type B = ...} son distintos).
+\end{itemize}
+
+\subsection*{4. Acciones en YACC / BYACC (Tema 7)}
+\textbf{Seudovariables:} \texttt{\$\$} (parte izq.), \texttt{\$n} (símbolo $n$-ésimo), \texttt{\$0}, \texttt{\$-1} (contexto izquierdo en pila).\\
+\textbf{Acciones intercaladas:} \texttt{A : B \{a1\} C \{a2\}} crea \texttt{\$\$1 : \{a1\}} desplazando índices (\texttt{C} pasa a \texttt{\$3}). Riesgos: nuevos conflictos d/r o r/r por $\varepsilon$, sin acceso a sintetizados a la derecha y dependencia temporal si falla el resto de la regla.\\
+\textbf{Tipos en pila:} defecto \texttt{int} (\texttt{YYSTYPE}); cambiar con \texttt{\#define YYSTYPE ...} o bien \texttt{\%union \{ ... \}} junto con \texttt{\%type <c>} / \texttt{\%token <c>}.
+
+\columnbreak
+
+\subsection*{5. Código intermedio: cuartetos (Tema 8)}
+\textbf{Ventajas:} independencia de máquina, optimizaciones portables. \textbf{Desventaja:} nueva fase de traducción.\\
+\textbf{Terceto:} \texttt{(op, op1, op2)} referencia por índice \texttt{[k]} (terceto indirecto usa tabla de orden).\\
+\textbf{Cuarteto:} \texttt{(op, op1, op2, res)} usa temporales explícitos (\texttt{tempnuevo}, \texttt{etiqnueva}, \texttt{gen}); reordenable al optimizar.\\
+\textbf{Instrucciones:} binaria/unaria, copia \texttt{x:=y}, \texttt{goto L}, \texttt{if x oprel y goto L}, \texttt{x:=y[i]}, \texttt{x[i]:=y}, \texttt{x:=\&y}, \texttt{param x}, \texttt{call p, N}, \texttt{return y}.
+
+\smallskip
+\textbf{Expresiones lógicas:}
+\begin{itemize}
+\item \textbf{Numérica:} $1$/$0$ en temporales; evalúa siempre ambos lados (sin cortocircuito).
+\item \textbf{Control de flujo:} atributos heredados \texttt{E.verdadera}, \texttt{E.falsa} (cortocircuito). En \texttt{not E1} solo intercambia etiquetas. En una pasada ascendente se sintetizan \texttt{listaverdad}, \texttt{listafalso} + \texttt{completa(lista, L)}.
+\end{itemize}
+\textbf{Plantillas clave:}
+\begin{itemize}
+\item \textbf{while:} \texttt{L1: cod(E); if E=0 goto L2; cod(S); goto L1; L2:}
+\item \textbf{if-else:} \texttt{cod(E); if !E goto L2; L1: cod(S1); goto L3; L2: cod(S2); L3:}
+\item \textbf{switch:} saltos encadenados \texttt{if t!=Vi goto Li} o \texttt{goto prueba} con tabla final \texttt{if t=Vi goto Li}.
+\end{itemize}
+\textbf{Código P:} código de pila portátil para máquina abstracta P (\texttt{ldc}, \texttt{lod}, \texttt{mpi}, \texttt{sbi}, \texttt{adi}).
+
+\end{multicols*}
+
+\newpage
+\thispagestyle{empty}
+
+\begin{center}
+{\large\bfseries Procesadores de Lenguajes · Hoja Esquemática Segunda Parte (Temas 9 a 12)}\\[1pt]
+{\scriptsize Memoria, Registro de Activación, Intérpretes, Código Objeto, GDAs y Flujo de Datos.}
+\end{center}
+\vspace{-4pt}
+
+\begin{multicols*}{3}
+
+\subsection*{6. Memoria y Activaciones (Tema 9)}
+\textbf{Mapa:} Código, Global/Estática, Pila (LIFO), Montículo (\emph{heap}) y Registros.\\
+\textbf{Registro de Activación (RA):} Valor devuelto, Parámetros actuales, Enlace de control (al llamador), Enlace de acceso (al padre léxico), Estado guardado (PC/reg.), Datos locales, Temporales locales.\\
+\textbf{Estática:} todo fijado al compilar; sin soporte runtime ni recursión ni memoria dinámica (Fortran 77).\\
+\textbf{Pila sin anidamiento (C):} apuntador RA actual + enlace de control. Variables \texttt{static} y globales van al área estática.\\
+\textbf{Pila con anidamiento (Pascal):}
+\begin{itemize}
+\item \textbf{Enlace de acceso:} apunta al RA que abarca léxicamente al actual ($O(\Delta)$ saltos).
+\item \textbf{Display \texttt{d[i]}:} vector de punteros al RA activo de nivel léxico $i$ ($O(1)$); duplica enlaces de acceso.
+\item \textbf{Proc.\ como parámetro:} clausura $\langle\text{ipa}, \text{ep}\rangle$ (código + ambiente léxico de definición).
+\end{itemize}
+\textbf{Montículo (Heap):} necesario si referencias sobreviven al retorno (evita referencias colgantes). Asignación: bloques fijos, bloques variables (fragmentación), \emph{first-fit}, bordes marcados. Liberación: contador de referencias, \emph{garbage collector} (marcar/barrer), compactación.\\
+\textbf{Paso de parámetros:} Valor (copia entrada), Referencia (dirección, alias), Resultado (copia salida), Valor-resultado (copia entrada y salida), Nombre (sustitución textual por cada uso).
+
+\columnbreak
+
+\subsection*{7. Intérpretes (Tema 10)}
+Ejecución inmediata sin compilación previa. Útil en entorno interactivo, pocas ejecuciones, lenguaje simple. Compilador mejor en producción, bucles frecuentes y lenguaje complejo.\\
+\textbf{Iterativo:} instrucciones primitivas (sin compuestas); bucle captura-analiza-ejecuta (\texttt{CP}, memoria de código y datos en Mini BASIC).\\
+\textbf{Recursivo:} lenguaje con sentencias compuestas; análisis previo completo de $P$ + ejecución recursiva del AST.\\
+\textbf{Formato en memoria:} texto (edición fácil, lento), tokens (equilibrio), AST (rápido, edición difícil).
+
+\subsection*{8. Código Objeto y GDAs (Tema 11)}
+\textbf{Salidas:} objeto absoluto, relocalizable, ensamblador. Costo = palabras de la instrucción + palabras de direcciones/constantes.\\
+\textbf{Bloques básicos:} líderes = (1) primera instrucción, (2) destino de salto, (3) justo tras salto.\\
+\textbf{Generador simple:} Descriptor de Registros (qué hay en cada $R_i$) y Descriptor de Direcciones (dónde está cada variable). Guardar en registro mientras sea posible; volcar antes de saltos/llamadas.\\
+\textbf{Asignación de registros:} pila libres, distribución global por frecuencia, coloración de grafo de inferencia con $k$ colores.\\
+\textbf{Etiquetado óptimo de GDA (mín.\ registros):} hoja izq.\ $=1$, hoja der.\ $=0$; nodo interior: $\max(l_1,l_2)$ si $l_1\neq l_2$, o $l_1+1$ si $l_1=l_2$. Generar primero hijo con mayor etiqueta.\\
+\textbf{GGC:} reglas $\mbox{Sustitución}\leftarrow\mbox{Plantilla}\,\{\mbox{Acción}\}$; notación prefija convierte selección en análisis sintáctico.
+
+\columnbreak
+
+\subsection*{9. Optimización y Flujo de Datos (Tema 12)}
+\textbf{Requisitos:} ganancia medible, esfuerzo compensado y preservar significado. Tipos: \emph{peephole}, independiente (plegado, temporales, redundancias, reducción de potencia, sacar de lazos) y dependiente de máquina.\\
+\textbf{Lazos:} $D\;\text{dom}\;N$ si todo camino de entrada a $N$ pasa por $D$. Arista de retroceso $(N,D)$ cumple $D\;\text{dom}\;N$ y define lazo natural con encabezamiento $D$ (preencabezamiento antes de $D$). Grafo reducible si aristas de avance forman GDA alcanzable y las de retroceso tienen cabeza dominadora. Técnicas: traslado de invariantes, variables de inducción, reducción de intensidad.
+
+\smallskip
+\textbf{Matriz global de flujo de datos (diap. 45):}
+
+\begin{tabular}{@{}lp{3.2cm}p{3.2cm}@{}}
+\toprule
+\textbf{Dir.} & \textbf{Confluencia~$\bigcup$ (algún camino)} & \textbf{Confluencia~$\bigcap$ (todos caminos)}\\
+\midrule
+\textbf{Adelante} & \textbf{Alcance def.} (cad.\ uso-def) & \textbf{Expr.\ disp.}, \textbf{Copias disp.}\\
+($\text{Pred}$) & $\text{ent}=\bigcup\text{sal}(P)$ & $\text{ent}=\bigcap\text{sal}(P)$\\
+ & \multicolumn{2}{c}{$\text{sal}[B]=(\text{ent}[B]-\text{desact}[B])\cup\text{gen}[B]$}\\
+\midrule
+\textbf{Atrás} & \textbf{Var.\ activas}, \textbf{Cad.\ def-uso} & \textbf{Expr.\ muy ocupadas}\\
+($\text{Suc}$) & $\text{sal}=\bigcup\text{ent}(P)$ & $\text{sal}=\bigcap\text{ent}(P)$\\
+ & \multicolumn{2}{c}{$\text{ent}[B]=(\text{sal}[B]-\text{desact}[B])\cup\text{gen}[B]$}\\
+\bottomrule
+\end{tabular}
+
+\smallskip
+\textbf{Inicialización iterativa:} en $\bigcup$, inicializar vacíos ($\text{sal}=\text{gen}$ adelante; $\text{ent}=\text{gen}$ atrás). En $\bigcap$ adelante (expr./copias disp.), $\text{ent}[B_1]=\emptyset$, $\text{sal}[B_1]=\text{gen}[B_1]$ y $\text{sal}[B_{i>1}]=T-\text{desact}[B_i]$.
+
+\end{multicols*}
+\endgroup
+\end{landscape}
+\restoregeometry

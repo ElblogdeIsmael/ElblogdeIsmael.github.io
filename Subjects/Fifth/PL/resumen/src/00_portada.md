@@ -2,7 +2,7 @@
 subject: "Procesadores de Lenguajes — Resumen"
 tema: elegantbook
 type: info
-about: "Hoja Esquemática de Métodos y Guía Práctica LR Paso a Paso (Temas 1 al 6)"
+about: "Hoja Esquemática de Métodos y Guía Práctica LR y Hoja de la Segunda Parte (Temas 1 al 12)"
 header-includes: |
   \usepackage{pdflscape}
   \usepackage{multicol}

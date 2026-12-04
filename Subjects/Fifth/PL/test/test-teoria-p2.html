@@ -1,0 +1,895 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Procesadores de Lenguajes · Banco de Teoría Segunda Parte (Temas 7 a 12)</title>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/github-dark.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+    <script>hljs.highlightAll();</script>
+    
+    <script>
+      window.MathJax = {
+        tex: {
+          inlineMath: [['$', '$'], ['\\(', '\\)']],
+          displayMath: [['$$', '$$'], ['\\[', '\\]']],
+          processEscapes: true
+        },
+        options: {
+          ignoreHtmlClass: 'tex2jax_ignore',
+          processHtmlClass: 'tex2jax_process'
+        }
+      };
+    </script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+    <style>
+      :root {
+        --bg-color: #f0f2f5;
+        --text-color: #333;
+        --card-bg: #fff;
+        --border-color: #ddd;
+        --primary-color: #007bff;
+        --hover-color: #0056b3;
+      }
+
+      body {
+        font-family: "Segoe UI", "Palatino Linotype", serif;
+        background-color: var(--bg-color);
+        color: var(--text-color);
+        line-height: 1.6;
+        padding: 20px;
+        font-size: 18px;
+        max-width: 900px;
+        margin: 0 auto;
+      }
+
+      h1 {
+        text-align: center;
+        color: var(--primary-color);
+        margin-bottom: 10px;
+      }
+      
+      h2 {
+        color: var(--primary-color);
+        margin-top: 40px;
+        border-bottom: 2px solid var(--primary-color);
+        padding-bottom: 10px;
+      }
+
+      .author {
+        text-align: center;
+        margin-bottom: 20px;
+        font-size: 16px;
+        font-style: italic;
+        color: #666;
+      }
+      
+      .question {
+        background: var(--card-bg);
+        border: 1px solid var(--border-color);
+        border-radius: 8px;
+        padding: 20px;
+        margin-bottom: 25px;
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+        transition: transform 0.2s, box-shadow 0.2s;
+        overflow-wrap: break-word; 
+      }
+      .question:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+      }
+
+      .correct { border-color: #28a745; background-color: #d4edda; }
+      .partial { border-color: #ffc107; background-color: #fff3cd; }
+      .incorrect { border-color: #dc3545; background-color: #f8d7da; }
+
+      .enunciado { margin-bottom: 15px; }
+      .enunciado-bloque { display: flex; gap: 10px; margin-bottom: 15px; }
+      .enunciado-bloque .num { font-weight: bold; min-width: 25px; }
+      
+      ol { padding-left: 0; list-style: none; }
+      li { margin-bottom: 10px; position: relative; }
+      
+      .opcion-linea, .opcion-bloque {
+        display: block;      
+        padding-left: 35px;  
+        position: relative;
+        cursor: pointer;
+        min-height: 24px;   
+      }
+
+      .opcion-linea input[type="checkbox"], 
+      .opcion-bloque input[type="checkbox"] {
+        position: absolute;
+        left: 0;
+        top: 2px;
+        transform: scale(1.3);
+        margin: 0;
+        cursor: pointer;
+      }
+
+      .opcion-linea label, .opcion-linea span, .opcion-bloque div {
+        display: inline; 
+      }
+
+      mjx-container { font-size: 110% !important; }
+      
+      img { max-width: 100%; height: auto; border-radius: 4px; }
+      table { border-collapse: collapse; width: 100%; margin: 10px 0; overflow-x: auto; display: block; }
+      th, td { border: 1px solid #ccc; padding: 8px; text-align: left; }
+      th { background-color: #f8f9fa; }
+
+      .btn-explicacion {
+        background-color: transparent;
+        color: var(--primary-color);
+        border: 1px solid var(--primary-color);
+        padding: 6px 12px;
+        margin: 10px 0 0 0;
+        border-radius: 5px;
+        cursor: pointer;
+        font-size: 14px;
+      }
+      .btn-explicacion:hover {
+        background-color: var(--primary-color);
+        color: #fff;
+      }
+      .explicacion {
+        margin-top: 12px;
+        padding: 12px 16px;
+        border-left: 4px solid var(--primary-color);
+        background-color: rgba(0, 123, 255, 0.07);
+        border-radius: 4px;
+        font-size: 0.96em;
+      }
+      .dark-mode .btn-explicacion {
+        color: #93c5fd;
+        border-color: #93c5fd;
+      }
+      .dark-mode .btn-explicacion:hover {
+        background-color: #93c5fd;
+        color: #121212;
+      }
+      .dark-mode .explicacion {
+        background-color: rgba(147, 197, 253, 0.1);
+        border-left-color: #93c5fd;
+      }
+
+      .info-box {
+        background: var(--card-bg);
+        border: 1px solid var(--border-color);
+        border-radius: 8px;
+        padding: 20px;
+        margin-bottom: 20px;
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+      }
+      button {
+        background-color: var(--primary-color);
+        color: white;
+        border: none;
+        padding: 10px 15px;
+        margin: 5px;
+        border-radius: 5px;
+        cursor: pointer;
+        font-size: 14px;
+        transition: background 0.3s;
+      }
+      button:hover { background-color: var(--hover-color); }
+      .extra-buttons-grid {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        margin-top: 15px;
+      }
+      
+      .instrucciones-extra ul {
+        padding-left: 20px;
+        margin-top: 10px;
+        font-size: 0.95em;
+        color: #555;
+      }
+      .instrucciones-extra li {
+        margin-bottom: 5px;
+      }
+
+      body.dark-mode {
+        --bg-color: #121212;
+        --text-color: #e0e0e0;
+        --card-bg: #1e1e1e;
+        --border-color: #444;
+        --primary-color: #374151;
+        --hover-color: #4b5563;
+      }
+      .dark-mode .author { color: #aaa; }
+      .dark-mode th { background-color: #333; }
+      .dark-mode .correct { background-color: #064e3b !important; border-color: #059669; }
+      .dark-mode .partial { background-color: #451a03 !important; border-color: #d97706; }
+      .dark-mode .incorrect { background-color: #450a0a !important; border-color: #dc2626; }
+      .dark-mode .instrucciones-extra ul { color: #bbb; }
+
+      @media print {
+        body { background: white; color: black; max-width: 100%; padding: 0; }
+        .question { page-break-inside: avoid; border: none; box-shadow: none; padding: 0; margin-bottom: 20px; }
+        .info-box, button, #extra-buttons { display: none !important; }
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Procesadores de Lenguajes · Banco de Teoría Segunda Parte (Temas 7 a 12)</h1>
+    <div class="author">Autor: Ismael Sallami Moreno | Doble Grado en Ingeniería Informática y ADE (UGR) · Procesadores de Lenguajes</div>
+
+    <div class="info-box">
+      <p>Banco de 40 cuestiones de autoevaluación de la segunda parte de Procesadores de Lenguajes (Temas 7 a 12), elaboradas a partir del examen real de ordinaria 2023/2024 (UGR), los recopilatorios de preguntas cortas de Wuolah y las diapositivas oficiales. Como el examen oficial es escrito de desarrollo breve, cada explicación recoge el esquema completo de respuesta para estudiar de forma activa.</p>
+      
+      <div class="instrucciones-extra">
+        
+      </div>
+      
+      <button id="toggleMenuBtn" onclick="toggleMenu()">Mostrar menú de opciones</button>
+      
+      <div id="extra-buttons" class="extra-buttons-grid" style="display: none">
+        <button onclick="shuffleQuestions()">Desordenar preguntas</button>
+        <button onclick="showCorrectAnswers()">Ver soluciones</button>
+        <button onclick="resetAnswers()">Reiniciar</button>
+        <button onclick="toggleModo()" id="modoBtn">Modo oscuro</button>
+        <button onclick="toggleMostrarIncorrectas()" id="toggleIncorrectasBtn">Mostrar fallos</button>
+        <button onclick="activarModoExamen()">Modo examen</button>
+        <button onclick="window.print()">Imprimir / PDF</button>
+      </div>
+    </div>
+
+    <div id="questions-container">
+      <h2>Tema 7: Análisis Semántico</h2>
+<div class="question" id="q1" data-correct="1">
+  <div class="enunciado"><strong>1.</strong> ¿Qué diferencia esencial separa al analizador semántico del analizador sintáctico y cuáles son sus funciones principales?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q1" value="0"> a) El sintáctico optimiza los bucles y el semántico genera código objeto en ensamblador.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q1" value="1"> b) El sintáctico valida la forma estructural según la gramática, mientras que el semántico comprueba el significado (tipos, operandos permitidos, unicidad, relación de nombres) y reúne información de tipos para fases posteriores.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q1" value="2"> c) El sintáctico construye la tabla de símbolos completa y el semántico solo tokeniza los identificadores.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q1" value="3"> d) El semántico sustituye completamente al léxico cuando el lenguaje tiene estructura de bloques.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q1')">Ver explicación</button>
+  <div class="explicacion" id="exp-q1" style="display:none">Correcta: b. El análisis sintáctico comprueba que los tokens aparecen en el orden permitido por la gramática; el semántico verifica que las construcciones tienen significado válido (errores semánticos, compatibilidad operador-operando, unicidad y relación de nombres) y reúne la información de tipos necesaria para la generación de código. Fuente: Tema 7 (diap. 3) y recopilatorio P2.</div>
+</div>
+<div class="question" id="q2" data-correct="1">
+  <div class="enunciado"><strong>2.</strong> En un lenguaje con declaración <strong>explícita</strong> de variables (como C o Pascal), ¿qué operaciones sobre la Tabla de Símbolos se invocan en una declaración frente a una referencia?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q2" value="0"> a) En declaraciones se consulta y si no está se inserta; en referencias se crea una subtabla nueva.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q2" value="1"> b) En declaraciones solo se usa INSERTAR; en referencias solo se usa CONSULTAR.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q2" value="2"> c) En declaraciones se usa MODIFICAR y en referencias siempre INSERTAR.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q2" value="3"> d) Tanto en declaraciones como en referencias se usa primero CONSULTAR y después INSERTAR.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q2')">Ver explicación</button>
+  <div class="explicacion" id="exp-q2" style="display:none">Correcta: b. Con declaración explícita, al procesar una declaración únicamente se inserta (comprobando que no haya duplicado en el ámbito) y al usar el identificador solo se consulta (error si no existe). El patrón consultar-y-si-no-está-insertar corresponde a la declaración implícita. Fuente: Tema 7 (diap. 8) y recopilatorio P2.</div>
+</div>
+<div class="question" id="q3" data-correct="1">
+  <div class="enunciado"><strong>3.</strong> ¿Qué campos suele incluir la estructura de una Tabla de Símbolos según los apuntes de la UGR?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q3" value="0"> a) Únicamente nombre en formato fijo y un booleano de error sintáctico.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q3" value="1"> b) Campo del símbolo (formato fijo o variable con puntero de inicio y longitud), dirección (o par bloque + dirección), tipo, número de dimensiones o parámetros, lista cruzada de referencias y puntero de orden.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q3" value="2"> c) Solo el árbol sintáctico abstracto y el registro de activación del procedimiento llamador.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q3" value="3"> d) Exclusivamente el mapa de bits de Ritchie y la cadena de enlaces de control.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q3')">Ver explicación</button>
+  <div class="explicacion" id="exp-q3" style="display:none">Correcta: b. Estos son los seis campos estudiados en clase (Tema 7, diap. 9-12) y preguntados textualmente en la ordinaria 2023/2024. En formato variable se usa un área auxiliar contigua para los lexemas y dos enteros (<code>Inicio</code>, <code>Longitud</code>) en la tabla. Fuente: Ordinaria 2023/24 y Tema 7 (diap. 9-12).</div>
+</div>
+<div class="question" id="q4" data-correct="1">
+  <div class="enunciado"><strong>4.</strong> ¿Cómo se organiza la Tabla de Símbolos en un lenguaje con estructura de bloques y para qué sirven <code>Set</code> y <code>Reset</code>?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q4" value="0"> a) Como una lista desordenada global que nunca elimina entradas durante la compilación.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q4" value="1"> b) Como una pila de subtablas: <code>Set</code> coloca una marca al iniciar un bloque y <code>Reset</code> desapila las entradas hasta la marca más reciente al cerrarlo.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q4" value="2"> c) Como un montículo con bloques fijos y recolección de basura en tiempo de ejecución.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q4" value="3"> d) Como una tabla hash estática sin marcas donde todas las variables locales comparten el bloque 0.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q4')">Ver explicación</button>
+  <div class="explicacion" id="exp-q4" style="display:none">Correcta: b. En lenguajes con bloques anidados se organiza como una pila de subtablas. <code>Set</code> marca el comienzo de cada bloque y <code>Reset</code> indica su fin retirando sus símbolos locales para restaurar la visibilidad del bloque exterior. Fuente: Tema 7 (diap. 14) y Ejemplo 7.1.</div>
+</div>
+<div class="question" id="q5" data-correct="1">
+  <div class="enunciado"><strong>5.</strong> ¿Cuál es la diferencia entre un atributo sintetizado y un atributo heredado en una gramática con atributos?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q5" value="0"> a) El sintetizado solo existe en terminales y el heredado solo en la raíz inicial.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q5" value="1"> b) El sintetizado pertenece al no terminal de la parte izquierda y se calcula desde los símbolos de la parte derecha; el heredado pertenece a un símbolo de la parte derecha y depende del padre o de hermanos anteriores.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q5" value="2"> c) El sintetizado requiere análisis descendente obligatorio y el heredado es exclusivo de expresiones regulares.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q5" value="3"> d) No hay diferencia operativa; ambos se calculan únicamente tras construir el código objeto.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q5')">Ver explicación</button>
+  <div class="explicacion" id="exp-q5" style="display:none">Correcta: b. Dada $A \to \alpha$ y una regla $b = f(c_1,\dots,c_k)$, $b$ es sintetizado si está asociado a $A$ (flujo abajo-arriba) y heredado si está asociado a algún símbolo de $\alpha$ (flujo arriba-abajo o izquierda-derecha). Fuente: Tema 7 (diap. 28-31).</div>
+</div>
+<div class="question" id="q6" data-correct="1">
+  <div class="enunciado"><strong>6.</strong> ¿Qué define a una gramática <strong>S-atribuida</strong> frente a una <strong>L-atribuida</strong>?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q6" value="0"> a) La S-atribuida usa solo atributos heredados; la L-atribuida solo atributos sintetizados.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q6" value="1"> b) En la S-atribuida todos los atributos son sintetizados; en la L-atribuida se admiten heredados si cada $X_j$ de $A \to X_1 \dots X_n$ solo depende de $X_1 \dots X_{j-1}$ y de los heredados de $A$.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q6" value="2"> c) La L-atribuida permite que $X_1$ dependa de los atributos sintetizados de $X_n$ a su derecha.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q6" value="3"> d) Ninguna gramática L-atribuida puede evaluarse mediante análisis sintáctico ascendente.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q6')">Ver explicación</button>
+  <div class="explicacion" id="exp-q6" style="display:none">Correcta: b. Toda gramática S-atribuida es L-atribuida, y toda gramática L-atribuida puede evaluarse en análisis sintáctico ascendente adaptando la pila (diap. 33-34). La restricción L-atribuida prohíbe dependencias hacia la derecha. Fuente: Tema 7 (diap. 33-34) y recopilatorio P2.</div>
+</div>
+<div class="question" id="q7" data-correct="1">
+  <div class="enunciado"><strong>7.</strong> En un esquema de traducción, ¿qué tres restricciones rigen la colocación de las acciones semánticas <code>{ ... }</code>?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q7" value="0"> a) Todas las acciones deben ir antes del primer terminal y pueden leer cualquier atributo situado a su derecha.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q7" value="1"> b) Un sintetizado de la parte izquierda se calcula cuando ya existen sus dependencias; una acción no puede leer sintetizados de símbolos situados a su derecha; y un heredado de un símbolo derecho debe calcularse en una acción previa a ese símbolo.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q7" value="2"> c) Los heredados deben evaluarse siempre al final de la producción y los sintetizados al principio.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q7" value="3"> d) Solo se permite una acción por gramática, situada en la regla del axioma.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q7')">Ver explicación</button>
+  <div class="explicacion" id="exp-q7" style="display:none">Correcta: b. Si una acción lee un atributo heredado antes de que se fije su valor (como en el Ejemplo 7.4 <code>S -&gt; A B { B.her = A.num }</code>), <code>B</code> se reduce antes de asignar <code>B.her</code>. Fuente: Tema 7 (diap. 35-36).</div>
+</div>
+<div class="question" id="q8" data-correct="1">
+  <div class="enunciado"><strong>8.</strong> Si el símbolo no terminal de la parte izquierda de una producción tiene un atributo heredado, ¿puede evaluarse ese atributo en la reducción ascendente de esa regla?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q8" value="0"> a) Sí, siempre en el mismo instante de reducir la producción.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q8" value="1"> b) No directamente en esa reducción, porque su valor proviene del contexto padre que está por encima; en ascendente solo se evalúan heredados de símbolos de la parte derecha si la gramática es L-atribuida.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q8" value="2"> c) Sí, usando únicamente <code>%left</code> en YACC.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q8" value="3"> d) No, ningún atributo de ningún tipo puede evaluarse en análisis ascendente.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q8')">Ver explicación</button>
+  <div class="explicacion" id="exp-q8" style="display:none">Correcta: b. Un atributo heredado de la parte izquierda viene determinado por el contexto superior (el padre y hermanos izquierdos en la regla que lo invoca), no por sus propios hijos. En análisis ascendente sí pueden calcularse atributos heredados de símbolos de la parte derecha cuando cumplen la condición L-atribuida. Fuente: recopilatorio P2 (pregunta 9 de T7).</div>
+</div>
+<div class="question" id="q9" data-correct="1">
+  <div class="enunciado"><strong>9.</strong> ¿Qué inconvenientes provoca intercalar acciones semánticas en mitad de las reglas de YACC?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q9" value="0"> a) Impide usar <code>%token</code> en la sección de declaraciones.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q9" value="1"> b) YACC transforma la regla insertando un no terminal vacío <code>$$1 -&gt; epsilon</code> (desplazando los índices <code>$n</code> y pudiendo crear conflictos d/r o r/r), la acción no puede acceder a sintetizados de la derecha y se ejecuta antes de validar el resto de la regla.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q9" value="2"> c) Convierte el analizador LALR(1) en un autómata de precedencia de operador sin pila.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q9" value="3"> d) Obliga a escribir todo el analizador léxico dentro de la sección de reglas de YACC.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q9')">Ver explicación</button>
+  <div class="explicacion" id="exp-q9" style="display:none">Correcta: b. La transformación <code>A : B $$1 C D</code> añade una $\varepsilon$-producción oculta (<code>$$1</code>), desplaza la numeración (<code>C</code> pasa a <code>$3</code>), prohíbe leer <code>$3</code>/<code>$4</code> dentro de la acción media y provoca efectos laterales prematuros si luego falla la entrada. Fuente: Tema 7 (diap. 61) y recopilatorio P2.</div>
+</div>
+<div class="question" id="q10" data-correct="1">
+  <div class="enunciado"><strong>10.</strong> Dadas las declaraciones <code>type A = array[1..10] of integer; type B = array[1..10] of integer; var x: A; var y: B;</code>, ¿son compatibles <code>x</code> e <code>y</code>?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q10" value="0"> a) Bajo equivalencia de nombre sí, y bajo equivalencia estructural no.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q10" value="1"> b) Bajo equivalencia estructural sí (ambos son <code>array(1..10, integer)</code>), pero bajo equivalencia de nombre no (<code>A</code> y <code>B</code> son nombres distintos).</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q10" value="2"> c) Son incompatibles bajo ambos criterios por tener distinto identificador de variable (<code>x</code> e <code>y</code>).</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q10" value="3"> d) Son compatibles bajo ambos criterios porque tienen la misma longitud en memoria.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q10')">Ver explicación</button>
+  <div class="explicacion" id="exp-q10" style="display:none">Correcta: b. La equivalencia estructural expande los nombres de tipo y compara constructores y tipos básicos (<code>equivest</code> o GDA); la equivalencia de nombre exige igualdad exacta del nombre del tipo declarado. Fuente: Tema 7 (diap. 45-47) y recopilatorio P2.</div>
+</div>
+<div class="question" id="q11" data-correct="1">
+  <div class="enunciado"><strong>11.</strong> ¿Cómo codifica el mapa de bits de D. M. Ritchie la expresión de tipo <code>array(pointer(freturn(char)))</code>?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q11" value="0"> a) <code>0001 11 01 10</code> (de izquierda a derecha, con tipos básicos al principio).</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q11" value="1"> b) <code>10 01 11 0001</code> (4 bits básicos <code>char = 0001</code> a la derecha y pares de constructores <code>freturn = 11</code>, <code>pointer = 01</code>, <code>array = 10</code> antepuestos hacia la izquierda).</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q11" value="2"> c) <code>11 10 01 0010</code> usando la codificación de <code>integer</code>.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q11" value="3"> d) Mediante una lista enlazada de cadenas ASCII sin compresión binaria.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q11')">Ver explicación</button>
+  <div class="explicacion" id="exp-q11" style="display:none">Correcta: b. En la codificación de Ritchie (Tema 7, diap. 44), los 4 bits menos significativos fijan el tipo básico (<code>boolean = 0000</code>, <code>char = 0001</code>, <code>integer = 0010</code>, <code>real = 0011</code>) y cada constructor añade 2 bits por la izquierda (<code>pointer = 01</code>, <code>array = 10</code>, <code>freturn = 11</code>). Fuente: Tema 7 (diap. 44).</div>
+</div>
+      <h2>Tema 8: Lenguajes Intermedios</h2>
+<div class="question" id="q12" data-correct="1">
+  <div class="enunciado"><strong>12.</strong> Si dispusiéramos de una ALU capaz de evaluar expresiones aritméticas complejas directamente, ¿seguiría teniendo sentido generar código intermedio?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q12" value="0"> a) No, porque la única función del código intermedio es descomponer expresiones aritméticas.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q12" value="1"> b) Sí, porque permite mantener el análisis independiente de la máquina destino, aplicar optimizaciones portables y descomponer sentencias de control compuestas.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q12" value="2"> c) Solo si el lenguaje carece de sentencias <code>if</code> y <code>while</code>.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q12" value="3"> d) No, ya que el código intermedio nunca aporta ventaja alguna para la optimización.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q12')">Ver explicación</button>
+  <div class="explicacion" id="exp-q12" style="display:none">Correcta: b. Aunque su misión básica es descomponer expresiones y sentencias complejas, el código intermedio aporta independencia de máquina en el <em>front-end</em> y permite ejecutar las complejas rutinas de optimización una sola vez para múltiples arquitecturas (a costa de añadir una etapa más de traducción). Fuente: Tema 8 (diap. 3) y recopilatorio P2.</div>
+</div>
+<div class="question" id="q13" data-correct="1">
+  <div class="enunciado"><strong>13.</strong> ¿Qué diferencia hay entre tercetos, tercetos indirectos y cuartetos al representar <code>d = a + b * c</code>?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q13" value="0"> a) Los cuartetos usan índices de instrucción <code>[1]</code> y los tercetos usan temporales explícitos <code>temp1</code>.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q13" value="1"> b) Los tercetos <code>(op, op1, op2)</code> referencian resultados previos por índice <code>[1]</code> (los indirectos añaden un vector de orden para poder reordenarlos), mientras que los cuartetos <code>(op, op1, op2, res)</code> usan temporales explícitos como <code>temp1</code>.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q13" value="2"> c) Los tercetos tienen 4 campos y los cuartetos 3 campos.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q13" value="3"> d) Los cuartetos impiden cualquier tipo de optimización posterior porque fijan posiciones de línea.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q13')">Ver explicación</button>
+  <div class="explicacion" id="exp-q13" style="display:none">Correcta: b. En tercetos: <code>[1] (*, b, c)</code>, <code>[2] (+, a, [1])</code>, <code>[3] (=, d, [2])</code>. En cuartetos: <code>(*, b, c, temp1)</code>, <code>(+, a, temp1, temp2)</code>, <code>(=, temp2, --, d)</code>. Al nombrar explícitamente los temporales, los cuartetos facilitan mover instrucciones al optimizar. Fuente: Tema 8 (diap. 5) y recopilatorio P2.</div>
+</div>
+<div class="question" id="q14" data-correct="1">
+  <div class="enunciado"><strong>14.</strong> En la generación de código de tres direcciones a partir de un árbol sintáctico, ¿qué funciones auxiliares y atributos sintetizados se usan?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q14" value="0"> a) Atributos <code>her</code> y <code>pos</code>, con funciones <code>clausura</code> e <code>ir_a</code>.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q14" value="1"> b) Atributos sintetizados <code>lugar</code> (nombre donde queda el valor) y <code>codigo</code> (secuencia generada), junto con <code>tempnuevo</code>, <code>etiqnueva</code> y <code>gen(...)</code>.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q14" value="2"> c) Únicamente el atributo <code>val</code> de tipo entero y <code>trata_error()</code>.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q14" value="3"> d) Solo <code>Set</code> y <code>Reset</code> sobre la pila de símbolos.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q14')">Ver explicación</button>
+  <div class="explicacion" id="exp-q14" style="display:none">Correcta: b. <code>tempnuevo</code> genera temporales frescos <code>t1, t2, ...</code>, <code>etiqnueva</code> genera etiquetas únicas <code>e1, e2, ...</code> y <code>gen(...)</code> construye la proposición de tres direcciones concatenada en <code>codigo</code>. Fuente: Tema 8 (diap. 12) y recopilatorio P2.</div>
+</div>
+<div class="question" id="q15" data-correct="1">
+  <div class="enunciado"><strong>15.</strong> ¿Qué diferencia a los dos métodos principales de evaluación de expresiones lógicas en código intermedio?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q15" value="0"> a) El numérico usa etiquetas heredadas y el de control de flujo guarda <code>1</code> y <code>0</code> en temporales.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q15" value="1"> b) La representación numérica asigna <code>1</code>/<code>0</code> a <code>true</code>/<code>false</code> guardando el valor en temporales (sin cortocircuito), mientras que el control de flujo codifica el resultado según la posición alcanzada mediante saltos a <code>E.verdadera</code> y <code>E.falsa</code> (con cortocircuito).</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q15" value="2"> c) El numérico solo funciona con Código P y el de control de flujo solo con tercetos indirectos.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q15" value="3"> d) Ambos generan exactamente las mismas instrucciones de tres direcciones.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q15')">Ver explicación</button>
+  <div class="explicacion" id="exp-q15" style="display:none">Correcta: b. En control de flujo, <code>not E1</code> ni siquiera emite código: simplemente intercambia <code>E1.verdadera = E.falsa</code> y <code>E1.falsa = E.verdadera</code>. Para una sola pasada ascendente se usan listas de <em>backpatching</em> (<code>listaverdad</code>, <code>listafalso</code>). Fuente: Tema 8 (diap. 14-19) y recopilatorio P2.</div>
+</div>
+<div class="question" id="q16" data-correct="1">
+  <div class="enunciado"><strong>16.</strong> ¿Cómo funciona la segunda forma de implantar <code>switch E</code> en cuartetos (diap. 11 del Tema 8)?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q16" value="0"> a) Evalúa <code>E</code>, compara caso a caso intercalado y salta hacia delante si no coincide.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q16" value="1"> b) Evalúa <code>E</code> en <code>t</code>, emite <code>goto prueba</code>, coloca los cuerpos <code>L1..Ln</code> con <code>goto s_despues</code> y sitúa al final el bloque <code>prueba:</code> con todos los <code>if t = Vi goto Li</code> seguidos de <code>goto Ln</code>.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q16" value="2"> c) Ejecuta todos los casos en paralelo sin saltos.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q16" value="3"> d) Traduce el <code>switch</code> a un intérprete iterativo en tiempo de ejecución.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q16')">Ver explicación</button>
+  <div class="explicacion" id="exp-q16" style="display:none">Correcta: b. Concentrar todas las comparaciones al final en la etiqueta <code>prueba:</code> facilita inspeccionar el rango de constantes y sustituir la cadena de saltos por una tabla de saltos indexada. Fuente: Tema 8 (diap. 10-11).</div>
+</div>
+<div class="question" id="q17" data-correct="1">
+  <div class="enunciado"><strong>17.</strong> ¿Qué es el Código P y cuál es su finalidad principal?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q17" value="0"> a) Un lenguaje de alto nivel orientado a objetos para sustituir a C++.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q17" value="1"> b) Un lenguaje ensamblador intermedio de bajo nivel diseñado para una máquina virtual de pila (máquina P), usado originalmente por compiladores de Pascal para portar programas fácilmente escribiendo intérpretes por arquitectura.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q17" value="2"> c) Una gramática libre de contexto en forma normal de Chomsky.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q17" value="3"> d) Un algoritmo de optimización de mirilla sobre registros RISC.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q17')">Ver explicación</button>
+  <div class="explicacion" id="exp-q17" style="display:none">Correcta: b. Pregunta oficial de la ordinaria 2023/2024. La máquina P consta de conjunto de instrucciones (<code>ldc</code>, <code>lod</code>, <code>mpi</code>, <code>sbi</code>, <code>adi</code>), datos, memoria con pila y montículo, y registros de control; está más cerca del código máquina que del de tres direcciones. Fuente: Ordinaria 2023/24 y Tema 8 (diap. 23-24).</div>
+</div>
+<div class="question" id="q18" data-correct="1">
+  <div class="enunciado"><strong>18.</strong> En Código P, ¿qué secuencia traduce la expresión <code>2*a + (b-3)</code>?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q18" value="0"> a) <code>ldc 2; lod a; adi; lod b; ldc 3; sbi; mpi</code></label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q18" value="1"> b) <code>ldc 2; lod a; mpi; lod b; ldc 3; sbi; adi</code></label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q18" value="2"> c) <code>lod a; lod b; ldc 2; mpi; ldc 3; adi; sbi</code></label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q18" value="3"> d) <code>t1:=2*a; t2:=b-3; t3:=t1+t2</code></label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q18')">Ver explicación</button>
+  <div class="explicacion" id="exp-q18" style="display:none">Correcta: b. Al operar sobre pila en orden postfijo, primero apila <code>2</code> y <code>a</code> y multiplica (<code>mpi</code>), luego apila <code>b</code> y <code>3</code> y resta (<code>sbi</code>), y finalmente suma ambos resultados de la cima (<code>adi</code>). Fuente: Tema 8 (Ejemplo 8.3, diap. 24).</div>
+</div>
+      <h2>Tema 9: Organización de la Memoria</h2>
+<div class="question" id="q19" data-correct="2">
+  <div class="enunciado"><strong>19.</strong> ¿Cuál de las siguientes NO es una cuestión de diseño del mapa de memoria de un compilador (Tema 9, diap. 3)?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q19" value="0"> a) Permitir o no la recursividad y el uso de valores no locales.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q19" value="1"> b) Decidir qué hacer con los valores locales al salir de un procedimiento y la técnica de paso de parámetros.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q19" value="2"> c) Determinar el algoritmo de determinización de Thompson a AFD.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q19" value="3"> d) Permitir o no pasar o devolver procedimientos y la asignación dinámica bajo control del programa.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q19')">Ver explicación</button>
+  <div class="explicacion" id="exp-q19" style="display:none">Correcta: c. Las siete cuestiones del diseño del mapa de memoria son: recursividad, persistencia de locales al salir, valores no locales, paso de parámetros, procedimientos como parámetros, devolución de procedimientos, y asignación dinámica controlada por el programa. Fuente: Tema 9 (diap. 3) y recopilatorio P2.</div>
+</div>
+<div class="question" id="q20" data-correct="1">
+  <div class="enunciado"><strong>20.</strong> ¿Qué campos componen la estructura general de un Registro de Activación (Aho et al.)?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q20" value="0"> a) Únicamente el contador de programa y los datos globales.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q20" value="1"> b) Valor devuelto, parámetros actuales, enlace de control (opcional), enlace de acceso (opcional), estado de la máquina guardado, espacio para datos locales y espacio para temporales locales.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q20" value="2"> c) Tabla de símbolos completa, grafo de flujo y árbol de dominación.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q20" value="3"> d) Solo los registros físicos de propósito general y la lista de bloques libres del montículo.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q20')">Ver explicación</button>
+  <div class="explicacion" id="exp-q20" style="display:none">Correcta: b. Pregunta oficial de la ordinaria 2023/2024. Como mínimo absoluto un RA precisa argumentos, administración (dirección de retorno), datos locales y temporales locales; la composición general incluye los siete campos citados. Fuente: Ordinaria 2023/24 y Tema 9 (diap. 8-9).</div>
+</div>
+<div class="question" id="q21" data-correct="1">
+  <div class="enunciado"><strong>21.</strong> ¿Cuáles son las características y limitaciones de la gestión <strong>estática</strong> de memoria en ejecución?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q21" value="0"> a) Permite recursividad ilimitada pero exige un recolector de basura obligatorio.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q21" value="1"> b) Fija los nombres en memoria al compilar sin paquete de apoyo en ejecución y con mínimo coste, pero exige conocer tamaños y posiciones al compilar y prohíbe recursividad y creación dinámica de datos.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q21" value="2"> c) Usa exclusivamente el montículo para todas las variables locales y parámetros.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q21" value="3"> d) Necesita enlaces de acceso y Display para acceder a variables globales.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q21')">Ver explicación</button>
+  <div class="explicacion" id="exp-q21" style="display:none">Correcta: b. Pregunta oficial de la ordinaria 2023/2024. Es el modelo clásico de Fortran 77: la memoria se divide en un área fija de código y un área fija de datos globales más un único RA estático por subprograma. Fuente: Ordinaria 2023/24 y Tema 9 (diap. 12-14).</div>
+</div>
+<div class="question" id="q22" data-correct="1">
+  <div class="enunciado"><strong>22.</strong> En un programa en C (pila sin procedimientos anidados), ¿dónde se almacenan una variable global <code>x</code> y una variable <code>static int y</code> declarada dentro de una función <code>f</code>?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q22" value="0"> a) Ambas en el Registro de Activación de <code>f</code> dentro de la pila.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q22" value="1"> b) Ambas en el área global/estática, por lo que conservan su valor aunque <code>f</code> retorne.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q22" value="2"> c) En el montículo bajo control del recolector de basura.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q22" value="3"> d) <code>x</code> en el código y <code>y</code> como temporal en la pila.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q22')">Ver explicación</button>
+  <div class="explicacion" id="exp-q22" style="display:none">Correcta: b. Como muestra el Ejemplo 9.3 (diap. 22-27), las variables globales y las <code>static</code> locales de C tienen tiempo de vida estático durante toda la ejecución y residen fuera de la pila, en el área global/estática. Fuente: Tema 9 (diap. 6 y 22-27).</div>
+</div>
+<div class="question" id="q23" data-correct="1">
+  <div class="enunciado"><strong>23.</strong> ¿Qué diferencia existe entre el <strong>enlace de control</strong> y el <strong>enlace de acceso</strong> en un Registro de Activación?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q23" value="0"> a) El enlace de control apunta al área de código y el de acceso al montículo.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q23" value="1"> b) Ambos son campos opcionales que apuntan a otro RA, pero el enlace de control apunta al RA del llamador (cadena dinámica) y el enlace de acceso al RA del procedimiento padre léxico que contiene los datos no locales (cadena estática).</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q23" value="2"> c) El enlace de acceso solo se usa en lenguajes sin procedimientos anidados como Fortran 77.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q23" value="3"> d) Son nombres sinónimos para el mismo puntero del registro <code>SP</code>.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q23')">Ver explicación</button>
+  <div class="explicacion" id="exp-q23" style="display:none">Correcta: b. Pregunta del recopilatorio P2. En el Ejemplo 9.5 (<code>main -&gt; p -&gt; r -&gt; q</code> donde <code>q</code> y <code>r</code> están declarados dentro de <code>p</code>), el enlace de control de <code>q</code> apunta a <code>r</code>, pero su enlace de acceso apunta a <code>p</code>. Fuente: Tema 9 (diap. 9, 32-33) y recopilatorio P2.</div>
+</div>
+<div class="question" id="q24" data-correct="1">
+  <div class="enunciado"><strong>24.</strong> ¿Qué es el <strong>Display</strong> en la gestión de pila con procedimientos anidados y qué relación guarda con los enlaces de acceso?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q24" value="0"> a) Una tabla estática de cadenas de caracteres para la Tabla de Símbolos.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q24" value="1"> b) Una matriz <code>d</code> de punteros al RA activo en cada nivel de profundidad léxica <code>i</code>, que acelera el acceso a no locales a $O(1)$ duplicando la información de los enlaces de acceso (que siguen usándose para mantenerlo actualizado).</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q24" value="2"> c) Un algoritmo de compactación del montículo basado en marcas de borde.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q24" value="3"> d) El conjunto de registros libres del procesador RISC.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q24')">Ver explicación</button>
+  <div class="explicacion" id="exp-q24" style="display:none">Correcta: b. Pregunta del recopilatorio P2. Para acceder a una variable no local de nivel léxico $i$ basta consultar <code>d[i]</code>; al entrar o salir de un procedimiento se actualiza <code>d</code> apoyándose en los enlaces de acceso. Fuente: Tema 9 (diap. 34-35) y recopilatorio P2.</div>
+</div>
+<div class="question" id="q25" data-correct="1">
+  <div class="enunciado"><strong>25.</strong> ¿Qué se pasa exactamente en la pila cuando un lenguaje con procedimientos anidados permite pasar un procedimiento como parámetro?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q25" value="0"> a) Únicamente el nombre simbólico del procedimiento como cadena de texto.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q25" value="1"> b) Una clausura <code>&lt;ipa, ep&gt;</code>: el apuntador al código del procedimiento (<code>ipa</code>) junto con el apuntador de ambiente (<code>ep</code>) al RA donde fue declarado.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q25" value="2"> c) Una copia completa del código máquina dentro del RA del procedimiento receptor.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q25" value="3"> d) Un enlace de control hacia <code>main</code> y una lista de bloques fijos del montículo.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q25')">Ver explicación</button>
+  <div class="explicacion" id="exp-q25" style="display:none">Correcta: b. Sin el apuntador de ambiente <code>ep</code>, quien llama al parámetro formal <code>a</code> no sabría cuál es el enlace de acceso léxico de la definición original (Ejemplo 9.7 <code>clausura</code>, diap. 36-38). Fuente: Tema 9 (diap. 36-39).</div>
+</div>
+<div class="question" id="q26" data-correct="1">
+  <div class="enunciado"><strong>26.</strong> ¿Por qué <code>int *fvarlocal(void) { int x; return &amp;x; }</code> falla con una gestión basada únicamente en pila?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q26" value="0"> a) Porque C no permite funciones que devuelvan punteros.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q26" value="1"> b) Porque al retornar se desapila el RA de <code>fvarlocal</code> y el puntero devuelto queda como referencia colgante hacia memoria que sobrescribirán llamadas posteriores.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q26" value="2"> c) Porque <code>x</code> reside en el área estática de solo lectura.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q26" value="3"> d) Porque el compilador convierte <code>&amp;x</code> en paso por nombre.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q26')">Ver explicación</button>
+  <div class="explicacion" id="exp-q26" style="display:none">Correcta: b. Cuando los datos deben vivir más allá del retorno de su procedimiento creador, la disciplina LIFO de la pila no basta y hace falta asignar esos objetos dinámicamente en el montículo (<em>heap</em>). Fuente: Tema 9 (Ejemplo 9.8, diap. 40-41).</div>
+</div>
+<div class="question" id="q27" data-correct="1">
+  <div class="enunciado"><strong>27.</strong> Empareja correctamente la estrategia del montículo (<em>heap</em>) con su mecanismo de trabajo:</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q27" value="0"> a) Bloques fijos fusiona bloques libres vecinos mediante marcas al inicio y final.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q27" value="1"> b) Primero apto (<em>first-fit</em>) recorre la lista de libres buscando el primer bloque suficiente, mientras que bordes marcados añade marcas inicial y final para fusionar bloques libres contiguos al liberar.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q27" value="2"> c) Bloques variables evita por completo toda fragmentación interna y externa.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q27" value="3"> d) Contador de referencias solo se ejecuta cuando el montículo queda lleno mediante marcado y barrido.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q27')">Ver explicación</button>
+  <div class="explicacion" id="exp-q27" style="display:none">Correcta: b. Las cuatro estrategias de gestión de <em>heap</em> son bloques fijos, bloques variables, <em>first-fit</em> y bordes marcados; las tres técnicas de liberación automática son contador de referencias, recolector de basura (marcar/barrer) y compactación. Fuente: Tema 9 (diap. 44-48) y recopilatorio P2.</div>
+</div>
+<div class="question" id="q28" data-correct="1">
+  <div class="enunciado"><strong>28.</strong> ¿Qué diferencia al paso de parámetros por <strong>valor-resultado</strong> del paso por <strong>referencia</strong> y del paso por <strong>nombre</strong>?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q28" value="0"> a) Valor-resultado nunca modifica el argumento real al salir del procedimiento.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q28" value="1"> b) Referencia pasa la dirección (modifica el original al instante), valor-resultado copia al entrar y vuelve a copiar al salir (sin <em>aliasing</em> durante la ejecución), y nombre reevalúa la expresión del argumento en cada uso como sustitución textual.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q28" value="2"> c) Nombre copia el valor una sola vez al entrar y no permite expresiones como <code>v[i]</code>.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q28" value="3"> d) Resultado copia el argumento real al parámetro formal al comienzo de la llamada.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q28')">Ver explicación</button>
+  <div class="explicacion" id="exp-q28" style="display:none">Correcta: b. En llamadas como <code>P(i, v[i])</code>, referencia fija la dirección de <code>v[i]</code> antes de empezar, mientras que por nombre el índice <code>i</code> se reevalúa cada vez que se accede al parámetro formal. Fuente: Tema 9 (diap. 49-50) y recopilatorio P2.</div>
+</div>
+      <h2>Tema 10: Intérpretes</h2>
+<div class="question" id="q29" data-correct="1">
+  <div class="enunciado"><strong>29.</strong> ¿En qué situación es preferible usar un <strong>intérprete</strong> en lugar de un <strong>compilador</strong>?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q29" value="0"> a) Programas complejos que correrán en producción con bucles muy repetitivos.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q29" value="1"> b) Entornos interactivos donde interesa ver el resultado tras cada instrucción, ejecuciones esporádicas sin prioridad de velocidad, instrucciones simples y una sola ejecución por instrucción.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q29" value="2"> c) Cuando se quiere generar código máquina absoluto o relocalizable.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q29" value="3"> d) Exclusivamente cuando el código fuente supera el millón de líneas en producción.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q29')">Ver explicación</button>
+  <div class="explicacion" id="exp-q29" style="display:none">Correcta: b. Si las instrucciones son complejas, se ejecutan con frecuencia o prima el rendimiento en producción, compensa pagar la compilación previa. Fuente: Tema 10 (diap. 2-3) y recopilatorio P2.</div>
+</div>
+<div class="question" id="q30" data-correct="1">
+  <div class="enunciado"><strong>30.</strong> ¿Qué tipos de intérpretes existen y cuál es la diferencia clave entre ellos?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q30" value="0"> a) Léxicos y semánticos; los léxicos no leen entrada.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q30" value="1"> b) Iterativos (para lenguajes de instrucciones primitivas, con bucle que captura-analiza-ejecuta cada orden) y recursivos (necesarios ante sentencias compuestas; analizan todo $P$ previamente y ejecutan sus componentes de forma recursiva).</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q30" value="2"> c) Estáticos y dinámicos; solo los estáticos ejecutan código fuente directamente.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q30" value="3"> d) De una pasada y de mil pasadas; ambos traducen primero a ensamblador x86.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q30')">Ver explicación</button>
+  <div class="explicacion" id="exp-q30" style="display:none">Correcta: b. Pregunta oficial de la ordinaria 2023/2024. Ambos comparten la ejecución inmediata del programa fuente sin fase previa de generación de código objeto. Fuente: Ordinaria 2023/24 y Tema 10 (diap. 4-16).</div>
+</div>
+<div class="question" id="q31" data-correct="1">
+  <div class="enunciado"><strong>31.</strong> En el intérprete iterativo de Mini BASIC (diap. 10 del Tema 10), ¿qué formato en memoria ofrece el mejor equilibrio entre edición interactiva fácil y velocidad de ejecución?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q31" value="0"> a) Texto fuente puro sin preanálisis.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q31" value="1"> b) Secuencia de componentes léxicas (tokens), dejando el análisis sintáctico y semántico para el momento de capturar la instrucción.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q31" value="2"> c) Código objeto binario enlazado dinámicamente.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q31" value="3"> d) Árbol sintáctico completo, ya que permite editar caracteres sueltos más fácilmente que el texto.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q31')">Ver explicación</button>
+  <div class="explicacion" id="exp-q31" style="display:none">Correcta: b. El texto es fácil de editar pero obliga a repetir el análisis léxico en cada ejecución; el árbol sintáctico ejecuta directo sin reanálisis pero dificulta editar líneas; la secuencia de tokens equilibra ambos criterios. Fuente: Tema 10 (diap. 10).</div>
+</div>
+<div class="question" id="q32" data-correct="1">
+  <div class="enunciado"><strong>32.</strong> En la máquina abstracta de Mini BASIC de las diapositivas 12-15, ¿qué componentes mantienen el estado de ejecución?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q32" value="0"> a) Un Display de profundidad 10 y un recolector de basura generacional.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q32" value="1"> b) Memoria de código (<code>code</code>), contador de programa (<code>CP</code>), 26 celdas reales de datos (<code>&#x27;a&#x27;..&#x27;z&#x27;</code>) y variable <code>status</code> (<code>running</code>, <code>halted</code>, <code>failed</code>).</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q32" value="2"> c) Una pila de registros de activación con enlaces de acceso y clausuras.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q32" value="3"> d) Una tabla de cuartetos y un grafo de inferencia de registros.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q32')">Ver explicación</button>
+  <div class="explicacion" id="exp-q32" style="display:none">Correcta: b. Al ejecutar cada iteración, lee <code>code[CP]</code>, incrementa <code>CP</code> en 1, analiza con <code>analyze</code> y ejecuta el caso correspondiente (<code>CP</code> solo cambia de orden secuencial ante <code>goL</code> o <code>ifEREgoL</code>). Fuente: Tema 10 (diap. 12-15).</div>
+</div>
+      <h2>Tema 11: Generación de Código Objeto</h2>
+<div class="question" id="q33" data-correct="1">
+  <div class="enunciado"><strong>33.</strong> ¿Cómo se localizan las proposiciones líderes al particionar código de tres direcciones en bloques básicos?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q33" value="0"> a) Solo son líderes las sentencias de asignación aritmética.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q33" value="1"> b) Son líderes: (1) la primera proposición del código, (2) toda proposición destino de un salto, y (3) toda proposición inmediatamente posterior a un salto.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q33" value="2"> c) Únicamente las etiquetas declaradas en el área estática.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q33" value="3"> d) Cada tres instrucciones consecutivas forman un bloque básico fijo.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q33')">Ver explicación</button>
+  <div class="explicacion" id="exp-q33" style="display:none">Correcta: b. Cada bloque básico va desde una proposición líder hasta la anterior a la siguiente líder (o fin del programa), garantizando entrada única al principio y salida única al final. Fuente: Tema 11 (diap. 8).</div>
+</div>
+<div class="question" id="q34" data-correct="1">
+  <div class="enunciado"><strong>34.</strong> En el generador de código simple (Tema 11), ¿para qué sirven el Descriptor de Registros y el Descriptor de Direcciones?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q34" value="0"> a) El de registros guarda las variables globales estáticas y el de direcciones el tamaño del montículo.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q34" value="1"> b) El Descriptor de Registros indica qué nombres contiene cada registro físico $R_i$ en ese instante, y el Descriptor de Direcciones dónde reside actualmente el valor válido de cada nombre (registro, pila o memoria).</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q34" value="2"> c) Ambos guardan únicamente el costo en palabras de cada modo de direccionamiento.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q34" value="3"> d) Sirven para calcular los conjuntos <code>INICIALES</code> y <code>SEGUIDORES</code> de la gramática.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q34')">Ver explicación</button>
+  <div class="explicacion" id="exp-q34" style="display:none">Correcta: b. En cada instrucción <code>X = Y op Z</code> se consultan ambos descriptores para reutilizar registros si los operandos están vivos en registro o mueren tras usarse, volcando a memoria al salir del bloque o antes de saltos. Fuente: Tema 11 (diap. 16-18).</div>
+</div>
+<div class="question" id="q35" data-correct="1">
+  <div class="enunciado"><strong>35.</strong> Según el algoritmo de etiquetado de nodos de un GDA para minimizar registros (Tema 11, diap. 25), ¿qué etiqueta recibe un nodo binario interior con hijos de etiquetas $l_1$ y $l_2$?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q35" value="0"> a) Siempre $l_1 + l_2$.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q35" value="1"> b) $\max(l_1, l_2)$ si $l_1 \neq l_2$, y $l_1 + 1$ si $l_1 = l_2$ (con hojas izquierdas a 1 y derechas a 0).</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q35" value="2"> c) $\min(l_1, l_2)$ en todos los casos.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q35" value="3"> d) Siempre $1$ si es suma y $2$ si es resta.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q35')">Ver explicación</button>
+  <div class="explicacion" id="exp-q35" style="display:none">Correcta: b. En la Fase 2 del algoritmo se evalúa primero el hijo con mayor etiqueta, porque tras resolverlo deja su resultado en un único registro liberando el resto para el hijo más ligero. Fuente: Tema 11 (diap. 25-26).</div>
+</div>
+<div class="question" id="q36" data-correct="1">
+  <div class="enunciado"><strong>36.</strong> ¿En qué se basan los Generadores de Generadores de Código (GGC) y cómo se enlazan con el análisis sintáctico?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q36" value="0"> a) En ejecutar el código intermedio mediante un intérprete iterativo.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q36" value="1"> b) En sistemas de reescritura sobre árboles GDA (<code>Sustitución &lt;- Plantilla { Acción }</code>); al escribir el GDA en notación prefija, las plantillas se convierten en reglas gramaticales dirigidas por sintaxis.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q36" value="2"> c) En asignar colores aleatorios al árbol de dominación.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q36" value="3"> d) En expandir todas las llamadas recursivas en tiempo de análisis léxico.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q36')">Ver explicación</button>
+  <div class="explicacion" id="exp-q36" style="display:none">Correcta: b. Cada regla reduce un patrón de árbol del GDA a un registro o memoria emitiendo ensamblador (Ejemplos 11.8-11.10). Fuente: Tema 11 (diap. 27-33).</div>
+</div>
+      <h2>Tema 12: Optimización de Código</h2>
+<div class="question" id="q37" data-correct="1">
+  <div class="enunciado"><strong>37.</strong> ¿Qué requisitos debe cumplir toda transformación de optimización y qué caracteriza a la optimización de mirilla (<em>peephole</em>)?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q37" value="0"> a) Debe cambiar el significado del programa si con ello reduce el tamaño del binario.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q37" value="1"> b) Debe ser medible, compensar el esfuerzo de compilación y preservar el significado; la optimización <em>peephole</em> inspecciona una ventana pequeña de instrucciones consecutivas para sustituirlas por menos instrucciones o más rápidas.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q37" value="2"> c) Solo actúa sobre el árbol sintáctico antes de crear la Tabla de Símbolos.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q37" value="3"> d) Consiste exclusivamente en eliminar las variables de tipo <code>real</code>.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q37')">Ver explicación</button>
+  <div class="explicacion" id="exp-q37" style="display:none">Correcta: b. Los tres tipos de optimizadores son <em>peephole</em>, independiente de la máquina (reducción simple/plegado, temporales, redundancias, reducción de potencia, sacar invariantes de lazos) y dependiente de la máquina. Fuente: Tema 12 (diap. 2-5).</div>
+</div>
+<div class="question" id="q38" data-correct="1">
+  <div class="enunciado"><strong>38.</strong> ¿Cuándo es una arista $(N, D)$ una <strong>arista de retroceso</strong> y cuándo un grafo de flujo es <strong>reducible</strong>?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q38" value="0"> a) Toda arista cuyo origen es mayor numéricamente que el destino es de retroceso, y todo grafo con ciclos es no reducible.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q38" value="1"> b) $(N, D)$ es arista de retroceso si $D$ domina a $N$ ($D \mathbin{\text{dom}} N$); un grafo es reducible si las aristas de avance forman un grafo acíclico alcanzable desde el nodo inicial y las de retroceso tienen todas cabeza dominadora.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q38" value="2"> c) Un grafo es reducible solo si no contiene ningún bloque básico con más de dos sucesores.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q38" value="3"> d) $D$ domina a $N$ si existe al menos un camino desde el nodo inicial hasta $N$ que evite $D$.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q38')">Ver explicación</button>
+  <div class="explicacion" id="exp-q38" style="display:none">Correcta: b. Cada arista de retroceso $(N, D)$ define un lazo natural cuyo encabezamiento único es $D$. Si un ciclo tiene dos puntos de entrada (como <code>1-&gt;2, 1-&gt;3, 2&lt;-&gt;3</code>), ninguna cabeza domina a su cola y el grafo no es reducible. Fuente: Tema 12 (diap. 18-25).</div>
+</div>
+<div class="question" id="q39" data-correct="1">
+  <div class="enunciado"><strong>39.</strong> Según la matriz de reglas de confluencia del Tema 12 (diap. 45), ¿qué pareja (dirección, operador de confluencia) corresponde a <strong>Expresiones disponibles</strong> frente a <strong>Variables activas</strong>?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q39" value="0"> a) Expresiones disponibles: atrás con $\bigcup$; Variables activas: adelante con $\bigcap$.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q39" value="1"> b) Expresiones disponibles: hacia adelante con intersección ($\bigcap$); Variables activas: hacia atrás con unión ($\bigcup$).</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q39" value="2"> c) Ambas son hacia adelante con unión ($\bigcup$).</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q39" value="3"> d) Ambas son hacia atrás con intersección ($\bigcap$).</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q39')">Ver explicación</button>
+  <div class="explicacion" id="exp-q39" style="display:none">Correcta: b. Resumen completo (diap. 45): adelante + $\bigcup$ = alcance de definiciones; adelante + $\bigcap$ = expresiones disponibles y copias disponibles; atrás + $\bigcup$ = variables activas, usos alcanzados y cadenas def-uso; atrás + $\bigcap$ = expresiones muy ocupadas. Fuente: Tema 12 (diap. 45).</div>
+</div>
+<div class="question" id="q40" data-correct="1">
+  <div class="enunciado"><strong>40.</strong> Para <strong>expresiones muy ocupadas</strong> (Relación 5, Ej. 14), ¿qué dirección de propagación y operador de confluencia se utilizan?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q40" value="0"> a) Hacia adelante con unión ($\bigcup$).</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q40" value="1"> b) Hacia atrás con intersección ($\bigcap$).</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q40" value="2"> c) Hacia adelante con intersección ($\bigcap$).</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q40" value="3"> d) Hacia atrás con unión ($\bigcup$).</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q40')">Ver explicación</button>
+  <div class="explicacion" id="exp-q40" style="display:none">Correcta: b. Una expresión está muy ocupada en $p$ si se evalúa en <em>todos</em> los caminos futuros desde $p$ antes de redefinir sus operandos: mirar hacia el futuro implica análisis hacia atrás (usando sucesores), y exigir todos los caminos implica intersección ($\bigcap$). Fuente: Tema 12 (diap. 45) y Relación 5 (Ej. 14).</div>
+</div>
+    </div>
+
+    <script>
+      function toggleMenu() {
+        const menu = document.getElementById("extra-buttons");
+        const btn = document.getElementById("toggleMenuBtn");
+        if (menu.style.display === "none") {
+          menu.style.display = "flex";
+          btn.textContent = "Ocultar menú";
+        } else {
+          menu.style.display = "none";
+          btn.textContent = "Mostrar menú de opciones";
+        }
+      }
+
+      function toggleExplicacion(id) {
+        const exp = document.getElementById("exp-" + id);
+        if (!exp) return;
+        const btn = exp.previousElementSibling;
+        if (exp.style.display === "none") {
+          exp.style.display = "block";
+          if (btn) btn.textContent = "Ocultar explicación";
+        } else {
+          exp.style.display = "none";
+          if (btn) btn.textContent = "Ver explicación";
+        }
+      }
+
+      function toggleModo() {
+        document.body.classList.toggle("dark-mode");
+        const btn = document.getElementById("modoBtn");
+        btn.textContent = document.body.classList.contains("dark-mode") ? "Modo claro" : "Modo oscuro";
+      }
+
+      document.querySelectorAll(".question").forEach((q) => {
+        const correct = q.dataset.correct.split(",").map(Number);
+        const checkboxes = q.querySelectorAll('input[type="checkbox"]');
+        
+        checkboxes.forEach((cb) => {
+          cb.addEventListener("change", () => {
+            if (document.body.classList.contains('modo-examen')) return;
+
+            const checked = Array.from(checkboxes).map((c, i) => (c.checked ? i : null)).filter((i) => i !== null);
+            q.classList.remove("correct", "partial", "incorrect");
+
+            if (checked.length === 0) return;
+
+            const allCorrect = correct.every((i) => checked.includes(i));
+            const onlyCorrect = checked.every((i) => correct.includes(i));
+
+            if (allCorrect && onlyCorrect) {
+              q.classList.add("correct");
+            } else if (checked.some((i) => correct.includes(i)) && onlyCorrect) {
+              q.classList.add("partial");
+            } else {
+              q.classList.add("incorrect");
+            }
+          });
+        });
+      });
+
+      function shuffleQuestions() {
+        const container = document.getElementById("questions-container");
+        const questions = Array.from(container.children);
+        const realQuestions = questions.filter(el => el.classList.contains('question'));
+        
+        if(document.querySelector('h2')) {
+            alert("Atención: Al desordenar con secciones activas, las preguntas se mezclarán entre todas las secciones visualmente.");
+        }
+        
+        for (let i = questions.length - 1; i > 0; i--) {
+          const j = Math.floor(Math.random() * (i + 1));
+          container.appendChild(questions[j]);
+        }
+      }
+
+      function showCorrectAnswers() {
+        if (document.body.classList.contains('modo-examen')) return;
+        document.querySelectorAll(".question").forEach((q) => {
+          const correct = q.dataset.correct.split(",").map(Number);
+          const checkboxes = q.querySelectorAll('input[type="checkbox"]');
+          checkboxes.forEach((cb, i) => {
+            cb.checked = correct.includes(i);
+          });
+          q.classList.remove("partial", "incorrect");
+          q.classList.add("correct");
+          const exp = q.querySelector(".explicacion");
+          if (exp) {
+            exp.style.display = "block";
+            const btn = exp.previousElementSibling;
+            if (btn) btn.textContent = "Ocultar explicación";
+          }
+        });
+      }
+
+      function resetAnswers() {
+        document.querySelectorAll('.question').forEach(q => {
+          q.querySelectorAll('input').forEach(cb => cb.checked = false);
+          q.classList.remove('correct', 'partial', 'incorrect');
+        });
+        const resumen = document.getElementById('resumen-examen');
+        if(resumen) resumen.remove();
+        document.body.classList.remove('modo-examen');
+        const btnExam = document.getElementById('btn-corregir-examen');
+        if(btnExam) btnExam.remove();
+      }
+
+      let showingIncorrect = false;
+      function toggleMostrarIncorrectas() {
+        const btn = document.getElementById('toggleIncorrectasBtn');
+        const preguntas = document.querySelectorAll('.question');
+        
+        const hayCorregidas = Array.from(preguntas).some(q => q.classList.contains('incorrect') || q.classList.contains('correct'));
+        if(!hayCorregidas) {
+            alert("Responde y corrige algunas preguntas primero.");
+            return;
+        }
+
+        if (!showingIncorrect) {
+          preguntas.forEach(q => {
+            if (!q.classList.contains('incorrect') && !q.classList.contains('partial')) {
+              q.style.display = 'none';
+            }
+          });
+          btn.textContent = 'Mostrar todas';
+        } else {
+          preguntas.forEach(q => q.style.display = 'block');
+          btn.textContent = 'Mostrar fallos';
+        }
+        showingIncorrect = !showingIncorrect;
+      }
+
+      function activarModoExamen() {
+        resetAnswers();
+        document.body.classList.add('modo-examen');
+        alert("Modo Examen activo. Las respuestas no se validarán hasta finalizar.");
+        
+        if(!document.getElementById('btn-corregir-examen')){
+            const btn = document.createElement('button');
+            btn.id = 'btn-corregir-examen';
+            btn.textContent = "Finalizar y Corregir Examen";
+            btn.style.display = "block";
+            btn.style.margin = "30px auto";
+            btn.style.fontSize = "1.2em";
+            btn.onclick = finalizarExamen;
+            document.getElementById('questions-container').after(btn);
+        }
+      }
+
+      function finalizarExamen() {
+        let correctas = 0, incorrectas = 0, parciales = 0, sin_responder = 0;
+        const preguntas = document.querySelectorAll('.question');
+        
+        preguntas.forEach(q => {
+            const correct = q.dataset.correct.split(",").map(Number);
+            const checkboxes = Array.from(q.querySelectorAll('input[type="checkbox"]'));
+            const checkedIdx = checkboxes.map((cb, i) => cb.checked ? i : null).filter(i => i !== null);
+            
+            q.classList.remove("correct", "partial", "incorrect");
+            
+            if (checkedIdx.length === 0) {
+                sin_responder++;
+                return;
+            }
+
+            const allCorrect = correct.every((i) => checkedIdx.includes(i));
+            const onlyCorrect = checkedIdx.every((i) => correct.includes(i));
+
+            if (allCorrect && onlyCorrect) {
+                q.classList.add("correct");
+                correctas++;
+            } else if (checkedIdx.some((i) => correct.includes(i)) && onlyCorrect) {
+                q.classList.add("partial");
+                parciales++;
+            } else {
+                q.classList.add("incorrect");
+                incorrectas++;
+            }
+        });
+
+        const total = preguntas.length;
+        const nota = total > 0 ? ((correctas + (parciales * 0.5)) / total) * 10 : 0;
+        
+        const resumenHTML = `
+            <div id="resumen-examen" class="info-box" style="margin-top:20px; border-color: var(--primary-color);">
+                <h3>Resultados del examen</h3>
+                <p><strong>Nota: ${nota.toFixed(2)} / 10</strong></p>
+                <ul>
+                    <li>Correctas: ${correctas}</li>
+                    <li>Parciales: ${parciales}</li>
+                    <li>Incorrectas: ${incorrectas}</li>
+                    <li>Sin responder: ${sin_responder}</li>
+                </ul>
+            </div>
+        `;
+        
+        const oldResumen = document.getElementById('resumen-examen');
+        if(oldResumen) oldResumen.remove();
+        
+        document.getElementById('questions-container').insertAdjacentHTML('beforebegin', resumenHTML);
+        document.body.classList.remove('modo-examen');
+        document.getElementById('btn-corregir-examen').remove();
+        window.scrollTo(0,0);
+      }
+    </script>
+  </body>
+</html>
