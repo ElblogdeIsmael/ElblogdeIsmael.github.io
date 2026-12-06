@@ -1,65 +1,183 @@
-% Formulario esquemático del Parcial 2 de Dirección Financiera (temas 5-6, WACC y bloque T7).
-% Documento independiente: A4 apaisado, tres columnas, máximo 2 páginas.
-\documentclass[9pt]{extarticle}
-\usepackage[utf8]{inputenc}
+% Formulario del Parcial 2 de Dirección Financiera (temas 5-6, WACC y bloque T7).
+% Documento independiente en A4 vertical: portada con la notación y un apartado por tema.
+\documentclass[10pt]{article}
 \usepackage[T1]{fontenc}
 \usepackage[spanish,es-nodecimaldot]{babel}
-\usepackage[a4paper,landscape,margin=0.75cm,top=0.85cm,bottom=1.05cm,footskip=14pt]{geometry}
+\usepackage[a4paper,margin=1.8cm,top=2.1cm,bottom=2.0cm,headsep=0.6cm,headheight=14pt,footskip=0.9cm]{geometry}
 \usepackage{amsmath,amssymb}
-\usepackage{multicol}
+\usepackage{newpxtext,newpxmath}
+\usepackage[sfdefault=false]{sourcesanspro}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{calc}
 \usepackage[most]{tcolorbox}
 \usepackage{enumitem}
-\usepackage{xcolor}
-\usepackage{lmodern}
+\usepackage{tabularx,booktabs,array}
+\usepackage{fontawesome5}
 \usepackage{fancyhdr}
+\usepackage{multicol}
+\usepackage{needspace}
 
-\setlength{\columnsep}{0.38cm}
-\setlength{\columnseprule}{0.2pt}
-\setlength{\parindent}{0pt}
-\setlist{nosep, leftmargin=1em, label=\textbullet}
-\setlength{\abovedisplayskip}{1.5pt}\setlength{\belowdisplayskip}{1.5pt}
-\setlength{\abovedisplayshortskip}{1pt}\setlength{\belowdisplayshortskip}{1pt}
-
-\definecolor{t0}{HTML}{455A64}
+% ---------- Colores por tema ----------
+\definecolor{tinta}{HTML}{1F2933}
+\definecolor{suave}{HTML}{52606D}
+\definecolor{t0}{HTML}{3E4C59}
 \definecolor{t5}{HTML}{1565C0}
 \definecolor{t6}{HTML}{2E7D32}
+\definecolor{tw}{HTML}{C2410C}
 \definecolor{t7}{HTML}{6A1B9A}
-\definecolor{t8}{HTML}{C62828}
+\definecolor{tr}{HTML}{B91C1C}
+\color{tinta}
 
-\newtcolorbox{bloque}[2]{enhanced, breakable, colback=#1!4, colframe=#1, coltitle=white,
-  fonttitle=\bfseries\small, title={#2}, boxrule=0.6pt, arc=2pt,
-  left=3pt, right=3pt, top=1.5pt, bottom=1.5pt, before skip=2pt, after skip=2pt}
-\newcommand{\sub}[1]{\par\smallskip{\color{black!75}\bfseries\footnotesize #1}\par}
-\newcommand{\ojo}[1]{\par{\color{t8}\footnotesize\textbf{Ojo:} #1}\par}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{3pt}
+\setlist{nosep, leftmargin=1.2em, label={\color{suave}\textbullet}}
+\newcommand{\hs}{\sffamily}
 \newcommand{\an}[2]{a_{\overline{#1}\rvert #2}}
 
+% ---------- Cabecera y pie ----------
 \pagestyle{fancy}\fancyhf{}
 \renewcommand{\headrulewidth}{0pt}
-\fancyfoot[L]{\scriptsize Dirección Financiera · Formulario del Parcial 2 (temas 5-6, WACC y bloque T7)}
-\fancyfoot[R]{\scriptsize \thepage}
+\fancyhead[L]{\hs\scriptsize\color{suave}Dirección Financiera \textbullet{} Formulario del Parcial 2}
+\fancyhead[R]{\hs\scriptsize\color{suave}Temas 5 y 6, WACC y bloque T7}
+\fancyfoot[C]{\hs\scriptsize\color{suave}\thepage}
+
+% ---------- Cabecera de cada tema: franja de color con etiqueta ----------
+\newcommand{\tema}[3]{% color, etiqueta, título
+  \par\needspace{12\baselineskip}\vspace{8pt}%
+  \begin{tikzpicture}
+    \node[fill=#1, text=white, font=\hs\bfseries\small, inner xsep=7pt, inner ysep=4pt, rounded corners=2pt] (e) {#2};
+    \node[anchor=west, font=\hs\bfseries\Large, text=#1] at ($(e.east)+(6pt,0)$) {#3};
+    \draw[#1, line width=1.2pt] ($(e.south west)+(0,-4pt)$) -- ++(\linewidth-2pt,0);
+  \end{tikzpicture}\par\vspace{4pt}}
+
+% ---------- Bloque de contenido con barra lateral del color del tema ----------
+\newtcolorbox{bloque}[2]{enhanced, breakable, colback=#1!3, colframe=#1!3,
+  borderline west={2.5pt}{0pt}{#1}, sharp corners, boxrule=0pt,
+  left=8pt, right=6pt, top=4pt, bottom=4pt, before skip=6pt, after skip=6pt,
+  title={#2}, attach title to upper={\par\smallskip}, fonttitle=\hs\bfseries\color{#1}}
+
+% ---------- Resultado clave destacado ----------
+\newtcbox{\clave}[1][t0]{on line, colback=white, colframe=#1, boxrule=0.8pt, arc=3pt,
+  left=6pt, right=6pt, top=3pt, bottom=3pt}
+\newcommand{\sub}[1]{\par\smallskip{\hs\bfseries\small\color{suave}#1}\par}
+\newcommand{\ojo}[1]{\par{\color{tr}\faExclamationTriangle\ \textbf{Ojo:} #1}\par}
 
 \begin{document}
-\footnotesize
-\begin{center}
-{\large\bfseries Dirección Financiera · Formulario del Parcial 2}\quad
-{\small Temas 5-6, WACC y bloque T7 · Notación: $r_f$ sin riesgo, $E(R_M)$ mercado, $\beta$ riesgo sistemático, $V=D+E$ a mercado, $t_c$ impuesto}
-\end{center}
-\vspace{-3pt}
-\begin{multicols*}{3}
 
-% =========================================================
-\begin{bloque}{t5}{T5 · Markowitz, carteras y diversificación}
+% =====================================================================
+% PORTADA: qué es cada variable
+% =====================================================================
+\thispagestyle{empty}
+\begin{tikzpicture}[remember picture, overlay]
+  \fill[t0] (current page.north west) rectangle ($(current page.north east)+(0,-5.2cm)$);
+  \fill[t5] ($(current page.north west)+(0,-5.2cm)$) rectangle ($(current page.north west)+(4.2cm,-5.45cm)$);
+  \fill[t6] ($(current page.north west)+(4.2cm,-5.2cm)$) rectangle ($(current page.north west)+(8.4cm,-5.45cm)$);
+  \fill[tw] ($(current page.north west)+(8.4cm,-5.2cm)$) rectangle ($(current page.north west)+(12.6cm,-5.45cm)$);
+  \fill[t7] ($(current page.north west)+(12.6cm,-5.2cm)$) rectangle ($(current page.north east)+(0,-5.45cm)$);
+  \node[anchor=north west, text=white, align=left] at ($(current page.north west)+(1.8cm,-1.3cm)$)
+    {{\hs\large Dirección Financiera \textbullet{} Doble Grado Informática y ADE}\\[6pt]
+     {\hs\bfseries\fontsize{30}{34}\selectfont Formulario del Parcial 2}\\[8pt]
+     {\hs\large Carteras y CAPM, estructura de capital, WACC y VAA, Modigliani-Miller}};
+\end{tikzpicture}
+\vspace*{4.1cm}
+
+{\hs\bfseries\Large Cómo usar este formulario}\par\smallskip
+Cada tema tiene su color, el mismo en esta portada y en las páginas siguientes. Las fórmulas recuadradas son las que más se usan en los problemas. Al final hay unas recetas para resolver problemas paso a paso y una lista de trampas de test.
+
+\smallskip
+{\hs\small
+\colorbox{t5}{\color{white}\,T5\,} Markowitz, carteras y CAPM \quad
+\colorbox{t6}{\color{white}\,T6\,} Estructura de capital y riesgo \quad
+\colorbox{tw}{\color{white}\,WACC\,} Coste de capital y VAA \quad
+\colorbox{t7}{\color{white}\,T7\,} Modigliani-Miller}
+
+\vspace{10pt}
+{\hs\bfseries\Large Qué es cada variable}\par\smallskip
+
+\renewcommand{\arraystretch}{1.18}
+\newcommand{\grupo}[2]{\multicolumn{2}{l}{\rule{0pt}{14pt}\hs\bfseries\small\color{#1}#2}\\[1pt]}
+\begin{multicols}{2}
+\small
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{1.55cm}X@{}}
+\grupo{t5}{Rentabilidad y riesgo de títulos}
+$R_i$, $E(R_i)$ & Rentabilidad del título $i$ y su valor esperado \\
+$R_P$ & Rentabilidad de la cartera $P$ \\
+$x_i$ & Peso del título $i$ en la cartera (proporción del valor invertido) \\
+$N_i$, $P_i$ & Número de títulos y precio de cada uno \\
+$V_T$ & Valor total de la cartera, $\sum N_j P_j$ \\
+$\sigma_i$, $\sigma_i^2$ & Desviación típica y varianza (riesgo total) \\
+$\operatorname{Cov}_{AB}$ & Covarianza entre las rentabilidades de $A$ y $B$ \\
+$\rho_{AB}$ & Coeficiente de correlación, entre $-1$ y $1$ \\
+$VM$, $CM$ & Varianza media y covarianza media de los títulos \\
+$\bar{\rho}$ & Correlación media entre títulos \\
+CMV & Cartera de mínima varianza \\
+\grupo{t5}{Mercado y CAPM}
+$r_f$ & Rentabilidad del activo sin riesgo \\
+$R_M$, $E(R_M)$ & Rentabilidad de la cartera de mercado y su esperanza \\
+$\sigma_M$ & Riesgo de la cartera de mercado \\
+$\beta_i$, $\beta_P$ & Beta (riesgo sistemático) del título y de la cartera \\
+$r_i$ & Rentabilidad exigida por el CAPM al título $i$ \\
+PRM & Prima de riesgo del mercado, $E(R_M)-r_f$ \\
+$x_1$, $x_2$ & Pesos de $r_f$ y de la cartera con riesgo $S$ en una cartera mixta \\
+$k$ & Proporción de endeudamiento en la cartera mixta \\
+CML & Línea del mercado de capitales (carteras eficientes) \\
+SML & Línea del mercado de títulos (cualquier título) \\
+APT & Teoría de valoración por arbitraje (modelo de factores) \\
+\end{tabularx}
+
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{1.55cm}X@{}}
+\grupo{t6}{Estructura de capital}
+$D$, $E$ & Valor de mercado de la deuda y de las acciones (capital propio) \\
+$P$ & Valor de mercado de las acciones preferentes \\
+$V$ & Valor de la empresa a mercado, $D+E$ (o $D+P+E$) \\
+$r_D$, $r_E$, $r_P$ & Rentabilidad exigida a la deuda, a las acciones y a las preferentes \\
+$r_A$ & Rentabilidad exigida a los activos (coste del capital sin deuda) \\
+$\beta_D$, $\beta_E$, $\beta_A$ & Betas de la deuda, de las acciones y de los activos \\
+$D'$, $E'$, $V'$ & Valores con la nueva estructura (método de los 3 pasos) \\
+$VA(\cdot)$ & Valor actual \\
+\grupo{t6}{Riesgo del proyecto}
+$C_t$ & Flujo de caja esperado del año $t$ \\
+$EC_t$ & Equivalente cierto del flujo $C_t$ \\
+$\alpha_t$ & Coeficiente de equivalente cierto, $EC_t/C_t$ \\
+$p$ & Probabilidad de éxito de la fase piloto \\
+$r_{\text{alto}}$, $r_{\text{medio}}$ & Tasas de la fase arriesgada y de la fase madura \\
+$I_0$, $I_T$ & Inversiones en $t=0$ y en $t=T$ \\
+\grupo{tw}{WACC y VAA}
+$t_c$ & Tipo del impuesto de sociedades \\
+$CMPC^*$ & Coste medio ponderado del capital después de impuestos (WACC) \\
+$VAN$ & Valor actual neto \\
+$VAA$ & Valor actual ajustado \\
+$AF_t$ & Ahorro fiscal por intereses del año $t$ \\
+$I_t$ & Intereses de la deuda del año $t$ \\
+Com & Comisión de apertura del préstamo \\
+FM & Fondo de maniobra \\
+\grupo{t7}{Modigliani-Miller}
+$V_L$, $V_U$ & Valor de la empresa endeudada y sin deuda \\
+BAIT & Beneficio antes de intereses e impuestos \\
+$\alpha$ & Proporción invertida, $\text{Inversión}/E$ (arbitraje casero) \\
+\end{tabularx}
+\end{multicols}
+
+\newpage
+% =====================================================================
+% TEMA 5
+% =====================================================================
+\tema{t5}{T5}{Markowitz, carteras y CAPM}
+
+\begin{bloque}{t5}{Rentabilidad y riesgo de una cartera}
 \[E(R_P)=\sum_{i=1}^N x_i E(R_i) \qquad x_i=\frac{N_i P_i}{\sum N_j P_j}\]
-\[\sigma^2(R_P)=x_A^2\sigma_A^2+x_B^2\sigma_B^2+2x_Ax_B\operatorname{Cov}(R_A,R_B)\]
-\[\operatorname{Cov}(R_i,R_j)=\rho_{ij}\sigma_i\sigma_j \quad (\rho_{ij}\in[-1,1])\]
+\[\sigma^2(R_P)=x_A^2\sigma_A^2+x_B^2\sigma_B^2+2x_Ax_B\operatorname{Cov}(R_A,R_B) \qquad \operatorname{Cov}(R_i,R_j)=\rho_{ij}\sigma_i\sigma_j \quad (\rho_{ij}\in[-1,1])\]
 \sub{Cartera de mínima varianza (CMV, 2 títulos)}
-\[x_A^{\min}=\frac{\sigma_B^2-\operatorname{Cov}_{AB}}{\sigma_A^2+\sigma_B^2-2\operatorname{Cov}_{AB}}\qquad x_B^{\min}=1-x_A^{\min}\]
+\[\clave[t5]{$\displaystyle x_A^{\min}=\frac{\sigma_B^2-\operatorname{Cov}_{AB}}{\sigma_A^2+\sigma_B^2-2\operatorname{Cov}_{AB}}\qquad x_B^{\min}=1-x_A^{\min}$}\]
 \begin{itemize}
 \item $\rho=+1$: $\sigma_P=x_A\sigma_A+x_B\sigma_B$ (sin diversificación).
 \item $\rho=-1$: $\sigma_{\min}=0$ con $x_A=\frac{\sigma_B}{\sigma_A+\sigma_B}$.
 \item Frontera eficiente: rama superior desde la CMV.
 \end{itemize}
-\sub{Ley de la covarianza media ($N$ títulos iguales)}
+\end{bloque}
+
+\begin{bloque}{t5}{Diversificación: ley de la covarianza media ($N$ títulos iguales)}
 \[\sigma^2(R_P)=\frac{VM}{N}+CM\left(1-\frac{1}{N}\right)\xrightarrow{N\to\infty} CM\]
 \begin{itemize}
 \item Riesgo único (específico): tiende a $0$ al diversificar.
@@ -68,120 +186,142 @@
 \end{itemize}
 \end{bloque}
 
-% =========================================================
-\begin{bloque}{t5}{T5 · Carteras mixtas (CML) y CAPM (SML)}
-\sub{Cartera mixta ($r_f$ y cartera con riesgo $S$)}
+\begin{bloque}{t5}{Carteras mixtas y línea del mercado de capitales (CML)}
 \[E(R_P)=x_1 r_f + x_2 E(R_S)\qquad \sigma(R_P)=|x_2|\,\sigma(R_S)\]
 \begin{itemize}
 \item Préstamo: $x_1>0,\ 0\le x_2<1$. Endeudamiento del $k$: $x_1=-k,\ x_2=1+k$.
 \item \textbf{CML} (solo carteras eficientes): $E(R_P)=r_f+\frac{E(R_M)-r_f}{\sigma(R_M)}\sigma(R_P)$.
 \end{itemize}
-\sub{Beta y Línea del Mercado de Títulos (SML)}
+\end{bloque}
+
+\begin{bloque}{t5}{Beta y línea del mercado de títulos (SML)}
 \[\beta_i=\frac{\operatorname{Cov}(R_i,R_M)}{\sigma^2(R_M)}=\frac{\rho_{iM}\sigma_i}{\sigma_M}\qquad \beta_P=\sum_{i=1}^N x_i\beta_i\]
-\[\boxed{r_i=r_f+\beta_i\,[E(R_M)-r_f]}\]
+\[\clave[t5]{$r_i=r_f+\beta_i\,[E(R_M)-r_f]$}\]
 \begin{itemize}
 \item $\beta>1$ agresivo; $0<\beta<1$ defensivo; $\beta=1$ normal; $\beta<0$ anticíclico ($r_i<r_f$).
-\item Encima de SML ($E^{\text{est}}>r_i$): \textbf{infravalorado} (precio bajo, comprar).
-\item Debajo de SML ($E^{\text{est}}<r_i$): \textbf{sobrevalorado} (precio alto, vender).
-\item Variación de magnitud depende de $|\beta|$ ($\beta=+2{,}5$ y $-2{,}5$: igual orden).
-\item Críticas CAPM: SML empírica más plana, anomalías tamaño/valor (Fama-French), no hay $r_f$ real, $r_d>r_p$. Alternativas: APT (factores), CAPM consumo.
+\item Encima de la SML ($E^{\text{est}}>r_i$): \textbf{infravalorado} (precio bajo, comprar).
+\item Debajo de la SML ($E^{\text{est}}<r_i$): \textbf{sobrevalorado} (precio alto, vender).
+\item La magnitud de la variación depende de $|\beta|$ ($\beta=+2{,}5$ y $-2{,}5$: mismo orden).
+\item Críticas al CAPM: SML empírica más plana, anomalías de tamaño y valor (Fama-French), no existe un $r_f$ real, $r_d>r_p$. Alternativas: APT (factores) y CAPM de consumo.
 \end{itemize}
 \end{bloque}
 
-% =========================================================
-\begin{bloque}{t6}{T6 · Estructura de capital, betas y riesgo}
-\ojo{Usar siempre \textbf{valores de mercado} $V=D+E$, nunca contables.}
-\[r_A=\frac{D}{V}r_D+\frac{E}{V}r_E \qquad \beta_A=\frac{D}{V}\beta_D+\frac{E}{V}\beta_E\]
+% =====================================================================
+% TEMA 6
+% =====================================================================
+\tema{t6}{T6}{Estructura de capital, betas y riesgo}
+
+\begin{bloque}{t6}{Rentabilidad y beta de los activos}
+\ojo{usar siempre \textbf{valores de mercado} $V=D+E$, nunca contables.}
+\[\clave[t6]{$\displaystyle r_A=\frac{D}{V}r_D+\frac{E}{V}r_E \qquad \beta_A=\frac{D}{V}\beta_D+\frac{E}{V}\beta_E$}\]
 \[r_E=r_A+\frac{D}{E}(r_A-r_D) \qquad \beta_E=\beta_A+\frac{D}{E}(\beta_A-\beta_D)\]
 \begin{itemize}
 \item Con $\beta_D=0$: $\beta_A=\frac{\beta_E}{1+D/E}$ y $\beta_E=\beta_A(1+D/E)$.
-\item Cambia $D/E$ sin cambiar activos: $r_A,\beta_A$ \textbf{constantes}; suben $r_E,\beta_E$ (y $r_D,\beta_D$ si hay riesgo de impago).
-\item CMPC único vs.\ SML: el CMPC único rechaza proyectos seguros buenos ($\beta<\beta_A$) y acepta arriesgados malos ($\beta>\beta_A$).
-\item Apalancamiento operativo ($\beta_{\text{CF}}=0$):
+\item Si cambia $D/E$ sin cambiar los activos: $r_A$ y $\beta_A$ \textbf{constantes}; suben $r_E$ y $\beta_E$ (y $r_D$, $\beta_D$ si hay riesgo de impago).
+\item CMPC único frente a SML: el CMPC único rechaza proyectos seguros buenos ($\beta<\beta_A$) y acepta arriesgados malos ($\beta>\beta_A$).
+\item Apalancamiento operativo ($\beta_{\text{CF}}=0$): \quad $\beta_A=\beta_{\text{ingresos}}\left(1+\frac{VA(\text{Costes Fijos})}{VA(\text{Activos})}\right)$
 \end{itemize}
-\[\beta_A=\beta_{\text{ingresos}}\left(1+\frac{VA(\text{Costes Fijos})}{VA(\text{Activos})}\right)\]
 \end{bloque}
 
-% =========================================================
-\begin{bloque}{t6}{T6 · Fases, riesgo específico y equivalentes ciertos}
+\begin{bloque}{t6}{Riesgo específico y proyectos por fases}
 \begin{itemize}
 \item \textbf{Riesgo específico} (licencia, fallo técnico): ajustar $E(C_t)$ en el \textbf{numerador}, nunca sumar primas subjetivas a $r_A$.
 \item \textbf{Proyectos por fases}: valorar hacia atrás. En $t=T$, $VAN_T=-I_T+VA(r_{\text{medio}})$; en $t=0$, $VAN_0=-I_0+\frac{p\,VAN_T+(1-p)\cdot 0}{(1+r_{\text{alto}})^T}$.
 \end{itemize}
-\sub{Equivalentes ciertos ($EC_t$ y $\alpha_t$)}
-\[\frac{C_t}{(1+r)^t}=\frac{EC_t}{(1+r_f)^t}\implies \boxed{EC_t=C_t\left(\frac{1+r_f}{1+r}\right)^t=\alpha_t C_t}\]
+\end{bloque}
+
+\begin{bloque}{t6}{Equivalentes ciertos ($EC_t$ y $\alpha_t$)}
+\[\frac{C_t}{(1+r)^t}=\frac{EC_t}{(1+r_f)^t}\implies \clave[t6]{$EC_t=C_t\left(\dfrac{1+r_f}{1+r}\right)^t=\alpha_t C_t$}\]
 \begin{itemize}
 \item Si $r>r_f$, $EC_t<C_t$ y $\alpha_t$ decrece a tasa constante $\frac{r_f-r}{1+r}$.
 \end{itemize}
 \end{bloque}
 
-% =========================================================
-\begin{bloque}{t8}{WACC ($CMPC^*$) y Valor Actual Ajustado ($VAA$)}
-\[CMPC^*=r_D(1-t_c)\frac{D}{V}+r_P\frac{P}{V}+r_E\frac{E}{V}\]
+% =====================================================================
+% WACC Y VAA
+% =====================================================================
+\tema{tw}{WACC}{Coste medio ponderado del capital y VAA}
+
+\begin{bloque}{tw}{Coste medio ponderado del capital ($CMPC^*$)}
+\[\clave[tw]{$\displaystyle CMPC^*=r_D(1-t_c)\frac{D}{V}+r_P\frac{P}{V}+r_E\frac{E}{V}$}\]
 \begin{itemize}
-\item Excluir deuda c/p temporal y proveedores (van en FM).
-\item Válido si el proyecto tiene igual riesgo económico \textbf{y} igual $D/V$ constante (deuda reequilibrada).
+\item Excluir la deuda a corto plazo temporal y los proveedores (van en el FM).
+\item Válido si el proyecto tiene igual riesgo económico \textbf{y} el mismo $D/V$ constante (deuda reequilibrada).
 \end{itemize}
 \sub{Método de los 3 pasos (si cambia $D/V$ con igual riesgo económico)}
-\begin{enumerate}[label=\arabic*., leftmargin=1.2em]
+\begin{enumerate}[label={\color{tw}\bfseries\arabic*.}, leftmargin=1.4em]
 \item Desapalancar: $r_A=\frac{D}{V}r_D+\frac{E}{V}r_E$.
 \item Reapalancar ($D'/E'$): $r'_E=r_A+\frac{D'}{E'}(r_A-r_D)$.
 \item Nuevo WACC: $CMPC^{*\prime}=r_D(1-t_c)\frac{D'}{V'}+r'_E\frac{E'}{V'}$.
 \end{enumerate}
-\sub{Valor Actual Ajustado ($VAA$)}
-\[\boxed{VAA = VAN_{\text{base}}(r_A) + VA(AF) - \text{Comisión}(1-t_c)}\]
+\end{bloque}
+
+\begin{bloque}{tw}{Valor actual ajustado ($VAA$)}
+\[\clave[tw]{$VAA = VAN_{\text{base}}(r_A) + VA(AF) - \text{Comisión}(1-t_c)$}\]
 \begin{itemize}
 \item \textbf{Deuda fija ($VAA_{DF}$)}: $AF_t=t_c I_t$ descontado a \textbf{$r_D$}.
 \item \textbf{Deuda reequilibrada ($VAA_{DR}$)}: $AF_t$ descontado a \textbf{$r_A$} ($=VAN_{CMPC^*}$).
-\item Flujo contractual seguro d/i: descontar a $r_D(1-t_c)$.
+\item Flujo contractual seguro después de impuestos: descontar a $r_D(1-t_c)$.
 \end{itemize}
 \end{bloque}
 
-% =========================================================
-\begin{bloque}{t7}{Bloque aparte (por si entra) · T7: Modigliani-Miller}
-\sub{Mercados perfectos sin impuestos (MM 1958)}
+% =====================================================================
+% TEMA 7
+% =====================================================================
+\tema{t7}{T7}{Modigliani-Miller (bloque aparte, por si entra)}
+
+\begin{bloque}{t7}{Mercados perfectos sin impuestos (MM 1958)}
 \begin{itemize}
 \item \textbf{MM-I}: $V_L=V_U=\frac{E(\text{BAIT})}{r_A}$. La estructura financiera es irrelevante.
 \item \textbf{MM-II}: $r_E=r_A+\frac{D}{E}(r_A-r_D)$ (sube con $D/E$ si $r_A>r_D$; baja si $r_A<r_D$).
 \item \textbf{Arbitraje casero}: $\alpha=\text{Inv}/E$. Para replicar $\alpha$ de $L$ usando $U$: comprar $\alpha E_U$ y pedir prestado $\alpha D_L$ a $r_D$. Para replicar $\alpha$ de $U$ usando $L$: comprar $\alpha E_L+\alpha D_L$.
-\item \textbf{Posición tradicional}: $r_E$ sube primero más despacio y luego más rápido que MM; $r_D$ constante y luego sube; $r_A$ tiene forma de U con óptimo en el mínimo.
+\item \textbf{Posición tradicional}: $r_E$ sube primero más despacio y luego más rápido que en MM; $r_D$ constante y luego sube; $r_A$ tiene forma de U con el óptimo en el mínimo.
 \end{itemize}
-\sub{Impuestos, insolvencia y jerarquía}
+\end{bloque}
+
+\begin{bloque}{t7}{Impuestos, insolvencia y jerarquía}
 \begin{itemize}
-\item \textbf{MM con $t_c$} (deuda fija perpetua): $V_L=V_U+t_c D$ ($VA(\text{AF})=\frac{t_c r_D D}{r_D}$).
+\item \textbf{MM con $t_c$} (deuda fija perpetua): $V_L=V_U+t_c D$ \quad ($VA(\text{AF})=\frac{t_c r_D D}{r_D}$).
 \item \textbf{Trade-Off}: $V_L=V_U+VA(\text{AF})-VA(\text{Insolvencia})$. Óptimo cuando el ahorro fiscal \textbf{marginal} iguala al coste \textbf{marginal} de insolvencia.
-\item \textbf{Pecking Order} (asimetría): 1. Beneficios retenidos, 2. Deuda segura, 3. Acciones nuevas.
+\item \textbf{Pecking Order} (asimetría de información): 1. beneficios retenidos, 2. deuda segura, 3. acciones nuevas.
 \item \textbf{Juegos de agencia en insolvencia}: traslación de riesgos (VAN$<0$), subinversión, ordeñar la propiedad, ganar tiempo, cebo y anzuelo.
 \end{itemize}
 \end{bloque}
 
-% =========================================================
-\begin{bloque}{t0}{Recetas rápidas para resolver problemas}
-\begin{enumerate}[label=\arabic*., leftmargin=1.2em]
-\item \textbf{Carteras:} pesos $x_i=\frac{N_i P_i}{V_T}$ (nunca por n.º de acciones). En CMV, sustituye $\operatorname{Cov}_{AB}=\rho\sigma_A\sigma_B$. En apalancamiento del $k$, $x_1=-k$ y $x_2=1+k$.
-\item \textbf{CAPM y comparables:} halla $\text{PRM}=\frac{\Delta E(R)}{\Delta\beta}$ si no la dan; compara $E_{\text{ofrecida}}$ con $r^{\text{CAPM}}$; para sector comparable desapalanca $\beta_E^{\text{comp}}\to\beta_A$, calcula $r_A$ y reapalanca si piden $r_E$.
-\item \textbf{Fases y $EC_t$:} en piloto trabaja de atrás hacia delante (madura a $r_{\text{medio}}$, multiplica por $p$, descuenta a $r_{\text{alto}}$); en $EC_t$, comprueba que $EC_t<C_t$ y que $VA(EC_t)$ a $r_f$ iguala a $VA(C_t)$ a $r$.
+% =====================================================================
+% RECETAS Y TRAMPAS
+% =====================================================================
+\tema{t0}{\faTools}{Recetas rápidas para resolver problemas}
+
+\begin{bloque}{t0}{}
+\begin{enumerate}[label={\color{t0}\bfseries\arabic*.}, leftmargin=1.4em, itemsep=2pt]
+\item \textbf{Carteras:} pesos $x_i=\frac{N_i P_i}{V_T}$ (nunca por número de acciones). En la CMV, sustituye $\operatorname{Cov}_{AB}=\rho\sigma_A\sigma_B$. En el apalancamiento del $k$, $x_1=-k$ y $x_2=1+k$.
+\item \textbf{CAPM y comparables:} halla $\text{PRM}=\frac{\Delta E(R)}{\Delta\beta}$ si no la dan; compara $E_{\text{ofrecida}}$ con $r^{\text{CAPM}}$; para un sector comparable desapalanca $\beta_E^{\text{comp}}$ hasta $\beta_A$, calcula $r_A$ y reapalanca si piden $r_E$.
+\item \textbf{Fases y $EC_t$:} en el piloto trabaja de atrás hacia delante (fase madura a $r_{\text{medio}}$, multiplica por $p$, descuenta a $r_{\text{alto}}$); en $EC_t$, comprueba que $EC_t<C_t$ y que $VA(EC_t)$ a $r_f$ iguala a $VA(C_t)$ a $r$.
 \item \textbf{$CMPC^*$ y $VAA$:} calcula primero el caso base a $r_A$; si cambia $D/V$, aplica los 3 pasos; si hay préstamo con calendario fijo (francés o americano), usa $VAA_{DF}$ con $AF_t=t_c I_t$ a $r_D$ y resta $\text{Com}(1-t_c)$.
 \end{enumerate}
 \end{bloque}
 
-% =========================================================
-\begin{bloque}{t8}{Trampas típicas de test y examen}
-\begin{itemize}
-\item Usar \textbf{valores contables} en $r_A$, $\beta_A$ o $CMPC^*$: \textbf{falso} (siempre valores de mercado, incluso aunque el balance contable esté en el enunciado).
-\item Dividir entre $N$ acciones totales en vez de $V_T$ en carteras: \textbf{falso}.
-\item Diversificar reduce el riesgo total a cero: \textbf{falso} (converge a $\sqrt{CM}$).
-\item Título debajo de la SML está infravalorado: \textbf{falso} (está sobrevalorado, rinde menos de lo exigido).
-\item Cambiar $D/E$ altera $r_A$ o $\beta_A$: \textbf{falso} (sin impuestos, los activos no cambian).
-\item Aplicar $(1-t_c)$ a acciones preferentes $r_P$ o a $r_E$: \textbf{falso} (solo intereses de deuda).
-\item En 3 pasos, cambiar pesos $D/V$ dejando $r_E$ fijo: \textbf{falso} ($r_E$ cambia por MM-II).
-\item $VAA$ con deuda reequilibrada $>$ $VAA$ con deuda fija: \textbf{falso} (como $r_A>r_D$, $VA(AF)_{DR}<VA(AF)_{DF}$).
-\item $CMPC^*$ coincide con $VAA$ deuda fija: \textbf{falso} (coincide con deuda reequilibrada).
-\item Invertir cociente en $EC_t$: $EC_t=C_t(\frac{1+r_f}{1+r})^t$, siempre menor que $C_t$ si $\beta>0$.
-\item En MM-II si $r_A<r_D$: al subir $D/E$, $r_E$ \textbf{decrece}.
-\item En arbitraje casero MM-I: $\alpha=\text{Inversión}/E$ (capital propio, no $V$).
-\end{itemize}
+\tema{tr}{\faExclamationTriangle}{Trampas típicas de test y examen}
+
+\begin{bloque}{tr}{}
+\renewcommand{\arraystretch}{1.25}
+\small
+\begin{tabularx}{\linewidth}{@{}X>{\raggedright\arraybackslash}p{6.4cm}@{}}
+\hs\bfseries\color{tr} Afirmación & \hs\bfseries\color{tr} Lo correcto \\ \midrule
+Usar \textbf{valores contables} en $r_A$, $\beta_A$ o $CMPC^*$ & \textbf{Falso}: siempre valores de mercado, aunque el balance contable esté en el enunciado \\
+Dividir entre las $N$ acciones totales en vez de $V_T$ en carteras & \textbf{Falso} \\
+Diversificar reduce el riesgo total a cero & \textbf{Falso}: converge a $\sqrt{CM}$ \\
+Un título debajo de la SML está infravalorado & \textbf{Falso}: está sobrevalorado, rinde menos de lo exigido \\
+Cambiar $D/E$ altera $r_A$ o $\beta_A$ & \textbf{Falso}: sin impuestos, los activos no cambian \\
+Aplicar $(1-t_c)$ a las preferentes $r_P$ o a $r_E$ & \textbf{Falso}: solo a los intereses de la deuda \\
+En los 3 pasos, cambiar los pesos $D/V$ dejando $r_E$ fijo & \textbf{Falso}: $r_E$ cambia por MM-II \\
+$VAA$ con deuda reequilibrada $>$ $VAA$ con deuda fija & \textbf{Falso}: como $r_A>r_D$, $VA(AF)_{DR}<VA(AF)_{DF}$ \\
+$CMPC^*$ coincide con el $VAA$ de deuda fija & \textbf{Falso}: coincide con el de deuda reequilibrada \\
+Invertir el cociente en $EC_t$ & $EC_t=C_t\left(\frac{1+r_f}{1+r}\right)^t$, siempre menor que $C_t$ si $\beta>0$ \\
+En MM-II con $r_A<r_D$, al subir $D/E$ sube $r_E$ & No: $r_E$ \textbf{decrece} \\
+En el arbitraje casero de MM-I, $\alpha$ se mide sobre $V$ & No: $\alpha=\text{Inversión}/E$ (capital propio) \\
+\end{tabularx}
 \end{bloque}
 
-\end{multicols*}
 \end{document}
