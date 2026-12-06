@@ -1,7 +1,7 @@
 # Visión por Computador · Test Completo de Teoría (Temas 1 a 4)
 
 * **Autor:** Ismael Sallami Moreno
-* **Descripción:** Banco de 84 preguntas tipo test de los Temas 1 a 4 de Visión por Computador (UGR), recopiladas y deduplicadas a partir de los exámenes oficiales (2023-24, 2024-25 y 2025-26), cuestionarios oficiales de PRADO y exámenes de Wuolah, con soluciones verificadas y explicación breve. El Tema 5 se añadirá cuando el profesor publique sus diapositivas.
+* **Descripción:** Banco de 84 preguntas tipo test de los Temas 1 a 4 de Visión por Computador (UGR), recopiladas y deduplicadas a partir de los exámenes oficiales (2023-24, 2024-25 y 2025-26), cuestionarios oficiales de PRADO y exámenes de Wuolah, con soluciones verificadas y explicación breve.
 * **Titulación:** Doble Grado en Ingeniería Informática y ADE (UGR) · Visión por Computador · Criterios de calificación UGR (+1 acierto, -0,333 fallo, mín. 0)
 
 ---
@@ -51,7 +51,7 @@
     - (x) c) Segmentación semántica.
     - ( ) d) Segmentación de instancias.
 
-    > Correcta: c. La clasificación asigna una etiqueta global a la imagen; la detección localiza cada objeto mediante su bounding box y clase; la segmentación semántica etiqueta cada píxel por categoría sin separar instancias individuales; la segmentación de instancias sí distingue cada objeto separado. Fuente: cuestionario 4.2.DL (Q11) y Tema 5.
+    > Correcta: c. La clasificación asigna una etiqueta global a la imagen; la detección localiza cada objeto mediante su bounding box y clase; la segmentación semántica etiqueta cada píxel por categoría sin separar instancias individuales; la segmentación de instancias sí distingue cada objeto separado. Fuente: cuestionario 4.2.DL (Q11).
 
 6. ¿Cuál de las siguientes fuentes de variabilidad NO constituye por sí sola un obstáculo clásico en el reconocimiento visual descrito en el Tema 1, sino una pista o señal auxiliar utilizada para inferir estructura 3D?
 

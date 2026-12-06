@@ -7,4 +7,4 @@ about: "Síntesis Evaluable y Formulario de Test (Temas 1 a 4)"
 
 # Guía de este resumen {.unnumbered}
 
-Síntesis orientada al **examen teórico tipo test de Visión por Computador** (20 preguntas con 4 opciones: +1 acierto, -0,333 fallo, 0 en blanco; duración 2 horas; Temas 1 a 4). Cada capítulo recoge los conceptos evaluables, las fórmulas exactas con las convenciones de clase del profesor Pablo Mesejo y las trampas más repetidas en exámenes y cuestionarios de la UGR. El Tema 5 se añadirá cuando el profesor publique sus diapositivas.
+Síntesis orientada al **examen teórico tipo test de Visión por Computador** (20 preguntas con 4 opciones: +1 acierto, -0,333 fallo, 0 en blanco; duración 2 horas; Temas 1 a 4). Cada capítulo recoge los conceptos evaluables, las fórmulas exactas con las convenciones de clase del profesor Pablo Mesejo y las trampas más repetidas en exámenes y cuestionarios de la UGR.
