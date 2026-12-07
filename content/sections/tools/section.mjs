@@ -17,7 +17,7 @@ export default {
   titleOutline: "mientas",
   blurb:
     "Pequeñas apps que funcionan al 100% en tu navegador y utilidades nativas de alto rendimiento: sin que tus archivos salgan de tu equipo.",
-  summary: "8 herramientas · CLI y Web nativos · código abierto",
+  summary: "9 herramientas · CLI y Web nativos · código abierto",
   pages: [],
   links: [
     {
@@ -75,6 +75,13 @@ export default {
       href: "https://ismael-sallami.github.io/english-c1-suite/",
       kind: "WEB",
       repo: "https://github.com/Ismael-Sallami/english-c1-suite",
+    },
+    {
+      name: "agentop",
+      blurb: "panel tipo btop del consumo de Claude, Copilot, Codex y más",
+      href: "https://github.com/Ismael-Sallami/agentop",
+      kind: "CLI",
+      repo: "https://github.com/Ismael-Sallami/agentop",
     },
   ],
 };
