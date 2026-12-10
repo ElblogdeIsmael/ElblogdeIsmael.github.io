@@ -21,7 +21,7 @@ El texto combina explicación conceptual, criterio práctico de aula y rigor cua
 \begin{itemize}
   \item \textbf{Definición formal:} acota conceptos teóricos y citas de autores canónicos con precisión de examen.
   \item \textbf{Enfoque de clase UGR:} recoge los principios insistidos en el aula que articulan la evaluación de la asignatura (el círculo virtuoso y las cuatro viabilidades).
-  \item \textbf{Caso real:} aterriza la teoría en compañías reales o proyectos trabajados en prácticas, como SokraKids, Amazon, Nespresso, Nintendo Wii o Car2Go.
+  \item \textbf{Caso real:} aterriza la teoría en compañías reales, como Amazon, Nespresso, Nintendo Wii o Car2Go.
   \item \textbf{Trampa habitual:} advierte errores de razonamiento frecuentes al diseñar modelos de negocio, fijar precios o confundir beneficio con tesorería.
   \item \textbf{Perspectiva Informática + ADE:} conecta las decisiones empresariales con la arquitectura de software, las métricas digitales, la automatización y el coste de desarrollo.
   \item \textbf{Análisis cuantitativo:} formaliza ecuaciones de punto muerto, nóminas, costes sociales y flujos de caja listos para aplicar en los supuestos numéricos.
