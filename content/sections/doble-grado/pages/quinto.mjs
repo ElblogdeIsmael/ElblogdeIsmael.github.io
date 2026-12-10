@@ -26,6 +26,7 @@ export default {
           name: "Creación de Empresas",
           blocks: [
             {
+              label: "Material general",
               resources: [
                 {
                   name: "Guía docente",
@@ -33,7 +34,7 @@ export default {
                   kind: "GUIA",
                 },
                 {
-                  name: "Libro completo",
+                  name: "Libro · temas 1-10",
                   href: "/Subjects/Fifth/CE/libro/build/CE_Libro.pdf",
                   kind: "PDF",
                 },
@@ -54,62 +55,57 @@ export default {
                   kind: "GUIA",
                 },
                 {
-                  name: "Libro (T1–9)",
+                  name: "Libro · temas 1-9",
                   href: "/Subjects/Fifth/FIS/libro/build/FIS_Libro.pdf",
                   kind: "PDF",
                 },
               ],
             },
             {
-              label: "Parcial 1 (T1–4.1)",
+              label: "1.er parcial (temas 1-4.1)",
               resources: [
                 {
-                  name: "Resumen P1",
-                  href: "/Subjects/Fifth/FIS/resumen/build/FIS_Resumen.pdf",
-                  kind: "PDF",
-                },
-                {
-                  name: "Repaso express",
+                  name: "Repaso rápido del 1.er parcial",
                   href: "/Subjects/Fifth/FIS/resumen/build/repaso-express-primer-parcial.pdf",
                   kind: "PDF",
                 },
                 {
-                  name: "Test P1 (102)",
+                  name: "Test · exámenes anteriores (102)",
                   href: "/Subjects/Fifth/FIS/test/banco-test-primer-parcial.html",
                   kind: "HTML",
                 },
                 {
-                  name: "Test P1 · repaso (80)",
+                  name: "Test · teoría (80)",
                   href: "/Subjects/Fifth/FIS/test/test-teoria-primer-parcial.html",
                   kind: "HTML",
                 },
                 {
-                  name: "Test casos P1",
+                  name: "Test · supuestos prácticos (40)",
                   href: "/Subjects/Fifth/FIS/test/casos-practicos-primer-parcial.html",
                   kind: "HTML",
                 },
               ],
             },
             {
-              label: "Ordinaria",
+              label: "Convocatoria ordinaria (temas 1-9)",
               resources: [
                 {
-                  name: "Resumen (T1–9)",
+                  name: "Resumen · temas 1-9",
                   href: "/Subjects/Fifth/FIS/resumen/build/FIS_Resumen.pdf",
                   kind: "PDF",
                 },
                 {
-                  name: "Hoja de ruta",
+                  name: "Hoja de ruta de la LIRPF (qué subrayar)",
                   href: "/Subjects/Fifth/FIS/resumen/build/FIS_Hoja_Ruta_Codigo.pdf",
                   kind: "PDF",
                 },
                 {
-                  name: "Test ordinaria (90)",
+                  name: "Test de la ordinaria · temas 1-9 (90)",
                   href: "/Subjects/Fifth/FIS/test/test-ordinaria.html",
                   kind: "HTML",
                 },
                 {
-                  name: "Casos resueltos",
+                  name: "Supuestos prácticos resueltos (prácticas 1-28)",
                   href: "/Subjects/Fifth/FIS/casos/build/FIS_Casos.pdf",
                   kind: "PDF",
                 },
@@ -130,27 +126,17 @@ export default {
                   kind: "GUIA",
                 },
                 {
-                  name: "Libro (T1–7)",
-                  href: "/Subjects/Fifth/DE-1/libro/build/DE-1_Libro.pdf",
-                  kind: "PDF",
-                },
-                {
-                  name: "Resumen (T1–7)",
-                  href: "/Subjects/Fifth/DE-1/resumen/build/DE-1_Resumen.pdf",
-                  kind: "PDF",
-                },
-                {
-                  name: "Test ordinaria (94)",
+                  name: "Test de la ordinaria · temas 1-7 (94)",
                   href: "/Subjects/Fifth/DE-1/test/test-ordinaria.html",
                   kind: "HTML",
                 },
                 {
-                  name: "Actividades y casos",
+                  name: "Actividades de clase resueltas (1-7)",
                   href: "/Subjects/Fifth/DE-1/casos/build/DE-1_Casos.pdf",
                   kind: "PDF",
                 },
                 {
-                  name: "Hackathon Puleva Health",
+                  name: "Hackathon Puleva Health · propuesta de portfolio",
                   href: "/Subjects/Fifth/DE-1/practicas/build/hackathon-puleva-health.pdf",
                   kind: "PDF",
                 },
@@ -165,17 +151,12 @@ export default {
                   kind: "PDF",
                 },
                 {
-                  name: "Resumen",
+                  name: "Resumen del caso",
                   href: "/viewer/?file=Subjects/Fifth/DE-1/practicas/src/01-honda/resumen.md",
                   kind: "MD",
                 },
                 {
-                  name: "Ideas clave",
-                  href: "/viewer/?file=Subjects/Fifth/DE-1/practicas/src/01-honda/respuestas.md",
-                  kind: "MD",
-                },
-                {
-                  name: "Respuestas",
+                  name: "Respuestas a las cuestiones",
                   href: "/Subjects/Fifth/DE-1/practicas/build/01-honda-respuestas.pdf",
                   kind: "PDF",
                 },
@@ -190,7 +171,7 @@ export default {
                   kind: "PDF",
                 },
                 {
-                  name: "Resumen",
+                  name: "Resumen del caso",
                   href: "/viewer/?file=Subjects/Fifth/DE-1/practicas/src/02-unilever/resumen.md",
                   kind: "MD",
                 },
@@ -200,7 +181,7 @@ export default {
                   kind: "MD",
                 },
                 {
-                  name: "Respuestas",
+                  name: "Respuestas a las cuestiones",
                   href: "/Subjects/Fifth/DE-1/practicas/build/02-unilever-respuestas.pdf",
                   kind: "PDF",
                 },
@@ -210,7 +191,7 @@ export default {
               label: "Caso 3 · LEGO",
               resources: [
                 {
-                  name: "Resumen",
+                  name: "Resumen del caso",
                   href: "/viewer/?file=Subjects/Fifth/DE-1/practicas/src/03-lego/resumen.md",
                   kind: "MD",
                 },
@@ -220,7 +201,7 @@ export default {
                   kind: "MD",
                 },
                 {
-                  name: "Respuestas",
+                  name: "Respuestas a las cuestiones",
                   href: "/Subjects/Fifth/DE-1/practicas/build/03-lego-respuestas.pdf",
                   kind: "PDF",
                 },
@@ -241,77 +222,77 @@ export default {
                   kind: "GUIA",
                 },
                 {
-                  name: "Libro completo",
+                  name: "Libro · temas 1-8",
                   href: "/Subjects/Fifth/DFIN/libro/build/DFIN_Libro.pdf",
                   kind: "PDF",
                 },
               ],
             },
             {
-              label: "Parcial 1 (T1–4)",
+              label: "1.er parcial (temas 1-4)",
               resources: [
                 {
-                  name: "Resumen P1",
+                  name: "Resumen del 1.er parcial",
                   href: "/Subjects/Fifth/DFIN/resumen/parcial1/build/DFIN_Parcial1.pdf",
                   kind: "PDF",
                 },
                 {
-                  name: "Formulario",
+                  name: "Formulario del 1.er parcial",
                   href: "/Subjects/Fifth/DFIN/resumen/formulario1/build/DFIN_Formulario_Parcial1.pdf",
                   kind: "PDF",
                 },
                 {
-                  name: "Test P1 (236)",
+                  name: "Test del 1.er parcial (236)",
                   href: "/Subjects/Fifth/DFIN/test/test-parcial1.html",
                   kind: "HTML",
                 },
                 {
-                  name: "Problemas resueltos",
+                  name: "Problemas resueltos del 1.er parcial",
                   href: "/Subjects/Fifth/DFIN/casos/build/DFIN_Casos.pdf",
                   kind: "PDF",
                 },
               ],
             },
             {
-              label: "Parcial 2 (T5–8)",
+              label: "2.º parcial (temas 5-8, hasta el problema 58)",
               resources: [
                 {
-                  name: "Resumen P2",
+                  name: "Resumen del 2.º parcial",
                   href: "/Subjects/Fifth/DFIN/resumen/parcial2/build/DFIN_Parcial2.pdf",
                   kind: "PDF",
                 },
                 {
-                  name: "Formulario",
+                  name: "Formulario del 2.º parcial",
                   href: "/Subjects/Fifth/DFIN/resumen/formulario2/build/DFIN_Formulario_Parcial2.pdf",
                   kind: "PDF",
                 },
                 {
-                  name: "Test P2 (55)",
+                  name: "Test del 2.º parcial (55)",
                   href: "/Subjects/Fifth/DFIN/test/test-parcial2.html",
                   kind: "HTML",
                 },
                 {
-                  name: "Problemas resueltos",
+                  name: "Problemas resueltos del 2.º parcial",
                   href: "/Subjects/Fifth/DFIN/casos/parcial2/build/DFIN_Casos_Parcial2.pdf",
                   kind: "PDF",
                 },
               ],
             },
             {
-              label: "Ordinaria (T1–8)",
+              label: "Convocatoria ordinaria (temas 1-8)",
               resources: [
                 {
-                  name: "Resumen ordinaria",
+                  name: "Resumen de la ordinaria",
                   href: "/Subjects/Fifth/DFIN/resumen/ordinaria/build/DFIN_Ordinaria.pdf",
                   kind: "PDF",
                 },
                 {
-                  name: "Problemas resueltos",
+                  name: "Problemas de exámenes de ordinaria resueltos",
                   href: "/Subjects/Fifth/DFIN/casos/ordinaria/build/DFIN_Casos_Ordinaria.pdf",
                   kind: "PDF",
                 },
                 {
-                  name: "Test ordinaria (123)",
+                  name: "Test de la ordinaria (123)",
                   href: "/Subjects/Fifth/DFIN/test/test-ordinaria.html",
                   kind: "HTML",
                 },
@@ -332,7 +313,7 @@ export default {
                   kind: "GUIA",
                 },
                 {
-                  name: "Libro (T1–6)",
+                  name: "Libro · temas 1-6",
                   href: "/Subjects/Fifth/NPI/libro/build/NPI_Libro.pdf",
                   kind: "PDF",
                 },
@@ -353,22 +334,22 @@ export default {
                   kind: "GUIA",
                 },
                 {
-                  name: "Libro (T1–12)",
+                  name: "Libro · temas 1-12",
                   href: "/Subjects/Fifth/PL/libro/build/PL_Libro.pdf",
                   kind: "PDF",
                 },
                 {
-                  name: "Resumen (T4–12)",
+                  name: "Resumen · temas 4-12",
                   href: "/Subjects/Fifth/PL/resumen/build/PL_Resumen.pdf",
                   kind: "PDF",
                 },
                 {
-                  name: "Test P2 (40)",
+                  name: "Cuestiones de la 2.ª parte · temas 7-12 (40)",
                   href: "/Subjects/Fifth/PL/test/test-teoria-p2.html",
                   kind: "HTML",
                 },
                 {
-                  name: "Problemas resueltos",
+                  name: "Problemas resueltos · temas 1-12",
                   href: "/Subjects/Fifth/PL/casos/build/PL_Casos.pdf",
                   kind: "PDF",
                 },
@@ -381,6 +362,7 @@ export default {
           name: "Visión por Computador",
           blocks: [
             {
+              label: "Material general",
               resources: [
                 {
                   name: "Guía docente",
@@ -388,27 +370,27 @@ export default {
                   kind: "GUIA",
                 },
                 {
-                  name: "Libro (T1–4)",
+                  name: "Libro · temas 1-4",
                   href: "/Subjects/Fifth/VC/libro/build/VC_Libro.pdf",
                   kind: "PDF",
                 },
                 {
-                  name: "Resumen (T1–4)",
+                  name: "Apuntes explicados · temas 1-4",
                   href: "/Subjects/Fifth/VC/resumen/build/VC_Resumen.pdf",
                   kind: "PDF",
                 },
                 {
-                  name: "Test de teoría (84)",
+                  name: "Test de teoría · temas 1-4 (84)",
                   href: "/Subjects/Fifth/VC/test/test-teoria.html",
                   kind: "HTML",
                 },
                 {
-                  name: "Problemas resueltos (T2–3)",
+                  name: "Cuestiones resueltas · temas 2 y 3",
                   href: "/Subjects/Fifth/VC/casos/build/VC_Casos.pdf",
                   kind: "PDF",
                 },
                 {
-                  name: "Práctica 1 · OpenCV",
+                  name: "Práctica 1 · filtros y gradientes con OpenCV",
                   href: "/ipynb/?file=Subjects/Fifth/VC/practicas/practica1.ipynb",
                   kind: "IPYNB",
                 },

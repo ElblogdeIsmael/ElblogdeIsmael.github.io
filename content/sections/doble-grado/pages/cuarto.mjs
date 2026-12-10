@@ -384,7 +384,7 @@ export default {
                   kind: "HTML",
                 },
                 {
-                  name: "Test Quizz",
+                  name: "Test de los cuestionarios de clase (122)",
                   href: "/Subjects/Fourth/DRH1/test/test-quizz.html",
                   kind: "HTML",
                 },

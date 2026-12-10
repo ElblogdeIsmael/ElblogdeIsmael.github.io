@@ -359,11 +359,6 @@ export default {
                   kind: "PDF",
                 },
                 {
-                  name: "Relación de Ejercicios · Tema 3",
-                  href: "/Subjects/Third/CF1/Practica/Tema3/EjerciciosPropuestos/FCCEE/build/EjPropt3.pdf",
-                  kind: "PDF",
-                },
-                {
                   name: "Relación de Ejercicios · Tema 4",
                   href: "/Subjects/Third/CF1/Practica/Tema4/EjerciciosPropuestos/FCCEE/build/EjPropT4.pdf",
                   kind: "PDF",
@@ -599,12 +594,12 @@ export default {
               label: "Relaciones de Ejercicios",
               resources: [
                 {
-                  name: "Tema 1",
+                  name: "Relación del tema 1 (web)",
                   href: "/viewer/?file=Subjects/Third/SCD/Teoria/Tema1/RelacionEjerciciosTema1.md",
                   kind: "MD",
                 },
                 {
-                  name: "Tema 1 · en PDF",
+                  name: "Relación del tema 1 (PDF)",
                   href: "/Subjects/Third/SCD/Teoria/Tema1/RelacionEjerciciosTema1.pdf",
                   kind: "PDF",
                 },
@@ -755,12 +750,12 @@ export default {
                   kind: "HTML",
                 },
                 {
-                  name: "Fondos Propios",
+                  name: "Test tema 4 · Fondos propios (30)",
                   href: "/Subjects/Third/CF2/Teoria/Tests/Tema4.html",
                   kind: "HTML",
                 },
                 {
-                  name: "Fondos Propios · segunda versión",
+                  name: "Test tema 4 · Fondos propios ampliado (62)",
                   href: "/Subjects/Third/CF2/Teoria/Tests/test_t4v2.html",
                   kind: "HTML",
                 },
@@ -873,14 +868,9 @@ export default {
                   kind: "PDF",
                 },
                 {
-                  name: "Ejercicios-Controles S4",
+                  name: "Ejercicios de la sesión 4",
                   href: "/Subjects/Third/FBD/Practica/2parte/Entregables/Ejercicios_S4.pdf",
                   kind: "PDF",
-                },
-                {
-                  name: "Ejercicios-Controles",
-                  href: "/Subjects/Third/FBD/Practica/2parte/Entregables/Ejercicios/",
-                  kind: "DIR",
                 },
                 {
                   name: "Apuntes Prácticas",
@@ -893,17 +883,17 @@ export default {
                   kind: "PDF",
                 },
                 {
-                  name: "Ejercicios-Controles SQL",
+                  name: "Ejercicios de SQL resueltos",
                   href: "/Subjects/Third/FBD/Practica/2parte/Practicas/Ejercicios.sql",
                   kind: "SQL",
                 },
                 {
-                  name: "Simulacro 2 · cuestionario DDL",
+                  name: "Simulacro 2 · SQL de definición (7 preguntas)",
                   href: "/Subjects/Third/FBD/Practica/2parte/Simulacro2/simulacro2.html",
                   kind: "HTML",
                 },
                 {
-                  name: "Simulacro 2 · cuestionario DML de prácticas",
+                  name: "Simulacro 2 · SQL de manipulación (4 preguntas)",
                   href: "/Subjects/Third/FBD/Practica/2parte/Simulacro2/simulacro2_practicas.html",
                   kind: "HTML",
                 },
@@ -985,7 +975,7 @@ export default {
               ],
             },
             {
-              label: "Ejercicios-Controles y Controles",
+              label: "Ejercicios y controles",
               resources: [
                 {
                   name: "Ejercicio 2 · Diagrama de casos de uso",
@@ -1158,7 +1148,7 @@ export default {
                   kind: "PDF",
                 },
                 {
-                  name: "Ejercicios-Controles Tema 3",
+                  name: "Ejercicios del tema 3",
                   href: "/Subjects/Third/ISE/Teoria/Ejercicios/EjercicioT3.pdf",
                   kind: "PDF",
                 },
