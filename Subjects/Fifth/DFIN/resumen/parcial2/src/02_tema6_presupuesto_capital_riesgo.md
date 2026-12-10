@@ -50,6 +50,17 @@ Despejando $r_E$ y $\beta_E$ de las medias ponderadas anteriores obtenemos las e
 
 $$r_E = r_A + \frac{D}{E}(r_A - r_D), \qquad \beta_E = \beta_A + \frac{D}{E}(\beta_A - \beta_D)$$
 
+#### Ejemplo de las diapositivas: emitir capital para amortizar deuda
+
+La empresa tiene activos de 100 financiados con $D = 40$ ($r_D = 8\,\text{\%}$, $\beta_D = 0{,}2$) y $E = 60$ ($r_E = 15\,\text{\%}$, $\beta_E = 1{,}2$).
+
+- **Antes:** $r_A = 0{,}4(8\,\text{\%}) + 0{,}6(15\,\text{\%}) = \mathbf{12{,}2\,\text{\%}}$ y $\beta_A = 0{,}4(0{,}2) + 0{,}6(1{,}2) = \mathbf{0{,}8}$.
+- **Refinanciación:** emite 10 de capital propio y con ese dinero amortiza 10 de deuda. Queda $D = 30$ y $E = 70$. Como hay menos deuda, los prestamistas corren menos riesgo: $r_D$ baja al $7{,}3\,\text{\%}$ y $\beta_D$ a $0{,}1$.
+- **Después:** $r_A$ y $\beta_A$ no cambian porque los activos son los mismos. Despejando:
+$$12{,}2\,\text{\%} = 0{,}3(7{,}3\,\text{\%}) + 0{,}7\,r_E^* \implies r_E^* = \mathbf{14{,}3\,\text{\%}}, \qquad 0{,}8 = 0{,}3(0{,}1) + 0{,}7\,\beta_E^* \implies \beta_E^* = \mathbf{1{,}1}$$
+
+Al bajar la deuda, los accionistas soportan menos riesgo financiero y exigen menos ($15\,\text{\%} \to 14{,}3\,\text{\%}$). Es el mismo razonamiento de los problemas 44 y 45, pero al revés.
+
 \begin{ejercicio}[Problemas 42 y 44 de la relación oficial: estructura de capital, $r_A$ y $\beta_A$]
 \textbf{Problema 42:} Una empresa presenta $r_D = 12\,\text{\%}$, $\beta_E = 1{,}5$, $r_f = 10\,\text{\%}$, $E(R_M) = 18\,\text{\%}$ y $D/V = 0{,}5$. Calcula $r_E$, $\beta_D$, $r_A$ y $\beta_A$.
 

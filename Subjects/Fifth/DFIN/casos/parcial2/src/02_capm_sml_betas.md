@@ -61,6 +61,8 @@ $$\sigma(R_{ABC}) = \sqrt{0{,}036397} = \mathbf{19{,}08\%}$$
 - $\beta_B = \frac{15\% - 3\%}{11\% - 3\%} = \frac{12\%}{8\%} = 1{,}500$.
 - $\beta_C = 1{,}500$.
 
+*(Ojo: suponer que B está en equilibrio da $\beta_B = 1{,}5$, y con $\sigma_B = 18\%$ y $\sigma_M = 15\%$ eso implicaría $\rho_{BM} = 1{,}5 \times 15/18 = 1{,}25 > 1$, que es imposible. Es la vía que sigue la resolución manuscrita del examen; el enunciado original no está claro. Si en el examen no te dan las betas de A y B, indica que las supones en equilibrio CAPM.)*
+
 La beta de la cartera es $\beta_{ABC} = 0{,}40(1{,}125) + 0{,}30(1{,}500) + 0{,}30(1{,}500) = 0{,}45 + 0{,}45 + 0{,}45 = \mathbf{1{,}35}$. Cada título contribuye exactamente con un tercio del riesgo sistemático de la cartera:
 
 $$\text{Contribución}_A = \frac{0{,}40 \times 1{,}125}{1{,}35} = \mathbf{33{,}33\%}, \qquad \text{Contribución}_B = \text{Contribución}_C = \frac{0{,}45}{1{,}35} = \mathbf{33{,}33\%}$$
@@ -142,6 +144,14 @@ $$r_A = 5\% + 1{,}1429(10\%) = \mathbf{16{,}43\%} \quad (16{,}42\% \text{ con } 
 3. **Reapalancar al ratio propio $D/E = 0{,}3$ para hallar $r_E$:**
 
 $$\beta_E = 1{,}1429(1 + 0{,}3) = \mathbf{1{,}4857} \quad \Longrightarrow \quad r_E = 5\% + 1{,}4857(10\%) = \mathbf{19{,}86\%}$$
+
+**Cambio de estructura sin cambiar los activos (Problema 44).** La empresa Z vale $V = 300$ ($D = 150$, $E = 150$), con $\beta_D = 0{,}3$, $r_M = 16\%$, $r_f = 4\%$ y $r_A = 22\%$. Sustituye 15 de fondos propios por deuda y $\beta_D$ sube a $0{,}4$.
+
+1. **$r_A$ no cambia** porque los activos son los mismos: sigue en el $22\%$.
+2. **Nuevo coste de la deuda:** $r'_D = 4\% + 0{,}4(16\% - 4\%) = \mathbf{8{,}80\%}$.
+3. **Nuevo coste de los fondos propios** con $D' = 165$ y $E' = 135$:
+
+$$r'_E = 22\% + \frac{165}{135}(22\% - 8{,}80\%) = 22\% + 16{,}13\% = \mathbf{38{,}13\%} \quad (\text{respuesta c})$$
 
 ## Errores típicos
 

@@ -20,9 +20,9 @@ Este cuaderno reúne el bloque restante de **Dirección Financiera** (UGR, Depar
 1. **Tema 5.** Riesgo, rentabilidad y coste de oportunidad del capital (diversificación, teoría de carteras de Markowitz, CML, CAPM/SML y modelos alternativos).
 2. **Tema 6.** Presupuesto de capital y riesgo (betas de activos y capital propio, estructura de capital, CMPC frente a CAPM, apalancamiento operativo, proyectos por fases y equivalentes ciertos).
 3. **Tema 7.** Política de endeudamiento (Proposiciones I y II de Modigliani y Miller sin impuestos, posición tradicional, escudo fiscal, costes de insolvencia, teoría del equilibrio y jerarquía financiera).
-4. **Tema 8.** Interrelación de las decisiones de inversión y financiación (CMPC después de impuestos, método de los tres pasos, Valor Actual Ajustado bajo deuda fija y reequilibrada, flujos seguros y opciones reales).
+4. **Tema 8.** Interrelación de las decisiones de inversión y financiación (CMPC después de impuestos, método de los tres pasos, Valor Actual Ajustado bajo deuda fija y reequilibrada).
 
-En lugar de separar teoría y práctica en compartimentos aislados, cada apartado desarrolla primero el modelo financiero con las convenciones de las diapositivas de clase y resuelve a continuación los ejercicios de la relación oficial (problemas 26 a 65) y los casos reales de examen. Al final se incluyen el banco razonado de preguntas tipo test de la relación, las recetas operativas por tipo de problema y un formulario consolidado para repaso rápido.
+En lugar de separar teoría y práctica en compartimentos aislados, cada apartado desarrolla primero el modelo financiero con las convenciones de las diapositivas de clase y resuelve a continuación los ejercicios de la relación oficial (problemas 26 a 58, que es lo que entra en el parcial; las opciones y los problemas largos del Tema 8 no entran) y los casos reales de examen. Al final se incluyen el banco razonado de preguntas tipo test de la relación, las recetas operativas por tipo de problema y un formulario consolidado para repaso rápido.
 
 ## Convenciones de notación usadas en el texto {.unnumbered}
 

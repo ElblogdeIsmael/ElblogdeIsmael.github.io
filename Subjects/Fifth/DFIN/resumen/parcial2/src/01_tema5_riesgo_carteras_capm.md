@@ -143,6 +143,8 @@ $$x_A^{\min} = \frac{64 - (-8)}{25 + 64 - 2(-8)} = \frac{72}{105} = \mathbf{68{,
 $$E(R_{\min}) = 0{,}6857(11{,}5) + 0{,}3143(15) = \mathbf{12{,}60\,\text{\%}}, \qquad \sigma(R_{\min}) = \mathbf{3{,}82\,\text{\%}}$$
 La nueva cartera domina en sentido estricto a la inicial: ofrece **mayor rentabilidad** (12,60 % frente a 11,85 %) y **menor riesgo** (3,82 % frente a 4,41 %). La inicial estaba en la rama ineficiente por debajo de la CMV.
 
+*(Ojo con el solucionario oficial: en el apartado a) usa $\rho = -0{,}2$, como el enunciado, pero desde el b) usa por errata $\rho = +0{,}2$ y obtiene $76{,}71\,\text{\%}$, $12{,}32\,\text{\%}$ y $4{,}59\,\text{\%}$. Con el dato del enunciado salen las cifras de arriba.)*
+
 \textbf{Parte 2 (Problema 35):} $\operatorname{Cov} = -0{,}3 \times 5 \times 3 = -4{,}5$. Sustituyendo en $E(R_p) = 12x_1 + 10(1-x_1)$ y $\sigma(R_p) = \sqrt{25x_1^2 + 9(1-x_1)^2 - 9x_1(1-x_1)}$:
 
 | $x_1$ (Alimentación) | $x_2$ (Banca) | $E(R_p)$ | $\sigma(R_p)$ |
@@ -205,7 +207,7 @@ $$E(R_P) = -0{,}75(5\,\text{\%}) + 1{,}75(18\,\text{\%}) = \mathbf{27{,}75\,\tex
 (a) Valores de mercado: OHL $= 1.697{,}00$ \euro{} ($x_1 = 61{,}808\,\text{\%}$), SAN $= 521{,}60$ \euro{} ($x_2 = 18{,}998\,\text{\%}$), BBVA $= 527{,}00$ \euro{} ($x_3 = 19{,}194\,\text{\%}$). Suma: $VA = \mathbf{2.745{,}60\ \text{\euro}}$.
 $$E(R_p) = 0{,}61808(10{,}25) + 0{,}18998(4{,}09) + 0{,}19194(4{,}26) = \mathbf{7{,}93\,\text{\%}}$$
 Aplicando $\sigma^2(R_p) = \sum x_i^2 \sigma_i^2 + 2\sum_{i<j} x_i x_j \rho_{ij}\sigma_i\sigma_j$:
-$$\sigma^2(R_p) = 569{,}74 + 52{,}01 + 28{,}25 + 68{,}96 + 38{,}08 + 75{,}24 = 832{,}28 \quad \Rightarrow \quad \sigma(R_p) = \mathbf{28{,}85\,\text{\%}}$$
+$$\sigma^2(R_p) = 569{,}79 + 52{,}01 + 28{,}25 + 68{,}86 + 38{,}06 + 75{,}12 = 832{,}08 \quad \Rightarrow \quad \sigma(R_p) = \mathbf{28{,}85\,\text{\%}}$$
 (b) Al vender OHL quedan SAN (521,60 \euro, peso $49{,}743\,\text{\%}$) y BBVA (527,00 \euro, peso $50{,}257\,\text{\%}$): $VA' = \mathbf{1.048{,}60\ \text{\euro}}$.
 $$E(R_p') = 0{,}49743(4{,}09) + 0{,}50257(4{,}26) = \mathbf{4{,}18\,\text{\%}}$$
 $$\begin{aligned}

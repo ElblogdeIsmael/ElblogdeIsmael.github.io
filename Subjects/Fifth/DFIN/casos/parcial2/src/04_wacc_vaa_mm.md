@@ -1,6 +1,6 @@
-# WACC ($CMPC^*$), VAA y bloque aparte de Modigliani-Miller (Tema 7)
+# WACC ($CMPC^*$), VAA corto y Modigliani-Miller (Tema 7)
 
-Este bloque reúne los problemas prácticos de interrelación entre inversión y financiación que caen en el Parcial 2 y en la convocatoria ordinaria: valoración al coste medio ponderado del capital después de impuestos ($CMPC^*$), método de los tres pasos cuando cambia el ratio de endeudamiento y Valor Actual Ajustado ($VAA$). Al final se incluye un apartado marcado como bloque de reserva sobre Modigliani-Miller y arbitraje casero (Tema 7) por si entra en el examen.
+Este bloque reúne los problemas prácticos de interrelación entre inversión y financiación que caen en el Parcial 2: valoración al coste medio ponderado del capital después de impuestos ($CMPC^*$), método de los tres pasos cuando cambia el ratio de endeudamiento y Valor Actual Ajustado ($VAA$) en su versión corta. Al final está el arbitraje casero de Modigliani-Miller (Tema 7), que entra en el parcial (problemas 49 a 55). Los problemas largos de VAA con cuadro de préstamo no entran en el parcial y se han quitado.
 
 ## Cómo reconocerlo
 
@@ -100,68 +100,9 @@ $$VAN_3 = -180.500 + \frac{6.500}{0{,}0796} = -180.500 + 81.658{,}29 = \mathbf{-
 
 En todos los escenarios el proyecto debe rechazarse porque su rentabilidad operativa es muy inferior al coste del capital.
 
-## Caso 4C. Presupuesto completo, cancelación anticipada y $CMPC^*$ (Ordinaria de enero de 2026, ADE, problema 1)
+## Modigliani-Miller y arbitraje casero (Tema 7)
 
-> Una empresa estudia un proyecto a 10 años: terreno 100.000 €, edificio 200.000 € (amortización lineal en 8 años, $CAF = 25.000\text{ €}$), equipos 50.000 € (amortización lineal en 5 años, $CAF = 10.000\text{ €}$), fondo de maniobra 30.000 € (constante), flujos operativos antes de impuestos de 150.000 €/año y $t_c = 30\%$. Se financia con 100.000 € de capital social ($r_E = 12\%$) y un préstamo de 280.000 € al 8 % anual.
->
-> Una vez iniciado, la empresa decide en $t = 0$ que al cabo de **3 años** liquidará todos los activos materiales (fijos y FM) por un precio total conjunto de 100.000 €. Calcule: (1) balance inicial; (2) flujos operativos años 1 a 3; (3) valor residual total tras impuestos en $t = 3$; (4) $CMPC^*$; (5) VAN del proyecto a 3 años.
-
-1. **Inversión inicial y balance de partida:** $C_0 = 100.000 + 200.000 + 50.000 + 30.000 = \mathbf{380.000\text{ €}}$ (Activo No Corriente $350.000$, Activo Corriente $30.000$; Patrimonio Neto $100.000$, Deuda $280.000$).
-2. **Flujos operativos tras impuestos (años 1, 2 y 3):** $CAF_{\text{total}} = 25.000 + 10.000 = 35.000\text{ €/año}$ y $\Delta FM = 0$:
-
-$$Q^{di} = 150.000(1 - 0{,}30) + 35.000(0{,}30) = 105.000 + 10.500 = \mathbf{115.500\text{ €/año}}$$
-
-3. **Valor residual después de impuestos en $t = 3$:** sumamos el valor neto contable de los cuatro elementos en $t = 3$ (cuidado: en alguna copia manuscrita restaron $5.000 \times 3$ a los equipos en vez de $10.000 \times 3$):
-   - Terreno: $100.000\text{ €}$ (no se amortiza).
-   - Edificio: $200.000 - 3 \times 25.000 = 125.000\text{ €}$.
-   - Equipos: $50.000 - 3 \times 10.000 = 20.000\text{ €}$.
-   - Fondo de maniobra: $30.000\text{ €}$.
-
-   $VNC_3^{\text{total}} = 100.000 + 125.000 + 20.000 + 30.000 = 275.000\text{ €}$. Al vender todo por $100.000\text{ €}$ hay una minusvalía fiscal de $100.000 - 275.000 = -175.000\text{ €}$ que genera ahorro fiscal ($52.500\text{ €}$):
-
-$$VR_3^{di} = 100.000 - (100.000 - 275.000)(0{,}30) = 100.000 + 52.500 = \mathbf{152.500\text{ €}}$$
-
-4. **Tasa de descuento ($CMPC^*$):**
-
-$$CMPC^* = \frac{280.000}{380.000}(8\%)(1 - 0{,}30) + \frac{100.000}{380.000}(12\%) = 4{,}1263\% + 3{,}1579\% = \mathbf{7{,}2842\%}$$
-
-5. **VAN a 3 años** ($a_{\overline{3}|0{,}072842} = 2{,}610749$):
-
-$$VAN = -380.000 + 115.500 \times 2{,}610749 + \frac{152.500}{1{,}072842^3} = -380.000 + 301.541{,}49 + 123.498{,}74 = \mathbf{+45.040{,}23\text{ €}}$$
-
-## Caso 4D. Valor Actual Ajustado bajo deuda fija ($VAA_{DF}$) (Examen 2.º Parcial DF)
-
-> Un proyecto de 5 años exige comprar una maquinaria de 90.000 € (amortización lineal en 5 años sin valor residual, $CAF = 18.000\text{ €}$) más un FM inicial de 2.000 € que se recupera al 100 % en $t = 5$. Ventas de 30.000 €/año y costes operativos de 15.000 €/año. Se financia el 30 % de la maquinaria ($27.000\text{ €}$) con un préstamo americano a 5 años al 7 % y comisión inicial del 1 % sobre el nominal (pagada al contado en $t = 0$). Coste de oportunidad del capital $r_A = 12\%$ y $t_c = 25\%$. Calcule: (a) $VAA_{DF}$; (b) ingresos anuales mínimos para que $VAA_{DF} = 0$.
-
-**a) $VAA$ con deuda fija.**
-
-- **Caso base ($r_A = 12\%$):** $C_0^{di} = 90.000 + 2.000 = 92.000\text{ €}$; flujo anual $Q^{di} = (30.000 - 15.000)(0{,}75) + 18.000(0{,}25) = 11.250 + 4.500 = 15.750\text{ €}$; $a_{\overline{5}|0{,}12} = 3{,}604776$.
-
-$$VAN_{\text{caso base}} = -92.000 + 15.750 \times 3{,}604776 + \frac{2.000}{1{,}12^5} = -92.000 + 56.775{,}23 + 1.134{,}85 = \mathbf{-34.089{,}92\text{ €}}$$
-
-- **Efectos de la financiación:** préstamo americano de $27.000\text{ €}$ al $7\%$ (interés anual constante $I = 1.890\text{ €}$; ahorro fiscal $AF = 1.890 \times 0{,}25 = 472{,}50\text{ €/año}$). Como la deuda es **fija**, descontamos los ahorros fiscales a **$r_D = 7\%$** ($a_{\overline{5}|0{,}07} = 4{,}100197$):
-
-$$VA(AF) = 472{,}50 \times 4{,}100197 = \mathbf{+1.937{,}34\text{ €}}$$
-
-Comisión de apertura del 1 % sobre 27.000 € ($270\text{ €}$), fiscalmente deducible en $t = 0$: $-270(1 - 0{,}25) = \mathbf{-202{,}50\text{ €}}$.
-
-$$VAA_{DF} = -34.089{,}92 + 1.937{,}34 - 202{,}50 = \mathbf{-32.355{,}08\text{ €}}$$
-
-*(Si en lugar de préstamo americano el préstamo fuera francés con $t_c = 35\%$, como en el Problema 60 de la relación oficial, habría que construir el cuadro de amortización para sacar los intereses decrecientes de cada año antes de descontarlos a $r_D$.)*
-
-**b) Ingresos anuales $V$ para $VAA_{DF} = 0$.** Igualamos a cero dejando como incógnita el flujo anual $Q^{di}$:
-
-$$-92.000 + Q^{di}\cdot 3{,}604776 + 1.134{,}85 + 1.937{,}34 - 202{,}50 = 0 \implies Q^{di} = \frac{89.130{,}31}{3{,}604776} = 24.725{,}61\text{ €}$$
-
-Como $Q^{di} = (V - 15.000)(0{,}75) + 4.500$:
-
-$$V = \frac{24.725{,}61 - 4.500}{0{,}75} + 15.000 = 26.967{,}48 + 15.000 = \mathbf{41.967{,}48\text{ €/año}}$$
-
-## Bloque aparte (por si entra): Modigliani-Miller y arbitraje casero (Tema 7)
-
-> **[BLOQUE TEMA 7: POR SI ENTRA EN EL PARCIAL 2]** En la evaluación del segundo parcial el temario base cubre los Temas 5 y 6 (más WACC). Se incluye este caso real de arbitraje casero (MM-I sin impuestos) por si entrase el Tema 7.
-
-**Caso 4E. Extraordinaria de 2023 (GADE-Derecho, problema 3): Blue Corp y Whites Corp.**
+**Caso 4C. Extraordinaria de 2023 (GADE-Derecho, problema 3): Blue Corp y Whites Corp.**
 
 > Las empresas Blue Corp y Whites Corp tienen unos resultados operativos anuales ($\text{BAIT}$) de 10.000 € y son idénticas en todo excepto en su estructura financiera, en un mercado perfecto sin impuestos:
 > - **Blue Corp:** valor de mercado $V = 250.000\text{ €}$, financiada con un 20 % de deuda libre de riesgo al 4 % de interés y el resto con fondos propios.

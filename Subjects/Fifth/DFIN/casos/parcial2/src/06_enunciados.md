@@ -26,17 +26,13 @@ Enunciados reales de examen sin resolver. Resuelve cada uno siguiendo el plan de
 
 **E9. Propuesto Tema 6 (Equivalentes ciertos).** Flujos $(-100; 40, 60, 50)$ con $\beta_A = 1{,}5$, $r_M = 16\%$, $r_f = 7\%$. Halle $r_A$, $VA$, $EC_t$, $\alpha_t$ y la tasa de variación anual de $\alpha_t$.
 
-## Patrón 4: WACC ($CMPC^*$), VAA y bloque Tema 7
+## Patrón 4: WACC ($CMPC^*$), VAA corto y Modigliani-Miller (Tema 7)
 
 **E10. 2.º Parcial diciembre 2024.** Contable (100: D=50, FP=50), Mercado (150: D=30, FP=120), $r_D = 9\%$, $r_E = 14\%$, $t_c = 30\%$. Proyecto perpetuo (Activo 15, D=3, FP=12) con $VAN = 1{,}854\text{ €}$. Halle $FNC_{ai}$, $VAN_{\text{caso base}}$, parte económica/financiera y valor de las acciones.
 
 **E11. Parcial 2 de 2025, Modelo 3.** Empresa con $D/V = 40\%$, $r_D = 7\%$, $r_E = 13{,}5\%$, $t_c = 35\%$. Proyecto de 180.500 € y 6.500 €/año perpetuos. Calcule el VAN en: (1) misma estructura; (2) $D'/V' = 20\%$; (3) otro sector ($D/V = 30\%$, $r_D = 6\%$, $r_E = 10\%$) financiado al 40 % de deuda.
 
-**E12. Ordinaria de enero de 2026 (ADE, problema 1).** Terreno 100.000 €, edificio 200.000 € (8 años), equipos 50.000 € (5 años), FM 30.000 €, $Q^{ai} = 150.000\text{ €/año}$, $t_c = 30\%$. Capital social 100.000 € ($r_E = 12\%$) y deuda 280.000 € al 8 %. Venta conjunta en $t = 3$ por 100.000 €. Calcule $Q^{di}$, $VR_3^{di}$, $CMPC^*$ y VAN a 3 años.
-
-**E13. 2.º Parcial DF (VAA deuda fija).** Maquinaria 90.000 € (5 años lineal sin VR), FM 2.000 € (recuperado 100 %), ventas 30.000 €, costes 15.000 €. Préstamo americano 30 % de maquinaria (27.000 €) al 7 % con comisión del 1 %, $r_A = 12\%$, $t_c = 25\%$. Halle $VAA_{DF}$ y ventas para $VAA_{DF} = 0$.
-
-**E14. [Bloque T7] Extraordinaria 2023 (Blue Corp y Whites Corp).** BAIT $= 10.000\text{ €}$, sin impuestos. Blue: $V = 250.000\text{ €}$, 20 % deuda al 4 %. Whites: deuda 60.000 € al 4 %. Inversión de 7.600 € en acciones de Whites. Halle flujo inicial y réplica exacta en Blue Corp.
+**E12. Extraordinaria 2023 (Blue Corp y Whites Corp).** BAIT $= 10.000\text{ €}$, sin impuestos. Blue: $V = 250.000\text{ €}$, 20 % deuda al 4 %. Whites: deuda 60.000 € al 4 %. Inversión de 7.600 € en acciones de Whites. Halle flujo inicial y réplica exacta en Blue Corp.
 
 ## Soluciones para corregirte
 
@@ -53,6 +49,4 @@ Enunciados reales de examen sin resolver. Resuelve cada uno siguiendo el plan de
 | E9 | $r_A = 20{,}5\%$, $VA = 103{,}09$, $EC = (35{,}52;\ 47{,}31;\ 35{,}01)$, $\Delta\alpha/\alpha = -11{,}20\%$ | Caso 3B |
 | E10 | $CMPC^* = 12{,}46\%$, $FNC_{ai} = 3{,}00$, $VAN_{\text{base}} = 1{,}1538$, $E = 13{,}854\text{ €}$ | Caso 4A |
 | E11 | Esc. 1: $-114.975{,}81$; Esc. 2: $-118.060{,}04$; Esc. 3: $-98.841{,}71\text{ €}$ | Caso 4B |
-| E12 | $Q^{di} = 115.500$, $VR_3^{di} = 152.500$, $CMPC^* = 7{,}2842\%$, $VAN = +45.040{,}14\text{ €}$ | Caso 4C |
-| E13 | $VAA_{DF} = -32.355{,}08\text{ €}$; $V_{\text{eq}} = 41.967{,}48\text{ €/año}$ | Caso 4D |
-| E14 | $\alpha = 4\%$, flujo $= 304\text{ €}$; réplica: $8.000\text{ €}$ acciones Blue + préstamo $400\text{ €}$ al 4 % | Caso 4E |
+| E12 | $\alpha = 4\%$, flujo $= 304\text{ €}$; réplica: $8.000\text{ €}$ acciones Blue + préstamo $400\text{ €}$ al 4 % | Caso 4C |
