@@ -88,7 +88,7 @@ $$\sigma(R_0) = \sqrt{19{,}45} = \mathbf{4{,}41\%}$$
 
 $$x_A^{\min} = \frac{8^2 - (-8)}{5^2 + 8^2 - 2(-8)} = \frac{64 + 8}{25 + 64 + 16} = \frac{72}{105} = \mathbf{68{,}57\%}, \qquad x_B^{\min} = 1 - 0{,}6857 = \mathbf{31{,}43\%}$$
 
-*(Nota sobre el solucionario oficial: el PDF resuelto de la relación usa por errata $\rho = +0{,}2$ en el apartado b, obteniendo $76{,}71\%$; con el dato del enunciado $\rho = -0{,}2$, la proporción exacta es $68{,}57\%$.)*
+*(Nota sobre el solucionario oficial: el PDF resuelto de la relación usa por errata $\rho = +0{,}2$ desde el apartado b (y por tanto también en el c), obteniendo $76{,}71\%$, $12{,}32\%$ y $4{,}59\%$; con el dato del enunciado $\rho = -0{,}2$, la proporción exacta es $68{,}57\%$.)*
 
 **c) Magnitudes de la CMV y comparación.**
 

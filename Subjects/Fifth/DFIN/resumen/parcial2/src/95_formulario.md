@@ -31,6 +31,19 @@ A continuación se recogen resueltas y justificadas todas las preguntas tipo tes
 | **57** | **b** | Bajo **deuda fija** el ahorro fiscal tiene menor riesgo (se descuenta a $r_D < r_A$), por lo que su $VA$ es **mayor** que bajo **deuda reequilibrada** (mayor riesgo, descontado a $r_A$). |
 | **58** | **b** | El descuento al $CMPC^*$ y el $VAA$ con **deuda reequilibrada** parten de la misma hipótesis ($D/V$ constante), por lo que deben coincidir. |
 
+## Mapa de la relación 26-58 (lo que entra en el parcial)
+
+Los problemas 59 a 65 son los largos del Tema 8 y no entran.
+
+| Tema | Test de teoría | Test con cálculo | Ejercicio corto (dónde está resuelto) |
+| :-- | :-- | :-- | :-- |
+| 5 | 30, 36, 37, 38, 39 | 26, 27, 28, 40, 41 | 29 (apartado 5.1); 32 y 35 (5.2, Markowitz); 31, 33 y 34 (5.2, carteras mixtas) |
+| 6 | 43, 45 | 42, 44, 46 | 47 (6.3, comparables); 48 (6.3, proyectos por fases) |
+| 7 | 49, 51, 53, 54, 55 | 50 | 52 (7.2, arbitraje de MM) |
+| 8 | 56, 57, 58 | | |
+
+Las respuestas de todos los test están en la tabla de arriba. Las preguntas 41, 44, 46 y 55 aparecen además en el cuestionario interactivo o en los casos resueltos.
+
 # Recetas por tipo de problema y formulario consolidado
 
 ## Método rápido para cada problema del Parcial 2
@@ -63,18 +76,14 @@ Cuando cambia el ratio $D/V$ manteniendo el mismo riesgo económico:
 2. Reapalanca con el nuevo ratio $D'/E'$: $r'_E = r_A + \frac{D'}{E'}(r_A - r_D)$.
 3. Calcula el nuevo $CMPC^{*\prime} = r_D(1 - t_c)\frac{D'}{V'} + r'_E\frac{E'}{V'}$.
 
-### Tipo 5: Valor Actual Ajustado ($VAA$)
+### Tipo 5: Valor Actual Ajustado ($VAA$) en versión corta
 
-1. Calcula $C_0^{di}$, $Q_t^{di} = Q_t^{ai}(1 - t_c) + CAF_t\,t_c - \Delta FM_t$ y $VR_n^{di}$ (cuidado: en FM operativo solo entran Existencias $+$ Clientes $-$ Proveedores).
-2. Descuenta esos flujos al coste económico puro **$r_A$** para obtener el $VAN_{\text{caso base}}$.
-3. Calcula los intereses anuales del préstamo (sistema francés, cuota constante; americano, capital al vencimiento) y los ahorros fiscales $AF_t = t_c \cdot I_t$.
-4. Descuenta $AF_t$ a **$r_D$** si es **deuda fija** (o a **$r_A$** si es **deuda reequilibrada**) y resta comisiones de apertura netas de impuestos: $-\text{Comisión}(1 - t_c)$.
+En el parcial solo caen cálculos cortos de VAA (los problemas largos con cuadro de préstamo no entran):
 
-### Tipo 6: Opciones reales
-
-1. Calcula el $VAN_{\text{estático}}$ tradicional.
-2. Identifica si la opción es de crecimiento/diferimiento (**Call**) o de abandono (**Put**, con $E =$ valor de liquidación).
-3. En árbol binomial de 1 periodo: halla $p = \frac{VA_0(1+r_f) - FNC_d}{FNC_u - FNC_d}$, calcula los pagos de la opción en ambos nodos y descuenta al tipo libre de riesgo $r_f$. Suma $VAN_{\text{ampliado}} = VAN_{\text{estático}} + \text{Prima opción}$.
+1. $VAA = VAN_{\text{caso base}}(r_A) + VA(AF)$, con $AF_t = t_c \cdot I_t$.
+2. **Deuda permanente y fija:** $VA(AF) = \dfrac{t_c\, r_D D}{r_D} = t_c D$.
+3. **Deuda reequilibrada a perpetuidad:** $VA(AF) = \dfrac{t_c\, r_D D}{r_A}$, menor que con deuda fija porque $r_A > r_D$.
+4. Si solo hay ahorros fiscales, el $VAN$ al $CMPC^*$ coincide con el $VAA$ de deuda reequilibrada (problema 58).
 
 ## Formulario maestro del Parcial 2
 
@@ -94,7 +103,6 @@ Cuando cambia el ratio $D/V$ manteniendo el mismo riesgo económico:
 | **Tema 8** | $CMPC^*$ ($K_{mpc,di}$) | $CMPC^* = r_D(1-t_c)\dfrac{D}{V} + r_P\dfrac{P}{V} + r_E\dfrac{E}{V}$ |
 | | Valor Actual Ajustado | $VAA = VAN_{\text{caso base}}(r_A) + VA(\text{AF}) - \text{Comisión}(1-t_c)$ |
 | | Tasa de descuento de $AF_t$ | $r_D$ (deuda fija) $\quad\big|\quad r_A$ (deuda reequilibrada) |
-| | Opciones reales | $VAN_{\text{ampliado}} = VAN_{\text{estático}} + \text{Prima opción (Call/Put a } r_f\text{)}$ |
 
 ## Las diez ideas que más caen en el Parcial 2
 
@@ -106,5 +114,5 @@ Cuando cambia el ratio $D/V$ manteniendo el mismo riesgo económico:
 6. **Modigliani-Miller sin impuestos:** cambiar $D/E$ no altera $V$ ni $r_A$; los accionistas pueden replicar o deshacer cualquier apalancamiento por su cuenta.
 7. **Deuda fija frente a deuda reequilibrada:** bajo deuda fija $AF_t$ se descuenta a $r_D$; bajo deuda reequilibrada se descuenta a $r_A$ y equivale al $CMPC^*$.
 8. **Tres pasos del $CMPC^*$:** si cambia $D/V$ con igual riesgo económico, desapalanca a $r_A$, reapalanca $r'_E$ y recalcula $CMPC^{*\prime}$.
-9. **Comisiones y FM operativo en VAA:** la comisión de apertura es deducible ($-\text{Com}(1-t_c)$), y el FM operativo excluye tesorería y deuda bancaria c/p.
-10. **Opciones reales:** valorar la flexibilidad exige probabilidades neutrales al riesgo y descuento a $r_f$ (crecimiento = Call; abandono = Put).
+9. **MM con impuestos y teoría del equilibrio:** con impuestos $V_L = V_U + t_c D$; el óptimo está donde el ahorro fiscal marginal iguala el aumento del valor actual de los costes de insolvencia (problema 53).
+10. **Conflictos en la insolvencia:** cerca de la quiebra los accionistas prefieren proyectos muy arriesgados aunque tengan $VAN < 0$ y repartir la tesorería como dividendo; lo pagan los obligacionistas (problemas 54 y 55).

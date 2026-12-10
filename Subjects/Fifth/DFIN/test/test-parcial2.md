@@ -1,7 +1,7 @@
-# Dirección Financiera · Parcial 2 (Temas 5-6 y bloque T7) · Test
+# Dirección Financiera · Parcial 2 (Temas 5 a 8) · Test
 
 * **Autor:** Ismael Sallami Moreno
-* **Descripción:** Banco de 55 preguntas tipo test para el Parcial 2 de Dirección Financiera (UGR), extraídas de exámenes reales (2020-2026), la relación oficial de problemas 25-26 y bancos del bloque 2, deduplicadas y verificadas numéricamente. Incluye un bloque aparte con preguntas del Tema 7 por si entra en la prueba.
+* **Descripción:** Banco de 55 preguntas tipo test para el Parcial 2 de Dirección Financiera (UGR), extraídas de exámenes reales (2020-2026), la relación oficial de problemas 25-26 y bancos del bloque 2, deduplicadas y verificadas numéricamente. Cubre los temas 5 a 8 hasta el problema 58 de la relación (sin opciones ni problemas largos del Tema 8).
 * **Titulación:** Doble Grado en Ingeniería Informática y ADE (UGR) · Dirección Financiera · Prof. Salvador Rayo Cantón
 
 ---
@@ -206,6 +206,15 @@
 
     > Correcta: c. Si $\beta_i < 0$ y la prima de mercado es positiva ($E(R_M) - r_f > 0$), la SML predice $r_i = r_f + \beta_i [E(R_M) - r_f] < r_f$, menor que la tasa sin riesgo porque actúa como seguro frente a caídas del mercado. Banco Bloque 2, pregunta 8.
 
+1. Suponga que el tipo de interés sin riesgo es del 7 % y la rentabilidad esperada del mercado es del 15 %. Según el CAPM: 1.º) ¿cuál es la prima por riesgo del mercado?; 2.º) ¿qué rentabilidad se exige a una inversión con beta 1,25?; 3.º) si el mercado espera que una empresa ofrezca un 11 %, ¿cuál es su beta?; 4.º) si una inversión tiene beta 1,5 y rentabilidad esperada del 20 %, ¿su VAN es positivo o negativo?
+
+    - ( ) a) 9 % / 15 % / 1,0 / VAN > 0
+    - ( ) b) 8 % / 14 % / 0,7 / VAN < 0
+    - ( ) c) 7 % / 15 % / 1,3 / VAN < 0
+    - (x) d) 8 % / 17 % / 0,5 / VAN > 0
+
+    > Correcta: d. $\text{PRM} = 15\% - 7\% = 8\%$; $r = 7\% + 1{,}25(8\%) = 17\%$; $\beta = (11\% - 7\%)/8\% = 0{,}5$; con $\beta = 1{,}5$ se exige $7\% + 1{,}5(8\%) = 19\% < 20\%$, luego está por encima de la SML y su VAN es positivo. Relación oficial, problema 41.
+
 <!-- Tema 6 · Presupuesto de capital con riesgo, betas y equivalentes ciertos -->
 
 1. Una empresa presenta $r_D = 12\%$, $\beta_E = 1{,}5$, $r_f = 10\%$, $E(R_M) = 18\%$ y ratio $D/V = 0{,}5$. Indique cuáles son la rentabilidad exigida a las acciones ($r_E$), la beta de la deuda ($\beta_D$), el coste económico ($r_A$) y la beta de los activos ($\beta_A$):
@@ -325,7 +334,108 @@
 
     > Correcta: c. Con distinto riesgo económico y financiero no valen ni el $CMPC$ histórico propio ni una media sectorial sin desapalancar; se busca el coste económico en el mercado mediante comparables puros. Relación oficial, problema 56.
 
-<!-- Tema 6 y WACC · Coste medio ponderado del capital (CMPC*) y VAA -->
+<!-- Tema 7 · Política de endeudamiento y Modigliani-Miller -->
+
+1. Indique cuál de las siguientes afirmaciones sobre las Proposiciones de Modigliani y Miller (1958, sin impuestos) es correcta:
+
+    - (x) a) La Proposición I afirma que el apalancamiento financiero no altera la riqueza del accionista, pero la Proposición II indica que la rentabilidad esperada del capital propio ($r_E$) crece con el ratio $D/E$ debido al mayor riesgo financiero que soportan los accionistas.
+    - ( ) b) La Proposición I afirma que el apalancamiento financiero aumenta el valor de mercado de la empresa porque la deuda es más barata que las acciones.
+    - ( ) c) La Proposición II afirma que $r_E$ crece con el ratio $D/V$ mientras $r_D$ sea distinto de cero.
+    - ( ) d) La Proposición I exige que las empresas puedan endeudarse a un tipo menor que los particulares.
+
+    > Correcta: a. En mercados perfectos sin impuestos $V_L = V_U$ (MM-I) y $r_E = r_A + \frac{D}{E}(r_A - r_D)$ (MM-II), donde el término $D/E$ (no $D/V$) recoge el mayor riesgo financiero de los accionistas. Relación oficial, problema 49 y Examen Ordinario 2023-24, pregunta 3.
+
+1. Bajo las hipótesis de Modigliani y Miller sin impuestos, si $r_A = 8\%$ y $r_D = 9\%$, ¿qué ocurre con la rentabilidad exigida al capital propio ($r_E$) al aumentar el ratio deuda/fondos propios ($D/E$)?
+
+    - ( ) a) Aumenta linealmente porque la deuda siempre eleva $r_E$.
+    - (x) b) Decrece, porque el diferencial $(r_A - r_D)$ en la Proposición II es negativo.
+    - ( ) c) Permanece constante e igual al 8 %.
+    - ( ) d) Se hace igual al 9 % independientemente del nivel de deuda.
+
+    > Correcta: b. En $r_E = r_A + \frac{D}{E}(r_A - r_D)$, si $r_A = 8\% < r_D = 9\%$, la pendiente $(r_A - r_D) = -1\%$ es negativa, así que $r_E$ disminuye al subir $D/E$ para mantener $r_A$ constante en el 8 %. Relación oficial, problema 50.
+
+1. En mercados perfectos sin impuestos, las empresas A ($D/V = 10\%$) y B ($D/V = 30\%$) son idénticas en todo salvo en su estructura de capital. Un inversor compra el 40 % de las acciones de B. ¿Qué estrategia alternativa en A le proporciona exactamente los mismos flujos de caja?
+
+    - ( ) a) Invertir el 40 % en acciones de A y prestar el 4 % de $V$ a la tasa libre de riesgo.
+    - (x) b) Invertir el 40 % en acciones de A y endeudarse personalmente por un 8 % de $V$ a la tasa libre de riesgo.
+    - ( ) c) Invertir el 40 % en acciones de A y endeudarse por un 4 % de $V$ a la tasa libre de riesgo.
+    - ( ) d) Invertir el 40 % en acciones de A y prestar el 8 % de $V$ a la tasa libre de riesgo.
+
+    > Correcta: b. En B posee el 40 % de $E_B = 0{,}70V$, es decir, $0{,}28V$, con deuda implícita $0{,}40(0{,}30V) = 0{,}12V$. Comprando el 40 % de $E_A = 0{,}90V$ desembolsa $0{,}36V$ con deuda implícita $0{,}04V$; para igualar la deuda (y recibir los mismos flujos $0{,}40\,\text{BAIT} - r_D \cdot 0{,}12V$), debe endeudarse personalmente en $0{,}12V - 0{,}04V = 0{,}08V$ (desembolso neto: $0{,}36V - 0{,}08V = 0{,}28V$). Banco Bloque 2, pregunta 48.
+
+1. Indique cuál de las siguientes afirmaciones respecto a la Proposición I de Modigliani y Miller (sin impuestos) es falsa:
+
+    - ( ) a) La financiación mediante deuda en lugar de capital propio no influye sobre el valor de mercado total de la empresa.
+    - ( ) b) La estructura financiera no altera el coste de oportunidad del capital ($r_A$) de los activos de la empresa.
+    - (x) c) La elección entre deuda a corto plazo y deuda a largo plazo influye sobre el valor de la empresa.
+    - ( ) d) La decisión de inversión puede separarse de la decisión de financiación.
+
+    > Correcta: c. En mercados perfectos sin impuestos, ni el ratio deuda/capital ni el vencimiento o tipo de deuda (corto frente a largo plazo) afectan al valor total de la empresa. Banco Bloque 2, pregunta 47.
+
+1. Según los defensores de la Posición Tradicional sobre la estructura de capital, indique la respuesta correcta:
+
+    - (x) a) $r_E$ crece primero más despacio que lo predicho por MM-II (porque con deuda moderada los accionistas apenas perciben el riesgo financiero) y después más rápido; $r_D$ permanece estable hasta cierto umbral y luego sube.
+    - ( ) b) $r_E$ crece desde el principio a mayor ritmo que en MM-II y $r_D$ decrece de forma continua.
+    - ( ) c) No existe estructura financiera óptima porque el coste medio del capital $r_A$ es plano en forma de recta horizontal.
+    - ( ) d) La estructura óptima se alcanza en el punto donde se maximiza el coste de capital $r_A$.
+
+    > Correcta: a. Bajo la Posición Tradicional, $r_A$ describe una curva en U gracias a la reacción lenta inicial de $r_E$ y constante de $r_D$, generando una estructura óptima donde $r_A$ es mínimo y $V$ es máximo. Relación oficial, problema 51 / Examen Enero 2022, pregunta 3.
+
+1. De acuerdo con la Posición Tradicional, señale cuál de las siguientes afirmaciones es correcta:
+
+    - ( ) a) La estructura financiera óptima se alcanza cuando se maximiza el coste de capital $r_A$.
+    - ( ) b) Para cualquier nivel de endeudamiento, aumentar la deuda reduce siempre el valor de la empresa.
+    - (x) c) Una disminución del endeudamiento reduce el valor de mercado de la empresa cuando el nivel de endeudamiento previo es bajo (por debajo del óptimo).
+    - ( ) d) Ninguna de las anteriores es correcta.
+
+    > Correcta: c. Cuando el endeudamiento es bajo (a la izquierda del óptimo donde $r_A$ alcanza su mínimo), reducir deuda sube $r_A$ hacia el nivel sin deuda y por tanto reduce el valor de mercado de la empresa. Examen Ordinario 2024-25, pregunta 4.
+
+1. En una economía con Impuesto sobre Sociedades (MM 1963), indique cuál de las siguientes afirmaciones es correcta respecto a los ahorros fiscales de la deuda:
+
+    - (x) a) El valor actual de los ahorros fiscales es un activo con valor para la empresa, y en el caso de deuda fija perpetua asciende a $t_c \cdot D$.
+    - ( ) b) El valor actual de los ahorros fiscales es un pasivo exigible frente a Hacienda.
+    - ( ) c) El valor actual de los ahorros fiscales perpetuos equivale simplemente a $t_c \cdot r_D$.
+    - ( ) d) La inclusión del Impuesto sobre Sociedades hace que $V_L = V_U$ siga siendo válida.
+
+    > Correcta: a. Los intereses deducibles generan un ahorro anual $t_c r_D D$ que, descontado a $r_D$ en deuda fija perpetua, aporta un activo adicional de valor $t_c D$, de modo que $V_L = V_U + t_c D$. Banco Bloque 2, pregunta 53.
+
+1. Según la Teoría del Equilibrio (*Trade-Off*), el nivel de endeudamiento óptimo de una empresa se alcanza cuando:
+
+    - ( ) a) El valor actual acumulado de los ahorros fiscales supera al valor actual de los costes de insolvencia.
+    - ( ) b) El valor actual de los ahorros fiscales es menor que el de los costes de insolvencia.
+    - (x) c) El ahorro fiscal marginal de un euro adicional de deuda iguala exactamente al incremento del valor actual de los costes esperados de insolvencia provocado por ese endeudamiento adicional.
+    - ( ) d) La deuda representa el 100 % del pasivo de la empresa.
+
+    > Correcta: c. El máximo de la función $V_L = V_U + VA(\text{AF}) - VA(\text{Costes insolvencia})$ se produce en el punto de igualdad marginal, no cuando las cuantías acumuladas se igualan o superan. Relación oficial, problema 53.
+
+1. Una empresa presenta un valor de mercado de sus activos de 75 € (circulante 50 €, fijo 25 €), deuda de mercado 50 € (nominal al vencimiento en un año de 100 €) y capital propio de 25 €. El directivo decide emprender un proyecto muy arriesgado que consume la tesorería y ofrece 20 € (5 %) o 10 € (95 %) dentro de un año, con $VAN = -12$ €. Esta decisión ilustra:
+
+    - ( ) a) El problema de subinversión que beneficia a los obligacionistas.
+    - ( ) b) Una decisión que aumenta la riqueza total de la empresa gracias al escudo fiscal.
+    - (x) c) El juego de traslación de riesgos en insolvencia técnica, que enfrenta a accionistas y obligacionistas perjudicando la garantía de estos últimos.
+    - ( ) d) El teorema de separación de Fisher.
+
+    > Correcta: c. En insolvencia financiera ($V = 75 < 100$ nominal), los accionistas tienen incentivos a apostar con proyectos muy arriesgados aunque tengan $VAN < 0$ ("cara gano yo, cruz pierdes tú"), trasladando el riesgo de pérdida a los acreedores. Relación oficial, problema 55.
+
+1. Cuando una empresa se encuentra en situación próxima a la insolvencia financiera, podemos afirmar que:
+
+    - ( ) a) A los obligacionistas les interesan proyectos con elevado riesgo económico.
+    - ( ) b) A los accionistas les interesan proyectos seguros con bajo riesgo económico aunque exijan aportar nuevo capital.
+    - ( ) c) Accionistas y obligacionistas tienen exactamente los mismos intereses gracias a MM-I.
+    - (x) d) A los accionistas les interesan proyectos de inversión con elevado riesgo económico, mientras que los obligacionistas prefieren proyectos conservadores.
+
+    > Correcta: d. El capital propio de una empresa endeudada actúa como una opción call sobre los activos: en proximidad de quiebra, mayor volatilidad beneficia a los accionistas y perjudica a los obligacionistas (conflicto de agencia). Relación oficial, problema 54 y Examen Ordinario 2024-25, pregunta 5.
+
+1. En una empresa en insolvencia financiera, si existe tesorería disponible, ¿qué postura mantienen los accionistas respecto a repartir un dividendo extraordinario en efectivo?
+
+    - ( ) a) No les interesa repartirlo porque descapitalizaría la empresa y perjudicaría por igual a accionistas y obligacionistas.
+    - (x) b) Les interesa repartirlo (juego de "ordeñar la propiedad" o "toma el dinero y corre"), ya que cobran efectivo hoy mientras la pérdida de garantía recae principalmente sobre los obligacionistas.
+    - ( ) c) Prefieren destinarla íntegramente a proyectos seguros de $VAN$ reducido que aseguren el cobro de la deuda.
+    - ( ) d) Es indiferente porque la política de dividendos siempre es irrelevante incluso en quiebra.
+
+    > Correcta: b. Repartir un dividendo extraordinario en liquidez ("ordeñar la propiedad") extrae valor de la empresa en favor de los accionistas reduciendo los activos que respaldan a los acreedores. Banco Bloque 2, pregunta 46.
+
+<!-- Tema 8 · Coste medio ponderado del capital después de impuestos (CMPC*) y VAA corto -->
 
 1. La empresa Lauson S.A. se financia hoy al 100 % con fondos propios, exigiendo los accionistas un 14 %. El director financiero plantea cambiar la estructura a un 45 % de deuda con coste del 9,5 % y un 55 % de fondos propios, con tipo impositivo del 25 %. Tras la alteración de la estructura de capital, indique la afirmación correcta:
 
@@ -343,7 +453,7 @@
     - ( ) c) 6,45 %
     - (x) d) Ninguna de las respuestas anteriores es correcta.
 
-    > Correcta: d. El cálculo del $CMPC^{\ast}$ exige ponderaciones **a valores de mercado**, no contables. Con los pesos contables dados saldría $(4.095/9.100)\cdot 3\% \cdot 0{,}65 + (2.002/9.100)\cdot 8\% + (3.003/9.100)\cdot 12\% = 0{,}8775\% + 1{,}76\% + 3{,}96\% = 6{,}60\%$ (distractor de la opción a), pero sin la capitalización bursátil y el valor de mercado de la deuda y preferentes no se puede determinar el $CMPC^{\ast}$. Examen Enero 2022, pregunta 5 (no hay clave oficial en las fuentes; la pista del enunciado es que la empresa cotiza y aun así da valores contables).
+    > Correcta: d. El cálculo del $CMPC^{\ast}$ exige ponderaciones **a valores de mercado**, no contables. Con los pesos contables dados saldría $(4.095/9.100)\cdot 3\% \cdot 0{,}65 + (2.002/9.100)\cdot 8\% + (3.003/9.100)\cdot 12\% = 0{,}8775\% + 1{,}76\% + 3{,}96\% = 6{,}60\%$ (distractor de la opción a), pero sin la capitalización bursátil y el valor de mercado de la deuda y preferentes no se puede determinar el $CMPC^{\ast}$. Examen Enero 2022, pregunta 5 (la hoja de soluciones del examen marca la d; la pista del enunciado es que la empresa cotiza y aun así da valores contables).
 
 1. A una empresa financiada al 50 % con deuda y fondos propios se le plantea un proyecto de idéntico riesgo económico, pero financiado en un 60 % con deuda. Indique la afirmación correcta para evaluar el proyecto incluyendo efectos financieros:
 
@@ -398,113 +508,3 @@
     - ( ) d) Una reducción del coste de los recursos propios $r_E$.
 
     > Correcta: a. Al sustituir capital propio por deuda en presencia de impuestos societarios, el escudo fiscal $r_D(1 - t_c)$ rebaja el $CMPC^{\ast}$: por el método de tres pasos $CMPC^{\ast} = r_A - t_c r_D (D/V)$ cuando se usa la convención sin $t_c$ en $r_E$, o en todo caso disminuye por el ahorro fiscal neto. Test 2.º parcial DF-II, pregunta 5.
-
-<!-- Bloque aparte (por si entra) · Tema 7 · Política de endeudamiento y Modigliani-Miller -->
-
-1. [Bloque T7] Indique cuál de las siguientes afirmaciones sobre las Proposiciones de Modigliani y Miller (1958, sin impuestos) es correcta:
-
-    - (x) a) La Proposición I afirma que el apalancamiento financiero no altera la riqueza del accionista, pero la Proposición II indica que la rentabilidad esperada del capital propio ($r_E$) crece con el ratio $D/E$ debido al mayor riesgo financiero que soportan los accionistas.
-    - ( ) b) La Proposición I afirma que el apalancamiento financiero aumenta el valor de mercado de la empresa porque la deuda es más barata que las acciones.
-    - ( ) c) La Proposición II afirma que $r_E$ crece con el ratio $D/V$ mientras $r_D$ sea distinto de cero.
-    - ( ) d) La Proposición I exige que las empresas puedan endeudarse a un tipo menor que los particulares.
-
-    > Correcta: a. En mercados perfectos sin impuestos $V_L = V_U$ (MM-I) y $r_E = r_A + \frac{D}{E}(r_A - r_D)$ (MM-II), donde el término $D/E$ (no $D/V$) recoge el mayor riesgo financiero de los accionistas. Relación oficial, problema 49 y Examen Ordinario 2023-24, pregunta 3.
-
-1. [Bloque T7] Bajo las hipótesis de Modigliani y Miller sin impuestos, si $r_A = 8\%$ y $r_D = 9\%$, ¿qué ocurre con la rentabilidad exigida al capital propio ($r_E$) al aumentar el ratio deuda/fondos propios ($D/E$)?
-
-    - ( ) a) Aumenta linealmente porque la deuda siempre eleva $r_E$.
-    - (x) b) Decrece, porque el diferencial $(r_A - r_D)$ en la Proposición II es negativo.
-    - ( ) c) Permanece constante e igual al 8 %.
-    - ( ) d) Se hace igual al 9 % independientemente del nivel de deuda.
-
-    > Correcta: b. En $r_E = r_A + \frac{D}{E}(r_A - r_D)$, si $r_A = 8\% < r_D = 9\%$, la pendiente $(r_A - r_D) = -1\%$ es negativa, así que $r_E$ disminuye al subir $D/E$ para mantener $r_A$ constante en el 8 %. Relación oficial, problema 50.
-
-1. [Bloque T7] En mercados perfectos sin impuestos, las empresas A ($D/V = 10\%$) y B ($D/V = 30\%$) son idénticas en todo salvo en su estructura de capital. Un inversor compra el 40 % de las acciones de B. ¿Qué estrategia alternativa en A le proporciona exactamente los mismos flujos de caja?
-
-    - ( ) a) Invertir el 40 % en acciones de A y prestar el 4 % de $V$ a la tasa libre de riesgo.
-    - (x) b) Invertir el 40 % en acciones de A y endeudarse personalmente por un 8 % de $V$ a la tasa libre de riesgo.
-    - ( ) c) Invertir el 40 % en acciones de A y endeudarse por un 4 % de $V$ a la tasa libre de riesgo.
-    - ( ) d) Invertir el 40 % en acciones de A y prestar el 8 % de $V$ a la tasa libre de riesgo.
-
-    > Correcta: b. En B posee el 40 % de $E_B = 0{,}70V$, es decir, $0{,}28V$, con deuda implícita $0{,}40(0{,}30V) = 0{,}12V$. Comprando el 40 % de $E_A = 0{,}90V$ desembolsa $0{,}36V$ con deuda implícita $0{,}04V$; para igualar la deuda (y recibir los mismos flujos $0{,}40\,\text{BAIT} - r_D \cdot 0{,}12V$), debe endeudarse personalmente en $0{,}12V - 0{,}04V = 0{,}08V$ (desembolso neto: $0{,}36V - 0{,}08V = 0{,}28V$). Banco Bloque 2, pregunta 48.
-
-1. [Bloque T7] Indique cuál de las siguientes afirmaciones respecto a la Proposición I de Modigliani y Miller (sin impuestos) es falsa:
-
-    - ( ) a) La financiación mediante deuda en lugar de capital propio no influye sobre el valor de mercado total de la empresa.
-    - ( ) b) La estructura financiera no altera el coste de oportunidad del capital ($r_A$) de los activos de la empresa.
-    - (x) c) La elección entre deuda a corto plazo y deuda a largo plazo influye sobre el valor de la empresa.
-    - ( ) d) La decisión de inversión puede separarse de la decisión de financiación.
-
-    > Correcta: c. En mercados perfectos sin impuestos, ni el ratio deuda/capital ni el vencimiento o tipo de deuda (corto frente a largo plazo) afectan al valor total de la empresa. Banco Bloque 2, pregunta 47.
-
-1. [Bloque T7] Según los defensores de la Posición Tradicional sobre la estructura de capital, indique la respuesta correcta:
-
-    - (x) a) $r_E$ crece primero más despacio que lo predicho por MM-II (porque con deuda moderada los accionistas apenas perciben el riesgo financiero) y después más rápido; $r_D$ permanece estable hasta cierto umbral y luego sube.
-    - ( ) b) $r_E$ crece desde el principio a mayor ritmo que en MM-II y $r_D$ decrece de forma continua.
-    - ( ) c) No existe estructura financiera óptima porque el coste medio del capital $r_A$ es plano en forma de recta horizontal.
-    - ( ) d) La estructura óptima se alcanza en el punto donde se maximiza el coste de capital $r_A$.
-
-    > Correcta: a. Bajo la Posición Tradicional, $r_A$ describe una curva en U gracias a la reacción lenta inicial de $r_E$ y constante de $r_D$, generando una estructura óptima donde $r_A$ es mínimo y $V$ es máximo. Relación oficial, problema 51 / Examen Enero 2022, pregunta 3.
-
-1. [Bloque T7] De acuerdo con la Posición Tradicional, señale cuál de las siguientes afirmaciones es correcta:
-
-    - ( ) a) La estructura financiera óptima se alcanza cuando se maximiza el coste de capital $r_A$.
-    - ( ) b) Para cualquier nivel de endeudamiento, aumentar la deuda reduce siempre el valor de la empresa.
-    - (x) c) Una disminución del endeudamiento reduce el valor de mercado de la empresa cuando el nivel de endeudamiento previo es bajo (por debajo del óptimo).
-    - ( ) d) Ninguna de las anteriores es correcta.
-
-    > Correcta: c. Cuando el endeudamiento es bajo (a la izquierda del óptimo donde $r_A$ alcanza su mínimo), reducir deuda sube $r_A$ hacia el nivel sin deuda y por tanto reduce el valor de mercado de la empresa. Examen Ordinario 2024-25, pregunta 4.
-
-1. [Bloque T7] En una economía con Impuesto sobre Sociedades (MM 1963), indique cuál de las siguientes afirmaciones es correcta respecto a los ahorros fiscales de la deuda:
-
-    - (x) a) El valor actual de los ahorros fiscales es un activo con valor para la empresa, y en el caso de deuda fija perpetua asciende a $t_c \cdot D$.
-    - ( ) b) El valor actual de los ahorros fiscales es un pasivo exigible frente a Hacienda.
-    - ( ) c) El valor actual de los ahorros fiscales perpetuos equivale simplemente a $t_c \cdot r_D$.
-    - ( ) d) La inclusión del Impuesto sobre Sociedades hace que $V_L = V_U$ siga siendo válida.
-
-    > Correcta: a. Los intereses deducibles generan un ahorro anual $t_c r_D D$ que, descontado a $r_D$ en deuda fija perpetua, aporta un activo adicional de valor $t_c D$, de modo que $V_L = V_U + t_c D$. Banco Bloque 2, pregunta 53.
-
-1. [Bloque T7] Según la Teoría del Equilibrio (*Trade-Off*), el nivel de endeudamiento óptimo de una empresa se alcanza cuando:
-
-    - ( ) a) El valor actual acumulado de los ahorros fiscales supera al valor actual de los costes de insolvencia.
-    - ( ) b) El valor actual de los ahorros fiscales es menor que el de los costes de insolvencia.
-    - (x) c) El ahorro fiscal marginal de un euro adicional de deuda iguala exactamente al incremento del valor actual de los costes esperados de insolvencia provocado por ese endeudamiento adicional.
-    - ( ) d) La deuda representa el 100 % del pasivo de la empresa.
-
-    > Correcta: c. El máximo de la función $V_L = V_U + VA(\text{AF}) - VA(\text{Costes insolvencia})$ se produce en el punto de igualdad marginal, no cuando las cuantías acumuladas se igualan o superan. Relación oficial, problema 53.
-
-1. [Bloque T7] Una empresa presenta un valor de mercado de sus activos de 75 € (circulante 50 €, fijo 25 €), deuda de mercado 50 € (nominal al vencimiento en un año de 100 €) y capital propio de 25 €. El directivo decide emprender un proyecto muy arriesgado que consume la tesorería y ofrece 20 € (5 %) o 10 € (95 %) dentro de un año, con $VAN = -12$ €. Esta decisión ilustra:
-
-    - ( ) a) El problema de subinversión que beneficia a los obligacionistas.
-    - ( ) b) Una decisión que aumenta la riqueza total de la empresa gracias al escudo fiscal.
-    - (x) c) El juego de traslación de riesgos en insolvencia técnica, que enfrenta a accionistas y obligacionistas perjudicando la garantía de estos últimos.
-    - ( ) d) El teorema de separación de Fisher.
-
-    > Correcta: c. En insolvencia financiera ($V = 75 < 100$ nominal), los accionistas tienen incentivos a apostar con proyectos muy arriesgados aunque tengan $VAN < 0$ ("cara gano yo, cruz pierdes tú"), trasladando el riesgo de pérdida a los acreedores. Relación oficial, problema 55.
-
-1. [Bloque T7] Cuando una empresa se encuentra en situación próxima a la insolvencia financiera, podemos afirmar que:
-
-    - ( ) a) A los obligacionistas les interesan proyectos con elevado riesgo económico.
-    - ( ) b) A los accionistas les interesan proyectos seguros con bajo riesgo económico aunque exijan aportar nuevo capital.
-    - ( ) c) Accionistas y obligacionistas tienen exactamente los mismos intereses gracias a MM-I.
-    - (x) d) A los accionistas les interesan proyectos de inversión con elevado riesgo económico, mientras que los obligacionistas prefieren proyectos conservadores.
-
-    > Correcta: d. El capital propio de una empresa endeudada actúa como una opción call sobre los activos: en proximidad de quiebra, mayor volatilidad beneficia a los accionistas y perjudica a los obligacionistas (conflicto de agencia). Relación oficial, problema 54 y Examen Ordinario 2024-25, pregunta 5.
-
-1. [Bloque T7] En una empresa en insolvencia financiera, si existe tesorería disponible, ¿qué postura mantienen los accionistas respecto a repartir un dividendo extraordinario en efectivo?
-
-    - ( ) a) No les interesa repartirlo porque descapitalizaría la empresa y perjudicaría por igual a accionistas y obligacionistas.
-    - (x) b) Les interesa repartirlo (juego de "ordeñar la propiedad" o "toma el dinero y corre"), ya que cobran efectivo hoy mientras la pérdida de garantía recae principalmente sobre los obligacionistas.
-    - ( ) c) Prefieren destinarla íntegramente a proyectos seguros de $VAN$ reducido que aseguren el cobro de la deuda.
-    - ( ) d) Es indiferente porque la política de dividendos siempre es irrelevante incluso en quiebra.
-
-    > Correcta: b. Repartir un dividendo extraordinario en liquidez ("ordeñar la propiedad") extrae valor de la empresa en favor de los accionistas reduciendo los activos que respaldan a los acreedores. Banco Bloque 2, pregunta 46.
-
-1. [Bloque T7] Indique la afirmación falsa respecto a la estructura financiera y la Teoría de la Jerarquía Financiera (*Pecking Order*, Myers 1984):
-
-    - ( ) a) Las empresas con flujos de caja estables y activos tangibles liquidables suelen soportar mayores ratios de endeudamiento que las empresas con muchos intangibles.
-    - ( ) b) Debido a la asimetría informativa, las empresas prefieren financiar primero con beneficios retenidos, después con deuda y solo en último término emitiendo nuevas acciones.
-    - (x) c) Las empresas tecnológicas de alto crecimiento suelen utilizar más deuda financiera que las empresas industriales maduras.
-    - ( ) d) Una emisión de acciones ordinarias suele interpretarse por el mercado como señal de que los directivos creen que las acciones están sobrevaloradas.
-
-    > Correcta: c. Las empresas tecnológicas tienen flujos volátiles y activos intangibles (I+D) con alto coste de insolvencia, por lo que mantienen poca deuda; además, si son muy rentables se financian internamente según la jerarquía financiera. Test Ordinaria UGR, tema 7.

@@ -3,7 +3,7 @@
 ## Antes de empezar a calcular
 
 - [ ] Lee todos los apartados antes de operar: el último apartado suele aclarar qué método ($CMPC^*$ o $VAA$) pide el problema.
-- [ ] Clasifica el problema en su patrón: carteras Markowitz, CAPM/SML, fases/equivalentes ciertos, $CMPC^*$/$VAA$ o (si entra) arbitraje MM.
+- [ ] Clasifica el problema en su patrón: carteras Markowitz, CAPM/SML, fases/equivalentes ciertos, $CMPC^*$/$VAA$ o arbitraje MM.
 - [ ] Anota los datos con su símbolo y distingue entre datos **a valor de mercado** y **contables**.
 
 ## Carteras, Markowitz y CML
@@ -25,9 +25,9 @@
 - [ ] Riesgos específicos (licencias, fallos técnicos) ajustan el flujo esperado en el numerador, nunca la tasa $r_A$.
 - [ ] En equivalentes ciertos: $EC_t = C_t \left(\frac{1+r_f}{1+r}\right)^t < C_t$ siempre que $r > r_f$, y $\sum \frac{EC_t}{(1+r_f)^t} = \sum \frac{C_t}{(1+r)^t}$.
 
-## $CMPC^*$, $VAA$ y bloque Tema 7
+## $CMPC^*$, $VAA$ y Modigliani-Miller (Tema 7)
 
 - [ ] En $CMPC^*$, pesos siempre a **valores de mercado**; el escudo fiscal $(1 - t_c)$ solo multiplica a $r_D$, nunca a $r_P$ ni a $r_E$.
 - [ ] Si cambia $D/V$ con el mismo riesgo económico, aplica los tres pasos: $r_A \to r'_E \to CMPC^{*\prime}$.
 - [ ] En $VAA$: $VAN_{\text{caso base}}$ se descuenta a $r_A$; $AF_t$ se descuenta a $r_D$ (deuda fija) o a $r_A$ (deuda reequilibrada); comisiones de apertura netas van como $-\text{Comisión}(1 - t_c)$ en $t = 0$.
-- [ ] Si entra arbitraje MM (Tema 7): calcula $E = V - D$, saca $\alpha = \text{Inversión}/E$ y comprueba que inversión neta y flujos coinciden en ambos caminos.
+- [ ] En arbitraje MM (Tema 7): calcula $E = V - D$, saca $\alpha = \text{Inversión}/E$ y comprueba que inversión neta y flujos coinciden en ambos caminos.
