@@ -15,7 +15,7 @@ Material de **Dirección Financiera** organizado en piezas independientes.
   - `casos/parcial2/build/DFIN_Casos_Parcial2.pdf`: problemas tipo resueltos paso a paso del Parcial 2 (Markowitz, CAPM/betas, fases y equivalentes ciertos, $CMPC^*$/VAA corto y Modigliani-Miller).
 - `test/`:
   - `test/test-parcial1.md` -> `test/test-parcial1.html`: cuestionario interactivo del Parcial 1 (236 preguntas).
-  - `test/test-parcial2.md` -> `test/test-parcial2.html`: cuestionario interactivo del Parcial 2 (55 preguntas, Temas 5 a 8 hasta el problema 58).
+  - `test/test-parcial2.md` -> `test/test-parcial2.html`: cuestionario interactivo del Parcial 2 (164 preguntas: 55 del test base y 109 de ampliación, Temas 5 a 8 hasta el problema 58).
 - `otros/version_t1_t4/`: versión inicial anterior (Temas 1-4) conservada sin enlace activo.
 
 ## Compilación

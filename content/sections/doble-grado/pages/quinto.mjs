@@ -267,7 +267,7 @@ export default {
                   kind: "PDF",
                 },
                 {
-                  name: "Test del 2.º parcial (55)",
+                  name: "Test del 2.º parcial (164)",
                   href: "/Subjects/Fifth/DFIN/test/test-parcial2.html",
                   kind: "HTML",
                 },
