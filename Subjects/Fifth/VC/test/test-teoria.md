@@ -1,7 +1,7 @@
 # Visión por Computador · Test Completo de Teoría (Temas 1 a 4)
 
 * **Autor:** Ismael Sallami Moreno
-* **Descripción:** Banco de 137 preguntas tipo test de los Temas 1 a 4 de Visión por Computador (UGR), con la respuesta oficial y una explicación razonada de cada opción. Las preguntas 1 a 57 proceden de los exámenes oficiales de la convocatoria ordinaria (2023-24, 2024-25 y 2025-26) y su respuesta se ha contrastado con las soluciones publicadas por el profesor en PRADO. Las preguntas 58 a 127 proceden de los cuestionarios de práctica que el profesor resolvió en clase (Tema 3.1, Machine Learning; Tema 4.2, Deep Learning), publicados en PRADO con su solución; no son preguntas de examen. Las preguntas 128 a 137 se han elaborado a partir de las diapositivas de la asignatura y no proceden de exámenes. No se incluye el Tema 5, que no entra en el examen de teoría.
+* **Descripción:** Banco de 138 preguntas tipo test de los Temas 1 a 4 de Visión por Computador (UGR), con la respuesta oficial y una explicación razonada de cada opción. Las preguntas 1 a 58 proceden de los exámenes oficiales de la convocatoria ordinaria (2023-24, 2024-25 y 2025-26) y su respuesta se ha contrastado con las soluciones publicadas por el profesor en PRADO. Las preguntas 59 a 128 proceden de los cuestionarios de práctica que el profesor resolvió en clase (Tema 3.1, Machine Learning; Tema 4.2, Deep Learning), publicados en PRADO con su solución; no son preguntas de examen. Las preguntas 129 a 138 se han elaborado a partir de las diapositivas de la asignatura y no proceden de exámenes. No se incluye el Tema 5, que no entra en el examen de teoría.
 * **Titulación:** Doble Grado en Ingeniería Informática y ADE (UGR) · Visión por Computador · Criterios de calificación UGR (+1 acierto, -0,333 fallo, mín. 0)
 
 ---
@@ -229,7 +229,24 @@
     > <br><br>
     > Fuente: Examen oficial 2023-24, Tipo A (P18).
 
-14. ¿Cuál diría que es el principal efecto que proporciona el siguiente filtro 2D aplicado en remuestreo o reconstrucción sobre una rejilla discreta? $K = \begin{bmatrix} 1/4 & 1/2 & 1/4 \\ 1/2 & 1 & 1/2 \\ 1/4 & 1/2 & 1/4 \end{bmatrix}$
+14. ¿Cuál de las siguientes afirmaciones sobre los algoritmos de Canny y Otsu es correcta?
+
+    - (x) a) El detector de bordes de Canny no se comporta como un filtro lineal dado que incorpora operaciones no lineales como thresholding, hysteresis y non-maxima suppression.
+    - ( ) b) El umbral óptimo en el algoritmo de Otsu se obtiene minimizando la varianza inter-clase o maximizando la varianza intra-clase.
+    - ( ) c) En el algoritmo de Canny obtendremos bordes más discontinuos/fragmentados si reducimos el umbral bajo.
+    - ( ) d) Las tres respuestas anteriores son correctas.
+
+    > **Correcta: a.**
+    > <br><br>
+    > **Fundamento teórico.** El detector de Canny encadena cuatro etapas: suavizado gaussiano, cálculo del gradiente (magnitud y orientación), supresión de no máximos para adelgazar los bordes a un píxel y umbralización con histéresis, que acepta los píxeles por encima del umbral alto y los que, estando entre ambos umbrales, se conectan con un borde fuerte. El método de Otsu elige el umbral global que maximiza la varianza entre clases, $\sigma_B^2(t) = \omega_0(t)\,\omega_1(t)\,[\mu_0(t) - \mu_1(t)]^2$, lo que equivale a minimizar la varianza dentro de cada clase.
+    > <br><br>
+    > **Por qué es correcta la opción a.** Aunque las dos primeras etapas de Canny son convoluciones (lineales), la supresión de no máximos, la umbralización y la histéresis son operaciones no lineales: no se cumple que la salida ante $\alpha I_1 + \beta I_2$ sea $\alpha\,\mathrm{Canny}(I_1) + \beta\,\mathrm{Canny}(I_2)$. Por tanto, el algoritmo completo no se comporta como un filtro lineal.
+    > <br><br>
+    > **Por qué no lo son las demás.** b) Invierte el criterio de Otsu: el umbral óptimo maximiza la varianza inter-clase (o minimiza la intra-clase); c) reducir el umbral bajo hace que más píxeles débiles se conecten a los bordes fuertes, de modo que los bordes resultan más continuos, no más fragmentados; d) como b) y c) son falsas, no pueden ser correctas las tres.
+    > <br><br>
+    > Fuente: Examen oficial 2024-25, Tipo A (P16).
+
+15. ¿Cuál diría que es el principal efecto que proporciona el siguiente filtro 2D aplicado en remuestreo o reconstrucción sobre una rejilla discreta? $K = \begin{bmatrix} 1/4 & 1/2 & 1/4 \\ 1/2 & 1 & 1/2 \\ 1/4 & 1/2 & 1/4 \end{bmatrix}$
 
     - ( ) a) Suavizado Gaussiano.
     - ( ) b) Detección de bordes.
@@ -246,7 +263,7 @@
     > <br><br>
     > Fuente: Examen oficial 2023-24, Tipo A (P1).
 
-15. ¿Qué propiedad relativa a la convolución es la que, principalmente, permite la creación y composición de filtros más complejos a partir de filtros más sencillos?
+16. ¿Qué propiedad relativa a la convolución es la que, principalmente, permite la creación y composición de filtros más complejos a partir de filtros más sencillos?
 
     - (x) a) Asociativa.
     - ( ) b) Conmutativa.
@@ -263,7 +280,7 @@
     > <br><br>
     > Fuente: Examen oficial 2023-24, Tipo A (P3).
 
-16. ¿Qué tipo de filtro representa la matriz $K = \begin{bmatrix} 0 & -1 & 0 \\ -1 & 5 & -1 \\ 0 & -1 & 0 \end{bmatrix}$?
+17. ¿Qué tipo de filtro representa la matriz $K = \begin{bmatrix} 0 & -1 & 0 \\ -1 & 5 & -1 \\ 0 & -1 & 0 \end{bmatrix}$?
 
     - ( ) a) Suavizado Gaussiano.
     - ( ) b) Laplaciana de la Gaussiana.
@@ -280,7 +297,7 @@
     > <br><br>
     > Fuente: Examen oficial 2023-24, Tipo A (P5).
 
-17. A continuación se muestra lo que podría ser el pseudocódigo de una convolución separable. $I$ es la imagen a filtrar (de dimensiones $width \times height$), $w$ es la longitud (impar) del kernel, $\tilde{w} = (w-1)/2$, y $g_h$ y $g_v$ son los filtros 1D horizontal y vertical. Se asume que $I$ ya contiene el padding necesario (convolución en modo *valid*) y que `tmp` y `out` se han inicializado de modo adecuado. Primer bucle: para $y = 0,\dots,height-1$ y $x = \tilde{w},\dots,width-1-\tilde{w}$, `tmp(x, y)` $= \sum_{i=0}^{w-1} g_h[i] \cdot I(x + \tilde{w} - i,\, y)$. Segundo bucle: para $y = \tilde{w},\dots,height-1-\tilde{w}$ y $x = 0,\dots,width-1$, `out(x, y)` $= \sum_{i=0}^{w-1} g_v[i] \cdot tmp(x,\, y + \tilde{w} - i)$. ¿Es dicho pseudocódigo correcto?
+18. A continuación se muestra lo que podría ser el pseudocódigo de una convolución separable. $I$ es la imagen a filtrar (de dimensiones $width \times height$), $w$ es la longitud (impar) del kernel, $\tilde{w} = (w-1)/2$, y $g_h$ y $g_v$ son los filtros 1D horizontal y vertical. Se asume que $I$ ya contiene el padding necesario (convolución en modo *valid*) y que `tmp` y `out` se han inicializado de modo adecuado. Primer bucle: para $y = 0,\dots,height-1$ y $x = \tilde{w},\dots,width-1-\tilde{w}$, `tmp(x, y)` $= \sum_{i=0}^{w-1} g_h[i] \cdot I(x + \tilde{w} - i,\, y)$. Segundo bucle: para $y = \tilde{w},\dots,height-1-\tilde{w}$ y $x = 0,\dots,width-1$, `out(x, y)` $= \sum_{i=0}^{w-1} g_v[i] \cdot tmp(x,\, y + \tilde{w} - i)$. ¿Es dicho pseudocódigo correcto?
 
     - (x) a) El pseudocódigo es correcto y realiza, adecuadamente, la convolución separable.
     - ( ) b) El pseudocódigo es incorrecto porque, cuando pasamos el segundo filtro, no hemos guardado los resultados del primero.
@@ -297,7 +314,7 @@
     > <br><br>
     > Fuente: Examen oficial 2023-24, Tipo A (P6).
 
-18. Imaginemos una pirámide Gaussiana en cuya base no se encuentra la imagen original (es decir, el nivel 0 no incluye la imagen original sino una versión suavizada o submuestreada). ¿Es posible reconstruir exactamente dicha imagen original a partir exclusivamente de la pirámide Gaussiana?
+19. Imaginemos una pirámide Gaussiana en cuya base no se encuentra la imagen original (es decir, el nivel 0 no incluye la imagen original sino una versión suavizada o submuestreada). ¿Es posible reconstruir exactamente dicha imagen original a partir exclusivamente de la pirámide Gaussiana?
 
     - ( ) a) Sí, podemos ir haciendo upsampling de cada uno de los niveles hasta recuperar la imagen original.
     - (x) b) No, no es posible.
@@ -314,7 +331,7 @@
     > <br><br>
     > Fuente: Examen oficial 2023-24, Tipo A (P12).
 
-19. Consideremos la siguiente imagen de magnitud de Fourier centrada (con frecuencias bajas en el centro y ejes horizontal $u$ / vertical $v$) y los 6 patrones sinusoidales 2D numerados del 1 al 6. ¿Cuáles son los emparejamientos correctos? <br>![Espectro 2D de Fourier y patrones](media/fourier_23_24_p15.png)
+20. Consideremos la siguiente imagen de magnitud de Fourier centrada (con frecuencias bajas en el centro y ejes horizontal $u$ / vertical $v$) y los 6 patrones sinusoidales 2D numerados del 1 al 6. ¿Cuáles son los emparejamientos correctos? <br>![Espectro 2D de Fourier y patrones](media/fourier_23_24_p15.png)
 
     - ( ) a) A-2, B-6, C-5, D-3, E-1, F-4
     - (x) b) A-5, B-1, C-2, D-4, E-6, F-3
@@ -331,7 +348,7 @@
     > <br><br>
     > Fuente: Examen oficial 2023-24, Tipo A (P15).
 
-20. Si suavizamos una imagen tres veces consecutivas con un filtro Gaussiano de desviación típica $\sigma$, ¿cuál sería la desviación típica equivalente que permite obtener el mismo resultado suavizando una única vez?
+21. Si suavizamos una imagen tres veces consecutivas con un filtro Gaussiano de desviación típica $\sigma$, ¿cuál sería la desviación típica equivalente que permite obtener el mismo resultado suavizando una única vez?
 
     - (x) a) $\sigma\sqrt{3}$
     - ( ) b) $\sqrt{3\sigma}$
@@ -350,7 +367,7 @@
 
 <!-- Tema 3 · Extracción de Características, Machine Learning, BoW, Harris y SIFT · Exámenes oficiales -->
 
-21. ¿Cuál sería la dimensionalidad del espacio de parámetros (acumulador) si quisiésemos detectar un objeto arbitrario mediante la Generalized Hough Transform incorporando también rotación y escalado NO uniforme?
+22. ¿Cuál sería la dimensionalidad del espacio de parámetros (acumulador) si quisiésemos detectar un objeto arbitrario mediante la Generalized Hough Transform incorporando también rotación y escalado NO uniforme?
 
     - ( ) a) 3
     - ( ) b) 4
@@ -367,7 +384,7 @@
     > <br><br>
     > Fuente: Examen oficial 2024-25, Tipo A (P19) y Examen oficial 2025-26, Tipo A (P1).
 
-22. Señale cuál de las siguientes afirmaciones sobre transformaciones geométricas 2D y homografías es correcta:
+23. Señale cuál de las siguientes afirmaciones sobre transformaciones geométricas 2D y homografías es correcta:
 
     - ( ) a) Para calcular una homografía basta detectar 4 keypoints en total entre las dos imágenes.
     - (x) b) Una transformación afín tiene la última fila igual a $[0, 0, 1]$ y la traslación $(t_x, t_y)^\top$ en las dos primeras filas de la tercera columna.
@@ -384,7 +401,7 @@
     > <br><br>
     > Fuente: Examen oficial 2025-26, Tipo A (P2).
 
-23. Partiendo en SIFT de una imagen con $\sigma_{\text{ini}} = 0.8$, duplicamos su resolución (upsampling $\times 2$), aplicamos después un suavizado gaussiano con $\sigma = 1.0$, a continuación otro con $\sigma = 1.5$, y finalmente reducimos filas y columnas a la mitad (downsampling $/2$). ¿Cuál es el $\sigma_{\text{equiv}}$ final en unidades de la escala espacial original?
+24. Partiendo en SIFT de una imagen con $\sigma_{\text{ini}} = 0.8$, duplicamos su resolución (upsampling $\times 2$), aplicamos después un suavizado gaussiano con $\sigma = 1.0$, a continuación otro con $\sigma = 1.5$, y finalmente reducimos filas y columnas a la mitad (downsampling $/2$). ¿Cuál es el $\sigma_{\text{equiv}}$ final en unidades de la escala espacial original?
 
     - (x) a) $\approx 1.21$
     - ( ) b) $\approx 3.69$
@@ -401,7 +418,7 @@
     > <br><br>
     > Fuente: Examen oficial 2025-26, Tipo A (P4).
 
-24. ¿Cuántos de los siguientes métodos NO emplean una representación basada en histogramas: Local Binary Patterns (LBP), Bag of Words (BoW), Histogram of Oriented Gradients (HOG), Haralick Texture Features, Harris Corner Detector y Scale-Invariant Feature Transform (SIFT)?
+25. ¿Cuántos de los siguientes métodos NO emplean una representación basada en histogramas: Local Binary Patterns (LBP), Bag of Words (BoW), Histogram of Oriented Gradients (HOG), Haralick Texture Features, Harris Corner Detector y Scale-Invariant Feature Transform (SIFT)?
 
     - ( ) a) 0
     - ( ) b) 1
@@ -418,7 +435,7 @@
     > <br><br>
     > Fuente: Examen oficial 2025-26, Tipo A (P13).
 
-25. En el contexto de template matching, ¿cuál de las siguientes afirmaciones es correcta?
+26. En el contexto de template matching, ¿cuál de las siguientes afirmaciones es correcta?
 
     - ( ) a) Restar al template su valor medio (zero-mean template) proporciona invarianza frente a desplazamientos aditivos de intensidad ($F = H + \beta$).
     - ( ) b) La Normalized Cross-Correlation (NCC) es invariante a transformaciones afines en la intensidad ($F = \alpha H + \beta$), salvo por el signo de $\alpha$.
@@ -435,7 +452,7 @@
     > <br><br>
     > Fuente: Examen oficial 2025-26, Tipo A (P15).
 
-26. ¿Cuál de las siguientes afirmaciones sobre Bag of Words (BoW) y el esquema TF-IDF es correcta?
+27. ¿Cuál de las siguientes afirmaciones sobre Bag of Words (BoW) y el esquema TF-IDF es correcta?
 
     - ( ) a) La ponderación $\text{TF-IDF}(w,I) = \frac{n_{wI}}{n_I}\log\left(\frac{N}{n_w}\right)$ asigna mayor peso a palabras frecuentes en una imagen pero raras en el corpus (cota superior $\log N$).
     - ( ) b) La extracción inicial de características puede hacerse tanto sobre puntos de interés dispersos como mediante muestreo denso en cuadrícula uniforme.
@@ -452,7 +469,7 @@
     > <br><br>
     > Fuente: Examen oficial 2025-26, Tipo A (P17).
 
-27. Imaginemos que, en el contexto de SIFT, partimos de una imagen con $\sigma_{\text{ini}} = 0.3$ y queremos llevarla a $\sigma_{\text{fin}} = 1.0$. ¿Con qué $\sigma_{\text{incr}}$ tenemos que suavizar la imagen inicial?
+28. Imaginemos que, en el contexto de SIFT, partimos de una imagen con $\sigma_{\text{ini}} = 0.3$ y queremos llevarla a $\sigma_{\text{fin}} = 1.0$. ¿Con qué $\sigma_{\text{incr}}$ tenemos que suavizar la imagen inicial?
 
     - (x) a) $\sigma_{\text{incr}} = \sqrt{1.0^2 - 0.3^2} \approx 0.954$
     - ( ) b) $\sigma_{\text{incr}} = 1.0 - 0.3 = 0.700$
@@ -469,7 +486,7 @@
     > <br><br>
     > Fuente: Examen oficial 2024-25, Tipo A (P1).
 
-28. ¿Cuál de las siguientes afirmaciones relativas a SIFT y Harris es correcta?
+29. ¿Cuál de las siguientes afirmaciones relativas a SIFT y Harris es correcta?
 
     - ( ) a) Harris usa segundas derivadas en la second moment matrix (SMM) para detectar esquinas, mientras que SIFT usa diferencia de Gaussianas (DoG) para detectar regiones.
     - ( ) b) SIFT emplea una aproximación multiescala en un espacio de escalas Gaussiano, y propone un descriptor basado en gradientes invariante a cambios de perspectiva.
@@ -486,7 +503,7 @@
     > <br><br>
     > Fuente: Examen oficial 2024-25, Tipo A (P2).
 
-29. ¿Cuál de las siguientes afirmaciones sobre homografías es correcta?
+30. ¿Cuál de las siguientes afirmaciones sobre homografías es correcta?
 
     - ( ) a) Una homografía es una matriz $3\times 3$ con 9 grados de libertad.
     - (x) b) Una homografía es una matriz cuyo determinante es distinto de cero.
@@ -503,7 +520,7 @@
     > <br><br>
     > Fuente: Examen oficial 2024-25, Tipo A (P6).
 
-30. Teniendo en cuenta la Laplaciana de la Gaussiana sin normalizar $\nabla^2 g(x,y) = \frac{1}{\pi\sigma^4}\left(1 - \frac{x^2+y^2}{2\sigma^2}\right)e^{-\frac{x^2+y^2}{2\sigma^2}}$ y un círculo binario de radio $r$ centrado en el origen ($x^2+y^2=r^2$), ¿a qué escala $\sigma$ alcanza máxima respuesta la LoG normalizada por escala?
+31. Teniendo en cuenta la Laplaciana de la Gaussiana sin normalizar $\nabla^2 g(x,y) = \frac{1}{\pi\sigma^4}\left(1 - \frac{x^2+y^2}{2\sigma^2}\right)e^{-\frac{x^2+y^2}{2\sigma^2}}$ y un círculo binario de radio $r$ centrado en el origen ($x^2+y^2=r^2$), ¿a qué escala $\sigma$ alcanza máxima respuesta la LoG normalizada por escala?
 
     - (x) a) $\sigma = r / \sqrt{2}$
     - ( ) b) $\sigma = r \cdot \sqrt{2}$
@@ -520,7 +537,7 @@
     > <br><br>
     > Fuente: Examen oficial 2024-25, Tipo A (P15).
 
-31. En la aproximación de Bag of Visual Words, las imágenes se representan como histogramas de frecuencias ponderados con TF-IDF (Term Frequency, Inverse Document Frequency) para reducir el peso de las palabras que aparecen muy a menudo. Hay cuatro componentes: $n_{wI}$, número de ocurrencias de la palabra visual $w$ en la imagen $I$; $n_I$, número de palabras visuales en la imagen $I$; $N$, número total de imágenes del conjunto (corpus); y $n_w$, número de imágenes que contienen la palabra visual $w$. Encuéntrense las correspondencias para completar la expresión $\text{TF-IDF}(w, I) = \frac{A}{B}\log\frac{C}{D}$:
+32. En la aproximación de Bag of Visual Words, las imágenes se representan como histogramas de frecuencias ponderados con TF-IDF (Term Frequency, Inverse Document Frequency) para reducir el peso de las palabras que aparecen muy a menudo. Hay cuatro componentes: $n_{wI}$, número de ocurrencias de la palabra visual $w$ en la imagen $I$; $n_I$, número de palabras visuales en la imagen $I$; $N$, número total de imágenes del conjunto (corpus); y $n_w$, número de imágenes que contienen la palabra visual $w$. Encuéntrense las correspondencias para completar la expresión $\text{TF-IDF}(w, I) = \frac{A}{B}\log\frac{C}{D}$:
 
     - (x) a) $A = n_{wI}$, $B = n_I$, $C = N$, $D = n_w$
     - ( ) b) $A = n_I$, $B = n_{wI}$, $C = n_w$, $D = N$
@@ -537,7 +554,7 @@
     > <br><br>
     > Fuente: Examen oficial 2024-25, Tipo A (P18).
 
-32. ¿Cuál sería la dimensionalidad del espacio de parámetros si quisiésemos detectar un objeto arbitrario con la Generalized Hough Transform incorporando también rotación y escalado uniforme?
+33. ¿Cuál sería la dimensionalidad del espacio de parámetros si quisiésemos detectar un objeto arbitrario con la Generalized Hough Transform incorporando también rotación y escalado uniforme?
 
     - ( ) a) 2
     - ( ) b) 3
@@ -554,7 +571,7 @@
     > <br><br>
     > Fuente: Examen oficial 2023-24, Tipo A (P4).
 
-33. ¿Cuál de las siguientes afirmaciones sobre homografías es correcta?
+34. ¿Cuál de las siguientes afirmaciones sobre homografías es correcta?
 
     - ( ) a) Una homografía es una matriz $3\times 3$ con 8 grados de libertad.
     - ( ) b) Una homografía es una matriz cuyo determinante es distinto de cero.
@@ -571,7 +588,7 @@
     > <br><br>
     > Fuente: Examen oficial 2023-24, Tipo A (P7).
 
-34. Dentro del contexto de template matching, ¿puede la suma de diferencias al cuadrado (SSD) entre un template $H$ y un parche $F$ de una imagen implementarse con filtrado lineal?
+35. Dentro del contexto de template matching, ¿puede la suma de diferencias al cuadrado (SSD) entre un template $H$ y un parche $F$ de una imagen implementarse con filtrado lineal?
 
     - ( ) a) No, porque la diferencia al cuadrado es no lineal en los píxeles de la imagen y nunca puede expresarse con correlaciones.
     - (x) b) Sí, calculándola como una constante ($\sum H^2$) menos 2 veces la correlación de $H$ con $F$, más la correlación de $F^2$ con un kernel de unos.
@@ -588,7 +605,7 @@
     > <br><br>
     > Fuente: Examen oficial 2023-24, Tipo A (P10).
 
-35. ¿Cuál es, posiblemente, la principal limitación del modelo Bag of Words (BoW) en visión por computador?
+36. ¿Cuál es, posiblemente, la principal limitación del modelo Bag of Words (BoW) en visión por computador?
 
     - ( ) a) Complejidad computacional cuadrática en el número de clases.
     - ( ) b) Dificultad para crear el vocabulario visual mediante aprendizaje supervisado con descenso por gradiente.
@@ -605,7 +622,7 @@
     > <br><br>
     > Fuente: Examen oficial 2023-24, Tipo A (P11).
 
-36. ¿Cuál de las siguientes afirmaciones sobre las propiedades del descriptor SIFT es correcta?
+37. ¿Cuál de las siguientes afirmaciones sobre las propiedades del descriptor SIFT es correcta?
 
     - ( ) a) Es invariante ante cambios arbitrarios del punto de vista 3D de la cámara.
     - (x) b) Es invariante a rotaciones en el plano y cambios de escala.
@@ -622,7 +639,7 @@
     > <br><br>
     > Fuente: Examen oficial 2023-24, Tipo A (P16).
 
-37. ¿Cuál de las siguientes afirmaciones comparando Harris y SIFT es correcta?
+38. ¿Cuál de las siguientes afirmaciones comparando Harris y SIFT es correcta?
 
     - ( ) a) Harris usa primeras derivadas en la second moment matrix (SMM) para detectar esquinas, mientras que SIFT usa segundas derivadas (DoG) para detectar regiones.
     - ( ) b) SIFT emplea una aproximación multiescala en un espacio de escalas Gaussiano y construye un descriptor basado en histogramas locales de orientación del gradiente.
@@ -641,7 +658,7 @@
 
 <!-- Tema 4 · Deep Learning y Redes Convolucionales (CNNs) · Exámenes oficiales -->
 
-38. En AlexNet (Krizhevsky et al., 2012), dada una entrada estándar de $224\times 224\times 3$ convolucionada en el primer bloque con $96$ filtros $11\times 11$, `padding=0` y `stride=4`, ¿qué dimensiones tiene el volumen de salida?
+39. En AlexNet (Krizhevsky et al., 2012), dada una entrada estándar de $224\times 224\times 3$ convolucionada en el primer bloque con $96$ filtros $11\times 11$, `padding=0` y `stride=4`, ¿qué dimensiones tiene el volumen de salida?
 
     - ( ) a) $96\times 53\times 53$
     - (x) b) $96\times 54\times 54$
@@ -658,7 +675,7 @@
     > <br><br>
     > Fuente: Examen oficial 2025-26, Tipo A (P3).
 
-39. En las curvas siguientes de pérdida por época (`train` desciende lentamente entre 3.85 y 3.70, mientras `valid` baja claramente por debajo entre 3.77 y 3.49 con cierta varianza), ¿cuál es la explicación más plausible? <br>![Curvas con data augmentation agresivo](media/curvas_aug_25_26_p6.png)
+40. En las curvas siguientes de pérdida por época (`train` desciende lentamente entre 3.85 y 3.70, mientras `valid` baja claramente por debajo entre 3.77 y 3.49 con cierta varianza), ¿cuál es la explicación más plausible? <br>![Curvas con data augmentation agresivo](media/curvas_aug_25_26_p6.png)
 
     - ( ) a) Sobreentrenamiento severo porque ambas curvas están separadas.
     - ( ) b) Learning rate demasiado elevado causando oscilaciones en validación.
@@ -675,7 +692,7 @@
     > <br><br>
     > Fuente: Examen oficial 2025-26, Tipo A (P6).
 
-40. ¿Cuál de las siguientes afirmaciones sobre el entrenamiento de modelos profundos y la política one-cycle es correcta?
+41. ¿Cuál de las siguientes afirmaciones sobre el entrenamiento de modelos profundos y la política one-cycle es correcta?
 
     - (x) a) La combinación de learning rate elevado y momentum elevado puede resultar problemática y provocar que el entrenamiento diverja.
     - ( ) b) La one-cycle policy de Leslie N. Smith comienza bajando el learning rate y subiendo el momentum para invertir luego el proceso.
@@ -692,7 +709,7 @@
     > <br><br>
     > Fuente: Examen oficial 2025-26, Tipo A (P7) y Cuestionario oficial 4.2 DL (Q52).
 
-41. A nivel teórico (sin utilizar inverted dropout), si una capa aplica dropout con probabilidad $p$ de apagar o eliminar cada unidad durante el entrenamiento, ¿cómo opera en tiempo de inferencia?
+42. A nivel teórico (sin utilizar inverted dropout), si una capa aplica dropout con probabilidad $p$ de apagar o eliminar cada unidad durante el entrenamiento, ¿cómo opera en tiempo de inferencia?
 
     - ( ) a) La unidad está siempre presente y los pesos se dividen por $p$.
     - ( ) b) La unidad está siempre presente y los pesos se dividen por $1-p$.
@@ -709,7 +726,7 @@
     > <br><br>
     > Fuente: Examen oficial 2025-26, Tipo A (P8) y variante del Cuestionario oficial 4.2 DL (Q22, donde $p$ denotaba probabilidad de mantener).
 
-42. ¿Cuántos parámetros entrenables (incluyendo bias y BN) tiene la red convolucional siguiente? <br><table border="1" cellpadding="4" style="border-collapse:collapse; margin:8px 0; font-size:0.9em; text-align:center;"><tr><th>Layer Type</th><th>Kernel</th><th>Input | Output</th><th>In | Out Ch</th></tr><tr><td>Conv</td><td>3x3</td><td>224x224 | 224x224</td><td>3 | 128</td></tr><tr><td>ReLU + BN + MaxPool 2x2</td><td>-</td><td>224x224 | 112x112</td><td>-</td></tr><tr><td>Conv</td><td>3x3</td><td>112x112 | 112x112</td><td>128 | 64</td></tr><tr><td>ReLU + BN + MaxPool 2x2</td><td>-</td><td>112x112 | 56x56</td><td>-</td></tr><tr><td>Conv</td><td>3x3</td><td>56x56 | 56x56</td><td>64 | 32</td></tr><tr><td>ReLU + BN + MaxPool 2x2</td><td>-</td><td>56x56 | 28x28</td><td>-</td></tr><tr><td>FC</td><td>-</td><td>??? | 256</td><td>-</td></tr><tr><td>ReLU + BN + Dropout</td><td>-</td><td>256 | 256</td><td>-</td></tr><tr><td>FC</td><td>-</td><td>256 | 128</td><td>-</td></tr><tr><td>ReLU + BN</td><td>-</td><td>128 | 128</td><td>-</td></tr><tr><td>FC</td><td>-</td><td>128 | 50</td><td>-</td></tr></table>
+43. ¿Cuántos parámetros entrenables (incluyendo bias y BN) tiene la red convolucional siguiente? <br><table border="1" cellpadding="4" style="border-collapse:collapse; margin:8px 0; font-size:0.9em; text-align:center;"><tr><th>Layer Type</th><th>Kernel</th><th>Input | Output</th><th>In | Out Ch</th></tr><tr><td>Conv</td><td>3x3</td><td>224x224 | 224x224</td><td>3 | 128</td></tr><tr><td>ReLU + BN + MaxPool 2x2</td><td>-</td><td>224x224 | 112x112</td><td>-</td></tr><tr><td>Conv</td><td>3x3</td><td>112x112 | 112x112</td><td>128 | 64</td></tr><tr><td>ReLU + BN + MaxPool 2x2</td><td>-</td><td>112x112 | 56x56</td><td>-</td></tr><tr><td>Conv</td><td>3x3</td><td>56x56 | 56x56</td><td>64 | 32</td></tr><tr><td>ReLU + BN + MaxPool 2x2</td><td>-</td><td>56x56 | 28x28</td><td>-</td></tr><tr><td>FC</td><td>-</td><td>??? | 256</td><td>-</td></tr><tr><td>ReLU + BN + Dropout</td><td>-</td><td>256 | 256</td><td>-</td></tr><tr><td>FC</td><td>-</td><td>256 | 128</td><td>-</td></tr><tr><td>ReLU + BN</td><td>-</td><td>128 | 128</td><td>-</td></tr><tr><td>FC</td><td>-</td><td>128 | 50</td><td>-</td></tr></table>
 
     - (x) a) $6.559.186$
     - ( ) b) $6.465.586$
@@ -726,7 +743,7 @@
     > <br><br>
     > Fuente: Examen oficial 2025-26, Tipo A (P9).
 
-43. ¿Cuál de las siguientes afirmaciones sobre tamaño muestral, número de parámetros y Deep Double Descent es correcta?
+44. ¿Cuál de las siguientes afirmaciones sobre tamaño muestral, número de parámetros y Deep Double Descent es correcta?
 
     - ( ) a) A mayor número de ejemplos de entrenamiento, el error de entrenamiento tiende a subir y el de test a disminuir.
     - ( ) b) A mayor número de parámetros, el error de entrenamiento tiende a disminuir mientras el de test baja y luego sube en el régimen clásico (sobreajuste).
@@ -743,7 +760,7 @@
     > <br><br>
     > Fuente: Examen oficial 2025-26, Tipo A (P10) y Cuestionario oficial 4.2 DL (Q36).
 
-44. Queremos pasar de un tensor $28\times 28\times 192$ a uno $28\times 28\times 32$. En el esquema (i) aplicamos directamente 32 filtros $5\times 5$ en modo `same`. En el esquema (ii) comprimimos primero con 16 filtros $1\times 1$ (a $28\times 28\times 16$) y luego aplicamos los 32 filtros $5\times 5$. ¿Qué relación hay entre el número de multiplicaciones de (i) y (ii)?
+45. Queremos pasar de un tensor $28\times 28\times 192$ a uno $28\times 28\times 32$. En el esquema (i) aplicamos directamente 32 filtros $5\times 5$ en modo `same`. En el esquema (ii) comprimimos primero con 16 filtros $1\times 1$ (a $28\times 28\times 16$) y luego aplicamos los 32 filtros $5\times 5$. ¿Qué relación hay entre el número de multiplicaciones de (i) y (ii)?
 
     - ( ) a) La versión sin convoluciones $1\times 1$ hace $\approx 11.68$ veces más multiplicaciones que la versión con $1\times 1$.
     - ( ) b) La versión con convoluciones $1\times 1$ hace $\approx 11.68$ veces más multiplicaciones que la versión sin $1\times 1$.
@@ -760,7 +777,7 @@
     > <br><br>
     > Fuente: Examen oficial 2025-26, Tipo A (P11).
 
-45. Partimos de un modelo preentrenado en el dataset A ($224\times 224$ px, 10 clases, preprocesado estandarizando cada imagen con la media y desviación típica del dataset A) y queremos hacer un breve fine-tuning sobre el dataset B ($128\times 128$ px, 5 clases). ¿Cuál es el procedimiento estándar?
+46. Partimos de un modelo preentrenado en el dataset A ($224\times 224$ px, 10 clases, preprocesado estandarizando cada imagen con la media y desviación típica del dataset A) y queremos hacer un breve fine-tuning sobre el dataset B ($128\times 128$ px, 5 clases). ¿Cuál es el procedimiento estándar?
 
     - ( ) a) Cambiar solo la capa de salida de 10 a 5 unidades sin modificar imágenes ni preprocesado.
     - ( ) b) Adaptar la capa final a 5 salidas y reescalar las imágenes de B a $224\times 224$, estandarizando con las estadísticas que vengan por defecto.
@@ -777,7 +794,7 @@
     > <br><br>
     > Fuente: Examen oficial 2025-26, Tipo A (P18).
 
-46. ¿Cuál de las siguientes afirmaciones sobre el ajuste de batch size y learning rate es correcta?
+47. ¿Cuál de las siguientes afirmaciones sobre el ajuste de batch size y learning rate es correcta?
 
     - ( ) a) Reducir el batch size está asociado siempre con entrenamientos más rápidos por época en GPU.
     - ( ) b) Los mínimos de pérdida hallados con grandes batch sizes tienden a ubicarse en flat minima mejorando la generalización.
@@ -794,7 +811,7 @@
     > <br><br>
     > Fuente: Examen oficial 2024-25, Tipo A (P7).
 
-47. Disponemos de un volumen de entrada de tamaño $14\times 14\times 64$ y aplicamos convolución con $128$ filtros $7\times 7$, `padding=2` y `stride=3`. ¿Cuáles serán las dimensiones del volumen de salida?
+48. Disponemos de un volumen de entrada de tamaño $14\times 14\times 64$ y aplicamos convolución con $128$ filtros $7\times 7$, `padding=2` y `stride=3`. ¿Cuáles serán las dimensiones del volumen de salida?
 
     - ( ) a) $5\times 5\times 128$
     - ( ) b) $4\times 4\times 64$
@@ -811,7 +828,7 @@
     > <br><br>
     > Fuente: Examen oficial 2024-25, Tipo A (P9) y Cuestionario oficial 4.2 DL (Q46).
 
-48. Si partimos de una imagen de entrada de $224\times 224$, ¿cuántas capas convolucionales $3\times 3$ consecutivas (con `stride=1`) debemos encadenar para que el campo receptivo de una neurona ocupe al menos toda la imagen ($224\times 224$)?
+49. Si partimos de una imagen de entrada de $224\times 224$, ¿cuántas capas convolucionales $3\times 3$ consecutivas (con `stride=1`) debemos encadenar para que el campo receptivo de una neurona ocupe al menos toda la imagen ($224\times 224$)?
 
     - ( ) a) 1
     - ( ) b) 56
@@ -828,7 +845,7 @@
     > <br><br>
     > Fuente: Examen oficial 2024-25, Tipo A (P10).
 
-49. Observando las dos evoluciones de la métrica F1 durante el entrenamiento (izquierda: entrenamiento y validación muy juntos en torno a 65-70; derecha: entrenamiento sube cerca de 78 mientras validación se estanca en torno a 62), ¿qué afirmación sobre dropout tiene más sentido? <br>![Comparativa de curvas con y sin dropout](media/curvas_dropout_24_25_p11.png)
+50. Observando las dos evoluciones de la métrica F1 durante el entrenamiento (izquierda: entrenamiento y validación muy juntos en torno a 65-70; derecha: entrenamiento sube cerca de 78 mientras validación se estanca en torno a 62), ¿qué afirmación sobre dropout tiene más sentido? <br>![Comparativa de curvas con y sin dropout](media/curvas_dropout_24_25_p11.png)
 
     - (x) a) La gráfica de la izquierda posiblemente emplea dropout y la de la derecha no.
     - ( ) b) La gráfica de la izquierda posiblemente no emplea dropout y la de la derecha sí.
@@ -845,7 +862,7 @@
     > <br><br>
     > Fuente: Examen oficial 2024-25, Tipo A (P11).
 
-50. ¿Cuántos pesos entrenables (incluyendo bias y BN) tiene esta CNN (calculando previamente el aplanamiento indicado con `???`)? <br><table border="1" cellpadding="4" style="border-collapse:collapse; margin:8px 0; font-size:0.9em; text-align:center;"><tr><th>Layer Type</th><th>Kernel</th><th>Input | Output</th><th>In | Out Ch</th></tr><tr><td>Conv</td><td>3x3</td><td>32x32 | 32x32</td><td>3 | 64</td></tr><tr><td>ReLU + BN</td><td>-</td><td>32x32 | 32x32</td><td>-</td></tr><tr><td>Conv</td><td>3x3</td><td>32x32 | 32x32</td><td>64 | 64</td></tr><tr><td>ReLU + BN + MaxPool 2x2</td><td>-</td><td>32x32 | 16x16</td><td>-</td></tr><tr><td>Conv</td><td>3x3</td><td>16x16 | 16x16</td><td>64 | 64</td></tr><tr><td>ReLU + BN</td><td>-</td><td>16x16 | 16x16</td><td>-</td></tr><tr><td>Conv</td><td>3x3</td><td>16x16 | 16x16</td><td>64 | 64</td></tr><tr><td>ReLU + BN + MaxPool 2x2</td><td>-</td><td>16x16 | 8x8</td><td>-</td></tr><tr><td>FC</td><td>-</td><td>??? | 128</td><td>-</td></tr><tr><td>BN + Dropout + ReLU</td><td>-</td><td>128 | 128</td><td>-</td></tr><tr><td>FC</td><td>-</td><td>128 | 25</td><td>-</td></tr></table>
+51. ¿Cuántos pesos entrenables (incluyendo bias y BN) tiene esta CNN (calculando previamente el aplanamiento indicado con `???`)? <br><table border="1" cellpadding="4" style="border-collapse:collapse; margin:8px 0; font-size:0.9em; text-align:center;"><tr><th>Layer Type</th><th>Kernel</th><th>Input | Output</th><th>In | Out Ch</th></tr><tr><td>Conv</td><td>3x3</td><td>32x32 | 32x32</td><td>3 | 64</td></tr><tr><td>ReLU + BN</td><td>-</td><td>32x32 | 32x32</td><td>-</td></tr><tr><td>Conv</td><td>3x3</td><td>32x32 | 32x32</td><td>64 | 64</td></tr><tr><td>ReLU + BN + MaxPool 2x2</td><td>-</td><td>32x32 | 16x16</td><td>-</td></tr><tr><td>Conv</td><td>3x3</td><td>16x16 | 16x16</td><td>64 | 64</td></tr><tr><td>ReLU + BN</td><td>-</td><td>16x16 | 16x16</td><td>-</td></tr><tr><td>Conv</td><td>3x3</td><td>16x16 | 16x16</td><td>64 | 64</td></tr><tr><td>ReLU + BN + MaxPool 2x2</td><td>-</td><td>16x16 | 8x8</td><td>-</td></tr><tr><td>FC</td><td>-</td><td>??? | 128</td><td>-</td></tr><tr><td>BN + Dropout + ReLU</td><td>-</td><td>128 | 128</td><td>-</td></tr><tr><td>FC</td><td>-</td><td>128 | 25</td><td>-</td></tr></table>
 
     - (x) a) $640.985$
     - ( ) b) $648.921$
@@ -862,7 +879,7 @@
     > <br><br>
     > Fuente: Examen oficial 2024-25, Tipo A (P12).
 
-51. ¿Cuál de las siguientes afirmaciones relativas a la operación de convolución en CNNs es correcta?
+52. ¿Cuál de las siguientes afirmaciones relativas a la operación de convolución en CNNs es correcta?
 
     - ( ) a) La convolución es equivariante con la traslación.
     - ( ) b) La convolución no es equivariante con el escalado.
@@ -879,7 +896,7 @@
     > <br><br>
     > Fuente: Examen oficial 2024-25, Tipo A (P13).
 
-52. ¿Cuántas multiplicaciones (ignorando sesgos) intervienen en un módulo Inception aplicado sobre un volumen de entrada $64\times 64\times 256$ (todas las capas con `stride=1` y `padding='same'`) formado por 4 ramas paralelas: (1) `1x1 conv, 128`, (2) `1x1 conv, 64` $\to$ `3x3 conv, 192`, (3) `1x1 conv, 64` $\to$ `5x5 conv, 96`, y (4) `3x3 pool` $\to$ `1x1 conv, 64`?
+53. ¿Cuántas multiplicaciones (ignorando sesgos) intervienen en un módulo Inception aplicado sobre un volumen de entrada $64\times 64\times 256$ (todas las capas con `stride=1` y `padding='same'`) formado por 4 ramas paralelas: (1) `1x1 conv, 128`, (2) `1x1 conv, 64` $\to$ `3x3 conv, 192`, (3) `1x1 conv, 64` $\to$ `5x5 conv, 96`, y (4) `3x3 pool` $\to$ `1x1 conv, 64`?
 
     - (x) a) $\approx 1.417\text{M}$ ($1.417.674.752$)
     - ( ) b) $\approx 854\text{M}$
@@ -896,7 +913,7 @@
     > <br><br>
     > Fuente: Examen oficial 2024-25, Tipo A (P17).
 
-53. Tenemos una red convolucional preentrenada para clasificación de imágenes y queremos adaptarla para resolver un problema de regresión continua. ¿Cómo deberíamos proceder?
+54. Tenemos una red convolucional preentrenada para clasificación de imágenes y queremos adaptarla para resolver un problema de regresión continua. ¿Cómo deberíamos proceder?
 
     - ( ) a) No es posible adaptar una CNN de clasificación a regresión; es obligatorio diseñar y entrenar una red desde cero.
     - ( ) b) Discretizar la variable continua en intervalos para seguir entrenando con cross-entropy loss.
@@ -913,7 +930,7 @@
     > <br><br>
     > Fuente: Examen oficial 2023-24, Tipo A (P2) y Cuestionario oficial 4.2 DL (Q43).
 
-54. ¿Cuántos parámetros entrenables (incluyendo bias y los parámetros $\gamma, \beta$ de cada Batch Normalization) tiene esta red neuronal? <br><table border="1" cellpadding="4" style="border-collapse:collapse; margin:8px 0; font-size:0.9em; text-align:center;"><tr><th>Layer Type</th><th>Kernel</th><th>Input | Output</th><th>In | Out Ch</th></tr><tr><td>Conv</td><td>11x11</td><td>224x224 | 214x214</td><td>3 | 68</td></tr><tr><td>BN + ReLU</td><td>-</td><td>214x214 | 214x214</td><td>-</td></tr><tr><td>MaxPool</td><td>2x2</td><td>214x214 | 107x107</td><td>-</td></tr><tr><td>Conv</td><td>7x7</td><td>107x107 | 101x101</td><td>68 | 10</td></tr><tr><td>BN + ReLU + Dropout</td><td>-</td><td>101x101 | 101x101</td><td>-</td></tr><tr><td>FC</td><td>-</td><td>102010 | 50</td><td>-</td></tr><tr><td>ReLU</td><td>-</td><td>50 | 50</td><td>-</td></tr><tr><td>FC</td><td>-</td><td>50 | 10</td><td>-</td></tr></table>
+55. ¿Cuántos parámetros entrenables (incluyendo bias y los parámetros $\gamma, \beta$ de cada Batch Normalization) tiene esta red neuronal? <br><table border="1" cellpadding="4" style="border-collapse:collapse; margin:8px 0; font-size:0.9em; text-align:center;"><tr><th>Layer Type</th><th>Kernel</th><th>Input | Output</th><th>In | Out Ch</th></tr><tr><td>Conv</td><td>11x11</td><td>224x224 | 214x214</td><td>3 | 68</td></tr><tr><td>BN + ReLU</td><td>-</td><td>214x214 | 214x214</td><td>-</td></tr><tr><td>MaxPool</td><td>2x2</td><td>214x214 | 107x107</td><td>-</td></tr><tr><td>Conv</td><td>7x7</td><td>107x107 | 101x101</td><td>68 | 10</td></tr><tr><td>BN + ReLU + Dropout</td><td>-</td><td>101x101 | 101x101</td><td>-</td></tr><tr><td>FC</td><td>-</td><td>102010 | 50</td><td>-</td></tr><tr><td>ReLU</td><td>-</td><td>50 | 50</td><td>-</td></tr><tr><td>FC</td><td>-</td><td>50 | 10</td><td>-</td></tr></table>
 
     - ( ) a) $6.977.686$
     - ( ) b) $5.159.160$
@@ -930,7 +947,7 @@
     > <br><br>
     > Fuente: Examen oficial 2023-24, Tipo A (P9).
 
-55. ¿Cuántas multiplicaciones (ignorando sesgos) se realizan en un bloque residual tipo bottleneck que recibe un tensor $28\times 28\times 256$ y encadena: `Conv 1x1, 64` $\to$ `Conv 3x3, 64` $\to$ `Conv 1x1, 256` (todas con `stride=1` y `padding='same'`) antes de la suma residual?
+56. ¿Cuántas multiplicaciones (ignorando sesgos) se realizan en un bloque residual tipo bottleneck que recibe un tensor $28\times 28\times 256$ y encadena: `Conv 1x1, 64` $\to$ `Conv 3x3, 64` $\to$ `Conv 1x1, 256` (todas con `stride=1` y `padding='same'`) antes de la suma residual?
 
     - (x) a) $\approx 54\text{M}$ ($54.591.488$)
     - ( ) b) $\approx 231\text{M}$
@@ -947,7 +964,7 @@
     > <br><br>
     > Fuente: Examen oficial 2023-24, Tipo A (P13).
 
-56. Imaginemos que disponemos de un volumen de entrada de tamaño $28\times 28\times 128$ y aplicamos una convolución con $96$ filtros de tamaño $5\times 5$, `padding=1` y `stride=5`. ¿Cuáles serán las dimensiones del volumen de salida?
+57. Imaginemos que disponemos de un volumen de entrada de tamaño $28\times 28\times 128$ y aplicamos una convolución con $96$ filtros de tamaño $5\times 5$, `padding=1` y `stride=5`. ¿Cuáles serán las dimensiones del volumen de salida?
 
     - ( ) a) $96\times 5\times 5$ (o $5\times 5\times 96$)
     - (x) b) $96\times 6\times 6$ (o $6\times 6\times 96$)
@@ -964,7 +981,7 @@
     > <br><br>
     > Fuente: Examen oficial 2023-24, Tipo A (P14).
 
-57. Imaginemos que obtenemos las curvas de pérdida mostradas a continuación (Validation loss consistentemente por debajo de Training loss, descendiendo ambas de forma suave). ¿Cuál es la interpretación más pertinente? <br>![Curvas de aprendizaje 2023-24](media/curva_23_24_p19.png)
+58. Imaginemos que obtenemos las curvas de pérdida mostradas a continuación (Validation loss consistentemente por debajo de Training loss, descendiendo ambas de forma suave). ¿Cuál es la interpretación más pertinente? <br>![Curvas de aprendizaje 2023-24](media/curva_23_24_p19.png)
 
     - ( ) a) Presenciamos un fenómeno claro de sobreentrenamiento al separarse las curvas.
     - (x) b) El conjunto de validación posiblemente es más "fácil" o menos diverso que el de entrenamiento.
@@ -983,7 +1000,7 @@
 
 <!-- Tema 1 · Introducción a la Visión por Computador · Cuestionarios de clase del profesor (PRADO) -->
 
-58. Un modelo predice para cada imagen una máscara de clase por píxel sin distinguir entre dos coches distintos que aparecen solapados en la escena. ¿De qué tarea se trata?
+59. Un modelo predice para cada imagen una máscara de clase por píxel sin distinguir entre dos coches distintos que aparecen solapados en la escena. ¿De qué tarea se trata?
 
     - ( ) a) Detección de objetos.
     - ( ) b) Clasificación de imágenes.
@@ -1002,7 +1019,7 @@
 
 <!-- Tema 3 · Extracción de Características, Machine Learning, BoW, Harris y SIFT · Cuestionarios de clase del profesor (PRADO) -->
 
-59. ¿Cuál es la idea central del aprendizaje automático (Machine Learning)?
+60. ¿Cuál es la idea central del aprendizaje automático (Machine Learning)?
 
     - ( ) a) Redactar reglas explícitas y manuales para describir todos los casos posibles.
     - (x) b) Usar datos junto con algoritmos de aprendizaje para descubrir patrones subyacentes.
@@ -1019,7 +1036,7 @@
     > <br><br>
     > Fuente: Cuestionario oficial 3.1 Intro ML (Q1).
 
-60. ¿En qué situación NO se pueden aplicar algoritmos de Machine Learning?
+61. ¿En qué situación NO se pueden aplicar algoritmos de Machine Learning?
 
     - ( ) a) Cuando sospechamos que hay un patrón pero no sabemos formularlo analíticamente.
     - ( ) b) Cuando conocemos el problema pero resulta demasiado costoso programarlo a mano.
@@ -1036,7 +1053,7 @@
     > <br><br>
     > Fuente: Cuestionario oficial 3.1 Intro ML (Q2).
 
-61. ¿Qué enunciado describe mejor el paradigma de aprendizaje auto-supervisado (self-supervised learning)?
+62. ¿Qué enunciado describe mejor el paradigma de aprendizaje auto-supervisado (self-supervised learning)?
 
     - ( ) a) Utiliza etiquetas anotadas manualmente por humanos para cada ejemplo.
     - ( ) b) Aprende una política exclusivamente mediante recompensas devueltas por un entorno.
@@ -1053,7 +1070,7 @@
     > <br><br>
     > Fuente: Cuestionario oficial 3.1 Intro ML (Q3).
 
-62. ¿Qué es lo que "aprenden" o actualizan los modelos de aprendizaje automático en la mayoría de los casos?
+63. ¿Qué es lo que "aprenden" o actualizan los modelos de aprendizaje automático en la mayoría de los casos?
 
     - ( ) a) Las características.
     - ( ) b) Las etiquetas.
@@ -1070,7 +1087,7 @@
     > <br><br>
     > Fuente: Cuestionario oficial 3.1 Intro ML (Q5).
 
-63. ¿Qué modelo de aprendizaje automático carece de una fase de entrenamiento paramétrica tradicional y se limita esencialmente a memorizar el conjunto de entrenamiento?
+64. ¿Qué modelo de aprendizaje automático carece de una fase de entrenamiento paramétrica tradicional y se limita esencialmente a memorizar el conjunto de entrenamiento?
 
     - ( ) a) Regresión logística.
     - (x) b) k-Vecinos Más Cercanos (k-NN).
@@ -1087,7 +1104,7 @@
     > <br><br>
     > Fuente: Cuestionario oficial 3.1 Intro ML (Q6).
 
-64. Con entradas $X$ y salidas $Y$, ¿qué emparejamiento distingue correctamente los modelos discriminativos de los generativos?
+65. Con entradas $X$ y salidas $Y$, ¿qué emparejamiento distingue correctamente los modelos discriminativos de los generativos?
 
     - ( ) a) Discriminativo modela $p(X)$; generativo modela $p(Y|X)$.
     - (x) b) Discriminativo modela $p(Y|X)$; generativo modela $p(X)$ o $p(X,Y)$.
@@ -1104,7 +1121,7 @@
     > <br><br>
     > Fuente: Cuestionario oficial 3.1 Intro ML (Q7).
 
-65. En aprendizaje por refuerzo, ¿qué utiliza principalmente el sistema para aprender?
+66. En aprendizaje por refuerzo, ¿qué utiliza principalmente el sistema para aprender?
 
     - ( ) a) Etiquetas exactas para cada estado o situación.
     - (x) b) Una señal de recompensa o penalización para aprender una política.
@@ -1121,7 +1138,7 @@
     > <br><br>
     > Fuente: Cuestionario oficial 3.1 Intro ML (Q8).
 
-66. ¿Cómo se plantea el entrenamiento de un modelo mediante descenso por gradiente?
+67. ¿Cómo se plantea el entrenamiento de un modelo mediante descenso por gradiente?
 
     - ( ) a) Como un problema de enumeración combinatoria.
     - (x) b) Como un problema de optimización que minimiza una función de pérdida.
@@ -1138,7 +1155,7 @@
     > <br><br>
     > Fuente: Cuestionario oficial 3.1 Intro ML (Q9).
 
-67. Con la señal $s = \sum_{i=0}^{d} w_i x_i$, se muestran tres unidades: (1) $h(\mathbf{x}) = \text{sign}(s)$, con salida en escalón; (2) $h(\mathbf{x}) = s$, con salida lineal; (3) $h(\mathbf{x}) = \theta(s)$, con salida sigmoidal. Asocie cada representación con el modelo: (A) clasificación lineal (perceptrón), (B) regresión lineal, (C) regresión logística.
+68. Con la señal $s = \sum_{i=0}^{d} w_i x_i$, se muestran tres unidades: (1) $h(\mathbf{x}) = \text{sign}(s)$, con salida en escalón; (2) $h(\mathbf{x}) = s$, con salida lineal; (3) $h(\mathbf{x}) = \theta(s)$, con salida sigmoidal. Asocie cada representación con el modelo: (A) clasificación lineal (perceptrón), (B) regresión lineal, (C) regresión logística.
 
     - (x) a) A-1, B-2, C-3.
     - ( ) b) A-2, B-1, C-3.
@@ -1155,7 +1172,7 @@
     > <br><br>
     > Fuente: Cuestionario oficial 3.1 Intro ML (Q10).
 
-68. ¿Cuál es la configuración más habitual de función de pérdida y activación de la capa de salida para regresión, clasificación binaria y clasificación multiclase, respectivamente?
+69. ¿Cuál es la configuración más habitual de función de pérdida y activación de la capa de salida para regresión, clasificación binaria y clasificación multiclase, respectivamente?
 
     - ( ) a) Entropía cruzada binaria + sigmoide; MSE + identidad; entropía cruzada categórica + softmax.
     - (x) b) MSE + identidad (lineal); entropía cruzada binaria + sigmoide; entropía cruzada categórica + softmax.
@@ -1172,7 +1189,7 @@
     > <br><br>
     > Fuente: Cuestionario oficial 3.1 Intro ML (Q11) y Cuestionario oficial 4.2 DL (Q34).
 
-69. ¿Con qué se asocia más estrechamente el sobreajuste (overfitting)?
+70. ¿Con qué se asocia más estrechamente el sobreajuste (overfitting)?
 
     - ( ) a) Con un modelo demasiado simple para una tarea compleja.
     - (x) b) Con un modelo que memoriza los datos de entrenamiento y funciona mal con datos nuevos.
@@ -1189,7 +1206,7 @@
     > <br><br>
     > Fuente: Cuestionario oficial 3.1 Intro ML (Q12).
 
-70. ¿Qué función desempeña el término de sesgo (bias) en modelos lineales y redes neuronales?
+71. ¿Qué función desempeña el término de sesgo (bias) en modelos lineales y redes neuronales?
 
     - ( ) a) Obliga a que todas las fronteras de decisión pasen por el origen de coordenadas.
     - (x) b) Desplaza las fronteras de decisión y aporta flexibilidad funcional al modelo.
@@ -1206,7 +1223,7 @@
     > <br><br>
     > Fuente: Cuestionario oficial 3.1 Intro ML (Q13).
 
-71. Se muestran tres trayectorias del descenso por gradiente sobre una curva de error $E_{in}$ en función de los pesos: (1) pasos muy pequeños que bajan lentamente por la pared de la parábola; (2) pasos que saltan de un lado a otro del valle en zigzag; (3) pasos grandes al principio y cada vez más pequeños al acercarse al mínimo. Asocie: (A) $\eta$ demasiado pequeño, (B) $\eta$ demasiado grande, (C) $\eta$ adecuado.
+72. Se muestran tres trayectorias del descenso por gradiente sobre una curva de error $E_{in}$ en función de los pesos: (1) pasos muy pequeños que bajan lentamente por la pared de la parábola; (2) pasos que saltan de un lado a otro del valle en zigzag; (3) pasos grandes al principio y cada vez más pequeños al acercarse al mínimo. Asocie: (A) $\eta$ demasiado pequeño, (B) $\eta$ demasiado grande, (C) $\eta$ adecuado.
 
     - ( ) a) A-2, B-1, C-3.
     - (x) b) A-1, B-2, C-3.
@@ -1223,7 +1240,7 @@
     > <br><br>
     > Fuente: Cuestionario oficial 3.1 Intro ML (Q14).
 
-72. ¿Qué esquema de validación es la forma más extrema de validación cruzada?
+73. ¿Qué esquema de validación es la forma más extrema de validación cruzada?
 
     - ( ) a) 5-fold CV.
     - (x) b) Leave-one-out (LOO).
@@ -1240,7 +1257,7 @@
     > <br><br>
     > Fuente: Cuestionario oficial 3.1 Intro ML (Q15).
 
-73. Con conjuntos de datos muy pequeños y un entrenamiento barato, ¿qué estrategia de evaluación permite estimar con robustez el rendimiento y, a la vez, maximizar el número de ejemplos de entrenamiento?
+74. Con conjuntos de datos muy pequeños y un entrenamiento barato, ¿qué estrategia de evaluación permite estimar con robustez el rendimiento y, a la vez, maximizar el número de ejemplos de entrenamiento?
 
     - ( ) a) 5-fold CV.
     - (x) b) Leave-one-out (LOO).
@@ -1257,7 +1274,7 @@
     > <br><br>
     > Fuente: Cuestionario oficial 3.1 Intro ML (Q16).
 
-74. Al trabajar con modelos y conjuntos de datos muy grandes, ¿qué estrategia de evaluación es la más utilizada?
+75. Al trabajar con modelos y conjuntos de datos muy grandes, ¿qué estrategia de evaluación es la más utilizada?
 
     - ( ) a) 5-fold CV.
     - ( ) b) Leave-one-out (LOO).
@@ -1274,7 +1291,7 @@
     > <br><br>
     > Fuente: Cuestionario oficial 3.1 Intro ML (Q17).
 
-75. ¿Qué se entiende por "data snooping" al evaluar o diseñar un modelo de Machine Learning?
+76. ¿Qué se entiende por "data snooping" al evaluar o diseñar un modelo de Machine Learning?
 
     - ( ) a) Utilizar únicamente el subconjunto de entrenamiento para ajustar hiperparámetros.
     - (x) b) Cualquier filtración de información del conjunto de test hacia las decisiones de modelado o preprocesado.
@@ -1291,7 +1308,7 @@
     > <br><br>
     > Fuente: Cuestionario oficial 3.1 Intro ML (Q18 y Q19).
 
-76. ¿Qué par diferencia correctamente una función de pérdida (loss function) frente a una métrica de evaluación?
+77. ¿Qué par diferencia correctamente una función de pérdida (loss function) frente a una métrica de evaluación?
 
     - ( ) a) La pérdida mide capacidad de generalización final y la métrica dirige los pasos de gradiente.
     - (x) b) La pérdida se optimiza directamente durante el entrenamiento (debe ser diferenciable) y la métrica evalúa el rendimiento en la tarea.
@@ -1308,7 +1325,7 @@
     > <br><br>
     > Fuente: Cuestionario oficial 3.1 Intro ML (Q20).
 
-77. ¿Cuál es nuestro objetivo real en aprendizaje automático?
+78. ¿Cuál es nuestro objetivo real en aprendizaje automático?
 
     - ( ) a) Minimizar la pérdida de entrenamiento.
     - ( ) b) Alcanzar gradiente cero.
@@ -1325,7 +1342,7 @@
     > <br><br>
     > Fuente: Cuestionario oficial 3.1 Intro ML (Q21).
 
-78. ¿Qué coeficientes deben emplearse para estandarizar o escalar las variables del conjunto de test y con qué objetivo principal se realiza el escalado de variables?
+79. ¿Qué coeficientes deben emplearse para estandarizar o escalar las variables del conjunto de test y con qué objetivo principal se realiza el escalado de variables?
 
     - ( ) a) Los coeficientes calculados sobre el propio conjunto de test, para interpretar mejor el significado de cada rasgo.
     - (x) b) Los coeficientes calculados previamente sobre entrenamiento, con el fin de colocar las variables en rangos similares y acelerar la optimización.
@@ -1342,7 +1359,7 @@
     > <br><br>
     > Fuente: Cuestionario oficial 3.1 Intro ML (Q22 y Q23).
 
-79. Suponiendo mini-batch gradient descent estándar recorriendo todo el conjunto una vez por época, si entrenamos con $10.000$ imágenes y tamaño de batch $8$, ¿cuántas iteraciones de actualización de pesos hay en una época?
+80. Suponiendo mini-batch gradient descent estándar recorriendo todo el conjunto una vez por época, si entrenamos con $10.000$ imágenes y tamaño de batch $8$, ¿cuántas iteraciones de actualización de pesos hay en una época?
 
     - ( ) a) 1
     - ( ) b) 10
@@ -1359,7 +1376,7 @@
     > <br><br>
     > Fuente: Cuestionario oficial 3.1 Intro ML (Q24).
 
-80. ¿Qué afirmación sobre la elección del modelo según el tipo de datos es correcta?
+81. ¿Qué afirmación sobre la elección del modelo según el tipo de datos es correcta?
 
     - ( ) a) El deep learning no es adecuado para datos secuenciales.
     - (x) b) Para datos tabulares, los modelos basados en árboles suelen tener el sesgo inductivo adecuado.
@@ -1376,7 +1393,7 @@
     > <br><br>
     > Fuente: Cuestionario oficial 3.1 Intro ML (Q25).
 
-81. En la imagen clásica de las curvas de aprendizaje se muestran dos pares de gráficas. Par (a): error frente a nº de ejemplos de entrenamiento, con el error de test bajando y el de entrenamiento subiendo hasta acercarse; y error frente a nº de parámetros, con el error de entrenamiento bajando siempre y el de test con forma de U. Par (b): las mismas curvas pero con los ejes intercambiados (la de forma convergente frente a nº de parámetros y la de U frente a nº de ejemplos). ¿Qué par es correcto?
+82. En la imagen clásica de las curvas de aprendizaje se muestran dos pares de gráficas. Par (a): error frente a nº de ejemplos de entrenamiento, con el error de test bajando y el de entrenamiento subiendo hasta acercarse; y error frente a nº de parámetros, con el error de entrenamiento bajando siempre y el de test con forma de U. Par (b): las mismas curvas pero con los ejes intercambiados (la de forma convergente frente a nº de parámetros y la de U frente a nº de ejemplos). ¿Qué par es correcto?
 
     - (x) a) El par (a).
     - ( ) b) El par (b).
@@ -1393,7 +1410,7 @@
     > <br><br>
     > Fuente: Cuestionario oficial 3.1 Intro ML (Q26) y Cuestionario oficial 4.2 DL (Q41).
 
-82. Para una variable categórica no ordinal (por ejemplo, color = rojo, verde, azul), ¿qué codificación evita normalmente imponer un orden numérico arbitrario?
+83. Para una variable categórica no ordinal (por ejemplo, color = rojo, verde, azul), ¿qué codificación evita normalmente imponer un orden numérico arbitrario?
 
     - ( ) a) Asignar los enteros 0, 1 y 2 a las categorías.
     - (x) b) Usar one-hot encoding, con un indicador por categoría.
@@ -1410,7 +1427,7 @@
     > <br><br>
     > Fuente: Cuestionario oficial 3.1 Intro ML (Q27).
 
-83. Al usar early stopping para elegir la época de entrenamiento, ¿qué conjunto de datos se debe monitorizar normalmente?
+84. Al usar early stopping para elegir la época de entrenamiento, ¿qué conjunto de datos se debe monitorizar normalmente?
 
     - ( ) a) El de test, para optimizar directamente la puntuación final que se va a reportar.
     - (x) b) El de validación, manteniendo intacto el de test.
@@ -1427,7 +1444,7 @@
     > <br><br>
     > Fuente: Cuestionario oficial 3.1 Intro ML (Q28).
 
-84. ¿Qué afirmación distingue correctamente la regularización L1 frente a la L2?
+85. ¿Qué afirmación distingue correctamente la regularización L1 frente a la L2?
 
     - (x) a) L1 tiende a producir pesos dispersos (anula pesos exactamente a cero), mientras que L2 reduce sus magnitudes de forma uniforme sin anularlos necesariamente.
     - ( ) b) L1 y L2 producen siempre exactamente los mismos parámetros óptimos.
@@ -1444,7 +1461,7 @@
     > <br><br>
     > Fuente: Cuestionario oficial 3.1 Intro ML (Q29).
 
-85. ¿Qué muestra el fenómeno de double descent sobre el tamaño del modelo y la generalización?
+86. ¿Qué muestra el fenómeno de double descent sobre el tamaño del modelo y la generalización?
 
     - ( ) a) Que el error de test siempre aumenta cuando el modelo tiene más parámetros.
     - ( ) b) Que el modelo más pequeño es siempre el que mejor generaliza.
@@ -1461,7 +1478,7 @@
     > <br><br>
     > Fuente: Cuestionario oficial 3.1 Intro ML (Q30).
 
-86. ¿Cuál de los siguientes modelos es lineal respecto a sus pesos entrenables?
+87. ¿Cuál de los siguientes modelos es lineal respecto a sus pesos entrenables?
 
     - (x) a) $y = w_0 + w_1x_1 + w_2x_2^2$
     - ( ) b) $y = w_0 + w_1^2x_1 + w_2x_2$
@@ -1478,7 +1495,7 @@
     > <br><br>
     > Fuente: Cuestionario oficial 3.1 Intro ML (Q31).
 
-87. Considere una red de dos capas con activaciones identidad y sin sesgos: $y = w_2(w_1 x)$. ¿Qué afirmación es correcta?
+88. Considere una red de dos capas con activaciones identidad y sin sesgos: $y = w_2(w_1 x)$. ¿Qué afirmación es correcta?
 
     - ( ) a) Es lineal en $x$ y lineal en $(w_1, w_2)$.
     - (x) b) Es lineal en $x$, pero no lineal en $(w_1, w_2)$.
@@ -1497,7 +1514,7 @@
 
 <!-- Tema 4 · Deep Learning y Redes Convolucionales (CNNs) · Cuestionarios de clase del profesor (PRADO) -->
 
-88. Se muestra una red de 9 capas totalmente conectadas (cada unidad de una capa se conecta con todas las de la siguiente). Cada unidad es un perceptrón que calcula $w_0 + w_1x_1 + w_2x_2$ y aplica una activación, y la red incorpora además batch normalization y dropout. ¿Puede considerarse esta arquitectura una ConvNet?
+89. Se muestra una red de 9 capas totalmente conectadas (cada unidad de una capa se conecta con todas las de la siguiente). Cada unidad es un perceptrón que calcula $w_0 + w_1x_1 + w_2x_2$ y aplica una activación, y la red incorpora además batch normalization y dropout. ¿Puede considerarse esta arquitectura una ConvNet?
 
     - ( ) a) Sí, porque usa batch normalization y dropout, que son propios de las ConvNets.
     - (x) b) No, porque es un perceptrón multicapa totalmente conectado: no tiene capas convolucionales con conectividad local y pesos compartidos.
@@ -1514,7 +1531,7 @@
     > <br><br>
     > Fuente: Cuestionario oficial 4.2 DL (Q1).
 
-89. ¿Qué capa está diseñada tradicionalmente para reducir la resolución espacial en una ConvNet?
+90. ¿Qué capa está diseñada tradicionalmente para reducir la resolución espacial en una ConvNet?
 
     - ( ) a) La capa convolucional.
     - (x) b) La capa de pooling.
@@ -1531,7 +1548,7 @@
     > <br><br>
     > Fuente: Cuestionario oficial 4.2 DL (Q2).
 
-90. En una ConvNet, ¿cuál es el propósito principal de la función de activación que suele colocarse tras las capas convolucionales y totalmente conectadas?
+91. En una ConvNet, ¿cuál es el propósito principal de la función de activación que suele colocarse tras las capas convolucionales y totalmente conectadas?
 
     - ( ) a) Entrenar más rápido.
     - (x) b) Introducir no linealidad.
@@ -1548,7 +1565,7 @@
     > <br><br>
     > Fuente: Cuestionario oficial 4.2 DL (Q3).
 
-91. ¿Cuál es el propósito principal del kernel (filtro) en una capa convolucional?
+92. ¿Cuál es el propósito principal del kernel (filtro) en una capa convolucional?
 
     - ( ) a) Reducir la dimensionalidad.
     - (x) b) Extraer características.
@@ -1565,7 +1582,7 @@
     > <br><br>
     > Fuente: Cuestionario oficial 4.2 DL (Q4).
 
-92. ¿Cuál de las siguientes afirmaciones sobre el transfer learning en ConvNets es cierta?
+93. ¿Cuál de las siguientes afirmaciones sobre el transfer learning en ConvNets es cierta?
 
     - ( ) a) Requiere reentrenar todo el modelo desde cero.
     - ( ) b) Necesita fijar manualmente algunos de los filtros.
@@ -1582,7 +1599,7 @@
     > <br><br>
     > Fuente: Cuestionario oficial 4.2 DL (Q5).
 
-93. ¿Para qué sirve el parámetro "stride" de una capa convolucional?
+94. ¿Para qué sirve el parámetro "stride" de una capa convolucional?
 
     - ( ) a) Controlar la tasa de aprendizaje.
     - ( ) b) Definir el tamaño del kernel.
@@ -1599,7 +1616,7 @@
     > <br><br>
     > Fuente: Cuestionario oficial 4.2 DL (Q6).
 
-94. ¿Qué papel desempeña el data augmentation en el entrenamiento de redes profundas?
+95. ¿Qué papel desempeña el data augmentation en el entrenamiento de redes profundas?
 
     - ( ) a) Aumentar la complejidad del modelo.
     - (x) b) Mejorar la generalización.
@@ -1616,7 +1633,7 @@
     > <br><br>
     > Fuente: Cuestionario oficial 4.2 DL (Q7).
 
-95. ¿A qué se refiere el término "padding" en una capa convolucional?
+96. ¿A qué se refiere el término "padding" en una capa convolucional?
 
     - ( ) a) A añadir capas extra al modelo.
     - ( ) b) A imputar datos ausentes.
@@ -1633,7 +1650,7 @@
     > <br><br>
     > Fuente: Cuestionario oficial 4.2 DL (Q8).
 
-96. En una ConvNet, ¿cuál es el propósito de la activación softmax en la capa de salida?
+97. En una ConvNet, ¿cuál es el propósito de la activación softmax en la capa de salida?
 
     - ( ) a) Introducir no linealidad.
     - ( ) b) Normalizar la salida en probabilidades (no necesariamente calibradas) en un problema de regresión.
@@ -1651,7 +1668,7 @@
     > <br><br>
     > Fuente: Cuestionario oficial 4.2 DL (Q9).
 
-97. Una operación transforma el mapa $4\times 4$ con filas $[12, 20, 30, 0]$, $[8, 12, 2, 0]$, $[34, 70, 37, 4]$ y $[112, 100, 25, 12]$ en el mapa $2\times 2$ con filas $[13, 8]$ y $[79, 20]$ (el valor 20 es 19,5 redondeado), trabajando sobre bloques $2\times 2$ sin solapamiento. ¿Qué operación es y cuántos parámetros (pesos) adicionales añade al entrenamiento?
+98. Una operación transforma el mapa $4\times 4$ con filas $[12, 20, 30, 0]$, $[8, 12, 2, 0]$, $[34, 70, 37, 4]$ y $[112, 100, 25, 12]$ en el mapa $2\times 2$ con filas $[13, 8]$ y $[79, 20]$ (el valor 20 es 19,5 redondeado), trabajando sobre bloques $2\times 2$ sin solapamiento. ¿Qué operación es y cuántos parámetros (pesos) adicionales añade al entrenamiento?
 
     - ( ) a) Max pooling $2\times 2$; 0 parámetros.
     - (x) b) Average pooling $2\times 2$; 0 parámetros.
@@ -1668,7 +1685,7 @@
     > <br><br>
     > Fuente: Cuestionario oficial 4.2 DL (Q10).
 
-98. ¿Cuál de las siguientes afirmaciones sobre Dropout es incorrecta?
+99. ¿Cuál de las siguientes afirmaciones sobre Dropout es incorrecta?
 
     - ( ) a) Dropout es principalmente una técnica de regularización.
     - ( ) b) No introduce ningún parámetro (peso) adicional.
@@ -1686,7 +1703,7 @@
     > <br><br>
     > Fuente: Cuestionario oficial 4.2 DL (Q12).
 
-99. Unas curvas de pérdida durante 100 épocas muestran que la de entrenamiento baja de 1,05 a unos 0,40 y se estabiliza, mientras que la de validación está desde el principio en torno a 0,2, siempre bastante por debajo de la de entrenamiento. ¿Cuál sería su diagnóstico?
+100. Unas curvas de pérdida durante 100 épocas muestran que la de entrenamiento baja de 1,05 a unos 0,40 y se estabiliza, mientras que la de validación está desde el principio en torno a 0,2, siempre bastante por debajo de la de entrenamiento. ¿Cuál sería su diagnóstico?
 
     - ( ) a) Sobreajuste al conjunto de entrenamiento; hace falta regularización.
     - ( ) b) Arranque lento por una mala inicialización de los pesos.
@@ -1703,7 +1720,7 @@
     > <br><br>
     > Fuente: Cuestionario oficial 4.2 DL (Q13).
 
-100. En unas curvas de pérdida frente a iteraciones (hasta unas 1700), entrenamiento y validación bajan juntas desde 4,6 hasta algo más de 3 y casi se solapan; al final la de entrenamiento sigue bajando lentamente y la de validación se aplana un poco por encima. ¿Cuál sería su diagnóstico?
+101. En unas curvas de pérdida frente a iteraciones (hasta unas 1700), entrenamiento y validación bajan juntas desde 4,6 hasta algo más de 3 y casi se solapan; al final la de entrenamiento sigue bajando lentamente y la de validación se aplana un poco por encima. ¿Cuál sería su diagnóstico?
 
     - ( ) a) Sobreajuste: modelo demasiado grande o conjunto de datos demasiado pequeño.
     - (x) b) Subajuste: el modelo quizá necesita más entrenamiento o más capacidad.
@@ -1720,7 +1737,7 @@
     > <br><br>
     > Fuente: Cuestionario oficial 4.2 DL (Q14).
 
-101. Una curva de pérdida de entrenamiento en escala logarítmica, a lo largo de unas 1100 épocas, baja en conjunto pero presenta picos bruscos que se repiten de forma periódica. ¿Cuál sería su diagnóstico?
+102. Una curva de pérdida de entrenamiento en escala logarítmica, a lo largo de unas 1100 épocas, baja en conjunto pero presenta picos bruscos que se repiten de forma periódica. ¿Cuál sería su diagnóstico?
 
     - ( ) a) Los gradientes no se aplican a los pesos.
     - ( ) b) Se aplica el negativo de los gradientes.
@@ -1737,7 +1754,7 @@
     > <br><br>
     > Fuente: Cuestionario oficial 4.2 DL (Q15).
 
-102. En unas curvas de pérdida durante 100 épocas, la de entrenamiento baja rápido de 1,1 a unos 0,4 y se queda estable, mientras que la de validación oscila de forma muy irregular entre 0,35 y 0,6 sin ninguna tendencia, sin relación aparente con la de entrenamiento. ¿Cuál sería su diagnóstico?
+103. En unas curvas de pérdida durante 100 épocas, la de entrenamiento baja rápido de 1,1 a unos 0,4 y se queda estable, mientras que la de validación oscila de forma muy irregular entre 0,35 y 0,6 sin ninguna tendencia, sin relación aparente con la de entrenamiento. ¿Cuál sería su diagnóstico?
 
     - ( ) a) Sobreajuste: hay una gran brecha de generalización entre entrenamiento y validación.
     - (x) b) Conjunto de validación inadecuado o poco representativo.
@@ -1754,7 +1771,7 @@
     > <br><br>
     > Fuente: Cuestionario oficial 4.2 DL (Q16).
 
-103. Se entrena dos veces la misma arquitectura con la misma estrategia; solo cambia el batch size, que es 2 en un caso y 128 en el otro. En el entrenamiento (a) el eje de la gráfica llega a unas 27000 iteraciones en 5 épocas, la pérdida es muy ruidosa y cada época tarda unos 3:40 minutos; en el (b) el eje llega a unas 440 iteraciones, la curva es suave y cada época tarda unos 22 segundos. ¿Qué batch size corresponde a cada uno?
+104. Se entrena dos veces la misma arquitectura con la misma estrategia; solo cambia el batch size, que es 2 en un caso y 128 en el otro. En el entrenamiento (a) el eje de la gráfica llega a unas 27000 iteraciones en 5 épocas, la pérdida es muy ruidosa y cada época tarda unos 3:40 minutos; en el (b) el eje llega a unas 440 iteraciones, la curva es suave y cada época tarda unos 22 segundos. ¿Qué batch size corresponde a cada uno?
 
     - (x) a) (a) con $bs = 2$ y (b) con $bs = 128$.
     - ( ) b) (a) con $bs = 128$ y (b) con $bs = 2$.
@@ -1771,7 +1788,7 @@
     > <br><br>
     > Fuente: Cuestionario oficial 4.2 DL (Q17).
 
-104. En unas curvas de pérdida a lo largo de 50 épocas, la de validación está siempre ligeramente por debajo de la de entrenamiento (las dos bajan de 1,07 a unos 0,87). ¿Cuáles son algunas de las razones principales? (A) La tasa de aprendizaje es quizá demasiado alta. (B) Es lo habitual con Adam y convendría cambiar a AdamW. (C) Quizá se entrena con dropout, que sacrifica precisión en entrenamiento a cambio de robustez en validación. (D) Quizá el data augmentation hace el entrenamiento más difícil que la validación.
+105. En unas curvas de pérdida a lo largo de 50 épocas, la de validación está siempre ligeramente por debajo de la de entrenamiento (las dos bajan de 1,07 a unos 0,87). ¿Cuáles son algunas de las razones principales? (A) La tasa de aprendizaje es quizá demasiado alta. (B) Es lo habitual con Adam y convendría cambiar a AdamW. (C) Quizá se entrena con dropout, que sacrifica precisión en entrenamiento a cambio de robustez en validación. (D) Quizá el data augmentation hace el entrenamiento más difícil que la validación.
 
     - ( ) a) Solo A y B.
     - ( ) b) Solo C.
@@ -1788,7 +1805,7 @@
     > <br><br>
     > Fuente: Cuestionario oficial 4.2 DL (Q18).
 
-105. Con un conjunto de 60.000 imágenes y minibatches de 64 imágenes, ¿cuántas iteraciones hacen falta para completar una época (con la opción por defecto de PyTorch, que no descarta el último lote incompleto)?
+106. Con un conjunto de 60.000 imágenes y minibatches de 64 imágenes, ¿cuántas iteraciones hacen falta para completar una época (con la opción por defecto de PyTorch, que no descarta el último lote incompleto)?
 
     - ( ) a) 937
     - (x) b) 938
@@ -1805,7 +1822,7 @@
     > <br><br>
     > Fuente: Cuestionario oficial 4.2 DL (Q19).
 
-106. Con un volumen de entrada de $224\times 224\times 3$ y 68 filtros de $3\times 3$ con stride 2 y sin padding, ¿cuál es el volumen de salida?
+107. Con un volumen de entrada de $224\times 224\times 3$ y 68 filtros de $3\times 3$ con stride 2 y sin padding, ¿cuál es el volumen de salida?
 
     - ( ) a) $112\times 112\times 68$
     - (x) b) $111\times 111\times 68$
@@ -1822,7 +1839,7 @@
     > <br><br>
     > Fuente: Cuestionario oficial 4.2 DL (Q20).
 
-107. ¿Cuántos parámetros entrenables (incluyendo bias y Batch Normalization) tiene la siguiente red neuronal? <br><table border="1" cellpadding="4" style="border-collapse:collapse; margin:8px 0; font-size:0.9em; text-align:center;"><tr><th>Layer Type</th><th>Kernel Size</th><th>Input | Output dim</th><th>In | Out channels</th></tr><tr><td>Conv</td><td>3x3</td><td>32x32 | 30x30</td><td>3 | 15</td></tr><tr><td>BN + ReLU</td><td>-</td><td>30x30 | 30x30</td><td>15 | 15</td></tr><tr><td>MaxPooling</td><td>2x2</td><td>30x30 | 15x15</td><td>15 | 15</td></tr><tr><td>Conv</td><td>3x3</td><td>15x15 | 13x13</td><td>15 | 10</td></tr><tr><td>BN + ReLU + Dropout</td><td>-</td><td>13x13 | 13x13</td><td>10 | 10</td></tr><tr><td>FC</td><td>-</td><td>1690 | 50</td><td>-</td></tr><tr><td>BN + ReLU</td><td>-</td><td>50 | 50</td><td>-</td></tr><tr><td>FC</td><td>-</td><td>50 | 25</td><td>-</td></tr></table>
+108. ¿Cuántos parámetros entrenables (incluyendo bias y Batch Normalization) tiene la siguiente red neuronal? <br><table border="1" cellpadding="4" style="border-collapse:collapse; margin:8px 0; font-size:0.9em; text-align:center;"><tr><th>Layer Type</th><th>Kernel Size</th><th>Input | Output dim</th><th>In | Out channels</th></tr><tr><td>Conv</td><td>3x3</td><td>32x32 | 30x30</td><td>3 | 15</td></tr><tr><td>BN + ReLU</td><td>-</td><td>30x30 | 30x30</td><td>15 | 15</td></tr><tr><td>MaxPooling</td><td>2x2</td><td>30x30 | 15x15</td><td>15 | 15</td></tr><tr><td>Conv</td><td>3x3</td><td>15x15 | 13x13</td><td>15 | 10</td></tr><tr><td>BN + ReLU + Dropout</td><td>-</td><td>13x13 | 13x13</td><td>10 | 10</td></tr><tr><td>FC</td><td>-</td><td>1690 | 50</td><td>-</td></tr><tr><td>BN + ReLU</td><td>-</td><td>50 | 50</td><td>-</td></tr><tr><td>FC</td><td>-</td><td>50 | 25</td><td>-</td></tr></table>
 
     - ( ) a) $85.755$
     - (x) b) $87.755$
@@ -1839,7 +1856,7 @@
     > <br><br>
     > Fuente: Cuestionario oficial 4.2 DL (Q21).
 
-108. Si eliminamos todas las funciones de activación no lineales de una red convolucional profunda, ¿cómo podemos recuperar o aumentar su capacidad para aproximar funciones no lineales?
+109. Si eliminamos todas las funciones de activación no lineales de una red convolucional profunda, ¿cómo podemos recuperar o aumentar su capacidad para aproximar funciones no lineales?
 
     - ( ) a) Aumentando el número de filtros por bloque convolucional.
     - ( ) b) Añadiendo muchas más capas convolucionales sucesivas.
@@ -1856,7 +1873,7 @@
     > <br><br>
     > Fuente: Cuestionario oficial 4.2 DL (Q23).
 
-109. ¿Qué problema característico afecta a funciones de activación saturantes como la sigmoide en redes profundas y qué efecto principal provocan las "dead ReLU units"?
+110. ¿Qué problema característico afecta a funciones de activación saturantes como la sigmoide en redes profundas y qué efecto principal provocan las "dead ReLU units"?
 
     - ( ) a) La sigmoide provoca explosión de gradientes; las dead ReLU aceleran el cómputo sin reducir capacidad.
     - (x) b) La sigmoide sufre desvanecimiento de gradientes (vanishing gradients) en sus zonas planas saturadas; las dead ReLU quedan permanentemente inactivas reduciendo el número de unidades que contribuyen al aprendizaje.
@@ -1873,7 +1890,7 @@
     > <br><br>
     > Fuente: Cuestionario oficial 4.2 DL (Q24 y Q25).
 
-110. Indique qué afirmaciones son verdaderas: (A) En la unidad de salida de un problema de clasificación multiclase se suele usar una activación lineal. (B) En un problema de regresión se suele usar la pérdida de entropía cruzada. (C) Una capa convolucional es aproximadamente equivariante a traslaciones. (D) El pooling ayuda a que la representación sea aproximadamente invariante a traslaciones muy pequeñas de la entrada.
+111. Indique qué afirmaciones son verdaderas: (A) En la unidad de salida de un problema de clasificación multiclase se suele usar una activación lineal. (B) En un problema de regresión se suele usar la pérdida de entropía cruzada. (C) Una capa convolucional es aproximadamente equivariante a traslaciones. (D) El pooling ayuda a que la representación sea aproximadamente invariante a traslaciones muy pequeñas de la entrada.
 
     - ( ) a) Solo A y B.
     - ( ) b) Solo C.
@@ -1890,7 +1907,7 @@
     > <br><br>
     > Fuente: Cuestionario oficial 4.2 DL (Q26).
 
-111. Encontramos una red muy buena en un trabajo relacionado, pero la entrada no tiene la misma dimensionalidad que la de nuestro problema. ¿Qué se puede hacer? (A) Nada, hay que olvidarse de ella. (B) Basta con hacer fine-tuning, sin adaptar ni modificar nada más. (C) Adaptar la arquitectura, por ejemplo modificando la primera capa convolucional, añadiendo bloques o cambiando tamaños de kernel o strides. (D) Preprocesar la entrada, por ejemplo redimensionando las imágenes o adaptando el número de canales.
+112. Encontramos una red muy buena en un trabajo relacionado, pero la entrada no tiene la misma dimensionalidad que la de nuestro problema. ¿Qué se puede hacer? (A) Nada, hay que olvidarse de ella. (B) Basta con hacer fine-tuning, sin adaptar ni modificar nada más. (C) Adaptar la arquitectura, por ejemplo modificando la primera capa convolucional, añadiendo bloques o cambiando tamaños de kernel o strides. (D) Preprocesar la entrada, por ejemplo redimensionando las imágenes o adaptando el número de canales.
 
     - ( ) a) Solo A.
     - ( ) b) Solo B.
@@ -1907,7 +1924,7 @@
     > <br><br>
     > Fuente: Cuestionario oficial 4.2 DL (Q27).
 
-112. Decidimos incorporar un nuevo tipo de capa a nuestro modelo neuronal. ¿Qué parece más razonable?
+113. Decidimos incorporar un nuevo tipo de capa a nuestro modelo neuronal. ¿Qué parece más razonable?
 
     - ( ) a) Incluirla directamente y entrenar el modelo.
     - (x) b) Comprobar antes si se pueden propagar gradientes a través de ella; si no, el backpropagation estándar de extremo a extremo puede no funcionar.
@@ -1924,7 +1941,7 @@
     > <br><br>
     > Fuente: Cuestionario oficial 4.2 DL (Q28).
 
-113. ¿Cuántas multiplicaciones se realizan al pasar de un volumen $32\times 32\times 128$ a uno $28\times 28\times 32$ aplicando primero 16 filtros $1\times 1$ (salida $32\times 32\times 16$) y después 32 filtros $5\times 5$ en modo `valid`?
+114. ¿Cuántas multiplicaciones se realizan al pasar de un volumen $32\times 32\times 128$ a uno $28\times 28\times 32$ aplicando primero 16 filtros $1\times 1$ (salida $32\times 32\times 16$) y después 32 filtros $5\times 5$ en modo `valid`?
 
     - ( ) a) $2.097.152$
     - ( ) b) $10.035.200$
@@ -1941,7 +1958,7 @@
     > <br><br>
     > Fuente: Cuestionario oficial 4.2 DL (Q29).
 
-114. Si una ConvNet tiene una precisión de entrenamiento y de validación más baja de lo esperado, ¿qué estrategia sería en general adecuada?
+115. Si una ConvNet tiene una precisión de entrenamiento y de validación más baja de lo esperado, ¿qué estrategia sería en general adecuada?
 
     - ( ) a) Reducir el número de filtros por bloque convolucional.
     - ( ) b) Aumentar la regularización.
@@ -1958,7 +1975,7 @@
     > <br><br>
     > Fuente: Cuestionario oficial 4.2 DL (Q30).
 
-115. Si queremos reducir la dimensionalidad espacial en una ConvNet, ¿qué podemos hacer?
+116. Si queremos reducir la dimensionalidad espacial en una ConvNet, ¿qué podemos hacer?
 
     - ( ) a) Usar un stride mayor.
     - ( ) b) Usar filtros más grandes (sin padding).
@@ -1975,7 +1992,7 @@
     > <br><br>
     > Fuente: Cuestionario oficial 4.2 DL (Q31).
 
-116. Indique qué afirmaciones son verdaderas: (A) En el entrenamiento estándar, el descenso por gradiente usa backpropagation. (B) En el entrenamiento estándar, backpropagation usa descenso por gradiente. (C) Las capas profundas de una red suelen calcular características más complejas que las primeras. (D) Las primeras capas de una red suelen calcular características más complejas que las profundas.
+117. Indique qué afirmaciones son verdaderas: (A) En el entrenamiento estándar, el descenso por gradiente usa backpropagation. (B) En el entrenamiento estándar, backpropagation usa descenso por gradiente. (C) Las capas profundas de una red suelen calcular características más complejas que las primeras. (D) Las primeras capas de una red suelen calcular características más complejas que las profundas.
 
     - (x) a) A y C.
     - ( ) b) B y C.
@@ -1992,7 +2009,7 @@
     > <br><br>
     > Fuente: Cuestionario oficial 4.2 DL (Q32).
 
-117. Dada la transformación de Batch Normalization $y_{i,j} = \gamma \frac{x_{i,j} - \mu}{\sqrt{\sigma^2 + \varepsilon}} + \beta$, suponiendo $\varepsilon = 0$, ¿qué valores deben aprender $\gamma$ y $\beta$ para recuperar exactamente la función identidad $y_{i,j} = x_{i,j}$?
+118. Dada la transformación de Batch Normalization $y_{i,j} = \gamma \frac{x_{i,j} - \mu}{\sqrt{\sigma^2 + \varepsilon}} + \beta$, suponiendo $\varepsilon = 0$, ¿qué valores deben aprender $\gamma$ y $\beta$ para recuperar exactamente la función identidad $y_{i,j} = x_{i,j}$?
 
     - ( ) a) $\gamma = 0, \beta = 1$
     - ( ) b) $\gamma = 1, \beta = 0$
@@ -2009,7 +2026,7 @@
     > <br><br>
     > Fuente: Cuestionario oficial 4.2 DL (Q33).
 
-118. ¿Cuáles de las siguientes son formas razonables de regularizar una red neuronal? (A) Añadir penalizaciones a la pérdida. (B) Reducir la tasa de aprendizaje. (C) Usar early stopping. (D) Usar data augmentation. (E) Quitar el dropout. (F) Reducir el batch size.
+119. ¿Cuáles de las siguientes son formas razonables de regularizar una red neuronal? (A) Añadir penalizaciones a la pérdida. (B) Reducir la tasa de aprendizaje. (C) Usar early stopping. (D) Usar data augmentation. (E) Quitar el dropout. (F) Reducir el batch size.
 
     - ( ) a) A, C y D.
     - (x) b) A, C, D y F.
@@ -2026,7 +2043,7 @@
     > <br><br>
     > Fuente: Cuestionario oficial 4.2 DL (Q35).
 
-119. ¿Qué ventaja aporta sustituir una cabeza `Flatten + Fully Connected` por `Global Average Pooling (GAP)` y cuál es la finalidad de usar convoluciones dilatadas (atrous)?
+120. ¿Qué ventaja aporta sustituir una cabeza `Flatten + Fully Connected` por `Global Average Pooling (GAP)` y cuál es la finalidad de usar convoluciones dilatadas (atrous)?
 
     - ( ) a) GAP aumenta los parámetros entrenables y las convoluciones dilatadas reducen la profundidad de canales a 1.
     - (x) b) GAP reduce drásticamente el número de parámetros entrenables y elimina pesos específicos por posición espacial, mientras que las convoluciones dilatadas amplían el campo receptivo sin aumentar parámetros.
@@ -2043,7 +2060,7 @@
     > <br><br>
     > Fuente: Cuestionario oficial 4.2 DL (Q37, Q42 y Q48).
 
-120. Al aplicar transfer learning en visión por computador, ¿qué capas se ajustan (fine-tuning) con más frecuencia?
+121. Al aplicar transfer learning en visión por computador, ¿qué capas se ajustan (fine-tuning) con más frecuencia?
 
     - ( ) a) Las capas de entrada.
     - (x) b) Las capas cercanas a la salida.
@@ -2060,7 +2077,7 @@
     > <br><br>
     > Fuente: Cuestionario oficial 4.2 DL (Q38).
 
-121. ¿Qué métricas son más adecuadas para evaluar modelos de regresión sobre imágenes?
+122. ¿Qué métricas son más adecuadas para evaluar modelos de regresión sobre imágenes?
 
     - ( ) a) Accuracy y F1-score.
     - (x) b) $R^2$ y el error absoluto medio (MAE).
@@ -2077,7 +2094,7 @@
     > <br><br>
     > Fuente: Cuestionario oficial 4.2 DL (Q39).
 
-122. ¿Cuál es el propósito principal de batch normalization?
+123. ¿Cuál es el propósito principal de batch normalization?
 
     - ( ) a) Reducir el sobreajuste.
     - (x) b) Acelerar el entrenamiento.
@@ -2094,7 +2111,7 @@
     > <br><br>
     > Fuente: Cuestionario oficial 4.2 DL (Q40).
 
-123. ¿Por qué en redes modernas (como VGG) se prefiere apilar varias capas $3\times 3$ en lugar de una capa con kernel grande $7\times 7$, y por qué conviene usar MAE frente a MSE cuando existen valores atípicos (outliers)?
+124. ¿Por qué en redes modernas (como VGG) se prefiere apilar varias capas $3\times 3$ en lugar de una capa con kernel grande $7\times 7$, y por qué conviene usar MAE frente a MSE cuando existen valores atípicos (outliers)?
 
     - (x) a) Apilar bloques $3\times 3$ es computacionalmente más eficiente en parámetros/FLOPs e introduce más no linealidades aumentando la capacidad expresiva; además, MAE crece linealmente con el error reduciendo la influencia de outliers frente al crecimiento cuadrático de MSE.
     - ( ) b) Los kernels $3\times 3$ evitan tener que usar descenso por gradiente y MSE es completamente insensible a outliers.
@@ -2111,7 +2128,7 @@
     > <br><br>
     > Fuente: Cuestionario oficial 4.2 DL (Q44 y Q45).
 
-124. Con un volumen de entrada de $1743\times 1743$ y 1 filtro de $5\times 5$ con stride 2 y padding 3, ¿cuál es el volumen de salida?
+125. Con un volumen de entrada de $1743\times 1743$ y 1 filtro de $5\times 5$ con stride 2 y padding 3, ¿cuál es el volumen de salida?
 
     - ( ) a) $872\times 872\times 1$
     - (x) b) $873\times 873\times 1$
@@ -2128,7 +2145,7 @@
     > <br><br>
     > Fuente: Cuestionario oficial 4.2 DL (Q47).
 
-125. En muchas arquitecturas ConvNet convencionales, ¿cómo cambia el número de canales a medida que se avanza hacia bloques más profundos, y por qué?
+126. En muchas arquitecturas ConvNet convencionales, ¿cómo cambia el número de canales a medida que se avanza hacia bloques más profundos, y por qué?
 
     - ( ) a) Disminuye, porque los rasgos de bajo nivel siempre necesitan más canales que los de alto nivel.
     - (x) b) Aumenta, lo que permite representar combinaciones más ricas de características mientras la resolución espacial se reduce progresivamente.
@@ -2145,7 +2162,7 @@
     > <br><br>
     > Fuente: Cuestionario oficial 4.2 DL (Q49).
 
-126. ¿En qué consisten los learning rates discriminativos en fine-tuning y cómo ayuda el Learning Rate Finder antes de entrenar?
+127. ¿En qué consisten los learning rates discriminativos en fine-tuning y cómo ayuda el Learning Rate Finder antes de entrenar?
 
     - ( ) a) Las tasas discriminativas fijan un único learning rate constante en toda la red y el LR Finder calcula analíticamente el paso óptimo según el tamaño del dataset.
     - (x) b) Las tasas discriminativas aplican un learning rate menor en las primeras capas preentrenadas (rasgos generales) y mayor en las capas finales (adaptación de tarea), y el LR Finder ejecuta un recorrido corto aumentando progresivamente el LR para detectar el intervalo útil antes de la divergencia.
@@ -2162,7 +2179,7 @@
     > <br><br>
     > Fuente: Cuestionario oficial 4.2 DL (Q50 y Q51).
 
-127. En optimización de redes neuronales, ¿qué afirmación sobre los mínimos agudos (sharp) y planos (flat) es correcta en general?
+128. En optimización de redes neuronales, ¿qué afirmación sobre los mínimos agudos (sharp) y planos (flat) es correcta en general?
 
     - ( ) a) Los mínimos agudos generalizan siempre mejor porque tienen menor pérdida de entrenamiento.
     - ( ) b) Los mínimos planos son necesariamente globales y los agudos siempre locales.
@@ -2181,7 +2198,7 @@
 
 <!-- Preguntas elaboradas a partir de las diapositivas (no proceden de exámenes) -->
 
-128. En el planteamiento general de la Visión por Computador, ¿cuáles son los dos grandes propósitos complementarios que se distinguen al extraer información de imágenes y vídeo?
+129. En el planteamiento general de la Visión por Computador, ¿cuáles son los dos grandes propósitos complementarios que se distinguen al extraer información de imágenes y vídeo?
 
     - ( ) a) Compresión sin pérdidas de vídeo y generación sintética de texturas.
     - (x) b) Visión para la medida (reconstrucción geométrica 3D) y visión para la percepción e interpretación (reconocimiento semántico).
@@ -2198,7 +2215,7 @@
     > <br><br>
     > Fuente: diapositivas Tema 1 (1.Introduction_comentada y Tema-1).
 
-129. ¿Por qué reconstruir la geometría y la identidad de los objetos de una escena 3D a partir de una única fotografía 2D resulta un problema inverso ambiguo?
+130. ¿Por qué reconstruir la geometría y la identidad de los objetos de una escena 3D a partir de una única fotografía 2D resulta un problema inverso ambiguo?
 
     - ( ) a) Porque los sensores RGB actuales cuantizan cada píxel únicamente en 4 bits.
     - ( ) b) Porque la perspectiva lineal conserva las longitudes reales pero invierte los ángulos.
@@ -2215,7 +2232,7 @@
     > <br><br>
     > Fuente: diapositivas Tema 1 y Szeliski (2022), §1.1.
 
-130. ¿Qué relación recoge el esquema estadístico general $y = f(g(I))$ empleado para interpretar una imagen $I$?
+131. ¿Qué relación recoge el esquema estadístico general $y = f(g(I))$ empleado para interpretar una imagen $I$?
 
     - ( ) a) $g(I)$ comprime la imagen en JPEG y $f$ aplica un filtro gaussiano invariante.
     - (x) b) $g(I)$ representa la extracción de un vector o mapa de características de la imagen y $f$ es la función de predicción estimada sobre datos de entrenamiento.
@@ -2232,7 +2249,7 @@
     > <br><br>
     > Fuente: Tema-1 (Presentación e Introducción).
 
-131. ¿Cuál es la diferencia esencial entre los enfoques de Visión por Computador anteriores a 2010 y el paradigma dominante con Deep Learning?
+132. ¿Cuál es la diferencia esencial entre los enfoques de Visión por Computador anteriores a 2010 y el paradigma dominante con Deep Learning?
 
     - ( ) a) Antes de 2010 se usaban redes de atención global y después se pasó a histogramas locales SIFT.
     - ( ) b) Antes de 2010 no se utilizaban modelos matemáticos ni lineales ni estadísticos.
@@ -2249,7 +2266,7 @@
     > <br><br>
     > Fuente: Tema-1 y Tema 4.1.
 
-132. ¿Cuál de las siguientes fuentes de variabilidad NO constituye por sí sola un obstáculo clásico en el reconocimiento visual descrito en el Tema 1, sino una pista o señal auxiliar utilizada para inferir estructura 3D?
+133. ¿Cuál de las siguientes fuentes de variabilidad NO constituye por sí sola un obstáculo clásico en el reconocimiento visual descrito en el Tema 1, sino una pista o señal auxiliar utilizada para inferir estructura 3D?
 
     - ( ) a) Oclusiones parciales entre objetos en la escena.
     - ( ) b) Cambios drásticos de iluminación y punto de vista.
@@ -2266,7 +2283,7 @@
     > <br><br>
     > Fuente: Tema-1 (1.Introduction_comentada).
 
-133. ¿Cuál de estas operaciones corresponde a la visión geométrica más que a la visión semántica?
+134. ¿Cuál de estas operaciones corresponde a la visión geométrica más que a la visión semántica?
 
     - ( ) a) Clasificar una fotografía en playa, montaña o ciudad mediante Bag of Words.
     - (x) b) Reconstruir la profundidad de una escena mediante triangulación entre dos cámaras calibradas (visión estérea).
@@ -2283,7 +2300,7 @@
     > <br><br>
     > Fuente: Tema-1.
 
-134. Considere una máscara 2D extraída de la discretización de $\partial G(x,y)/\partial x$. Si se aplica dicha máscara a una misma imagen una vez por correlación y otra por convolución, ¿qué tienen en común y en qué se diferencian ambas salidas?
+135. Considere una máscara 2D extraída de la discretización de $\partial G(x,y)/\partial x$. Si se aplica dicha máscara a una misma imagen una vez por correlación y otra por convolución, ¿qué tienen en común y en qué se diferencian ambas salidas?
 
     - (x) a) Comparten la magnitud de la derivada, y se diferencian en el signo al invertirse horizontalmente una máscara impar antisimétrica.
     - ( ) b) Comparten el signo en cada píxel, pero difieren en un factor de escala $2\pi$.
@@ -2300,7 +2317,7 @@
     > <br><br>
     > Fuente: Elaborada a partir de las diapositivas del Tema 2 (inspirada en una pregunta de desarrollo del Cuestionario 1, P4).
 
-135. En el análisis clásico de texturas con bancos de filtros (como el banco de 48 filtros de Leung y Malik, 2001), ¿cómo se construye la representación discreta de cada textura en una imagen?
+136. En el análisis clásico de texturas con bancos de filtros (como el banco de 48 filtros de Leung y Malik, 2001), ¿cómo se construye la representación discreta de cada textura en una imagen?
 
     - ( ) a) Aplicando una homografía por cada píxel y descartando el canal de luminancia.
     - (x) b) Filtrando la imagen con las 48 máscaras (derivadas orientadas, LoG y gaussianas) para obtener un vector de respuesta por píxel y agrupando esos vectores mediante k-medias en prototipos llamados textones.
@@ -2317,7 +2334,7 @@
     > <br><br>
     > Fuente: Elaborada a partir de las diapositivas 3.2 (inspirada en una pregunta de desarrollo del examen extraordinario, P7).
 
-136. Considere una cámara estática que gira sobre su centro óptico para capturar $10$ imágenes solapadas consecutivas y construir un mosaico. ¿Cuántas parejas de puntos en correspondencia se necesitan como mínimo en proyección planar frente a proyección esférica o cilíndrica?
+137. Considere una cámara estática que gira sobre su centro óptico para capturar $10$ imágenes solapadas consecutivas y construir un mosaico. ¿Cuántas parejas de puntos en correspondencia se necesitan como mínimo en proyección planar frente a proyección esférica o cilíndrica?
 
     - ( ) a) $40$ parejas en planar y $10$ en esférica.
     - (x) b) $36$ parejas en planar ($9$ homografías $\times 4$ parejas) y $9$ parejas en esférica o cilíndrica ($9$ traslaciones $\times 1$ pareja).
@@ -2334,7 +2351,7 @@
     > <br><br>
     > Fuente: Elaborada a partir de las diapositivas del Tema 3 (inspirada en una pregunta de desarrollo del Cuestionario 2, P5).
 
-137. ¿Por qué suele emplearse el determinante de la matriz Hessiana normalizada por escala (DoH) en lugar de la Laplaciana de la Gaussiana (LoG) en detectores de regiones como SURF?
+138. ¿Por qué suele emplearse el determinante de la matriz Hessiana normalizada por escala (DoH) en lugar de la Laplaciana de la Gaussiana (LoG) en detectores de regiones como SURF?
 
     - ( ) a) Porque el determinante de la Hessiana no requiere calcular segundas derivadas.
     - (x) b) Porque el producto de autovalores $\lambda_1\lambda_2$ elimina las respuestas intensas sobre bordes rectos donde solo hay curvatura en una dirección ($\lambda_2 \approx 0$).
