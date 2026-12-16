@@ -297,7 +297,25 @@
     > <br><br>
     > Fuente: Examen oficial 2023-24, Tipo A (P5).
 
-18. A continuación se muestra lo que podría ser el pseudocódigo de una convolución separable. $I$ es la imagen a filtrar (de dimensiones $width \times height$), $w$ es la longitud (impar) del kernel, $\tilde{w} = (w-1)/2$, y $g_h$ y $g_v$ son los filtros 1D horizontal y vertical. Se asume que $I$ ya contiene el padding necesario (convolución en modo *valid*) y que `tmp` y `out` se han inicializado de modo adecuado. Primer bucle: para $y = 0,\dots,height-1$ y $x = \tilde{w},\dots,width-1-\tilde{w}$, `tmp(x, y)` $= \sum_{i=0}^{w-1} g_h[i] \cdot I(x + \tilde{w} - i,\, y)$. Segundo bucle: para $y = \tilde{w},\dots,height-1-\tilde{w}$ y $x = 0,\dots,width-1$, `out(x, y)` $= \sum_{i=0}^{w-1} g_v[i] \cdot tmp(x,\, y + \tilde{w} - i)$. ¿Es dicho pseudocódigo correcto?
+18. A continuación se muestra lo que podría ser el pseudocódigo de una convolución separable. $I$ es la imagen a filtrar (con dimensiones $width \times height$), `*` la multiplicación, $w$ es la longitud (impar) del kernel, $\tilde{w} = \frac{w-1}{2}$, y $g_h$ y $g_v$ serían los filtros 1D horizontal y vertical, respectivamente. Asumiendo que $I$ ya contiene el padding necesario, es decir, que la convolución se realiza en modo *valid*, y que tanto `tmp` como `out` se han inicializado de modo adecuado, ¿es dicho pseudocódigo correcto?
+
+    ```text
+    ConvolveSeparable(I, gh, gv)
+        for y ← 0 to height − 1 do
+            for x ← w̃ to width − 1 − w̃ do
+                val ← 0
+                for i ← 0 to w − 1 do
+                    val ← val + gh[i] * I(x + w̃ − i, y)
+                tmp(x, y) ← val
+
+        for y ← w̃ to height − 1 − w̃ do
+            for x ← 0 to width − 1 do
+                val ← 0
+                for i ← 0 to w − 1 do
+                    val ← val + gv[i] * tmp(x, y + w̃ − i)
+                out(x, y) ← val
+        return out
+    ```
 
     - (x) a) El pseudocódigo es correcto y realiza, adecuadamente, la convolución separable.
     - ( ) b) El pseudocódigo es incorrecto porque, cuando pasamos el segundo filtro, no hemos guardado los resultados del primero.
