@@ -1331,5 +1331,145 @@
         window.scrollTo(0,0);
       }
     </script>
-  </body>
+  <!-- md2html: modo repaso de errores (se inyecta en todas las plantillas) -->
+<style>
+  #repaso-barra { display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin:15px 0; }
+  #repaso-barra .repaso-info { font-size:14px; opacity:.85; }
+  .btn-marcar { background:transparent !important; color:inherit !important; border:1px solid #c0392b !important;
+    padding:4px 10px !important; font-size:13px !important; margin:10px 0 0 8px !important; border-radius:5px; cursor:pointer; }
+  .question.marcada { box-shadow: inset 4px 0 0 #c0392b; }
+  .question.marcada .btn-marcar { background:#c0392b !important; color:#fff !important; }
+  .repaso-fallos { font-size:12px; color:#c0392b; margin-left:6px; }
+  @media print { #repaso-barra, .btn-marcar { display:none !important; } }
+</style>
+<script>
+(function () {
+  // Errores guardados por test (clave = título) y por pregunta (clave = texto del enunciado),
+  // así sobreviven a regenerar el HTML o a desordenar las preguntas.
+  const CLAVE = "md2html-errores::" + document.title;
+  const ACIERTOS_PARA_SALIR = 2;   // aciertos seguidos para quitar una pregunta de errores
+  const cargar = () => { try { return JSON.parse(localStorage.getItem(CLAVE)) || {}; } catch (e) { return {}; } };
+  const guardar = (d) => { try { localStorage.setItem(CLAVE, JSON.stringify(d)); } catch (e) {} };
+  const idDe = (q) => {
+    const t = (q.querySelector(".enunciado") || q).textContent.replace(/^\s*\d+\.\s*/, "").replace(/\s+/g, " ").trim();
+    let h = 0; for (let i = 0; i < t.length; i++) h = (h * 31 + t.charCodeAt(i)) | 0;
+    return "p" + (h >>> 0).toString(36);
+  };
+  let datos = cargar();
+  let soloErrores = false;
+  const preguntas = () => Array.from(document.querySelectorAll(".question"));
+
+  function pintar() {
+    let n = 0;
+    preguntas().forEach((q) => {
+      const e = datos[idDe(q)];
+      const marcada = !!(e && e.marcada);
+      if (marcada) n++;
+      q.classList.toggle("marcada", marcada);
+      const b = q.querySelector(".btn-marcar");
+      if (b) b.textContent = marcada ? "Quitar de errores" : "Marcar como error";
+      const s = q.querySelector(".repaso-fallos");
+      if (s) s.textContent = e && e.fallos ? `fallada ${e.fallos} ${e.fallos === 1 ? "vez" : "veces"}` : "";
+      if (soloErrores) q.style.display = marcada ? "" : "none";
+    });
+    const info = document.getElementById("repaso-n");
+    if (info) info.textContent = n;
+    const bt = document.getElementById("repaso-toggle");
+    if (bt) bt.textContent = soloErrores ? "Ver todas las preguntas" : `Test solo de errores (${n})`;
+    if (soloErrores && n === 0) { soloErrores = false; pintar(); }
+  }
+
+  function registrar(q, resultado) {
+    const id = idDe(q);
+    const e = datos[id] || { fallos: 0, racha: 0, marcada: false };
+    // "partial" (solo parte de las correctas, sin ninguna mala) no cuenta ni como fallo
+    // ni como acierto: en preguntas de varias respuestas pasa mientras vas marcando.
+    if (resultado === "partial") return;
+    if (resultado === "incorrect") {
+      e.fallos++; e.racha = 0; e.marcada = true;
+    } else if (resultado === "correct" && e.marcada) {
+      e.racha++;
+      if (e.racha >= ACIERTOS_PARA_SALIR) e.marcada = false;
+    }
+    datos[id] = e; guardar(datos); pintar();
+  }
+
+  // Lee el resultado que pone la propia plantilla (clases correct/partial/incorrect)
+  // en cuanto cambia, tanto al responder como al corregir el modo examen.
+  function vigilar(q) {
+    let previo = null;
+    new MutationObserver(() => {
+      const r = ["correct", "partial", "incorrect"].find((c) => q.classList.contains(c)) || null;
+      const viendoSoluciones = window.__md2htmlSoluciones;
+      if (r && r !== previo && !viendoSoluciones) registrar(q, r);
+      previo = r;
+    }).observe(q, { attributes: true, attributeFilter: ["class"] });
+  }
+
+  function iniciar() {
+    // "Ver soluciones" marca todo como correcto: eso no debe contar como acierto.
+    if (typeof window.showCorrectAnswers === "function") {
+      const orig = window.showCorrectAnswers;
+      window.showCorrectAnswers = function () {
+        window.__md2htmlSoluciones = true;
+        try { orig.apply(this, arguments); } finally { setTimeout(() => { window.__md2htmlSoluciones = false; }, 0); }
+      };
+    }
+    preguntas().forEach((q) => {
+      const b = document.createElement("button");
+      b.type = "button"; b.className = "btn-marcar";
+      b.addEventListener("click", () => {
+        const id = idDe(q);
+        const e = datos[id] || { fallos: 0, racha: 0, marcada: false };
+        e.marcada = !e.marcada; e.racha = 0; datos[id] = e; guardar(datos); pintar();
+      });
+      const s = document.createElement("span"); s.className = "repaso-fallos";
+      const ol = q.querySelector("ol");
+      if (ol) ol.after(b, s); else q.append(b, s);
+      vigilar(q);
+    });
+
+    const barra = document.createElement("div");
+    barra.id = "repaso-barra";
+    barra.innerHTML =
+      '<button type="button" id="repaso-toggle"></button>' +
+      '<button type="button" id="repaso-desordenar">Desordenar errores</button>' +
+      '<button type="button" id="repaso-limpiar">Borrar mis errores</button>' +
+      '<span class="repaso-info">Errores guardados: <b id="repaso-n">0</b>. Las falladas se guardan solas; ' +
+      'salen de la lista tras ' + ACIERTOS_PARA_SALIR + ' aciertos seguidos. También puedes marcar a mano las que aciertes de chiripa.</span>';
+    const cont = document.getElementById("questions-container");
+    if (cont) cont.before(barra); else document.body.prepend(barra);
+
+    document.getElementById("repaso-toggle").onclick = () => {
+      soloErrores = !soloErrores;
+      if (!soloErrores) preguntas().forEach((q) => (q.style.display = ""));
+      else preguntas().forEach((q) => {
+        q.classList.remove("correct", "partial", "incorrect");
+        q.querySelectorAll("input").forEach((c) => (c.checked = false));
+      });
+      pintar(); window.scrollTo(0, barra.offsetTop - 10);
+    };
+    document.getElementById("repaso-desordenar").onclick = () => {
+      if (!cont) return;
+      const qs = preguntas().filter((q) => q.parentElement === cont && q.style.display !== "none");
+      for (let i = qs.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [qs[i], qs[j]] = [qs[j], qs[i]]; }
+      qs.forEach((q) => cont.appendChild(q));
+    };
+    const limpiar = document.getElementById("repaso-limpiar");
+    limpiar.onclick = () => {
+      if (limpiar.dataset.confirmar !== "1") {
+        limpiar.dataset.confirmar = "1"; limpiar.textContent = "Pulsa otra vez para borrar";
+        setTimeout(() => { limpiar.dataset.confirmar = ""; limpiar.textContent = "Borrar mis errores"; }, 3000);
+        return;
+      }
+      datos = {}; guardar(datos); soloErrores = false;
+      preguntas().forEach((q) => (q.style.display = ""));
+      limpiar.dataset.confirmar = ""; limpiar.textContent = "Borrar mis errores"; pintar();
+    };
+    pintar();
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", iniciar); else iniciar();
+})();
+</script>
+</body>
 </html>
