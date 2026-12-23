@@ -104,7 +104,7 @@ Y -> dig Y1   { Y.na = Y1.na; }
 Y -> lambda   { Y.na = 0; }
 ```
 
-Para comprobarlo con la cadena `AbBa7`: `X` deriva `b -> b B -> b B a` (sumando `0 + 0 + 1 = 1` en `X.na`), y `S -> may X` encuentra `may.lex == 'A'` y calcula `S.na = 1 + 1 = 2`. *(Nota: la entrada `a7` no es generable aquí, y `77` entra por `S -> dig Y` dando `S.na = 0`.)*
+Comprobación con la cadena `Abaca`: primero se reduce `X -> lambda` con `X.na = 0`; después se añaden `b`, `a`, `c` y `a` de izquierda a derecha, y `X.na` pasa por 0, 1, 1 y 2. Al reducir `S -> may X` se cumple `may.lex == 'A'` y resulta `S.na = 1 + 2 = 3`. Una cadena como `AbBa7` no pertenece al lenguaje, porque la gramática admite como mucho una mayúscula, siempre al principio, y no permite mezclar letras y dígitos. La entrada `77` entra por `S -> dig Y` y da `S.na = 0`.
 
 ### Ejercicio 5: Nivel de profundidad en expresiones con paréntesis
 

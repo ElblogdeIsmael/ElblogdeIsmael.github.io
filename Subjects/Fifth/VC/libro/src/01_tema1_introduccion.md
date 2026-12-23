@@ -63,10 +63,10 @@ A lo largo del curso y de la práctica investigadora contemporánea, la visión 
   Trata de inferir patrones visuales a partir de grandes volúmenes de datos empíricos. Abarca desde los clasificadores clásicos basados en descriptores artesanales (*handcrafted features* como SIFT (Scale-Invariant Feature Transform, transformada de características invariante a escala), HOG (Histogram of Oriented Gradients, histograma de gradientes orientados) o LBP (Local Binary Patterns, patrones binarios locales)) combinados con SVM (Support Vector Machine, máquina de vectores de soporte) o árboles de decisión, hasta los paradigmas modernos de aprendizaje profundo:
   - *Supervised Learning:* Entrenamiento supervisado con etiquetas densas (*bounding boxes*, máscaras de segmentación).
   - *Self-Supervised Learning:* Extracción de representaciones visuales invariantes a partir de secuencias de vídeo o tareas pretextuales sin supervisión humana directa.
-  - *Fine-Tuning y RLHF (Reinforcement Learning from Human Feedback, aprendizaje por refuerzo con retroalimentación humana):* Ajuste supervisado y alineación con refuerzo humano para modelos multimodales visión-lenguaje (VLMs).
+  - *Fine-Tuning:* Ajuste de una red ya entrenada a una tarea o a un conjunto de datos nuevo, reutilizando los pesos aprendidos.
   - *Modelos Generativos:* Difusión probabilística y redes antagónicas (GANs) para síntesis y restauración visual.
 
-Un elemento determinante en el éxito contemporáneo de la vertiente de aprendizaje ha sido la disponibilidad de conjuntos de datos masivos. Mientras ImageNet (Deng et al., 2009) supuso la chispa del aprendizaje profundo convolucional con más de 14 millones de imágenes anotadas, conjuntos a escala de internet como LAION-5B (Schuhmann et al., 2022), con más de 5.800 millones de pares de imagen y texto, han permitido el entrenamiento de modelos fundacionales multimodales capaces de generalización visual de disparo cero (*zero-shot*).
+Un elemento determinante en el éxito contemporáneo de la vertiente de aprendizaje ha sido la disponibilidad de conjuntos de datos masivos. ImageNet (Deng et al., 2009), con más de 14 millones de imágenes anotadas, permitió entrenar las primeras redes convolucionales profundas de gran tamaño.
 
 \vspace{0.4cm}
 
@@ -80,7 +80,7 @@ Para los seres humanos, la visión resulta intuitiva y aparentemente inmediata, 
    La proyección de una escena tridimensional sobre una superficie sensora bidimensional destruye la coordenada de profundidad. Infinitas configuraciones tridimensionales de distinta escala y distancia pueden proyectar exactamente la misma configuración de intensidades sobre la imagen (el principio del trampantojo o las ilusiones anamórficas de Ames).
 
 2. **Variabilidad Fotométrica y de Iluminación:**
-   El valor registrado en cada píxel es el producto de la radiancia de la fuente de luz incidente por la función de reflectancia bidireccional (BRDF) de la superficie del material. Variaciones en la posición del foco solar, sombras arrojadas o reflexiones especulares alteran los valores RGB (Red Green Blue, rojo verde azul) de un mismo objeto de forma mucho más drástica que un cambio radical de categoría.
+   El valor registrado en cada píxel es el producto de la radiancia de la fuente de luz incidente por la reflectancia de la superficie del material. Variaciones en la posición del foco solar, sombras arrojadas o reflexiones especulares alteran los valores RGB (Red Green Blue, rojo verde azul) de un mismo objeto de forma mucho más drástica que un cambio radical de categoría.
 
 3. **Variabilidad Geométrica y de Punto de Vista:**
    La pose de la cámara respecto al objeto introduce rotaciones fuera del plano, deformaciones afines y distorsiones de perspectiva que desalinean por completo la disposición de las intensidades en la matriz.

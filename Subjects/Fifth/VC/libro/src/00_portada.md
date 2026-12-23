@@ -9,4 +9,6 @@ type: info
 
 # Una línea bajo el título. «Apuntes de la asignatura», «Temario», «Prácticas».
 about: "Manual de Teoría (Temas 1 a 4)"
+header-includes:
+  - \AtBeginDocument{\decimalpoint}
 ---

@@ -90,6 +90,21 @@ export default {
               label: "Convocatoria ordinaria (temas 1-9)",
               resources: [
                 {
+                  name: "Apuntes de la ordinaria · IRPF 2026",
+                  href: "/Subjects/Fifth/FIS/ordinaria/apuntes/build/FIS_Apuntes_Ordinaria.pdf",
+                  kind: "PDF",
+                },
+                {
+                  name: "Supuestos resueltos y simulacro",
+                  href: "/Subjects/Fifth/FIS/ordinaria/supuestos/build/FIS_Supuestos_Ordinaria.pdf",
+                  kind: "PDF",
+                },
+                {
+                  name: "Test de liquidación del IRPF (60)",
+                  href: "/Subjects/Fifth/FIS/ordinaria/apuntes/test/test-liquidacion-irpf.html",
+                  kind: "HTML",
+                },
+                {
                   name: "Resumen · temas 1-9",
                   href: "/Subjects/Fifth/FIS/resumen/build/FIS_Resumen.pdf",
                   kind: "PDF",
@@ -339,6 +354,16 @@ export default {
                   kind: "PDF",
                 },
                 {
+                  name: "Apuntes de la ordinaria · temas 7-12",
+                  href: "/Subjects/Fifth/PL/ordinaria/apuntes/build/PL_Apuntes_Ordinaria.pdf",
+                  kind: "PDF",
+                },
+                {
+                  name: "Test de la ordinaria · temas 7-12 (50)",
+                  href: "/Subjects/Fifth/PL/ordinaria/apuntes/test/test-ordinaria-pl.html",
+                  kind: "HTML",
+                },
+                {
                   name: "Resumen · temas 4-12",
                   href: "/Subjects/Fifth/PL/resumen/build/PL_Resumen.pdf",
                   kind: "PDF",
@@ -380,7 +405,7 @@ export default {
                   kind: "PDF",
                 },
                 {
-                  name: "Test de teoría · temas 1-4 (84)",
+                  name: "Test de teoría · temas 1-4 (139)",
                   href: "/Subjects/Fifth/VC/test/test-teoria.html",
                   kind: "HTML",
                 },

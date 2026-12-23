@@ -82,7 +82,7 @@ Siguiendo la configuración estándar de Rey-Otero y Delbracio (2014) vista en c
 - Se supone un desenfoque inicial de adquisición en la imagen de entrada ($\delta = 1$) de $\sigma_{\text{in}} = 0.5$ píxeles.
 - La imagen se amplía $\times 2$ mediante interpolación bilineal (distancia entre píxeles $\delta = 0.5$), de modo que ese desenfoque equivale ahora a $2 \times 0.5 = 1.0$ píxeles de la imagen ampliada.
 - Para alcanzar el nivel base $\sigma_0 = 1.6$ en las coordenadas de la primera octava (que equivale a $0.8$ en la imagen original), se aplica un suavizado incremental $\sigma_{\text{incr}}$ dado por la suma de varianzas:
-  $$\sigma_{\text{incr}} = \sqrt{1.6^2 - 1.0^2} = \sqrt{1.56} \approx 1.249$$
+  $$\sigma_{\text{incr}} = \sqrt{1{,}6^2 - 1{,}0^2} = \sqrt{1{,}56} \approx 1{,}249$$
 - Con $n_{\text{spo}} = 3$ escalas principales por octava (valor elegido experimentalmente por Lowe por maximizar repetibilidad; `3.4`, diapo. 55), cada nivel multiplica su escala por $2^{1/3} \approx 1.26$:
   $$\sigma_k = \sigma_0 \cdot 2^{k / n_{\text{spo}}}$$
 - Cada octava contiene $n_{\text{spo}} + 3 = 6$ imágenes gaussianas (con sigmas incrementales entre niveles de $\approx 1.23, 1.55, 1.95$), lo que produce **5 imágenes DoG** al restar pares consecutivos. De esas 5 DoG, se inspeccionan las **3 centrales** comparando cada píxel con sus **26 vecinos** en el cubo $3\times 3\times 3$ (8 en su nivel, 9 en el nivel inferior y 9 en el superior) para hallar extremos locales (`3.4`, diapos. 47, 54).

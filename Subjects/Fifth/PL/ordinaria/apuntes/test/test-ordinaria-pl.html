@@ -1,0 +1,1146 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Procesadores de Lenguajes · Test de la ordinaria (temas 7 a 12)</title>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/github-dark.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+    <script>hljs.highlightAll();</script>
+    
+    <script>
+      window.MathJax = {
+        tex: {
+          inlineMath: [['$', '$'], ['\\(', '\\)']],
+          displayMath: [['$$', '$$'], ['\\[', '\\]']],
+          processEscapes: true
+        },
+        options: {
+          ignoreHtmlClass: 'tex2jax_ignore',
+          processHtmlClass: 'tex2jax_process'
+        }
+      };
+    </script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+    <style>
+      :root {
+        --bg-color: #f0f2f5;
+        --text-color: #333;
+        --card-bg: #fff;
+        --border-color: #ddd;
+        --primary-color: #007bff;
+        --hover-color: #0056b3;
+      }
+
+      body {
+        font-family: "Segoe UI", "Palatino Linotype", serif;
+        background-color: var(--bg-color);
+        color: var(--text-color);
+        line-height: 1.6;
+        padding: 20px;
+        font-size: 18px;
+        max-width: 900px;
+        margin: 0 auto;
+      }
+
+      h1 {
+        text-align: center;
+        color: var(--primary-color);
+        margin-bottom: 10px;
+      }
+      
+      h2 {
+        color: var(--primary-color);
+        margin-top: 40px;
+        border-bottom: 2px solid var(--primary-color);
+        padding-bottom: 10px;
+      }
+
+      .author {
+        text-align: center;
+        margin-bottom: 20px;
+        font-size: 16px;
+        font-style: italic;
+        color: #666;
+      }
+      
+      .question {
+        background: var(--card-bg);
+        border: 1px solid var(--border-color);
+        border-radius: 8px;
+        padding: 20px;
+        margin-bottom: 25px;
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+        transition: transform 0.2s, box-shadow 0.2s;
+        overflow-wrap: break-word; 
+      }
+      .question:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+      }
+
+      .correct { border-color: #28a745; background-color: #d4edda; }
+      .partial { border-color: #ffc107; background-color: #fff3cd; }
+      .incorrect { border-color: #dc3545; background-color: #f8d7da; }
+
+      .enunciado { margin-bottom: 15px; }
+      .enunciado-bloque { display: flex; gap: 10px; margin-bottom: 15px; }
+      .enunciado-bloque .num { font-weight: bold; min-width: 25px; }
+      
+      ol { padding-left: 0; list-style: none; }
+      li { margin-bottom: 10px; position: relative; }
+      
+      .opcion-linea, .opcion-bloque {
+        display: block;      
+        padding-left: 35px;  
+        position: relative;
+        cursor: pointer;
+        min-height: 24px;   
+      }
+
+      .opcion-linea input[type="checkbox"], 
+      .opcion-bloque input[type="checkbox"] {
+        position: absolute;
+        left: 0;
+        top: 2px;
+        transform: scale(1.3);
+        margin: 0;
+        cursor: pointer;
+      }
+
+      .opcion-linea label, .opcion-linea span, .opcion-bloque div {
+        display: inline; 
+      }
+
+      mjx-container { font-size: 110% !important; }
+      
+      img { max-width: 100%; height: auto; border-radius: 4px; }
+      table { border-collapse: collapse; width: 100%; margin: 10px 0; overflow-x: auto; display: block; }
+      th, td { border: 1px solid #ccc; padding: 8px; text-align: left; }
+      th { background-color: #f8f9fa; }
+
+      .btn-explicacion {
+        background-color: transparent;
+        color: var(--primary-color);
+        border: 1px solid var(--primary-color);
+        padding: 6px 12px;
+        margin: 10px 0 0 0;
+        border-radius: 5px;
+        cursor: pointer;
+        font-size: 14px;
+      }
+      .btn-explicacion:hover {
+        background-color: var(--primary-color);
+        color: #fff;
+      }
+      .explicacion {
+        margin-top: 12px;
+        padding: 12px 16px;
+        border-left: 4px solid var(--primary-color);
+        background-color: rgba(0, 123, 255, 0.07);
+        border-radius: 4px;
+        font-size: 0.96em;
+      }
+      .dark-mode .btn-explicacion {
+        color: #93c5fd;
+        border-color: #93c5fd;
+      }
+      .dark-mode .btn-explicacion:hover {
+        background-color: #93c5fd;
+        color: #121212;
+      }
+      .dark-mode .explicacion {
+        background-color: rgba(147, 197, 253, 0.1);
+        border-left-color: #93c5fd;
+      }
+
+      .info-box {
+        background: var(--card-bg);
+        border: 1px solid var(--border-color);
+        border-radius: 8px;
+        padding: 20px;
+        margin-bottom: 20px;
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+      }
+      button {
+        background-color: var(--primary-color);
+        color: white;
+        border: none;
+        padding: 10px 15px;
+        margin: 5px;
+        border-radius: 5px;
+        cursor: pointer;
+        font-size: 14px;
+        transition: background 0.3s;
+      }
+      button:hover { background-color: var(--hover-color); }
+      .extra-buttons-grid {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        margin-top: 15px;
+      }
+      
+      .instrucciones-extra ul {
+        padding-left: 20px;
+        margin-top: 10px;
+        font-size: 0.95em;
+        color: #555;
+      }
+      .instrucciones-extra li {
+        margin-bottom: 5px;
+      }
+
+      body.dark-mode {
+        --bg-color: #121212;
+        --text-color: #e0e0e0;
+        --card-bg: #1e1e1e;
+        --border-color: #444;
+        --primary-color: #374151;
+        --hover-color: #4b5563;
+      }
+      .dark-mode .author { color: #aaa; }
+      .dark-mode th { background-color: #333; }
+      .dark-mode .correct { background-color: #064e3b !important; border-color: #059669; }
+      .dark-mode .partial { background-color: #451a03 !important; border-color: #d97706; }
+      .dark-mode .incorrect { background-color: #450a0a !important; border-color: #dc2626; }
+      .dark-mode .instrucciones-extra ul { color: #bbb; }
+
+      @media print {
+        body { background: white; color: black; max-width: 100%; padding: 0; }
+        .question { page-break-inside: avoid; border: none; box-shadow: none; padding: 0; margin-bottom: 20px; }
+        .info-box, button, #extra-buttons { display: none !important; }
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Procesadores de Lenguajes · Test de la ordinaria (temas 7 a 12)</h1>
+    <div class="author">Autor: Ismael Sallami Moreno | Doble Grado en Ingeniería Informática y ADE (UGR) · Procesadores de Lenguajes</div>
+
+    <div class="info-box">
+      <p>50 preguntas de aplicación sobre análisis semántico, lenguajes intermedios, organización de la memoria, intérpretes, generación de código objeto y optimización. Cada respuesta incluye su justificación.</p>
+      
+      <div class="instrucciones-extra">
+        
+      </div>
+      
+      <button id="toggleMenuBtn" onclick="toggleMenu()">Mostrar menú de opciones</button>
+      
+      <div id="extra-buttons" class="extra-buttons-grid" style="display: none">
+        <button onclick="shuffleQuestions()">Desordenar preguntas</button>
+        <button onclick="showCorrectAnswers()">Ver soluciones</button>
+        <button onclick="resetAnswers()">Reiniciar</button>
+        <button onclick="toggleModo()" id="modoBtn">Modo oscuro</button>
+        <button onclick="toggleMostrarIncorrectas()" id="toggleIncorrectasBtn">Mostrar fallos</button>
+        <button onclick="activarModoExamen()">Modo examen</button>
+        <button onclick="window.print()">Imprimir / PDF</button>
+      </div>
+    </div>
+
+    <div id="questions-container">
+      <h2>Tema 7: Análisis semántico</h2>
+<div class="question" id="q1" data-correct="1">
+  <div class="enunciado"><strong>1.</strong> En la gramática <code>S -&gt; may X | X | dig Y</code>, <code>X -&gt; X min | lambda</code>, <code>Y -&gt; dig Y | lambda</code>, ¿cuál de estas entradas pertenece al lenguaje?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q1" value="0"> a) <code>bcAa</code>.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q1" value="1"> b) <code>Bcaa</code>.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q1" value="2"> c) <code>Ab7</code>.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q1" value="3"> d) <code>7ab</code>.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q1')">Ver explicación</button>
+  <div class="explicacion" id="exp-q1" style="display:none">Correcta: b. La mayúscula solo puede aparecer al principio, seguida de minúsculas, y los dígitos no se mezclan con letras. Tema 7.</div>
+</div>
+<div class="question" id="q2" data-correct="3">
+  <div class="enunciado"><strong>2.</strong> Con esa gramática, ¿qué valor debe tener <code>S.na</code>, número de letras a o A, para la entrada <code>Abaca</code>?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q2" value="0"> a) 2.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q2" value="1"> b) 5.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q2" value="2"> c) 4.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q2" value="3"> d) 3.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q2')">Ver explicación</button>
+  <div class="explicacion" id="exp-q2" style="display:none">Correcta: d. <code>X</code> acumula 2 por las dos minúsculas a, y la mayúscula inicial A añade 1. Tema 7.</div>
+</div>
+<div class="question" id="q3" data-correct="0">
+  <div class="enunciado"><strong>3.</strong> En <code>Lis -&gt; Ini elem Mas</code>, <code>Mas -&gt; Fin</code>, se quiere comparar apertura y cierre dentro de <code>Mas -&gt; Fin</code>. ¿Qué atributo se necesita?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q3" value="0"> a) Uno heredado en <code>Mas</code>, calculado a partir de <code>Ini</code>.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q3" value="1"> b) Uno sintetizado en <code>Mas</code>, calculado a partir de <code>Fin</code>.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q3" value="2"> c) Uno heredado en <code>Ini</code>, calculado a partir de <code>Fin</code>.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q3" value="3"> d) Uno sintetizado en <code>Lis</code>, calculado a partir de <code>Mas</code>.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q3')">Ver explicación</button>
+  <div class="explicacion" id="exp-q3" style="display:none">Correcta: a. La apertura está a la izquierda de <code>Mas</code>. El dato debe transmitirse hacia abajo para que esté disponible al reducir <code>Mas -&gt; Fin</code>. Tema 7.</div>
+</div>
+<div class="question" id="q4" data-correct="2">
+  <div class="enunciado"><strong>4.</strong> ¿Qué ocurre con <code>$3` en la regla YACC `A : B { $$ = 1; } C D { x = $3; } ;</code>?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q4" value="0"> a) Es el atributo de <code>D</code>, porque las acciones no ocupan posición.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q4" value="1"> b) Es el valor de la acción intermedia.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q4" value="2"> c) Es el atributo de <code>C</code>, porque la acción intermedia ocupa la posición 2.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q4" value="3"> d) Provoca un error, porque solo hay tres símbolos.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q4')">Ver explicación</button>
+  <div class="explicacion" id="exp-q4" style="display:none">Correcta: c. YACC sustituye la acción por un no terminal vacío que ocupa una posición: <code>B</code> es <code>$1`, la acción `$2</code>, <code>C</code> es <code>$3` y `D`, `$4</code>. Tema 7.</div>
+</div>
+<div class="question" id="q5" data-correct="2">
+  <div class="enunciado"><strong>5.</strong> En una declaración <code>D -&gt; T L</code>, <code>L -&gt; L , id | id</code>, analizada con YACC, ¿qué contiene <code>$0</code> al reducir <code>L : ID</code>?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q5" value="0"> a) El atributo de <code>D</code>.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q5" value="1"> b) El atributo del propio <code>ID</code>.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q5" value="2"> c) El atributo de <code>T</code>.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q5" value="3"> d) El atributo de la coma.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q5')">Ver explicación</button>
+  <div class="explicacion" id="exp-q5" style="display:none">Correcta: c. <code>$0</code> es el símbolo situado en la pila justo a la izquierda del no terminal que se reduce, que en este caso es <code>T</code>. Tema 7.</div>
+</div>
+<div class="question" id="q6" data-correct="0">
+  <div class="enunciado"><strong>6.</strong> Una gramática solo tiene atributos sintetizados. ¿Qué puede afirmarse?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q6" value="0"> a) Es S-atribuida y también L-atribuida.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q6" value="1"> b) Es S-atribuida y no puede ser L-atribuida.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q6" value="2"> c) Es L-atribuida, pero no S-atribuida.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q6" value="3"> d) No puede evaluarse en un análisis ascendente.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q6')">Ver explicación</button>
+  <div class="explicacion" id="exp-q6" style="display:none">Correcta: a. Es S-atribuida por definición, y cumple la condición de las L-atribuidas porque no tiene atributos heredados que la incumplan. Tema 7.</div>
+</div>
+<div class="question" id="q7" data-correct="3">
+  <div class="enunciado"><strong>7.</strong> En <code>A -&gt; X1 X2 X3</code>, ¿qué dependencia de un atributo heredado de <code>X2</code> impide que la gramática sea L-atribuida?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q7" value="0"> a) Que dependa de un atributo de <code>X1</code>.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q7" value="1"> b) Que dependa de un atributo heredado de <code>A</code>.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q7" value="2"> c) Que dependa a la vez de <code>X1</code> y de <code>A</code>.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q7" value="3"> d) Que dependa de un atributo de <code>X3</code>.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q7')">Ver explicación</button>
+  <div class="explicacion" id="exp-q7" style="display:none">Correcta: d. Los heredados solo pueden depender del padre y de los símbolos situados a su izquierda. Tema 7.</div>
+</div>
+<div class="question" id="q8" data-correct="1">
+  <div class="enunciado"><strong>8.</strong> ¿Qué falla en el esquema <code>S -&gt; A B { B.her = A.num }</code>, <code>B -&gt; b { print(B.her) }</code>?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q8" value="0"> a) <code>A.num</code> no puede usarse fuera de <code>A</code>.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q8" value="1"> b) <code>B.her</code> se imprime antes de haber recibido valor.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q8" value="2"> c) <code>B.her</code> debería ser sintetizado en <code>S</code>.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q8" value="3"> d) Una acción no puede situarse al final de una producción.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q8')">Ver explicación</button>
+  <div class="explicacion" id="exp-q8" style="display:none">Correcta: b. El atributo heredado de <code>B</code> debe calcularse en una acción situada antes de <code>B</code>. Tema 7.</div>
+</div>
+<div class="question" id="q9" data-correct="1">
+  <div class="enunciado"><strong>9.</strong> Con <code>type t1 = array[1..10] of integer; t2 = array[1..10] of integer; var a: t1; b: t2;</code>, ¿son equivalentes los tipos de <code>a</code> y <code>b</code>?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q9" value="0"> a) Sí de nombre, no de forma estructural.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q9" value="1"> b) Sí de forma estructural, no de nombre.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q9" value="2"> c) Sí en ambos casos.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q9" value="3"> d) No en ninguno de los dos casos.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q9')">Ver explicación</button>
+  <div class="explicacion" id="exp-q9" style="display:none">Correcta: b. Tienen la misma estructura y nombres distintos. La equivalencia de nombre exige que las expresiones de tipo sean idénticas. Tema 7.</div>
+</div>
+<div class="question" id="q10" data-correct="3">
+  <div class="enunciado"><strong>10.</strong> ¿Qué entradas elimina la operación <code>Reset</code> de la tabla de símbolos?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q10" value="0"> a) Todas las de la tabla.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q10" value="1"> b) Solo la última insertada.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q10" value="2"> c) Las que no se han consultado.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q10" value="3"> d) Las situadas por encima de la última marca.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q10')">Ver explicación</button>
+  <div class="explicacion" id="exp-q10" style="display:none">Correcta: d. <code>Reset</code> indica el fin de un bloque y descarta los símbolos declarados desde su <code>Set</code>. Tema 7.</div>
+</div>
+<div class="question" id="q11" data-correct="0">
+  <div class="enunciado"><strong>11.</strong> En un lenguaje con declaración explícita se usa un identificador no declarado. ¿Cómo se detecta?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q11" value="0"> a) La operación de consulta no encuentra la entrada.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q11" value="1"> b) La operación de inserción falla por duplicado.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q11" value="2"> c) El analizador sintáctico rechaza la sentencia.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q11" value="3"> d) La operación <code>Reset</code> no encuentra la marca.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q11')">Ver explicación</button>
+  <div class="explicacion" id="exp-q11" style="display:none">Correcta: a. En una referencia solo se consulta. La sentencia puede ser sintácticamente correcta. Tema 7.</div>
+</div>
+<div class="question" id="q12" data-correct="2">
+  <div class="enunciado"><strong>12.</strong> La tabla usa formato variable y el área auxiliar contiene <code>SUMA50</code>. ¿Qué par representa <code>50</code>?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q12" value="0"> a) (4, 5).</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q12" value="1"> b) (5, 9).</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q12" value="2"> c) (5, 5).</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q12" value="3"> d) (5, 4).</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q12')">Ver explicación</button>
+  <div class="explicacion" id="exp-q12" style="display:none">Correcta: c. El primer valor es la posición inicial, contando desde 1, y el segundo, la longitud: <code>SUMA</code> ocupa las posiciones 1 a 4. Tema 7.</div>
+</div>
+<div class="question" id="q13" data-correct="2">
+  <div class="enunciado"><strong>13.</strong> ¿Qué comprobación debe realizarse en tiempo de ejecución?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q13" value="0"> a) Que <code>a</code> y <code>b</code> tengan tipos compatibles.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q13" value="1"> b) Que <code>a</code> se haya declarado una sola vez.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q13" value="2"> c) Que el divisor de <code>a / b</code> no sea cero, con <code>b</code> leída de teclado.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q13" value="3"> d) Que una función reciba el número correcto de argumentos.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q13')">Ver explicación</button>
+  <div class="explicacion" id="exp-q13" style="display:none">Correcta: c. El valor de <code>b</code> solo se conoce al ejecutar. Las demás son comprobaciones estáticas. Tema 7.</div>
+</div>
+<div class="question" id="q14" data-correct="0">
+  <div class="enunciado"><strong>14.</strong> Se ejecuta <code>2 + 3.5</code>. ¿Qué se denomina coerción?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q14" value="0"> a) La conversión implícita del entero 2 en un valor real.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q14" value="1"> b) La elección de la suma de reales entre varias versiones de <code>+</code>.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q14" value="2"> c) La comprobación de que ambos operandos son numéricos.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q14" value="3"> d) La conversión del resultado que escribe el programador.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q14')">Ver explicación</button>
+  <div class="explicacion" id="exp-q14" style="display:none">Correcta: a. La coerción es la conversión de tipo que realiza el traductor. La elección del operador es la resolución de la sobrecarga. Tema 7.</div>
+</div>
+<h2>Tema 8: Lenguajes intermedios</h2>
+<div class="question" id="q15" data-correct="3">
+  <div class="enunciado"><strong>15.</strong> ¿Qué calcula la secuencia <code>ldc 4</code>, <code>lod x</code>, <code>mpi</code>, <code>ldc 1</code>, <code>sbi</code>?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q15" value="0"> a) <code>1 - 4*x</code>.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q15" value="1"> b) <code>4*(x - 1)</code>.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q15" value="2"> c) <code>(4 - 1)*x</code>.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q15" value="3"> d) <code>4*x - 1</code>.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q15')">Ver explicación</button>
+  <div class="explicacion" id="exp-q15" style="display:none">Correcta: d. Tras <code>mpi</code> la pila contiene <code>4*x</code>; <code>sbi</code> resta el tope al elemento anterior. Tema 8.</div>
+</div>
+<div class="question" id="q16" data-correct="1">
+  <div class="enunciado"><strong>16.</strong> ¿Por qué los cuartetos facilitan más la optimización que los tercetos?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q16" value="0"> a) Porque ocupan menos memoria.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q16" value="1"> b) Porque mover una instrucción no obliga a cambiar referencias numéricas.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q16" value="2"> c) Porque no necesitan nombres temporales.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q16" value="3"> d) Porque admiten operadores ternarios.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q16')">Ver explicación</button>
+  <div class="explicacion" id="exp-q16" style="display:none">Correcta: b. En los tercetos el resultado se referencia por posición, de modo que mover una instrucción altera las referencias. Tema 8.</div>
+</div>
+<div class="question" id="q17" data-correct="1">
+  <div class="enunciado"><strong>17.</strong> En <code>E -&gt; E1 or E2</code> con control de flujo, ¿qué etiqueta recibe <code>E1.falsa</code>?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q17" value="0"> a) <code>E.falsa</code>.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q17" value="1"> b) Una etiqueta nueva, situada antes del código de <code>E2</code>.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q17" value="2"> c) <code>E.verdadera</code>.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q17" value="3"> d) La misma que <code>E2.verdadera</code>.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q17')">Ver explicación</button>
+  <div class="explicacion" id="exp-q17" style="display:none">Correcta: b. Si <code>E1</code> es falsa todavía hay que evaluar <code>E2</code>. Tema 8.</div>
+</div>
+<div class="question" id="q18" data-correct="3">
+  <div class="enunciado"><strong>18.</strong> En <code>E -&gt; E1 and E2</code> con control de flujo, ¿qué etiqueta recibe <code>E1.falsa</code>?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q18" value="0"> a) Una etiqueta nueva, situada antes de <code>E2</code>.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q18" value="1"> b) <code>E.verdadera</code>.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q18" value="2"> c) <code>E2.verdadera</code>.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q18" value="3"> d) <code>E.falsa</code>.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q18')">Ver explicación</button>
+  <div class="explicacion" id="exp-q18" style="display:none">Correcta: d. Si <code>E1</code> es falsa, toda la expresión es falsa y no hace falta evaluar <code>E2</code>. Tema 8.</div>
+</div>
+<div class="question" id="q19" data-correct="0">
+  <div class="enunciado"><strong>19.</strong> ¿Dónde se coloca la etiqueta de comienzo en la traducción de <code>while E do S1</code>?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q19" value="0"> a) Antes del código que evalúa <code>E</code>.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q19" value="1"> b) Entre el código de <code>E</code> y el salto condicional.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q19" value="2"> c) Antes del código de <code>S1</code>.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q19" value="3"> d) Después del código de <code>S1</code>.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q19')">Ver explicación</button>
+  <div class="explicacion" id="exp-q19" style="display:none">Correcta: a. La condición debe volver a evaluarse en cada iteración. Tema 8.</div>
+</div>
+<div class="question" id="q20" data-correct="2">
+  <div class="enunciado"><strong>20.</strong> ¿Cuántos temporales nuevos crea el esquema básico, sin reutilizarlos, al traducir <code>a := b*c + d*e</code>?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q20" value="0"> a) 2.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q20" value="1"> b) 4.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q20" value="2"> c) 3.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q20" value="3"> d) 5.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q20')">Ver explicación</button>
+  <div class="explicacion" id="exp-q20" style="display:none">Correcta: c. Uno por cada operación binaria: dos productos y una suma. Tema 8.</div>
+</div>
+<div class="question" id="q21" data-correct="2">
+  <div class="enunciado"><strong>21.</strong> ¿Qué instrucción representa la llamada a un procedimiento <code>p</code> con dos argumentos ya enviados?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q21" value="0"> a) <code>param p, 2</code>.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q21" value="1"> b) <code>return p, 2</code>.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q21" value="2"> c) <code>call p, 2</code>.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q21" value="3"> d) <code>goto p, 2</code>.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q21')">Ver explicación</button>
+  <div class="explicacion" id="exp-q21" style="display:none">Correcta: c. Los argumentos se envían con <code>param</code> y la llamada indica su número. Tema 8.</div>
+</div>
+<div class="question" id="q22" data-correct="0">
+  <div class="enunciado"><strong>22.</strong> ¿Cuál es la principal razón histórica del código P?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q22" value="0"> a) Facilitar el transporte de los compiladores de Pascal a distintas arquitecturas.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q22" value="1"> b) Acelerar la ejecución respecto al código máquina.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q22" value="2"> c) Eliminar el análisis semántico.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q22" value="3"> d) Sustituir la pila por registros.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q22')">Ver explicación</button>
+  <div class="explicacion" id="exp-q22" style="display:none">Correcta: a. Bastaba con escribir un intérprete de la máquina P en la arquitectura nueva. Tema 8.</div>
+</div>
+<div class="question" id="q23" data-correct="3">
+  <div class="enunciado"><strong>23.</strong> ¿Cuántos nodos suma tiene el GDA de <code>(a+b)*(a+b)</code>?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q23" value="0"> a) 2.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q23" value="1"> b) 3.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q23" value="2"> c) 4.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q23" value="3"> d) 1.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q23')">Ver explicación</button>
+  <div class="explicacion" id="exp-q23" style="display:none">Correcta: d. El GDA comparte las subexpresiones comunes. El árbol tendría dos. Tema 8.</div>
+</div>
+<h2>Tema 9: Organización de la memoria</h2>
+<div class="question" id="q24" data-correct="1">
+  <div class="enunciado"><strong>24.</strong> ¿Por qué la gestión estática no admite recursividad?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q24" value="0"> a) Porque no guarda la dirección de retorno.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q24" value="1"> b) Porque cada procedimiento tiene un único registro de activación.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q24" value="2"> c) Porque los parámetros no se pueden evaluar.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q24" value="3"> d) Porque el área de código es de tamaño fijo.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q24')">Ver explicación</button>
+  <div class="explicacion" id="exp-q24" style="display:none">Correcta: b. Dos activaciones simultáneas compartirían el registro y la segunda sobrescribiría los datos de la primera. Tema 9.</div>
+</div>
+<div class="question" id="q25" data-correct="1">
+  <div class="enunciado"><strong>25.</strong> Con <code>int mcd(int u,int v){ if (v==0) return u; else return mcd(v,u%v); }</code>, ¿cuántos registros de <code>mcd</code> coexisten como máximo en <code>mcd(15,10)</code>?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q25" value="0"> a) 2.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q25" value="1"> b) 3.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q25" value="2"> c) 4.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q25" value="3"> d) 1.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q25')">Ver explicación</button>
+  <div class="explicacion" id="exp-q25" style="display:none">Correcta: b. Las activaciones son <code>mcd(15,10)</code>, <code>mcd(10,5)</code> y <code>mcd(5,0)</code>. Tema 9.</div>
+</div>
+<div class="question" id="q26" data-correct="3">
+  <div class="enunciado"><strong>26.</strong> El programa <code>M</code> contiene a <code>A</code> y a <code>C</code>; <code>A</code> contiene a <code>B</code>. Si <code>B</code> llama a <code>C</code>, ¿a qué registro apunta el enlace de acceso de <code>C</code>?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q26" value="0"> a) Al de <code>B</code>.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q26" value="1"> b) Al de <code>A</code>.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q26" value="2"> c) Al del propio <code>C</code>.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q26" value="3"> d) Al de <code>M</code>.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q26')">Ver explicación</button>
+  <div class="explicacion" id="exp-q26" style="display:none">Correcta: d. El enlace de acceso señala al procedimiento que contiene la declaración. El de control señalaría a <code>B</code>. Tema 9.</div>
+</div>
+<div class="question" id="q27" data-correct="0">
+  <div class="enunciado"><strong>27.</strong> En el caso anterior, ¿a qué registro apunta el enlace de control de <code>C</code>?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q27" value="0"> a) Al de <code>B</code>.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q27" value="1"> b) Al de <code>M</code>.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q27" value="2"> c) Al de <code>A</code>.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q27" value="3"> d) A ninguno, porque no son anidados.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q27')">Ver explicación</button>
+  <div class="explicacion" id="exp-q27" style="display:none">Correcta: a. El enlace de control señala al llamador. Tema 9.</div>
+</div>
+<div class="question" id="q28" data-correct="2">
+  <div class="enunciado"><strong>28.</strong> Se accede desde un procedimiento de profundidad 4 a una variable declarada en el de profundidad 2. ¿Cuántos enlaces de acceso se siguen?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q28" value="0"> a) 1.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q28" value="1"> b) 4.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q28" value="2"> c) 2.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q28" value="3"> d) 3.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q28')">Ver explicación</button>
+  <div class="explicacion" id="exp-q28" style="display:none">Correcta: c. Se sigue un enlace por cada nivel de diferencia. Con display se haría un solo acceso, a <code>d[2]</code>. Tema 9.</div>
+</div>
+<div class="question" id="q29" data-correct="2">
+  <div class="enunciado"><strong>29.</strong> ¿Qué problema tiene <code>int *f(void){ int x; return &amp;x; }</code>?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q29" value="0"> a) Provoca fragmentación del montículo.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q29" value="1"> b) Impide calcular el enlace de control.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q29" value="2"> c) Devuelve una referencia colgante.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q29" value="3"> d) Reserva memoria que nunca se libera.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q29')">Ver explicación</button>
+  <div class="explicacion" id="exp-q29" style="display:none">Correcta: c. Al terminar <code>f</code> se elimina su registro y la dirección deja de ser válida. Tema 9.</div>
+</div>
+<div class="question" id="q30" data-correct="0">
+  <div class="enunciado"><strong>30.</strong> Con <code>i = 1</code> global y <code>procedure p(x) begin x := x+1; i := i+10 end</code>, ¿cuánto vale <code>i</code> tras <code>p(i)</code> con paso por referencia?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q30" value="0"> a) 12.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q30" value="1"> b) 11.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q30" value="2"> c) 2.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q30" value="3"> d) 1.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q30')">Ver explicación</button>
+  <div class="explicacion" id="exp-q30" style="display:none">Correcta: a. <code>x</code> e <code>i</code> son la misma posición: 1 + 1 + 10. Tema 9.</div>
+</div>
+<div class="question" id="q31" data-correct="3">
+  <div class="enunciado"><strong>31.</strong> En el caso anterior, ¿cuánto vale <code>i</code> con paso por valor-resultado?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q31" value="0"> a) 12.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q31" value="1"> b) 11.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q31" value="2"> c) 1.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q31" value="3"> d) 2.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q31')">Ver explicación</button>
+  <div class="explicacion" id="exp-q31" style="display:none">Correcta: d. La copia <code>x</code> vale 2 y se escribe en <code>i</code> al terminar, sobrescribiendo el 11. Tema 9.</div>
+</div>
+<div class="question" id="q32" data-correct="1">
+  <div class="enunciado"><strong>32.</strong> ¿Qué técnica une los bloques libres contiguos al liberar memoria?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q32" value="0"> a) Primero apto.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q32" value="1"> b) Bordes marcados.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q32" value="2"> c) Bloques fijos.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q32" value="3"> d) Contador de referencias.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q32')">Ver explicación</button>
+  <div class="explicacion" id="exp-q32" style="display:none">Correcta: b. Las marcas de inicio y fin permiten detectar si los vecinos están libres. Tema 9.</div>
+</div>
+<div class="question" id="q33" data-correct="1">
+  <div class="enunciado"><strong>33.</strong> ¿Qué contiene una clausura?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q33" value="0"> a) Los parámetros y el valor devuelto.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q33" value="1"> b) Un apuntador al código y otro al ambiente.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q33" value="2"> c) El enlace de control y la dirección de retorno.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q33" value="3"> d) El código del procedimiento y sus temporales.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q33')">Ver explicación</button>
+  <div class="explicacion" id="exp-q33" style="display:none">Correcta: b. El segundo apuntador permite resolver las referencias no locales de un procedimiento recibido como parámetro. Tema 9.</div>
+</div>
+<div class="question" id="q34" data-correct="3">
+  <div class="enunciado"><strong>34.</strong> Un lenguaje no tiene recursividad ni memoria dinámica, y todos los tamaños se conocen al compilar. ¿Qué organización es suficiente?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q34" value="0"> a) Pila con enlaces de acceso.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q34" value="1"> b) Montículo con recolección de basura.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q34" value="2"> c) Pila con display.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q34" value="3"> d) Estática.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q34')">Ver explicación</button>
+  <div class="explicacion" id="exp-q34" style="display:none">Correcta: d. No se necesita más de un registro por procedimiento, como en Fortran 77. Tema 9.</div>
+</div>
+<div class="question" id="q35" data-correct="0">
+  <div class="enunciado"><strong>35.</strong> Se tiene <code>static int x</code> dentro de una función de C. ¿Dónde se almacena?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q35" value="0"> a) En el área global o estática.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q35" value="1"> b) En el registro de activación de la función.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q35" value="2"> c) En el montículo.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q35" value="3"> d) En el campo de temporales.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q35')">Ver explicación</button>
+  <div class="explicacion" id="exp-q35" style="display:none">Correcta: a. Conserva su valor entre llamadas, por lo que no puede eliminarse con el registro. Tema 9.</div>
+</div>
+<h2>Tema 10: Intérpretes</h2>
+<div class="question" id="q36" data-correct="2">
+  <div class="enunciado"><strong>36.</strong> Un lenguaje incluye bucles que contienen otras instrucciones. ¿Qué tipo de intérprete necesita?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q36" value="0"> a) Iterativo con almacenamiento en forma de texto.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q36" value="1"> b) Iterativo con secuencia de símbolos.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q36" value="2"> c) Recursivo.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q36" value="3"> d) Cualquiera, porque no influye.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q36')">Ver explicación</button>
+  <div class="explicacion" id="exp-q36" style="display:none">Correcta: c. Las instrucciones compuestas requieren que el intérprete se llame a sí mismo para ejecutar sus partes. Tema 10.</div>
+</div>
+<div class="question" id="q37" data-correct="2">
+  <div class="enunciado"><strong>37.</strong> ¿Cuándo detecta un intérprete iterativo un error sintáctico en la última instrucción?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q37" value="0"> a) Antes de ejecutar la primera.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q37" value="1"> b) Al cargar el programa como árbol.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q37" value="2"> c) Cuando llega a esa instrucción, después de ejecutar las anteriores.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q37" value="3"> d) Nunca, porque no realiza análisis.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q37')">Ver explicación</button>
+  <div class="explicacion" id="exp-q37" style="display:none">Correcta: c. Analiza cada instrucción justo antes de ejecutarla. Tema 10.</div>
+</div>
+<div class="question" id="q38" data-correct="0">
+  <div class="enunciado"><strong>38.</strong> ¿Qué representación en memoria permite la ejecución más inmediata?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q38" value="0"> a) Árbol sintáctico.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q38" value="1"> b) Texto.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q38" value="2"> c) Secuencia de símbolos.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q38" value="3"> d) Las tres requieren el mismo trabajo.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q38')">Ver explicación</button>
+  <div class="explicacion" id="exp-q38" style="display:none">Correcta: a. El análisis ya se ha realizado. A cambio, la edición es difícil. Tema 10.</div>
+</div>
+<div class="question" id="q39" data-correct="3">
+  <div class="enunciado"><strong>39.</strong> ¿En qué situación es preferible un compilador?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q39" value="0"> a) Un entorno interactivo de consulta.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q39" value="1"> b) Un programa que se ejecutará una sola vez.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q39" value="2"> c) Un lenguaje de órdenes sencillo.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q39" value="3"> d) Un programa en producción cuyos bucles se ejecutan millones de veces.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q39')">Ver explicación</button>
+  <div class="explicacion" id="exp-q39" style="display:none">Correcta: d. El coste del análisis se paga una vez y el código objeto se ejecuta directamente. Tema 10.</div>
+</div>
+<h2>Tema 11: Generación de código objeto</h2>
+<div class="question" id="q40" data-correct="1">
+  <div class="enunciado"><strong>40.</strong> ¿Cuál es el coste de <code>ADD 8(R1),R0</code>?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q40" value="0"> a) 1.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q40" value="1"> b) 2.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q40" value="2"> c) 3.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q40" value="3"> d) 4.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q40')">Ver explicación</button>
+  <div class="explicacion" id="exp-q40" style="display:none">Correcta: b. Una palabra por la instrucción y otra por la constante 8. Tema 11.</div>
+</div>
+<div class="question" id="q41" data-correct="1">
+  <div class="enunciado"><strong>41.</strong> ¿Qué proposición es siempre líder?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q41" value="0"> a) La que precede a un salto.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q41" value="1"> b) La que sigue inmediatamente a un salto.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q41" value="2"> c) La que asigna un temporal.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q41" value="3"> d) La última del programa.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q41')">Ver explicación</button>
+  <div class="explicacion" id="exp-q41" style="display:none">Correcta: b. También lo son la primera del programa y los destinos de salto. Tema 11.</div>
+</div>
+<div class="question" id="q42" data-correct="3">
+  <div class="enunciado"><strong>42.</strong> En <code>a=b+c; b=a-d; c=b+c; d=a-d</code>, ¿qué simplificación es correcta?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q42" value="0"> a) Sustituir la tercera por <code>c=a</code>.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q42" value="1"> b) Sustituir la segunda por <code>b=d</code>.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q42" value="2"> c) Eliminar la primera.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q42" value="3"> d) Sustituir la cuarta por <code>d=b</code>.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q42')">Ver explicación</button>
+  <div class="explicacion" id="exp-q42" style="display:none">Correcta: d. <code>a</code> y <code>d</code> no cambian entre la segunda y la cuarta. En la tercera, <code>b</code> ya ha cambiado y <code>b+c</code> no es la misma expresión. Tema 11.</div>
+</div>
+<div class="question" id="q43" data-correct="0">
+  <div class="enunciado"><strong>43.</strong> Un nodo tiene dos hijos con etiquetas 2 y 2. ¿Cuántos registros necesita como mínimo?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q43" value="0"> a) 3.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q43" value="1"> b) 2.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q43" value="2"> c) 4.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q43" value="3"> d) 1.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q43')">Ver explicación</button>
+  <div class="explicacion" id="exp-q43" style="display:none">Correcta: a. Con etiquetas iguales se suma 1, porque hay que conservar el primer resultado mientras se calcula el segundo. Tema 11.</div>
+</div>
+<div class="question" id="q44" data-correct="2">
+  <div class="enunciado"><strong>44.</strong> En la coloración de grafos, ¿qué representa el número de colores?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q44" value="0"> a) Los registros simbólicos utilizados.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q44" value="1"> b) Los bloques básicos.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q44" value="2"> c) Los registros físicos disponibles.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q44" value="3"> d) Las variables activas.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q44')">Ver explicación</button>
+  <div class="explicacion" id="exp-q44" style="display:none">Correcta: c. Dos registros simbólicos unidos por un arco no pueden recibir el mismo color. Tema 11.</div>
+</div>
+<div class="question" id="q45" data-correct="2">
+  <div class="enunciado"><strong>45.</strong> ¿Qué indica el descriptor de direcciones?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q45" value="0"> a) Qué contiene cada registro.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q45" value="1"> b) Qué instrucción se ejecuta a continuación.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q45" value="2"> c) Dónde se encuentra el valor actual de cada nombre.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q45" value="3"> d) Qué bloque precede a otro.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q45')">Ver explicación</button>
+  <div class="explicacion" id="exp-q45" style="display:none">Correcta: c. El contenido de los registros lo describe el descriptor de registros. Tema 11.</div>
+</div>
+<div class="question" id="q46" data-correct="0">
+  <div class="enunciado"><strong>46.</strong> ¿Qué salida del generador de código permite compilar por separado y enlazar después?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q46" value="0"> a) Lenguaje máquina relocalizable.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q46" value="1"> b) Lenguaje máquina absoluto.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q46" value="2"> c) Código de tres direcciones.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q46" value="3"> d) Código P.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q46')">Ver explicación</button>
+  <div class="explicacion" id="exp-q46" style="display:none">Correcta: a. El absoluto usa posiciones fijas y se ejecuta de inmediato. Tema 11.</div>
+</div>
+<h2>Tema 12: Optimización de código</h2>
+<div class="question" id="q47" data-correct="3">
+  <div class="enunciado"><strong>47.</strong> En un lazo se ejecuta <code>j = j - 1; t = 4 * j</code>. ¿Qué transformación lo sustituye por <code>t = t - 4</code>?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q47" value="0"> a) Traslado de código.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q47" value="1"> b) Propagación de copias.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q47" value="2"> c) Eliminación de código inactivo.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q47" value="3"> d) Reducción de intensidad.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q47')">Ver explicación</button>
+  <div class="explicacion" id="exp-q47" style="display:none">Correcta: d. Un producto se reemplaza por una resta, tras inicializar <code>t = 4 * j</code> antes del lazo. Tema 12.</div>
+</div>
+<div class="question" id="q48" data-correct="1">
+  <div class="enunciado"><strong>48.</strong> ¿Qué análisis se realiza hacia atrás y con unión?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q48" value="0"> a) Expresiones disponibles.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q48" value="1"> b) Variables activas.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q48" value="2"> c) Alcance de definiciones.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q48" value="3"> d) Copias disponibles.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q48')">Ver explicación</button>
+  <div class="explicacion" id="exp-q48" style="display:none">Correcta: b. El valor de una variable interesa si se usa en algún camino posterior. Tema 12.</div>
+</div>
+<div class="question" id="q49" data-correct="1">
+  <div class="enunciado"><strong>49.</strong> ¿Por qué las expresiones disponibles se combinan con intersección?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q49" value="0"> a) Porque basta con que se calculen en un camino.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q49" value="1"> b) Porque deben haberse calculado en todos los caminos que llegan al punto.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q49" value="2"> c) Porque se recorren los sucesores.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q49" value="3"> d) Porque cada bloque tiene un solo predecesor.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q49')">Ver explicación</button>
+  <div class="explicacion" id="exp-q49" style="display:none">Correcta: b. Si faltara en algún camino, reutilizar el valor produciría un resultado incorrecto. Tema 12.</div>
+</div>
+<div class="question" id="q50" data-correct="3">
+  <div class="enunciado"><strong>50.</strong> Un arco va de N a D. ¿Cuándo es de retroceso?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q50" value="0"> a) Cuando N domina a D.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q50" value="1"> b) Cuando N y D son el mismo bloque inicial.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q50" value="2"> c) Cuando D no tiene más predecesores.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q50" value="3"> d) Cuando D domina a N.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q50')">Ver explicación</button>
+  <div class="explicacion" id="exp-q50" style="display:none">Correcta: d. D es entonces el encabezamiento de un lazo natural. Tema 12.</div>
+</div>
+
+    </div>
+
+    <script>
+      function toggleMenu() {
+        const menu = document.getElementById("extra-buttons");
+        const btn = document.getElementById("toggleMenuBtn");
+        if (menu.style.display === "none") {
+          menu.style.display = "flex";
+          btn.textContent = "Ocultar menú";
+        } else {
+          menu.style.display = "none";
+          btn.textContent = "Mostrar menú de opciones";
+        }
+      }
+
+      function toggleExplicacion(id) {
+        const exp = document.getElementById("exp-" + id);
+        if (!exp) return;
+        const btn = exp.previousElementSibling;
+        if (exp.style.display === "none") {
+          exp.style.display = "block";
+          if (btn) btn.textContent = "Ocultar explicación";
+        } else {
+          exp.style.display = "none";
+          if (btn) btn.textContent = "Ver explicación";
+        }
+      }
+
+      function toggleModo() {
+        document.body.classList.toggle("dark-mode");
+        const btn = document.getElementById("modoBtn");
+        btn.textContent = document.body.classList.contains("dark-mode") ? "Modo claro" : "Modo oscuro";
+      }
+
+      document.querySelectorAll(".question").forEach((q) => {
+        const correct = q.dataset.correct.split(",").map(Number);
+        const checkboxes = q.querySelectorAll('input[type="checkbox"]');
+        
+        checkboxes.forEach((cb) => {
+          cb.addEventListener("change", () => {
+            if (document.body.classList.contains('modo-examen')) return;
+
+            const checked = Array.from(checkboxes).map((c, i) => (c.checked ? i : null)).filter((i) => i !== null);
+            q.classList.remove("correct", "partial", "incorrect");
+
+            if (checked.length === 0) return;
+
+            const allCorrect = correct.every((i) => checked.includes(i));
+            const onlyCorrect = checked.every((i) => correct.includes(i));
+
+            if (allCorrect && onlyCorrect) {
+              q.classList.add("correct");
+            } else if (checked.some((i) => correct.includes(i)) && onlyCorrect) {
+              q.classList.add("partial");
+            } else {
+              q.classList.add("incorrect");
+            }
+          });
+        });
+      });
+
+      function shuffleQuestions() {
+        const container = document.getElementById("questions-container");
+        const questions = Array.from(container.children);
+        const realQuestions = questions.filter(el => el.classList.contains('question'));
+        
+        if(document.querySelector('h2')) {
+            alert("Atención: Al desordenar con secciones activas, las preguntas se mezclarán entre todas las secciones visualmente.");
+        }
+        
+        for (let i = questions.length - 1; i > 0; i--) {
+          const j = Math.floor(Math.random() * (i + 1));
+          container.appendChild(questions[j]);
+        }
+      }
+
+      function showCorrectAnswers() {
+        if (document.body.classList.contains('modo-examen')) return;
+        document.querySelectorAll(".question").forEach((q) => {
+          const correct = q.dataset.correct.split(",").map(Number);
+          const checkboxes = q.querySelectorAll('input[type="checkbox"]');
+          checkboxes.forEach((cb, i) => {
+            cb.checked = correct.includes(i);
+          });
+          q.classList.remove("partial", "incorrect");
+          q.classList.add("correct");
+          const exp = q.querySelector(".explicacion");
+          if (exp) {
+            exp.style.display = "block";
+            const btn = exp.previousElementSibling;
+            if (btn) btn.textContent = "Ocultar explicación";
+          }
+        });
+      }
+
+      function resetAnswers() {
+        document.querySelectorAll('.question').forEach(q => {
+          q.querySelectorAll('input').forEach(cb => cb.checked = false);
+          q.classList.remove('correct', 'partial', 'incorrect');
+        });
+        const resumen = document.getElementById('resumen-examen');
+        if(resumen) resumen.remove();
+        document.body.classList.remove('modo-examen');
+        const btnExam = document.getElementById('btn-corregir-examen');
+        if(btnExam) btnExam.remove();
+      }
+
+      let showingIncorrect = false;
+      function toggleMostrarIncorrectas() {
+        const btn = document.getElementById('toggleIncorrectasBtn');
+        const preguntas = document.querySelectorAll('.question');
+        
+        const hayCorregidas = Array.from(preguntas).some(q => q.classList.contains('incorrect') || q.classList.contains('correct'));
+        if(!hayCorregidas) {
+            alert("Responde y corrige algunas preguntas primero.");
+            return;
+        }
+
+        if (!showingIncorrect) {
+          preguntas.forEach(q => {
+            if (!q.classList.contains('incorrect') && !q.classList.contains('partial')) {
+              q.style.display = 'none';
+            }
+          });
+          btn.textContent = 'Mostrar todas';
+        } else {
+          preguntas.forEach(q => q.style.display = 'block');
+          btn.textContent = 'Mostrar fallos';
+        }
+        showingIncorrect = !showingIncorrect;
+      }
+
+      function activarModoExamen() {
+        resetAnswers();
+        document.body.classList.add('modo-examen');
+        alert("Modo Examen activo. Las respuestas no se validarán hasta finalizar.");
+        
+        if(!document.getElementById('btn-corregir-examen')){
+            const btn = document.createElement('button');
+            btn.id = 'btn-corregir-examen';
+            btn.textContent = "Finalizar y Corregir Examen";
+            btn.style.display = "block";
+            btn.style.margin = "30px auto";
+            btn.style.fontSize = "1.2em";
+            btn.onclick = finalizarExamen;
+            document.getElementById('questions-container').after(btn);
+        }
+      }
+
+      function finalizarExamen() {
+        let correctas = 0, incorrectas = 0, parciales = 0, sin_responder = 0;
+        const preguntas = document.querySelectorAll('.question');
+        
+        preguntas.forEach(q => {
+            const correct = q.dataset.correct.split(",").map(Number);
+            const checkboxes = Array.from(q.querySelectorAll('input[type="checkbox"]'));
+            const checkedIdx = checkboxes.map((cb, i) => cb.checked ? i : null).filter(i => i !== null);
+            
+            q.classList.remove("correct", "partial", "incorrect");
+            
+            if (checkedIdx.length === 0) {
+                sin_responder++;
+                return;
+            }
+
+            const allCorrect = correct.every((i) => checkedIdx.includes(i));
+            const onlyCorrect = checkedIdx.every((i) => correct.includes(i));
+
+            if (allCorrect && onlyCorrect) {
+                q.classList.add("correct");
+                correctas++;
+            } else if (checkedIdx.some((i) => correct.includes(i)) && onlyCorrect) {
+                q.classList.add("partial");
+                parciales++;
+            } else {
+                q.classList.add("incorrect");
+                incorrectas++;
+            }
+        });
+
+        const total = preguntas.length;
+        const nota = total > 0 ? ((correctas + (parciales * 0.5)) / total) * 10 : 0;
+        
+        const resumenHTML = `
+            <div id="resumen-examen" class="info-box" style="margin-top:20px; border-color: var(--primary-color);">
+                <h3>Resultados del examen</h3>
+                <p><strong>Nota: ${nota.toFixed(2)} / 10</strong></p>
+                <ul>
+                    <li>Correctas: ${correctas}</li>
+                    <li>Parciales: ${parciales}</li>
+                    <li>Incorrectas: ${incorrectas}</li>
+                    <li>Sin responder: ${sin_responder}</li>
+                </ul>
+            </div>
+        `;
+        
+        const oldResumen = document.getElementById('resumen-examen');
+        if(oldResumen) oldResumen.remove();
+        
+        document.getElementById('questions-container').insertAdjacentHTML('beforebegin', resumenHTML);
+        document.body.classList.remove('modo-examen');
+        document.getElementById('btn-corregir-examen').remove();
+        window.scrollTo(0,0);
+      }
+    </script>
+  <!-- md2html: modo repaso de errores (se inyecta en todas las plantillas) -->
+<style>
+  #repaso-barra { display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin:15px 0; }
+  #repaso-barra .repaso-info { font-size:14px; opacity:.85; }
+  .btn-marcar { background:transparent !important; color:inherit !important; border:1px solid #c0392b !important;
+    padding:4px 10px !important; font-size:13px !important; margin:10px 0 0 8px !important; border-radius:5px; cursor:pointer; }
+  .question.marcada { box-shadow: inset 4px 0 0 #c0392b; }
+  .question.marcada .btn-marcar { background:#c0392b !important; color:#fff !important; }
+  .repaso-fallos { font-size:12px; color:#c0392b; margin-left:6px; }
+  @media print { #repaso-barra, .btn-marcar { display:none !important; } }
+</style>
+<script>
+(function () {
+  // Errores guardados por test (clave = título) y por pregunta (clave = texto del enunciado),
+  // así sobreviven a regenerar el HTML o a desordenar las preguntas.
+  const CLAVE = "md2html-errores::" + document.title;
+  const ACIERTOS_PARA_SALIR = 2;   // aciertos seguidos para quitar una pregunta de errores
+  const cargar = () => { try { return JSON.parse(localStorage.getItem(CLAVE)) || {}; } catch (e) { return {}; } };
+  const guardar = (d) => { try { localStorage.setItem(CLAVE, JSON.stringify(d)); } catch (e) {} };
+  const idDe = (q) => {
+    const t = (q.querySelector(".enunciado") || q).textContent.replace(/^\s*\d+\.\s*/, "").replace(/\s+/g, " ").trim();
+    let h = 0; for (let i = 0; i < t.length; i++) h = (h * 31 + t.charCodeAt(i)) | 0;
+    return "p" + (h >>> 0).toString(36);
+  };
+  let datos = cargar();
+  let soloErrores = false;
+  const preguntas = () => Array.from(document.querySelectorAll(".question"));
+
+  function pintar() {
+    let n = 0;
+    preguntas().forEach((q) => {
+      const e = datos[idDe(q)];
+      const marcada = !!(e && e.marcada);
+      if (marcada) n++;
+      q.classList.toggle("marcada", marcada);
+      const b = q.querySelector(".btn-marcar");
+      if (b) b.textContent = marcada ? "Quitar de errores" : "Marcar como error";
+      const s = q.querySelector(".repaso-fallos");
+      if (s) s.textContent = e && e.fallos ? `fallada ${e.fallos} ${e.fallos === 1 ? "vez" : "veces"}` : "";
+      if (soloErrores) q.style.display = marcada ? "" : "none";
+    });
+    const info = document.getElementById("repaso-n");
+    if (info) info.textContent = n;
+    const bt = document.getElementById("repaso-toggle");
+    if (bt) bt.textContent = soloErrores ? "Ver todas las preguntas" : `Test solo de errores (${n})`;
+    if (soloErrores && n === 0) { soloErrores = false; pintar(); }
+  }
+
+  function registrar(q, resultado) {
+    const id = idDe(q);
+    const e = datos[id] || { fallos: 0, racha: 0, marcada: false };
+    // "partial" (solo parte de las correctas, sin ninguna mala) no cuenta ni como fallo
+    // ni como acierto: en preguntas de varias respuestas pasa mientras vas marcando.
+    if (resultado === "partial") return;
+    if (resultado === "incorrect") {
+      e.fallos++; e.racha = 0; e.marcada = true;
+    } else if (resultado === "correct" && e.marcada) {
+      e.racha++;
+      if (e.racha >= ACIERTOS_PARA_SALIR) e.marcada = false;
+    }
+    datos[id] = e; guardar(datos); pintar();
+  }
+
+  // Lee el resultado que pone la propia plantilla (clases correct/partial/incorrect)
+  // en cuanto cambia, tanto al responder como al corregir el modo examen.
+  function vigilar(q) {
+    let previo = null;
+    new MutationObserver(() => {
+      const r = ["correct", "partial", "incorrect"].find((c) => q.classList.contains(c)) || null;
+      const viendoSoluciones = window.__md2htmlSoluciones;
+      if (r && r !== previo && !viendoSoluciones) registrar(q, r);
+      previo = r;
+    }).observe(q, { attributes: true, attributeFilter: ["class"] });
+  }
+
+  function iniciar() {
+    // "Ver soluciones" marca todo como correcto: eso no debe contar como acierto.
+    if (typeof window.showCorrectAnswers === "function") {
+      const orig = window.showCorrectAnswers;
+      window.showCorrectAnswers = function () {
+        window.__md2htmlSoluciones = true;
+        try { orig.apply(this, arguments); } finally { setTimeout(() => { window.__md2htmlSoluciones = false; }, 0); }
+      };
+    }
+    preguntas().forEach((q) => {
+      const b = document.createElement("button");
+      b.type = "button"; b.className = "btn-marcar";
+      b.addEventListener("click", () => {
+        const id = idDe(q);
+        const e = datos[id] || { fallos: 0, racha: 0, marcada: false };
+        e.marcada = !e.marcada; e.racha = 0; datos[id] = e; guardar(datos); pintar();
+      });
+      const s = document.createElement("span"); s.className = "repaso-fallos";
+      const ol = q.querySelector("ol");
+      if (ol) ol.after(b, s); else q.append(b, s);
+      vigilar(q);
+    });
+
+    const barra = document.createElement("div");
+    barra.id = "repaso-barra";
+    barra.innerHTML =
+      '<button type="button" id="repaso-toggle"></button>' +
+      '<button type="button" id="repaso-desordenar">Desordenar errores</button>' +
+      '<button type="button" id="repaso-limpiar">Borrar mis errores</button>' +
+      '<span class="repaso-info">Errores guardados: <b id="repaso-n">0</b>. Las falladas se guardan solas; ' +
+      'salen de la lista tras ' + ACIERTOS_PARA_SALIR + ' aciertos seguidos. También puedes marcar a mano las que aciertes de chiripa.</span>';
+    const cont = document.getElementById("questions-container");
+    if (cont) cont.before(barra); else document.body.prepend(barra);
+
+    document.getElementById("repaso-toggle").onclick = () => {
+      soloErrores = !soloErrores;
+      if (!soloErrores) preguntas().forEach((q) => (q.style.display = ""));
+      else preguntas().forEach((q) => {
+        q.classList.remove("correct", "partial", "incorrect");
+        q.querySelectorAll("input").forEach((c) => (c.checked = false));
+      });
+      pintar(); window.scrollTo(0, barra.offsetTop - 10);
+    };
+    document.getElementById("repaso-desordenar").onclick = () => {
+      if (!cont) return;
+      const qs = preguntas().filter((q) => q.parentElement === cont && q.style.display !== "none");
+      for (let i = qs.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [qs[i], qs[j]] = [qs[j], qs[i]]; }
+      qs.forEach((q) => cont.appendChild(q));
+    };
+    const limpiar = document.getElementById("repaso-limpiar");
+    limpiar.onclick = () => {
+      if (limpiar.dataset.confirmar !== "1") {
+        limpiar.dataset.confirmar = "1"; limpiar.textContent = "Pulsa otra vez para borrar";
+        setTimeout(() => { limpiar.dataset.confirmar = ""; limpiar.textContent = "Borrar mis errores"; }, 3000);
+        return;
+      }
+      datos = {}; guardar(datos); soloErrores = false;
+      preguntas().forEach((q) => (q.style.display = ""));
+      limpiar.dataset.confirmar = ""; limpiar.textContent = "Borrar mis errores"; pintar();
+    };
+    pintar();
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", iniciar); else iniciar();
+})();
+</script>
+</body>
+</html>

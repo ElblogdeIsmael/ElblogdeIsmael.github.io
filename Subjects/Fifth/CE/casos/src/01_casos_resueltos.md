@@ -1,6 +1,6 @@
 # Casos prácticos resueltos paso a paso
 
-> **Nota de fuentes:** Los casos marcados **[caso de clase]** provienen de los dossieres de trabajo presencial UGR (Prueba 1 y Prueba 2). Los marcados **[caso de examen de otros cursos]** proceden del repositorio Wuolah de exámenes resueltos de cursos anteriores. Todos los cálculos han sido re-verificados.
+> **Nota de fuentes:** Los casos marcados **[caso de clase]** provienen de los dossieres de trabajo presencial UGR (Prueba 1 y Prueba 2). Los marcados **[caso de examen de otros cursos]** proceden de exámenes resueltos de cursos anteriores. Todos los cálculos han sido re-verificados.
 
 ---
 

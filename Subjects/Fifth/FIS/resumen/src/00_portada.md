@@ -5,6 +5,7 @@ type: ade
 about: "Síntesis T1–T9 y Hoja de Ruta del Código (Convocatoria Ordinaria)"
 header-includes:
   - \raggedbottom
+  - \AtBeginDocument{\decimalpoint}
   - \AtBeginDocument{\setlength{\headheight}{30pt}}
 ---
 

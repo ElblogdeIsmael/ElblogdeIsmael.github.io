@@ -1,0 +1,1260 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Derecho Fiscal · Test de la convocatoria ordinaria (IRPF 2026)</title>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/github-dark.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+    <script>hljs.highlightAll();</script>
+    
+    <script>
+      window.MathJax = {
+        tex: {
+          inlineMath: [['$', '$'], ['\\(', '\\)']],
+          displayMath: [['$$', '$$'], ['\\[', '\\]']],
+          processEscapes: true
+        },
+        options: {
+          ignoreHtmlClass: 'tex2jax_ignore',
+          processHtmlClass: 'tex2jax_process'
+        }
+      };
+    </script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+    <style>
+      :root {
+        --bg-color: #f0f2f5;
+        --text-color: #333;
+        --card-bg: #fff;
+        --border-color: #ddd;
+        --primary-color: #007bff;
+        --hover-color: #0056b3;
+      }
+
+      body {
+        font-family: "Segoe UI", "Palatino Linotype", serif;
+        background-color: var(--bg-color);
+        color: var(--text-color);
+        line-height: 1.6;
+        padding: 20px;
+        font-size: 18px;
+        max-width: 900px;
+        margin: 0 auto;
+      }
+
+      h1 {
+        text-align: center;
+        color: var(--primary-color);
+        margin-bottom: 10px;
+      }
+      
+      h2 {
+        color: var(--primary-color);
+        margin-top: 40px;
+        border-bottom: 2px solid var(--primary-color);
+        padding-bottom: 10px;
+      }
+
+      .author {
+        text-align: center;
+        margin-bottom: 20px;
+        font-size: 16px;
+        font-style: italic;
+        color: #666;
+      }
+      
+      .question {
+        background: var(--card-bg);
+        border: 1px solid var(--border-color);
+        border-radius: 8px;
+        padding: 20px;
+        margin-bottom: 25px;
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+        transition: transform 0.2s, box-shadow 0.2s;
+        overflow-wrap: break-word; 
+      }
+      .question:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+      }
+
+      .correct { border-color: #28a745; background-color: #d4edda; }
+      .partial { border-color: #ffc107; background-color: #fff3cd; }
+      .incorrect { border-color: #dc3545; background-color: #f8d7da; }
+
+      .enunciado { margin-bottom: 15px; }
+      .enunciado-bloque { display: flex; gap: 10px; margin-bottom: 15px; }
+      .enunciado-bloque .num { font-weight: bold; min-width: 25px; }
+      
+      ol { padding-left: 0; list-style: none; }
+      li { margin-bottom: 10px; position: relative; }
+      
+      .opcion-linea, .opcion-bloque {
+        display: block;      
+        padding-left: 35px;  
+        position: relative;
+        cursor: pointer;
+        min-height: 24px;   
+      }
+
+      .opcion-linea input[type="checkbox"], 
+      .opcion-bloque input[type="checkbox"] {
+        position: absolute;
+        left: 0;
+        top: 2px;
+        transform: scale(1.3);
+        margin: 0;
+        cursor: pointer;
+      }
+
+      .opcion-linea label, .opcion-linea span, .opcion-bloque div {
+        display: inline; 
+      }
+
+      mjx-container { font-size: 110% !important; }
+      
+      img { max-width: 100%; height: auto; border-radius: 4px; }
+      table { border-collapse: collapse; width: 100%; margin: 10px 0; overflow-x: auto; display: block; }
+      th, td { border: 1px solid #ccc; padding: 8px; text-align: left; }
+      th { background-color: #f8f9fa; }
+
+      .btn-explicacion {
+        background-color: transparent;
+        color: var(--primary-color);
+        border: 1px solid var(--primary-color);
+        padding: 6px 12px;
+        margin: 10px 0 0 0;
+        border-radius: 5px;
+        cursor: pointer;
+        font-size: 14px;
+      }
+      .btn-explicacion:hover {
+        background-color: var(--primary-color);
+        color: #fff;
+      }
+      .explicacion {
+        margin-top: 12px;
+        padding: 12px 16px;
+        border-left: 4px solid var(--primary-color);
+        background-color: rgba(0, 123, 255, 0.07);
+        border-radius: 4px;
+        font-size: 0.96em;
+      }
+      .dark-mode .btn-explicacion {
+        color: #93c5fd;
+        border-color: #93c5fd;
+      }
+      .dark-mode .btn-explicacion:hover {
+        background-color: #93c5fd;
+        color: #121212;
+      }
+      .dark-mode .explicacion {
+        background-color: rgba(147, 197, 253, 0.1);
+        border-left-color: #93c5fd;
+      }
+
+      .info-box {
+        background: var(--card-bg);
+        border: 1px solid var(--border-color);
+        border-radius: 8px;
+        padding: 20px;
+        margin-bottom: 20px;
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+      }
+      button {
+        background-color: var(--primary-color);
+        color: white;
+        border: none;
+        padding: 10px 15px;
+        margin: 5px;
+        border-radius: 5px;
+        cursor: pointer;
+        font-size: 14px;
+        transition: background 0.3s;
+      }
+      button:hover { background-color: var(--hover-color); }
+      .extra-buttons-grid {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        margin-top: 15px;
+      }
+      
+      .instrucciones-extra ul {
+        padding-left: 20px;
+        margin-top: 10px;
+        font-size: 0.95em;
+        color: #555;
+      }
+      .instrucciones-extra li {
+        margin-bottom: 5px;
+      }
+
+      body.dark-mode {
+        --bg-color: #121212;
+        --text-color: #e0e0e0;
+        --card-bg: #1e1e1e;
+        --border-color: #444;
+        --primary-color: #374151;
+        --hover-color: #4b5563;
+      }
+      .dark-mode .author { color: #aaa; }
+      .dark-mode th { background-color: #333; }
+      .dark-mode .correct { background-color: #064e3b !important; border-color: #059669; }
+      .dark-mode .partial { background-color: #451a03 !important; border-color: #d97706; }
+      .dark-mode .incorrect { background-color: #450a0a !important; border-color: #dc2626; }
+      .dark-mode .instrucciones-extra ul { color: #bbb; }
+
+      @media print {
+        body { background: white; color: black; max-width: 100%; padding: 0; }
+        .question { page-break-inside: avoid; border: none; box-shadow: none; padding: 0; margin-bottom: 20px; }
+        .info-box, button, #extra-buttons { display: none !important; }
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Derecho Fiscal · Test de la convocatoria ordinaria (IRPF 2026)</h1>
+    <div class="author">Autor: Ismael Sallami Moreno | Doble Grado en Ingeniería Informática y ADE (UGR) · Derecho Fiscal</div>
+
+    <div class="info-box">
+      <p>60 preguntas sobre conceptos generales y liquidación del IRPF en Andalucía. Cada respuesta incluye el cálculo o el artículo que la justifica.</p>
+      
+      <div class="instrucciones-extra">
+        
+      </div>
+      
+      <button id="toggleMenuBtn" onclick="toggleMenu()">Mostrar menú de opciones</button>
+      
+      <div id="extra-buttons" class="extra-buttons-grid" style="display: none">
+        <button onclick="shuffleQuestions()">Desordenar preguntas</button>
+        <button onclick="showCorrectAnswers()">Ver soluciones</button>
+        <button onclick="resetAnswers()">Reiniciar</button>
+        <button onclick="toggleModo()" id="modoBtn">Modo oscuro</button>
+        <button onclick="toggleMostrarIncorrectas()" id="toggleIncorrectasBtn">Mostrar fallos</button>
+        <button onclick="activarModoExamen()">Modo examen</button>
+        <button onclick="window.print()">Imprimir / PDF</button>
+      </div>
+    </div>
+
+    <div id="questions-container">
+      <h2>Conceptos generales</h2>
+<div class="question" id="q1" data-correct="1">
+  <div class="enunciado"><strong>1.</strong> Un ayuntamiento exige una cantidad por recoger la basura doméstica, servicio de recepción obligatoria. ¿Qué ingreso es?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q1" value="0"> a) Un precio público.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q1" value="1"> b) Una tasa.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q1" value="2"> c) Un impuesto.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q1" value="3"> d) Una contribución especial.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q1')">Ver explicación</button>
+  <div class="explicacion" id="exp-q1" style="display:none">Correcta: b. El servicio no es de solicitud voluntaria (artículo 2.2.a LGT).</div>
+</div>
+<div class="question" id="q2" data-correct="3">
+  <div class="enunciado"><strong>2.</strong> Una orden ministerial amplía el plazo de presentación de una declaración. ¿Vulnera la reserva de ley?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q2" value="0"> a) Sí, porque todo lo tributario exige ley.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q2" value="1"> b) Sí, salvo que sea urgente.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q2" value="2"> c) No, porque la orden tiene rango de ley.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q2" value="3"> d) No, porque el plazo no es un elemento esencial.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q2')">Ver explicación</button>
+  <div class="explicacion" id="exp-q2" style="display:none">Correcta: d. La reserva alcanza a los elementos esenciales (artículo 8 LGT).</div>
+</div>
+<div class="question" id="q3" data-correct="0">
+  <div class="enunciado"><strong>3.</strong> ¿Qué diferencia una renta exenta de una no sujeta?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q3" value="0"> a) En la exenta se realiza el hecho imponible.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q3" value="1"> b) En la no sujeta se realiza el hecho imponible.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q3" value="2"> c) Ninguna, son equivalentes.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q3" value="3"> d) La exenta siempre se declara.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q3')">Ver explicación</button>
+  <div class="explicacion" id="exp-q3" style="display:none">Correcta: a. En la no sujeción no llega a realizarse el hecho imponible (artículos 20 y 22 LGT).</div>
+</div>
+<div class="question" id="q4" data-correct="2">
+  <div class="enunciado"><strong>4.</strong> ¿Qué puede modificar una comunidad autónoma en el IRPF?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q4" value="0"> a) La reducción por trabajo.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q4" value="1"> b) El período impositivo.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q4" value="2"> c) La escala autonómica.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q4" value="3"> d) La escala del ahorro estatal.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q4')">Ver explicación</button>
+  <div class="explicacion" id="exp-q4" style="display:none">Correcta: c. La Ley 22/2009 le permite regular escala, mínimos y deducciones autonómicas.</div>
+</div>
+<div class="question" id="q5" data-correct="2">
+  <div class="enunciado"><strong>5.</strong> Un ayuntamiento quiere crear un impuesto no previsto en la ley. ¿Puede?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q5" value="0"> a) Sí, por ordenanza.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q5" value="1"> b) Sí, con autorización del pleno.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q5" value="2"> c) No, porque carece de potestad legislativa.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q5" value="3"> d) Solo si es indirecto.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q5')">Ver explicación</button>
+  <div class="explicacion" id="exp-q5" style="display:none">Correcta: c. Las entidades locales establecen tributos de acuerdo con las leyes (artículo 133.2 CE).</div>
+</div>
+<div class="question" id="q6" data-correct="0">
+  <div class="enunciado"><strong>6.</strong> ¿A quién se exige la progresividad según el artículo 31 CE?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q6" value="0"> a) Al sistema tributario en su conjunto.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q6" value="1"> b) A cada impuesto.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q6" value="2"> c) Solo al IRPF.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q6" value="3"> d) A los tributos locales.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q6')">Ver explicación</button>
+  <div class="explicacion" id="exp-q6" style="display:none">Correcta: a. Un impuesto proporcional es compatible con el principio.</div>
+</div>
+<h2>Contribuyente e individualización</h2>
+<div class="question" id="q7" data-correct="3">
+  <div class="enunciado"><strong>7.</strong> Un trabajador pasa 200 días en Portugal, donde acredita su residencia fiscal, y no tiene familia ni bienes en España. ¿Es contribuyente del IRPF?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q7" value="0"> a) Sí, por ser español.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q7" value="1"> b) Sí, por la mitad del año.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q7" value="2"> c) Sí, si cobra en España.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q7" value="3"> d) No, porque no cumple ningún criterio del artículo 9.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q7')">Ver explicación</button>
+  <div class="explicacion" id="exp-q7" style="display:none">Correcta: d. No supera 183 días en España ni tiene en ella su núcleo de intereses.</div>
+</div>
+<div class="question" id="q8" data-correct="1">
+  <div class="enunciado"><strong>8.</strong> Una pareja en gananciales tiene un local privativo de la esposa, alquilado con un neto de 8.000 €. ¿Quién lo declara?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q8" value="0"> a) Cada uno, 4.000 €.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q8" value="1"> b) La esposa, 8.000 €.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q8" value="2"> c) El marido, 8.000 €.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q8" value="3"> d) Ambos, 8.000 € cada uno.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q8')">Ver explicación</button>
+  <div class="explicacion" id="exp-q8" style="display:none">Correcta: b. El rendimiento se atribuye al titular del bien (artículo 11.3).</div>
+</div>
+<div class="question" id="q9" data-correct="1">
+  <div class="enunciado"><strong>9.</strong> La nómina de diciembre de 2026 es exigible el 31 de diciembre y se cobra el 5 de enero de 2027. ¿A qué año se imputa?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q9" value="0"> a) 2027.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q9" value="1"> b) 2026.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q9" value="2"> c) A partes iguales.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q9" value="3"> d) Al que elija el trabajador.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q9')">Ver explicación</button>
+  <div class="explicacion" id="exp-q9" style="display:none">Correcta: b. El trabajo se imputa al período en que es exigible (artículo 14.1.a).</div>
+</div>
+<div class="question" id="q10" data-correct="3">
+  <div class="enunciado"><strong>10.</strong> Se percibe una indemnización por despido obligatoria de 190.000 €. ¿Qué parte está exenta?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q10" value="0"> a) 190.000 €.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q10" value="1"> b) 95.000 €.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q10" value="2"> c) 0 €.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q10" value="3"> d) 180.000 €.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q10')">Ver explicación</button>
+  <div class="explicacion" id="exp-q10" style="display:none">Correcta: d. Es el límite del artículo 7.e.</div>
+</div>
+<div class="question" id="q11" data-correct="0">
+  <div class="enunciado"><strong>11.</strong> Un contribuyente fallece el 30 de junio. ¿Cuándo se devenga su IRPF?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q11" value="0"> a) El 30 de junio.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q11" value="1"> b) El 31 de diciembre.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q11" value="2"> c) Al aceptar la herencia.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q11" value="3"> d) El 1 de enero.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q11')">Ver explicación</button>
+  <div class="explicacion" id="exp-q11" style="display:none">Correcta: a. El período termina con el fallecimiento (artículo 13).</div>
+</div>
+<div class="question" id="q12" data-correct="2">
+  <div class="enunciado"><strong>12.</strong> Una hija recibe 20.000 € donados por su padre. ¿Cómo tributa en su IRPF?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q12" value="0"> a) Es ganancia de la base general.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q12" value="1"> b) Es ganancia del ahorro.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q12" value="2"> c) No está sujeta.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q12" value="3"> d) Está exenta hasta 10.000 €.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q12')">Ver explicación</button>
+  <div class="explicacion" id="exp-q12" style="display:none">Correcta: c. La operación está sujeta al Impuesto sobre Sucesiones y Donaciones (artículo 6.4).</div>
+</div>
+<h2>Trabajo</h2>
+<div class="question" id="q13" data-correct="2">
+  <div class="enunciado"><strong>13.</strong> Rendimiento del trabajo de 17.000 € después de la Seguridad Social y sin otras rentas. ¿Reducción del artículo 20?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q13" value="0"> a) 7.302 €.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q13" value="1"> b) 2.364,34 €.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q13" value="2"> c) 3.543 €.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q13" value="3"> d) 5.052 €.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q13')">Ver explicación</button>
+  <div class="explicacion" id="exp-q13" style="display:none">Correcta: c. $7.302 - 1{,}75 \times 2.148 = 3.543$ €.</div>
+</div>
+<div class="question" id="q14" data-correct="0">
+  <div class="enunciado"><strong>14.</strong> Rendimiento del trabajo de 19.000 €, antes de otros gastos y sin otras rentas. ¿Reducción?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q14" value="0"> a) 852,15 €.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q14" value="1"> b) 0 €.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q14" value="2"> c) 2.364,34 €.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q14" value="3"> d) 1.512,19 €.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q14')">Ver explicación</button>
+  <div class="explicacion" id="exp-q14" style="display:none">Correcta: a. $2.364{,}34 - 1{,}14 \times 1.326{,}48 = 852{,}15$ €.</div>
+</div>
+<div class="question" id="q15" data-correct="3">
+  <div class="enunciado"><strong>15.</strong> Un coche de empresa costó 24.000 € y se usa al 50 % para fines particulares. ¿Valoración anual, sin ingreso a cuenta?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q15" value="0"> a) 4.800 €.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q15" value="1"> b) 12.000 €.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q15" value="2"> c) 1.680 €.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q15" value="3"> d) 2.400 €.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q15')">Ver explicación</button>
+  <div class="explicacion" id="exp-q15" style="display:none">Correcta: d. $24.000 \times 20\% \times 50\%$ (artículo 43.1.1.º.b).</div>
+</div>
+<div class="question" id="q16" data-correct="1">
+  <div class="enunciado"><strong>16.</strong> La empresa paga 0,30 € por km en un viaje de 1.000 km con coche propio. ¿Cuánto tributa?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q16" value="0"> a) 300 €.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q16" value="1"> b) 40 €.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q16" value="2"> c) 260 €.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q16" value="3"> d) 0 €.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q16')">Ver explicación</button>
+  <div class="explicacion" id="exp-q16" style="display:none">Correcta: b. Se exceptúan 0,26 € por km (artículo 9 RIRPF).</div>
+</div>
+<div class="question" id="q17" data-correct="1">
+  <div class="enunciado"><strong>17.</strong> Un vale de comida de 13 € diarios durante 200 días hábiles. ¿Cuánto tributa?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q17" value="0"> a) 2.600 €.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q17" value="1"> b) 400 €.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q17" value="2"> c) 0 €.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q17" value="3"> d) 2.200 €.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q17')">Ver explicación</button>
+  <div class="explicacion" id="exp-q17" style="display:none">Correcta: b. El exceso sobre 11 € es retribución en especie: $2 \times 200$.</div>
+</div>
+<div class="question" id="q18" data-correct="3">
+  <div class="enunciado"><strong>18.</strong> ¿Cómo tributa la prestación de un plan de pensiones individual?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q18" value="0"> a) Como capital mobiliario.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q18" value="1"> b) Como ganancia patrimonial.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q18" value="2"> c) Está exenta.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q18" value="3"> d) Como rendimiento del trabajo.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q18')">Ver explicación</button>
+  <div class="explicacion" id="exp-q18" style="display:none">Correcta: d. Lo establece el artículo 17.2.a.</div>
+</div>
+<div class="question" id="q19" data-correct="0">
+  <div class="enunciado"><strong>19.</strong> Un incentivo de 400.000 € generado en cuatro años cumple los requisitos del artículo 18. ¿Cuánto se integra?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q19" value="0"> a) 310.000 €.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q19" value="1"> b) 280.000 €.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q19" value="2"> c) 400.000 €.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q19" value="3"> d) 300.000 €.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q19')">Ver explicación</button>
+  <div class="explicacion" id="exp-q19" style="display:none">Correcta: a. La reducción se calcula sobre 300.000 €: $400.000 - 90.000$.</div>
+</div>
+<div class="question" id="q20" data-correct="2">
+  <div class="enunciado"><strong>20.</strong> Un trabajador con discapacidad del 40 % obtiene salario en activo. ¿Cuánto suma la letra f) del artículo 19.2?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q20" value="0"> a) 2.000 €.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q20" value="1"> b) 3.500 €.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q20" value="2"> c) 5.500 €.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q20" value="3"> d) 9.750 €.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q20')">Ver explicación</button>
+  <div class="explicacion" id="exp-q20" style="display:none">Correcta: c. $2.000 + 3.500$.</div>
+</div>
+<h2>Capital inmobiliario e imputaciones</h2>
+<div class="question" id="q21" data-correct="2">
+  <div class="enunciado"><strong>21.</strong> Un local alquilado por 12.000 € tiene un rendimiento neto de 7.000 €. ¿Cuánto se integra?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q21" value="0"> a) 3.500 €.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q21" value="1"> b) 2.800 €.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q21" value="2"> c) 7.000 €.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q21" value="3"> d) 12.000 €.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q21')">Ver explicación</button>
+  <div class="explicacion" id="exp-q21" style="display:none">Correcta: c. La reducción del artículo 23.2 se limita al alquiler de vivienda.</div>
+</div>
+<div class="question" id="q22" data-correct="0">
+  <div class="enunciado"><strong>22.</strong> Coste de 200.000 €, con un 30 % de suelo; construcción catastral de 60.000 €. ¿Amortización anual?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q22" value="0"> a) 4.200 €.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q22" value="1"> b) 6.000 €.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q22" value="2"> c) 1.800 €.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q22" value="3"> d) 2.000 €.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q22')">Ver explicación</button>
+  <div class="explicacion" id="exp-q22" style="display:none">Correcta: a. $200.000 \times 70\% \times 3\%$, mayor que la calculada sobre el valor catastral.</div>
+</div>
+<div class="question" id="q23" data-correct="3">
+  <div class="enunciado"><strong>23.</strong> Ingresos de 5.000 €, intereses de 4.000 € y reparaciones de 2.500 €. ¿Qué exceso queda para los cuatro años siguientes?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q23" value="0"> a) 0 €.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q23" value="1"> b) 6.500 €.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q23" value="2"> c) 2.500 €.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q23" value="3"> d) 1.500 €.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q23')">Ver explicación</button>
+  <div class="explicacion" id="exp-q23" style="display:none">Correcta: d. La suma de 6.500 € se limita a los ingresos íntegros (artículo 23.1.a.1.º).</div>
+</div>
+<div class="question" id="q24" data-correct="1">
+  <div class="enunciado"><strong>24.</strong> Rendimiento neto negativo de 1.000 € en una vivienda alquilada. ¿Cuánto se integra?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q24" value="0"> a) $-500$ €.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q24" value="1"> b) $-1.000$ €.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q24" value="2"> c) 0 €.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q24" value="3"> d) $-400$ €.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q24')">Ver explicación</button>
+  <div class="explicacion" id="exp-q24" style="display:none">Correcta: b. La reducción solo se aplica al rendimiento positivo.</div>
+</div>
+<div class="question" id="q25" data-correct="1">
+  <div class="enunciado"><strong>25.</strong> Un solar sin edificar, de valor catastral 50.000 €, está sin uso. ¿Qué se imputa?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q25" value="0"> a) 1.000 €.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q25" value="1"> b) 0 €.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q25" value="2"> c) 550 €.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q25" value="3"> d) 500 €.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q25')">Ver explicación</button>
+  <div class="explicacion" id="exp-q25" style="display:none">Correcta: b. El artículo 85 excluye el suelo no edificado.</div>
+</div>
+<div class="question" id="q26" data-correct="3">
+  <div class="enunciado"><strong>26.</strong> Un chalé vacío de 120.000 € de valor catastral, revisado en 2021, pertenece por mitad a dos cónyuges. ¿Qué imputa cada uno?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q26" value="0"> a) 1.320 €.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q26" value="1"> b) 1.200 €.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q26" value="2"> c) 2.400 €.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q26" value="3"> d) 660 €.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q26')">Ver explicación</button>
+  <div class="explicacion" id="exp-q26" style="display:none">Correcta: d. $120.000 \times 1{,}1\% \times 50\%$.</div>
+</div>
+<div class="question" id="q27" data-correct="0">
+  <div class="enunciado"><strong>27.</strong> Se alquilan cuatro pisos y se contrata a una persona a jornada completa para gestionarlos. ¿Qué rendimiento producen?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q27" value="0"> a) De actividad económica.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q27" value="1"> b) Del capital inmobiliario.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q27" value="2"> c) Del capital mobiliario.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q27" value="3"> d) Ganancia patrimonial.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q27')">Ver explicación</button>
+  <div class="explicacion" id="exp-q27" style="display:none">Correcta: a. Se cumple el requisito del artículo 27.2.</div>
+</div>
+<h2>Capital mobiliario</h2>
+<div class="question" id="q28" data-correct="2">
+  <div class="enunciado"><strong>28.</strong> Se cobran 1.620 € netos de dividendos. ¿Qué importe íntegro se declara?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q28" value="0"> a) 1.620 €.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q28" value="1"> b) 1.927,80 €.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q28" value="2"> c) 2.000 €.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q28" value="3"> d) 1.360,80 €.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q28')">Ver explicación</button>
+  <div class="explicacion" id="exp-q28" style="display:none">Correcta: c. $1.620 / 0{,}81$.</div>
+</div>
+<div class="question" id="q29" data-correct="2">
+  <div class="enunciado"><strong>29.</strong> Una letra del Tesoro comprada por 9.700 € se amortiza por 10.000 €. ¿Qué es correcto?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q29" value="0"> a) Hay 300 € de ganancia patrimonial.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q29" value="1"> b) No tributa.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q29" value="2"> c) Hay 300 € de rendimiento y no soporta retención.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q29" value="3"> d) Hay 300 € de rendimiento con retención de 57 €.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q29')">Ver explicación</button>
+  <div class="explicacion" id="exp-q29" style="display:none">Correcta: c. Es rendimiento del artículo 25.2 y el artículo 99.3 excluye la retención.</div>
+</div>
+<div class="question" id="q30" data-correct="0">
+  <div class="enunciado"><strong>30.</strong> ¿Qué gasto es deducible frente a unos dividendos?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q30" value="0"> a) La comisión de administración y depósito.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q30" value="1"> b) Los intereses del préstamo de compra.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q30" value="2"> c) La gestión individualizada de la cartera.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q30" value="3"> d) La asesoría fiscal.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q30')">Ver explicación</button>
+  <div class="explicacion" id="exp-q30" style="display:none">Correcta: a. Artículo 26.1.a.</div>
+</div>
+<div class="question" id="q31" data-correct="3">
+  <div class="enunciado"><strong>31.</strong> Una persona de 78 años cobra 10.000 € anuales de una renta vitalicia inmediata constituida a los 75. ¿Qué rendimiento declara?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q31" value="0"> a) 2.000 €.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q31" value="1"> b) 10.000 €.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q31" value="2"> c) 2.400 €.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q31" value="3"> d) 800 €.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q31')">Ver explicación</button>
+  <div class="explicacion" id="exp-q31" style="display:none">Correcta: d. El porcentaje se fija por la edad al constituirla: 8 %.</div>
+</div>
+<div class="question" id="q32" data-correct="1">
+  <div class="enunciado"><strong>32.</strong> ¿En qué base se integra el subarriendo que cobra el inquilino?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q32" value="0"> a) Ahorro, como capital mobiliario.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q32" value="1"> b) General, como capital mobiliario.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q32" value="2"> c) General, como capital inmobiliario.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q32" value="3"> d) Ahorro, como ganancia.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q32')">Ver explicación</button>
+  <div class="explicacion" id="exp-q32" style="display:none">Correcta: b. Artículo 25.4 y artículo 45.</div>
+</div>
+<div class="question" id="q33" data-correct="1">
+  <div class="enunciado"><strong>33.</strong> Se reciben acciones totalmente liberadas. ¿Cómo tributan al recibirlas?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q33" value="0"> a) Como dividendo.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q33" value="1"> b) No tributan.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q33" value="2"> c) Como ganancia.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q33" value="3"> d) Como renta en especie.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q33')">Ver explicación</button>
+  <div class="explicacion" id="exp-q33" style="display:none">Correcta: b. El coste se reparte entre las antiguas y las nuevas.</div>
+</div>
+<h2>Actividades económicas</h2>
+<div class="question" id="q34" data-correct="3">
+  <div class="enunciado"><strong>34.</strong> Resultado previo de 30.000 € en estimación directa simplificada. ¿Rendimiento neto?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q34" value="0"> a) 28.000 €.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q34" value="1"> b) 30.000 €.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q34" value="2"> c) 27.900 €.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q34" value="3"> d) 28.500 €.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q34')">Ver explicación</button>
+  <div class="explicacion" id="exp-q34" style="display:none">Correcta: d. El 5 % son 1.500 €, por debajo del límite de 2.000 €.</div>
+</div>
+<div class="question" id="q35" data-correct="0">
+  <div class="enunciado"><strong>35.</strong> La misma actividad en estimación directa normal. ¿Qué cambia?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q35" value="0"> a) No se aplica el 5 % de difícil justificación.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q35" value="1"> b) El 5 % no tiene límite.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q35" value="2"> c) Se aplican módulos.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q35" value="3"> d) No se deducen amortizaciones.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q35')">Ver explicación</button>
+  <div class="explicacion" id="exp-q35" style="display:none">Correcta: a. El porcentaje es propio de la modalidad simplificada (artículo 30 RIRPF).</div>
+</div>
+<div class="question" id="q36" data-correct="2">
+  <div class="enunciado"><strong>36.</strong> Vivienda afecta al 25 % y suministros anuales de 3.000 €. ¿Gasto deducible por suministros?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q36" value="0"> a) 750 €.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q36" value="1"> b) 900 €.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q36" value="2"> c) 225 €.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q36" value="3"> d) 3.000 €.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q36')">Ver explicación</button>
+  <div class="explicacion" id="exp-q36" style="display:none">Correcta: c. $3.000 \times 30\% \times 25\%$.</div>
+</div>
+<div class="question" id="q37" data-correct="2">
+  <div class="enunciado"><strong>37.</strong> Un médico usa su turismo en la consulta y también en vacaciones. ¿Qué parte del coste deduce?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q37" value="0"> a) El 50 %.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q37" value="1"> b) La proporción de kilómetros.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q37" value="2"> c) Ninguna.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q37" value="3"> d) Todo.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q37')">Ver explicación</button>
+  <div class="explicacion" id="exp-q37" style="display:none">Correcta: c. En los turismos, cualquier uso privado impide la afectación (artículo 22, apartados 2 y 4, RIRPF).</div>
+</div>
+<div class="question" id="q38" data-correct="0">
+  <div class="enunciado"><strong>38.</strong> Primer año con beneficio: rendimiento de 120.000 €. ¿Reducción por inicio de actividad?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q38" value="0"> a) 20.000 €.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q38" value="1"> b) 24.000 €.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q38" value="2"> c) 0 €.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q38" value="3"> d) 2.000 €.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q38')">Ver explicación</button>
+  <div class="explicacion" id="exp-q38" style="display:none">Correcta: a. La base máxima es de 100.000 € (artículo 32.3).</div>
+</div>
+<div class="question" id="q39" data-correct="3">
+  <div class="enunciado"><strong>39.</strong> Un comerciante consume mercancía propia que costó 60 € y vale 100 €. ¿Qué ingreso declara?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q39" value="0"> a) 60 €.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q39" value="1"> b) 40 €.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q39" value="2"> c) 0 €.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q39" value="3"> d) 100 €.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q39')">Ver explicación</button>
+  <div class="explicacion" id="exp-q39" style="display:none">Correcta: d. El autoconsumo se valora a precio de mercado (artículo 28.4).</div>
+</div>
+<div class="question" id="q40" data-correct="1">
+  <div class="enunciado"><strong>40.</strong> Quien aplica la estimación directa en una actividad, ¿puede aplicar módulos en otra?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q40" value="0"> a) Sí, siempre.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q40" value="1"> b) No.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q40" value="2"> c) Sí, si factura menos de 150.000 €.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q40" value="3"> d) Sí, si la segunda es nueva.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q40')">Ver explicación</button>
+  <div class="explicacion" id="exp-q40" style="display:none">Correcta: b. Son métodos incompatibles (artículo 31.1.3.ª.a).</div>
+</div>
+<h2>Ganancias y pérdidas</h2>
+<div class="question" id="q41" data-correct="1">
+  <div class="enunciado"><strong>41.</strong> Compra por 100.000 €, gastos de compra de 10.000 € y venta por 160.000 € con 5.000 € de gastos. ¿Ganancia?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q41" value="0"> a) 60.000 €.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q41" value="1"> b) 45.000 €.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q41" value="2"> c) 50.000 €.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q41" value="3"> d) 55.000 €.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q41')">Ver explicación</button>
+  <div class="explicacion" id="exp-q41" style="display:none">Correcta: b. $155.000 - 110.000$.</div>
+</div>
+<div class="question" id="q42" data-correct="3">
+  <div class="enunciado"><strong>42.</strong> Se vende la vivienda habitual por 300.000 €, con ganancia de 60.000 € e hipoteca pendiente de 100.000 €. ¿Cuánto hay que reinvertir para excluir toda la ganancia?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q42" value="0"> a) 300.000 €.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q42" value="1"> b) 60.000 €.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q42" value="2"> c) 240.000 €.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q42" value="3"> d) 200.000 €.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q42')">Ver explicación</button>
+  <div class="explicacion" id="exp-q42" style="display:none">Correcta: d. Se descuenta el principal pendiente (artículo 41.1 RIRPF).</div>
+</div>
+<div class="question" id="q43" data-correct="0">
+  <div class="enunciado"><strong>43.</strong> Décimo de lotería premiado con 60.000 €. ¿Gravamen especial?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q43" value="0"> a) 4.000 €.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q43" value="1"> b) 12.000 €.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q43" value="2"> c) 0 €.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q43" value="3"> d) 11.400 €.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q43')">Ver explicación</button>
+  <div class="explicacion" id="exp-q43" style="display:none">Correcta: a. $(60.000 - 40.000) \times 20\%$.</div>
+</div>
+<div class="question" id="q44" data-correct="2">
+  <div class="enunciado"><strong>44.</strong> Una persona dona un piso que vale 150.000 € y que le costó 100.000 €. ¿Qué ocurre en su IRPF?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q44" value="0"> a) No tributa por ser donación.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q44" value="1"> b) Tributa por 150.000 €.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q44" value="2"> c) Tributa por 50.000 € en la base del ahorro.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q44" value="3"> d) Computa una pérdida.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q44')">Ver explicación</button>
+  <div class="explicacion" id="exp-q44" style="display:none">Correcta: c. La donación es una alteración patrimonial y la ganancia no está excluida (artículos 33 y 36).</div>
+</div>
+<div class="question" id="q45" data-correct="2">
+  <div class="enunciado"><strong>45.</strong> El póquer en línea produce ganancias de 1.000 € y pérdidas de 1.800 € en el año. ¿Qué se integra?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q45" value="0"> a) $-800$ €.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q45" value="1"> b) 1.000 €.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q45" value="2"> c) 0 €.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q45" value="3"> d) $-200$ €.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q45')">Ver explicación</button>
+  <div class="explicacion" id="exp-q45" style="display:none">Correcta: c. Las pérdidas se computan hasta el importe de las ganancias (artículo 33.5.d).</div>
+</div>
+<div class="question" id="q46" data-correct="0">
+  <div class="enunciado"><strong>46.</strong> Un matrimonio disuelve los gananciales y cada cónyuge recibe bienes por su mitad exacta. ¿Hay ganancia?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q46" value="0"> a) No, porque no hay alteración patrimonial.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q46" value="1"> b) Sí, por la diferencia con el coste.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q46" value="2"> c) Sí, en la base general.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q46" value="3"> d) Solo si hay inmuebles.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q46')">Ver explicación</button>
+  <div class="explicacion" id="exp-q46" style="display:none">Correcta: a. Artículo 33.2.b. Se conservan los valores y las fechas.</div>
+</div>
+<h2>Integración y bases</h2>
+<div class="question" id="q47" data-correct="3">
+  <div class="enunciado"><strong>47.</strong> Rendimientos del ahorro de $-1.000$ € y ganancias por ventas de 2.000 €. ¿BIA?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q47" value="0"> a) 1.000 €.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q47" value="1"> b) 2.000 €.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q47" value="2"> c) 1.750 €.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q47" value="3"> d) 1.500 €.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q47')">Ver explicación</button>
+  <div class="explicacion" id="exp-q47" style="display:none">Correcta: d. Se compensa el 25 % de 2.000 €. Quedan 500 € pendientes.</div>
+</div>
+<div class="question" id="q48" data-correct="1">
+  <div class="enunciado"><strong>48.</strong> Rendimientos generales de $-3.000$ € y dividendos de 5.000 €. ¿BIA?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q48" value="0"> a) 2.000 €.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q48" value="1"> b) 5.000 €.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q48" value="2"> c) 3.750 €.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q48" value="3"> d) 4.250 €.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q48')">Ver explicación</button>
+  <div class="explicacion" id="exp-q48" style="display:none">Correcta: b. La parte general y la del ahorro no se compensan.</div>
+</div>
+<div class="question" id="q49" data-correct="1">
+  <div class="enunciado"><strong>49.</strong> Trabajo neto de 3.000 € y alquileres netos de 20.000 €. Aportación individual al plan: 1.500 €. ¿Reducción?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q49" value="0"> a) 1.500 €.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q49" value="1"> b) 900 €.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q49" value="2"> c) 6.900 €.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q49" value="3"> d) 0 €.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q49')">Ver explicación</button>
+  <div class="explicacion" id="exp-q49" style="display:none">Correcta: b. El 30 % se calcula sobre trabajo y actividades (artículo 52.1).</div>
+</div>
+<div class="question" id="q50" data-correct="3">
+  <div class="enunciado"><strong>50.</strong> Conjunta matrimonial con BIG de 3.000 € y BIA de 1.000 €. ¿Qué bases liquidables resultan?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q50" value="0"> a) 0 € y 1.000 €.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q50" value="1"> b) $-400$ € y 1.000 €.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q50" value="2"> c) 0 € y 0 €.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q50" value="3"> d) 0 € y 600 €.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q50')">Ver explicación</button>
+  <div class="explicacion" id="exp-q50" style="display:none">Correcta: d. El remanente de 400 € pasa a la base del ahorro (artículo 84.2.3.º).</div>
+</div>
+<h2>Mínimos, cuotas y conjunta</h2>
+<div class="question" id="q51" data-correct="0">
+  <div class="enunciado"><strong>51.</strong> ¿Cuál es la escala estatal de una BLG de 40.000 €, antes de restar el mínimo?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q51" value="0"> a) 5.250,75 €.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q51" value="1"> b) 7.400 €.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q51" value="2"> c) 4.362,75 €.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q51" value="3"> d) 5.210 €.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q51')">Ver explicación</button>
+  <div class="explicacion" id="exp-q51" style="display:none">Correcta: a. $4.362{,}75 + 4.800 \times 18{,}5\%$.</div>
+</div>
+<div class="question" id="q52" data-correct="2">
+  <div class="enunciado"><strong>52.</strong> Dos hermanas conviven con su padre de 80 años, sin rentas, y ambas tienen derecho al mínimo. ¿Qué mínimo estatal aplica cada una por él?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q52" value="0"> a) 2.550 €.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q52" value="1"> b) 1.150 €.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q52" value="2"> c) 1.275 €.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q52" value="3"> d) 575 €.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q52')">Ver explicación</button>
+  <div class="explicacion" id="exp-q52" style="display:none">Correcta: c. $(1.150 + 1.400)/2$.</div>
+</div>
+<div class="question" id="q53" data-correct="2">
+  <div class="enunciado"><strong>53.</strong> Hijos de 27, 20 y 15 años, sin discapacidad ni rentas, que conviven con un solo progenitor. ¿Mínimo estatal por descendientes?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q53" value="0"> a) 9.100 €.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q53" value="1"> b) 6.700 €.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q53" value="2"> c) 5.100 €.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q53" value="3"> d) 7.800 €.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q53')">Ver explicación</button>
+  <div class="explicacion" id="exp-q53" style="display:none">Correcta: c. El de 27 años no da derecho. Los otros son primero y segundo.</div>
+</div>
+<div class="question" id="q54" data-correct="0">
+  <div class="enunciado"><strong>54.</strong> BLA de 20.000 €, con el mínimo ya aplicado en la general. ¿Cuota total?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q54" value="0"> a) 4.080 €.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q54" value="1"> b) 3.800 €.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q54" value="2"> c) 4.200 €.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q54" value="3"> d) 2.040 €.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q54')">Ver explicación</button>
+  <div class="explicacion" id="exp-q54" style="display:none">Correcta: a. $1.140 + 14.000 \times 21\%$.</div>
+</div>
+<div class="question" id="q55" data-correct="3">
+  <div class="enunciado"><strong>55.</strong> Donativo de 500 € a una entidad de la Ley 49/2002, por primera vez. ¿Deducción total?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q55" value="0"> a) 400 €.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q55" value="1"> b) 200 €.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q55" value="2"> c) 325 €.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q55" value="3"> d) 300 €.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q55')">Ver explicación</button>
+  <div class="explicacion" id="exp-q55" style="display:none">Correcta: d. $250 \times 80\% + 250 \times 40\%$.</div>
+</div>
+<div class="question" id="q56" data-correct="1">
+  <div class="enunciado"><strong>56.</strong> Una pareja de hecho convive con un hijo común de 5 años. ¿Pueden declarar los tres juntos?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q56" value="0"> a) Sí, si están inscritos.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q56" value="1"> b) No.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q56" value="2"> c) Sí, si uno no tiene rentas.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q56" value="3"> d) Sí, siempre.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q56')">Ver explicación</button>
+  <div class="explicacion" id="exp-q56" style="display:none">Correcta: b. La unidad del artículo 82.1.1.ª exige matrimonio.</div>
+</div>
+<div class="question" id="q57" data-correct="1">
+  <div class="enunciado"><strong>57.</strong> La cuota líquida es de 800 €, las retenciones, de 800 €, y procede una deducción por maternidad de 1.200 €. ¿Resultado?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q57" value="0"> a) 0 €.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q57" value="1"> b) Devolución de 1.200 €.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q57" value="2"> c) Devolución de 800 €.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q57" value="3"> d) Ingreso de 400 €.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q57')">Ver explicación</button>
+  <div class="explicacion" id="exp-q57" style="display:none">Correcta: b. La deducción se resta de la cuota diferencial y no depende de las retenciones (artículo 81).</div>
+</div>
+<h2>Gestión</h2>
+<div class="question" id="q58" data-correct="3">
+  <div class="enunciado"><strong>58.</strong> Salarios de 14.000 € y 1.900 € de dos empresas, y ninguna otra renta. ¿Obligación de declarar?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q58" value="0"> a) No, porque no llega a 22.000 €.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q58" value="1"> b) No, porque el segundo pagador no supera 2.000 €.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q58" value="2"> c) Sí, porque siempre se declara con dos pagadores.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q58" value="3"> d) Sí, porque la suma supera 15.876 €.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q58')">Ver explicación</button>
+  <div class="explicacion" id="exp-q58" style="display:none">Correcta: d. El segundo pagador supera 1.500 € y el total es de 15.900 € (artículo 96.3).</div>
+</div>
+<div class="question" id="q59" data-correct="0">
+  <div class="enunciado"><strong>59.</strong> Una abogada inicia su actividad en 2026 y factura a empresas. ¿Qué retención puede comunicar en 2027?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q59" value="0"> a) 7 %.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q59" value="1"> b) 15 %.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q59" value="2"> c) 19 %.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q59" value="3"> d) 2 %.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q59')">Ver explicación</button>
+  <div class="explicacion" id="exp-q59" style="display:none">Correcta: a. Se aplica en el año de inicio y en los dos siguientes (artículo 95 RIRPF).</div>
+</div>
+<div class="question" id="q60" data-correct="2">
+  <div class="enunciado"><strong>60.</strong> Hasta junio, rendimiento neto acumulado de 12.000 €, retenciones de 500 € y primer pago de 1.000 €. ¿Segundo pago fraccionado?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q60" value="0"> a) 2.400 €.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q60" value="1"> b) 1.900 €.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q60" value="2"> c) 900 €.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q60" value="3"> d) 1.400 €.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q60')">Ver explicación</button>
+  <div class="explicacion" id="exp-q60" style="display:none">Correcta: c. $12.000 \times 20\% - 500 - 1.000$ (artículo 110 RIRPF).</div>
+</div>
+
+    </div>
+
+    <script>
+      function toggleMenu() {
+        const menu = document.getElementById("extra-buttons");
+        const btn = document.getElementById("toggleMenuBtn");
+        if (menu.style.display === "none") {
+          menu.style.display = "flex";
+          btn.textContent = "Ocultar menú";
+        } else {
+          menu.style.display = "none";
+          btn.textContent = "Mostrar menú de opciones";
+        }
+      }
+
+      function toggleExplicacion(id) {
+        const exp = document.getElementById("exp-" + id);
+        if (!exp) return;
+        const btn = exp.previousElementSibling;
+        if (exp.style.display === "none") {
+          exp.style.display = "block";
+          if (btn) btn.textContent = "Ocultar explicación";
+        } else {
+          exp.style.display = "none";
+          if (btn) btn.textContent = "Ver explicación";
+        }
+      }
+
+      function toggleModo() {
+        document.body.classList.toggle("dark-mode");
+        const btn = document.getElementById("modoBtn");
+        btn.textContent = document.body.classList.contains("dark-mode") ? "Modo claro" : "Modo oscuro";
+      }
+
+      document.querySelectorAll(".question").forEach((q) => {
+        const correct = q.dataset.correct.split(",").map(Number);
+        const checkboxes = q.querySelectorAll('input[type="checkbox"]');
+        
+        checkboxes.forEach((cb) => {
+          cb.addEventListener("change", () => {
+            if (document.body.classList.contains('modo-examen')) return;
+
+            const checked = Array.from(checkboxes).map((c, i) => (c.checked ? i : null)).filter((i) => i !== null);
+            q.classList.remove("correct", "partial", "incorrect");
+
+            if (checked.length === 0) return;
+
+            const allCorrect = correct.every((i) => checked.includes(i));
+            const onlyCorrect = checked.every((i) => correct.includes(i));
+
+            if (allCorrect && onlyCorrect) {
+              q.classList.add("correct");
+            } else if (checked.some((i) => correct.includes(i)) && onlyCorrect) {
+              q.classList.add("partial");
+            } else {
+              q.classList.add("incorrect");
+            }
+          });
+        });
+      });
+
+      function shuffleQuestions() {
+        const container = document.getElementById("questions-container");
+        const questions = Array.from(container.children);
+        const realQuestions = questions.filter(el => el.classList.contains('question'));
+        
+        if(document.querySelector('h2')) {
+            alert("Atención: Al desordenar con secciones activas, las preguntas se mezclarán entre todas las secciones visualmente.");
+        }
+        
+        for (let i = questions.length - 1; i > 0; i--) {
+          const j = Math.floor(Math.random() * (i + 1));
+          container.appendChild(questions[j]);
+        }
+      }
+
+      function showCorrectAnswers() {
+        if (document.body.classList.contains('modo-examen')) return;
+        document.querySelectorAll(".question").forEach((q) => {
+          const correct = q.dataset.correct.split(",").map(Number);
+          const checkboxes = q.querySelectorAll('input[type="checkbox"]');
+          checkboxes.forEach((cb, i) => {
+            cb.checked = correct.includes(i);
+          });
+          q.classList.remove("partial", "incorrect");
+          q.classList.add("correct");
+          const exp = q.querySelector(".explicacion");
+          if (exp) {
+            exp.style.display = "block";
+            const btn = exp.previousElementSibling;
+            if (btn) btn.textContent = "Ocultar explicación";
+          }
+        });
+      }
+
+      function resetAnswers() {
+        document.querySelectorAll('.question').forEach(q => {
+          q.querySelectorAll('input').forEach(cb => cb.checked = false);
+          q.classList.remove('correct', 'partial', 'incorrect');
+        });
+        const resumen = document.getElementById('resumen-examen');
+        if(resumen) resumen.remove();
+        document.body.classList.remove('modo-examen');
+        const btnExam = document.getElementById('btn-corregir-examen');
+        if(btnExam) btnExam.remove();
+      }
+
+      let showingIncorrect = false;
+      function toggleMostrarIncorrectas() {
+        const btn = document.getElementById('toggleIncorrectasBtn');
+        const preguntas = document.querySelectorAll('.question');
+        
+        const hayCorregidas = Array.from(preguntas).some(q => q.classList.contains('incorrect') || q.classList.contains('correct'));
+        if(!hayCorregidas) {
+            alert("Responde y corrige algunas preguntas primero.");
+            return;
+        }
+
+        if (!showingIncorrect) {
+          preguntas.forEach(q => {
+            if (!q.classList.contains('incorrect') && !q.classList.contains('partial')) {
+              q.style.display = 'none';
+            }
+          });
+          btn.textContent = 'Mostrar todas';
+        } else {
+          preguntas.forEach(q => q.style.display = 'block');
+          btn.textContent = 'Mostrar fallos';
+        }
+        showingIncorrect = !showingIncorrect;
+      }
+
+      function activarModoExamen() {
+        resetAnswers();
+        document.body.classList.add('modo-examen');
+        alert("Modo Examen activo. Las respuestas no se validarán hasta finalizar.");
+        
+        if(!document.getElementById('btn-corregir-examen')){
+            const btn = document.createElement('button');
+            btn.id = 'btn-corregir-examen';
+            btn.textContent = "Finalizar y Corregir Examen";
+            btn.style.display = "block";
+            btn.style.margin = "30px auto";
+            btn.style.fontSize = "1.2em";
+            btn.onclick = finalizarExamen;
+            document.getElementById('questions-container').after(btn);
+        }
+      }
+
+      function finalizarExamen() {
+        let correctas = 0, incorrectas = 0, parciales = 0, sin_responder = 0;
+        const preguntas = document.querySelectorAll('.question');
+        
+        preguntas.forEach(q => {
+            const correct = q.dataset.correct.split(",").map(Number);
+            const checkboxes = Array.from(q.querySelectorAll('input[type="checkbox"]'));
+            const checkedIdx = checkboxes.map((cb, i) => cb.checked ? i : null).filter(i => i !== null);
+            
+            q.classList.remove("correct", "partial", "incorrect");
+            
+            if (checkedIdx.length === 0) {
+                sin_responder++;
+                return;
+            }
+
+            const allCorrect = correct.every((i) => checkedIdx.includes(i));
+            const onlyCorrect = checkedIdx.every((i) => correct.includes(i));
+
+            if (allCorrect && onlyCorrect) {
+                q.classList.add("correct");
+                correctas++;
+            } else if (checkedIdx.some((i) => correct.includes(i)) && onlyCorrect) {
+                q.classList.add("partial");
+                parciales++;
+            } else {
+                q.classList.add("incorrect");
+                incorrectas++;
+            }
+        });
+
+        const total = preguntas.length;
+        const nota = total > 0 ? ((correctas + (parciales * 0.5)) / total) * 10 : 0;
+        
+        const resumenHTML = `
+            <div id="resumen-examen" class="info-box" style="margin-top:20px; border-color: var(--primary-color);">
+                <h3>Resultados del examen</h3>
+                <p><strong>Nota: ${nota.toFixed(2)} / 10</strong></p>
+                <ul>
+                    <li>Correctas: ${correctas}</li>
+                    <li>Parciales: ${parciales}</li>
+                    <li>Incorrectas: ${incorrectas}</li>
+                    <li>Sin responder: ${sin_responder}</li>
+                </ul>
+            </div>
+        `;
+        
+        const oldResumen = document.getElementById('resumen-examen');
+        if(oldResumen) oldResumen.remove();
+        
+        document.getElementById('questions-container').insertAdjacentHTML('beforebegin', resumenHTML);
+        document.body.classList.remove('modo-examen');
+        document.getElementById('btn-corregir-examen').remove();
+        window.scrollTo(0,0);
+      }
+    </script>
+  <!-- md2html: modo repaso de errores (se inyecta en todas las plantillas) -->
+<style>
+  #repaso-barra { display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin:15px 0; }
+  #repaso-barra .repaso-info { font-size:14px; opacity:.85; }
+  .btn-marcar { background:transparent !important; color:inherit !important; border:1px solid #c0392b !important;
+    padding:4px 10px !important; font-size:13px !important; margin:10px 0 0 8px !important; border-radius:5px; cursor:pointer; }
+  .question.marcada { box-shadow: inset 4px 0 0 #c0392b; }
+  .question.marcada .btn-marcar { background:#c0392b !important; color:#fff !important; }
+  .repaso-fallos { font-size:12px; color:#c0392b; margin-left:6px; }
+  @media print { #repaso-barra, .btn-marcar { display:none !important; } }
+</style>
+<script>
+(function () {
+  // Errores guardados por test (clave = título) y por pregunta (clave = texto del enunciado),
+  // así sobreviven a regenerar el HTML o a desordenar las preguntas.
+  const CLAVE = "md2html-errores::" + document.title;
+  const ACIERTOS_PARA_SALIR = 2;   // aciertos seguidos para quitar una pregunta de errores
+  const cargar = () => { try { return JSON.parse(localStorage.getItem(CLAVE)) || {}; } catch (e) { return {}; } };
+  const guardar = (d) => { try { localStorage.setItem(CLAVE, JSON.stringify(d)); } catch (e) {} };
+  const idDe = (q) => {
+    const t = (q.querySelector(".enunciado") || q).textContent.replace(/^\s*\d+\.\s*/, "").replace(/\s+/g, " ").trim();
+    let h = 0; for (let i = 0; i < t.length; i++) h = (h * 31 + t.charCodeAt(i)) | 0;
+    return "p" + (h >>> 0).toString(36);
+  };
+  let datos = cargar();
+  let soloErrores = false;
+  const preguntas = () => Array.from(document.querySelectorAll(".question"));
+
+  function pintar() {
+    let n = 0;
+    preguntas().forEach((q) => {
+      const e = datos[idDe(q)];
+      const marcada = !!(e && e.marcada);
+      if (marcada) n++;
+      q.classList.toggle("marcada", marcada);
+      const b = q.querySelector(".btn-marcar");
+      if (b) b.textContent = marcada ? "Quitar de errores" : "Marcar como error";
+      const s = q.querySelector(".repaso-fallos");
+      if (s) s.textContent = e && e.fallos ? `fallada ${e.fallos} ${e.fallos === 1 ? "vez" : "veces"}` : "";
+      if (soloErrores) q.style.display = marcada ? "" : "none";
+    });
+    const info = document.getElementById("repaso-n");
+    if (info) info.textContent = n;
+    const bt = document.getElementById("repaso-toggle");
+    if (bt) bt.textContent = soloErrores ? "Ver todas las preguntas" : `Test solo de errores (${n})`;
+    if (soloErrores && n === 0) { soloErrores = false; pintar(); }
+  }
+
+  function registrar(q, resultado) {
+    const id = idDe(q);
+    const e = datos[id] || { fallos: 0, racha: 0, marcada: false };
+    // "partial" (solo parte de las correctas, sin ninguna mala) no cuenta ni como fallo
+    // ni como acierto: en preguntas de varias respuestas pasa mientras vas marcando.
+    if (resultado === "partial") return;
+    if (resultado === "incorrect") {
+      e.fallos++; e.racha = 0; e.marcada = true;
+    } else if (resultado === "correct" && e.marcada) {
+      e.racha++;
+      if (e.racha >= ACIERTOS_PARA_SALIR) e.marcada = false;
+    }
+    datos[id] = e; guardar(datos); pintar();
+  }
+
+  // Lee el resultado que pone la propia plantilla (clases correct/partial/incorrect)
+  // en cuanto cambia, tanto al responder como al corregir el modo examen.
+  function vigilar(q) {
+    let previo = null;
+    new MutationObserver(() => {
+      const r = ["correct", "partial", "incorrect"].find((c) => q.classList.contains(c)) || null;
+      const viendoSoluciones = window.__md2htmlSoluciones;
+      if (r && r !== previo && !viendoSoluciones) registrar(q, r);
+      previo = r;
+    }).observe(q, { attributes: true, attributeFilter: ["class"] });
+  }
+
+  function iniciar() {
+    // "Ver soluciones" marca todo como correcto: eso no debe contar como acierto.
+    if (typeof window.showCorrectAnswers === "function") {
+      const orig = window.showCorrectAnswers;
+      window.showCorrectAnswers = function () {
+        window.__md2htmlSoluciones = true;
+        try { orig.apply(this, arguments); } finally { setTimeout(() => { window.__md2htmlSoluciones = false; }, 0); }
+      };
+    }
+    preguntas().forEach((q) => {
+      const b = document.createElement("button");
+      b.type = "button"; b.className = "btn-marcar";
+      b.addEventListener("click", () => {
+        const id = idDe(q);
+        const e = datos[id] || { fallos: 0, racha: 0, marcada: false };
+        e.marcada = !e.marcada; e.racha = 0; datos[id] = e; guardar(datos); pintar();
+      });
+      const s = document.createElement("span"); s.className = "repaso-fallos";
+      const ol = q.querySelector("ol");
+      if (ol) ol.after(b, s); else q.append(b, s);
+      vigilar(q);
+    });
+
+    const barra = document.createElement("div");
+    barra.id = "repaso-barra";
+    barra.innerHTML =
+      '<button type="button" id="repaso-toggle"></button>' +
+      '<button type="button" id="repaso-desordenar">Desordenar errores</button>' +
+      '<button type="button" id="repaso-limpiar">Borrar mis errores</button>' +
+      '<span class="repaso-info">Errores guardados: <b id="repaso-n">0</b>. Las falladas se guardan solas; ' +
+      'salen de la lista tras ' + ACIERTOS_PARA_SALIR + ' aciertos seguidos. También puedes marcar a mano las que aciertes de chiripa.</span>';
+    const cont = document.getElementById("questions-container");
+    if (cont) cont.before(barra); else document.body.prepend(barra);
+
+    document.getElementById("repaso-toggle").onclick = () => {
+      soloErrores = !soloErrores;
+      if (!soloErrores) preguntas().forEach((q) => (q.style.display = ""));
+      else preguntas().forEach((q) => {
+        q.classList.remove("correct", "partial", "incorrect");
+        q.querySelectorAll("input").forEach((c) => (c.checked = false));
+      });
+      pintar(); window.scrollTo(0, barra.offsetTop - 10);
+    };
+    document.getElementById("repaso-desordenar").onclick = () => {
+      if (!cont) return;
+      const qs = preguntas().filter((q) => q.parentElement === cont && q.style.display !== "none");
+      for (let i = qs.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [qs[i], qs[j]] = [qs[j], qs[i]]; }
+      qs.forEach((q) => cont.appendChild(q));
+    };
+    const limpiar = document.getElementById("repaso-limpiar");
+    limpiar.onclick = () => {
+      if (limpiar.dataset.confirmar !== "1") {
+        limpiar.dataset.confirmar = "1"; limpiar.textContent = "Pulsa otra vez para borrar";
+        setTimeout(() => { limpiar.dataset.confirmar = ""; limpiar.textContent = "Borrar mis errores"; }, 3000);
+        return;
+      }
+      datos = {}; guardar(datos); soloErrores = false;
+      preguntas().forEach((q) => (q.style.display = ""));
+      limpiar.dataset.confirmar = ""; limpiar.textContent = "Borrar mis errores"; pintar();
+    };
+    pintar();
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", iniciar); else iniciar();
+})();
+</script>
+</body>
+</html>
