@@ -61,7 +61,7 @@ El rendimiento se calcula con los signos o módulos de la orden, no con los ingr
 3. **Rendimiento neto de módulos.** Se aplican los índices correctores.
 4. **Rendimiento neto de la actividad.** Se aplican la reducción general, los gastos extraordinarios y otras percepciones.
 
-El artículo 31 excluye del método a quien superó en el año anterior 150.000 € de ingresos en el conjunto de actividades no agrarias, o 75.000 € en operaciones facturadas a empresarios. La disposición transitoria 32.ª elevó estas cifras a 250.000 € y 125.000 € para los ejercicios 2016 a 2024. El texto consolidado empleado en estos apuntes no recoge una prórroga posterior, por lo que en 2026 rigen los límites generales.
+El artículo 31 excluye del método a quien superó en el año anterior 150.000 € de ingresos en el conjunto de actividades no agrarias, o 75.000 € en operaciones facturadas a empresarios. La disposición transitoria 32.ª eleva estas cifras a **250.000 €** y **125.000 €** para los ejercicios 2016 a 2027, según la redacción del Real Decreto-ley 43/2026, de 24 de noviembre, con efectos desde el 1 de enero de 2026. Los códigos editados antes de esa fecha pueden recoger el límite solo hasta 2024.
 
 ## Reducciones (artículo 32)
 

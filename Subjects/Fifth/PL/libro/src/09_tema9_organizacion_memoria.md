@@ -139,12 +139,12 @@ Un contraste clásico muestra la diferencia entre referencia, valor-resultado y 
 
 ### Cuestión 1: Características y limitaciones de la gestión estática
 
-*Pregunta oficial ordinaria 2023/24.* Se caracteriza porque los nombres quedan fijados en memoria en tiempo de compilación, no necesita soporte en tiempo de ejecución y todos los datos permanecen fijos durante toda la corrida con mínimo gasto administrativo. Sus limitaciones son que el tamaño y ubicación de todo dato deben conocerse al compilar, no permite recursividad y no admite creación ni liberación dinámica de memoria.
+*Pregunta de examen de un curso anterior.* Se caracteriza porque los nombres quedan fijados en memoria en tiempo de compilación, no necesita soporte en tiempo de ejecución y todos los datos permanecen fijos durante toda la corrida con mínimo gasto administrativo. Sus limitaciones son que el tamaño y ubicación de todo dato deben conocerse al compilar, no permite recursividad y no admite creación ni liberación dinámica de memoria.
 
 ### Cuestión 2: Estructura del Registro de Activación
 
-*Pregunta oficial ordinaria 2023/24.* Bloque contiguo de memoria asociado a cada ejecución de un procedimiento. Según el modelo general visto en clase (Aho et al.), contiene: valor devuelto, parámetros actuales, enlace de control (opcional, apunta al RA del llamador), enlace de acceso (opcional, apunta al RA léxico padre para variables no locales), estado de la máquina guardado (registros y dirección de retorno), espacio para datos locales y espacio para temporales locales.
+*Pregunta de examen de un curso anterior.* Bloque contiguo de memoria asociado a cada ejecución de un procedimiento. Según el modelo general visto en clase (Aho et al.), contiene: valor devuelto, parámetros actuales, enlace de control (opcional, apunta al RA del llamador), enlace de acceso (opcional, apunta al RA léxico padre para variables no locales), estado de la máquina guardado (registros y dirección de retorno), espacio para datos locales y espacio para temporales locales.
 
 ### Cuestión 3: Similitudes y diferencias entre enlace de control y enlace de acceso
 
-*Pregunta del recopilatorio P2.* Similitudes: ambos son campos opcionales del RA y ambos son punteros a otros RAs de la pila. Diferencias: el enlace de control apunta al RA del procedimiento que realizó la llamada (cadena dinámica), mientras que el enlace de acceso apunta al RA del bloque que contiene léxicamente al procedimiento actual para resolver variables no locales (cadena estática).
+*Cuestión frecuente.* Similitudes: ambos son campos opcionales del RA y ambos son punteros a otros RAs de la pila. Diferencias: el enlace de control apunta al RA del procedimiento que realizó la llamada (cadena dinámica), mientras que el enlace de acceso apunta al RA del bloque que contiene léxicamente al procedimiento actual para resolver variables no locales (cadena estática).

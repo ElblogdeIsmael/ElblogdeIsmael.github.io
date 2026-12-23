@@ -32,7 +32,7 @@ Datos de 2026:
    - Bonos cotizados heredados de esa misma herencia (valor ISD 2.000 €), vendidos en mayo de 2026 por 2.500 € (valor de cotización).
    - El Sr. A percibe dividendos líquidos de acciones cotizadas por 3.240 €. Las acciones se compraron mitad en 2017 por 6.000 € y mitad en 2018 por 7.000 €; en 2026 se vende la mitad por 5.000 €.
    - Cuenta corriente conjunta con saldo medio en el último trimestre de 78.000 €.
-   - En diciembre ganan 25.000 € en metálico en el sorteo de un centro comercial y el Sr. A *(el texto dice "Sr. B" por errata)* gana 10.000 € en el Sorteo del Oro de Cruz Roja, además de realizar donaciones anuales de 600 € a Médicos sin Fronteras desde hace 10 años.
+   - En diciembre ganan 25.000 € en metálico en el sorteo de un centro comercial y el Sr. A gana 10.000 € en el Sorteo del Oro de Cruz Roja, además de realizar donaciones anuales de 600 € a Médicos sin Fronteras desde hace 10 años.
 
 **Se pide:** realizar la liquidación de IRPF 2026 de cada cónyuge en declaración individual.
 
@@ -51,7 +51,7 @@ Datos de 2026:
   - *Retenciones e ingresos a cuenta del trabajo:* $30\% \times (50.000 + 7.000) = 17.100{,}00\text{ €}$, más el ingreso a cuenta repercutido y practicado sobre el viaje ($30\% \times 500 = 150{,}00\text{ €}$, deducible como pago a cuenta ex art. 79.d LIRPF; total **17.250,00 €**).
 
 - **Rendimiento de actividad económica en EDS (Sra. B, art. 11.4 y art. 30 LIRPF):** el estudio está en un local ganancial, pero conforme al **art. 29.3 LIRPF** el bien se considera afecto por entero a la actividad de la Sra. B y el rendimiento completo se individualiza en ella.
-  - **Ingresos íntegros:** $100.000 + 8.000 = \mathbf{108.000{,}00\text{ €}}$. *(No está obligada a pagos fraccionados porque más del 70 % de sus ingresos profesionales soportó retención en 2025, art. 109.2 RIRPF).*
+  - **Ingresos íntegros:** $100.000 + 8.000 = \mathbf{108.000{,}00\text{ €}}$. *(El enunciado indica que no está obligada a realizar pagos fraccionados; el art. 109.2 RIRPF lo permite cuando al menos el 70 % de los ingresos profesionales del año anterior soportó retención).*
   - **Gastos corrientes deducibles:** SS autónomos ($6.500$) + material ($12.800$) + IBI ($1.450$) + energía, agua y teléfono ($6.000$) + reparaciones ($850$) + comunidad ($1.320$) + seguro médico familiar ($1.100$, dentro del tope de $500\text{ €} \times 3$ miembros menores de 25 años del art. 30.2.5.ª.a: Sr. A, Sra. B e hijo de 15 años) $= \mathbf{30.020{,}00\text{ €}}$. El **IVA soportado (4.650 €)** **no** es gasto deducible en el IRPF porque la actividad de arquitectura está sujeta y no exenta de IVA (lo deduce en sus autoliquidaciones de IVA).
   - **Amortizaciones en tabla simplificada (art. 30 RIRPF):**
     - *Local:* valor de adquisición construcción $= (200.000 + 1.000) \times 75\% = 150.750{,}00\text{ €}$ (mayor que el valor catastral de construcción $170.000 \times 75\% = 127.500\text{ €}$). Al 3 % máximo $\to 150.750 \times 3\% = \mathbf{4.522{,}50\text{ €}}$.
@@ -114,16 +114,16 @@ Datos de 2026:
 
 \vspace{0.5cm}
 
-## Caso 2: Examen Real Enero y Extraordinaria 2020 (D. Jacobo J. y Dña. Dolores H.)
+## Caso 2: matrimonio con actividad en módulos (D. Jacobo y Dña. Dolores)
 
 **Fuente:** `Examen-DF-enero-2020.pdf` y `Examen-extraordinario-Derecho-fiscal-2020.pdf` (actualizado a normativa 2026).
 
 ### Enunciado
 
-D. Jacobo J. (56 años) y Dña. Dolores H. (57 años), casados en gananciales desde 1997, residen en Granada con dos hijos solteros de 20 y 18 años sin rentas y con la madre de Dña. Dolores, de 80 años (sin rentas). Dña. Dolores tiene un hijo de un matrimonio anterior, de 26 años, estudiando un máster en Madrid y viviendo solo, cuyos gastos asumen sus padres.
+D. Jacobo (56 años) y Dña. Dolores (57 años), casados en gananciales desde 1997, residen en Granada con dos hijos solteros de 20 y 18 años sin rentas y con la madre de Dña. Dolores, de 80 años (sin rentas). Dña. Dolores tiene un hijo de un matrimonio anterior, de 26 años, estudiando un máster en Madrid y viviendo solo, cuyos gastos asumen sus padres.
 
 - **D. Jacobo:** sueldo íntegro $42.000\text{ €}$ (retención 22 %, $9.240\text{ €}$; Seguridad Social $2.400\text{ €}$). Asiste a un congreso en Madrid 3 días y 2 noches: aporta factura de hotel ($200\text{ €}$), billete de tren ($100\text{ €}$) y restaurantes ($150\text{ €}$); la empresa le abona $430\text{ €}$. Recibe un premio de $2.000\text{ €}$ por sus 20 años de investigación (retención $308\text{ €}$), un abono transporte anual de $1.200\text{ €}$ y aportaciones a planes de pensiones de $8.000\text{ €}$ (50 % pagado por la empresa y 50 % por él).
-- **Dña. Dolores:** regenta un restaurante (IAE 671.4) en Estimación Objetiva (módulos). En el ejercicio trabajan su hijo de 17 años *(en la versión de enero dice 18)* por las tardes sin alta en Seguridad Social ($700\text{ horas}$) y un empleado contratado desde 2014 ($1.800\text{ horas}$). Local alquilado de $70\text{ m}^2$ (valor catastral $90.000\text{ €}$, suelo 40 %), potencia $10\text{ kW}$, 8 mesas (4 de cuatro plazas y 4 de dos plazas). Se compraron sillas nuevas por $700\text{ €}$ ($50\text{ €/silla}$) y el año previo un ordenador por $1.500\text{ €}$; pagos fraccionados ingresados: $2.234\text{ €}$. Rendimiento neto de módulos determinado en la clave oficial de examen (tras incentivos al empleo, amortización, índice corrector 0,90 y reducción general del 5 %): **$13.521{,}26\text{ €}$**.
+- **Dña. Dolores:** regenta un restaurante (IAE 671.4) en Estimación Objetiva (módulos). En el ejercicio trabajan su hijo de 17 años por las tardes sin alta en Seguridad Social ($700\text{ horas}$) y un empleado contratado desde 2014 ($1.800\text{ horas}$). Local alquilado de $70\text{ m}^2$ (valor catastral $90.000\text{ €}$, suelo 40 %), potencia $10\text{ kW}$, 8 mesas (4 de cuatro plazas y 4 de dos plazas). Se compraron sillas nuevas por $700\text{ €}$ ($50\text{ €/silla}$) y el año previo un ordenador por $1.500\text{ €}$; pagos fraccionados ingresados: $2.234\text{ €}$. Rendimiento neto de módulos determinado en la clave oficial de examen (tras incentivos al empleo, amortización, índice corrector 0,90 y reducción general del 5 %): **$13.521{,}26\text{ €}$**.
 - **Patrimonio y otras rentas:** vivienda habitual en Granada ($350.000\text{ €}$, VC revisado $170.000\text{ €}$); apartamento en la playa adquirido por D. Jacobo en 1991 (privativo suyo antes del matrimonio), alquilado 9 meses del curso escolar a $500\text{ €/mes}$ (IBI $120\text{ €}$, valor $65.000\text{ €}$); 300 acciones gananciales compradas a $60\text{ €}$ de las que venden 50 a $55\text{ €}$; cuenta corriente con $50.000\text{ €}$; 50 bonos heredados por Dña. Dolores que generan $1.000\text{ €}$ anuales de intereses *(versión enero 2020)*; finca rústica sin construcciones heredada por Dña. Dolores (VC $170.000\text{ €}$); premio de $2.300\text{ €}$ del hijo de 26 años en el cupón de la ONCE.
 
 ### Resolución paso a paso (normativa 2026)
@@ -144,7 +144,7 @@ D. Jacobo J. (56 años) y Dña. Dolores H. (57 años), casados en gananciales de
    - *Cupón ONCE (2.300 €):* lo gana el hijo mayor de edad independiente y además está exento por la DA 33.ª ($\le 40.000\text{ €}$).
 
 3. **Integración, bases liquidables y mínimos (normativa 2026):**
-   - *Planes de pensiones de D. Jacobo (cambio respecto a 2020):* en 2020 se reducían los 8.000 € íntegros; con la ley vigente de **2026 (art. 52.1)** solo reduce **$4.000\text{ €}$ de contribución empresarial** $+$ **$1.500\text{ €}$ de aportación individual** $= \mathbf{5.500{,}00\text{ €}}$ (dentro del 30 % de $43.000 = 12.900\text{ €}$; los 2.500 € sobrantes quedan a 5 años).
+   - *Planes de pensiones de D. Jacobo:* en 2020 se reducían los 8.000 € íntegros; con la ley vigente de **2026 (art. 52.1)** solo reduce **$4.000\text{ €}$ de contribución empresarial** $+$ **$1.500\text{ €}$ de aportación individual** $= \mathbf{5.500{,}00\text{ €}}$ (dentro del 30 % de $43.000 = 12.900\text{ €}$; los 2.500 € sobrantes quedan a 5 años).
    - *D. Jacobo:* $\text{BLG} = 43.000 + 3.240 - 5.500 = \mathbf{40.740{,}00\text{ €}}$. En ahorro solo tiene $-125{,}00\text{ €}$ $\to \mathbf{BLA = 0{,}00\text{ €}}$ (arrastra $-125{,}00\text{ €}$ a 4 años). $\text{MPF}_{\text{est}} = 5.550 + (2.400 + 2.700)/2 = \mathbf{8.100{,}00\text{ €}}$ (Andalucía: $\mathbf{8.455{,}00\text{ €}}$); el hijo de 26 años no da derecho a mínimo por edad.
    - *Dña. Dolores:* $\text{BLG} = \mathbf{13.521{,}26\text{ €}}$. En ahorro: $1.000 - 125 = \mathbf{875{,}00\text{ €}}$ (el $-125$ cabe en el 25 % de $1.000 = 250\text{ €}$). $\text{MPF}_{\text{est}} = 5.550 + 2.550\ (\text{hijos}) + (1.150 + 1.400)\ (\text{madre } 80\text{ a.}) = \mathbf{10.650{,}00\text{ €}}$ (Andalucía: $\mathbf{11.115{,}00\text{ €}}$).
 
@@ -154,13 +154,13 @@ D. Jacobo J. (56 años) y Dña. Dolores H. (57 años), casados en gananciales de
 
 \vspace{0.5cm}
 
-## Caso 3: Examen Real 2019 (D. Julio Gutiérrez y Dña. María Casares)
+## Caso 3: matrimonio con ascendiente a cargo (D. Julio y Dña. María)
 
 **Fuente:** `EXAMEN-2019-RESUELTO.pdf` y `EXAMEN-DERECHO-FISCAL-2019.pdf` (actualizado a normativa 2026).
 
 ### Enunciado
 
-D. Julio Gutiérrez y Dña. María Casares (50 años ambos), casados en gananciales desde 2000 y residentes en Granada, tienen dos hijos de 19 y 17 años sin rentas que conviven con ellos, y la madre de Dña. María de 76 años, sin rentas y con discapacidad del 40 %.
+D. Julio y Dña. María (50 años ambos), casados en gananciales desde 2000 y residentes en Granada, tienen dos hijos de 19 y 17 años sin rentas que conviven con ellos, y la madre de Dña. María de 76 años, sin rentas y con discapacidad del 40 %.
 
 - **Dña. María:** escuela de patronaje y corte y confección (IAE 933.9) en módulos desde 2016; contrata por primera vez en febrero a 1 asalariado a jornada completa (1.650 horas). Local de $40\text{ m}^2$ (adquirido por $90.000\text{ €}$, suelo $45.000\text{ €}$), máquinas de coser previas por $2.000\text{ €}$, ordenador por $2.000\text{ €}$, nuevas máquinas de coser por $1.000\text{ €}$ ($260\text{ €/unidad}$) y dos remalladoras de segunda mano por $700\text{ €}$ cada una; pagos fraccionados $456\text{ €}$. Rendimiento neto de módulos según clave oficial del examen: **$12.402{,}99\text{ €}$**.
 - **D. Julio:** sueldo íntegro $62.000\text{ €}$ (retención 25 %, $15.500\text{ €}$; SS $2.900\text{ €}$). Congreso en Barcelona (3 días, 2 noches): factura hotel $300\text{ €}$, avión $90\text{ €}$, la empresa le paga $400\text{ €}$. Premio por 10 años de $5.000\text{ €}$ (retención $875\text{ €}$), prima anual de seguro de enfermedad pagada por la empresa de $600\text{ €}$ y aportaciones a plan de pensiones de $6.000\text{ €}$ ($3.000\text{ €}$ empresa y $3.000\text{ €}$ propios). Donativos a Cruz Roja de $300\text{ €}$ en el ejercicio.

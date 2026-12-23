@@ -37,7 +37,7 @@ Fin -> ccor               { Fin.val = 0; }
 
 Todos los atributos son enteros (`1` verdadero, `0` falso) y todas las acciones están en el extremo derecho, de modo que funciona directamente en análisis ascendente LR.
 
-### Ejercicio 3: Delimitadores con error en `Mas -> Fin` (Examen Ordinaria 2023/24)
+### Ejercicio 3: Delimitadores con error en `Mas -> Fin`
 
 *Enunciado:* Con $Lis \to Ini\;\texttt{elem}\;Mas$, $Mas \to \texttt{sep}\;\texttt{elem}\;Mas \mid Fin$, $Ini \to \texttt{apar} \mid \texttt{acor} \mid \texttt{alla}$, $Fin \to \texttt{cpar} \mid \texttt{ccor} \mid \texttt{clla}$, llamar a `trata_error()` desde la producción $Mas \to Fin$ cuando apertura y cierre no coincidan, usando solo atributos enteros.
 
@@ -88,7 +88,7 @@ Y -> a            { Y.na = 1; }
 
 *Observación:* Como toda derivación desde `Y` produce `c...ca` (exactamente una `a`), podría incluso abreviarse `X -> c Y { X.na = 1; }` prescindiendo de calcular `Y.na`, aunque propagar `Y.na` refleja fielmente la estructura del árbol.
 
-#### Apartado C: Tokens `may`, `min`, `dig` con atributo `lex` (Examen Ordinaria 2023/24)
+#### Apartado C: Tokens `may`, `min`, `dig` con atributo `lex`
 
 Aquí los tokens `may` y `min` representan *cualquier* letra mayúscula o minúscula, así que debemos inspeccionar su atributo léxico `lex`:
 
@@ -192,7 +192,7 @@ M -> be     { M.nb = 1; }
 M -> otra   { M.nb = 0; }
 ```
 
-Con `abbbba`, al reducir el último `b` con $\lambda$ sale `nb = 1`, al combinarlo con el penúltimo `b` sale `nb = 2`, y al combinarlo con el primero de los tres `b` consecutivos alcanza `nb = 3` y dispara `trata_error()`.
+Con `abbbba`, al reducir el último `b` con $\lambda$ sale `nb = 1`, al combinarlo con el penúltimo `b` sale `nb = 2`, y al combinarlo con el antepenúltimo alcanza `nb = 3` y dispara `trata_error()`.
 
 ### Ejercicio 8: Comprobación de conteo con literal entero
 

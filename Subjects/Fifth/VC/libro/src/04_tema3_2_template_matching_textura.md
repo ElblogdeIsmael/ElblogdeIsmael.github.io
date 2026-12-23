@@ -108,7 +108,7 @@ Por ejemplo, en una imagen $4\times 4$ con adyacencia horizontal inmediata hay $
 
 #### Patrones Binarios Locales (LBP)
 
-Propuestos por Ojala et al. (2002), los LBP comparan cada píxel central $I_c$ con sus $P$ vecinos (en una ventana $3\times 3$, $P=8$) asignando $1$ si el vecino supera o iguala al centro (o según la regla elegida de umbralización consistente: en las diapositivas de clase se fija bit $1$ si $I_c \ge I_{\text{vecino}}$ y $0$ en caso contrario; `3.2`, diapos. 99-105). Recorriendo los 8 vecinos en un orden fijo se forma un código binario de 8 bits en $[0, 255]$ ($2^8 = 256$ valores posibles).
+Propuestos por Ojala et al. (2002), los LBP comparan cada píxel central $I_c$ con sus $P$ vecinos (en una ventana $3\times 3$, $P=8$) asignando un bit según el signo de la comparación. En la formulación original el bit vale $1$ si $I_{\text{vecino}} \ge I_c$; en las diapositivas se usa la convención inversa, con $1$ si $I_c \ge I_{\text{vecino}}$ (`3.2`, diapos. 99-105). Ambas son válidas si se aplica siempre la misma. Recorriendo los 8 vecinos en un orden fijo se forma un código binario de 8 bits en $[0, 255]$ ($2^8 = 256$ valores posibles).
 
 La agregación de estos códigos sobre una región produce un **histograma de 256 dimensiones**. Su ventaja es la sencillez computacional (tiempo real) y la **invariancia frente a transformaciones monótonas crecientes de los niveles de gris** (cambios globales de iluminación que preservan el orden entre intensidades), aunque es sensible a ruido local que invierta la desigualdad respecto a un vecino (`3.2`, diapos. 103-104). Existen extensiones circulares con distinto radio $R$ y número de vecinos interpolados bilinealmente (`3.2`, diapo. 105).
 

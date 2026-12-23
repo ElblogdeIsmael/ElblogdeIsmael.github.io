@@ -289,7 +289,7 @@ Un directivo percibe las siguientes contraprestaciones en el ejercicio fiscal:
      *(Nota de examen: Si se aplicara el criterio simplificado de aula de 30 días íntegros con pernocta a 53,34 €, el límite exento ascendería a $1.600,20\ \text{€}$, resultando un exceso de $199,80\ \text{€}$)*.
 
 7. **Beca de estudios concedida por la Fundación de la empresa (9.000 €):**
-   - *Criterio docente de encerado:* En la explicación de clase, la profesora consideró la beca exenta al concederse formalmente por una fundación sin fines lucrativos acogida a la Ley 49/2002.
+   - *Criterio aplicado:* la beca se considera exenta al concederse formalmente por una fundación sin fines lucrativos acogida a la Ley 49/2002.
    - *Criterio reglamentario estricto de la Agencia Tributaria (art. 2.1.b RIRPF):* El reglamento tributario establece expresamente que NO gozan de exención las becas concedidas por fundaciones o entidades cuando la condición de beneficiario esté reservada o dirigida preferentemente a los trabajadores de la empresa fundadora o a sus familiares directos. Bajo el rigor reglamentario, la cantidad de 9.000 € califica como **retribución en especie del trabajo del directivo**.
 
 8. **Vacaciones familiares en Sierra Nevada (2.500 €):**

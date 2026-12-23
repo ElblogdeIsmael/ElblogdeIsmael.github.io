@@ -205,7 +205,7 @@ Además $\mathrm{goto}(I_4, *) = I_4$, $\mathrm{goto}(I_4, id) = I_5$, $\mathrm{
 
 No hay conflictos: la gramática es LR(1). La casilla $[2, =]$ solo desplaza ($d_6$).
 
-Con la entrada errónea `id = * id =`, tras reducir `id` a $L$ en el estado 11 llega a `0 L 2 = 6 * 10 id 11` mirando el `=` final. Como $\text{Acción}[11, =]$ está vacía, LR(1) detecta el error inmediatamente sin hacer ni una reducción innecesaria.
+Con la entrada errónea `id = * id =`, tras reducir el primer `id` a $L$ y desplazar `=`, `*` e `id`, la pila es `0 L 2 = 6 * 10 id 11` y el siguiente símbolo es el `=` final. Como $\text{Acción}[11, =]$ está vacía, LR(1) detecta el error inmediatamente sin hacer ni una reducción innecesaria.
 
 ## Ejemplo 4: LALR(1), detección tardía y creación de conflictos r/r
 

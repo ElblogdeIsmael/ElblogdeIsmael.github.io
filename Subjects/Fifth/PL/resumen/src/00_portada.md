@@ -1,9 +1,10 @@
 ---
-subject: "Procesadores de Lenguajes — Resumen"
+subject: "Procesadores de Lenguajes: resumen"
 tema: elegantbook
 type: info
-about: "Hoja Esquemática de Métodos y Guía Práctica LR y Hoja de la Segunda Parte (Temas 1 al 12)"
+about: "Hoja de métodos, guía práctica LR y hoja de la segunda parte (temas 4 a 12)"
 header-includes: |
+  \makeatletter\@openrightfalse\makeatother
   \usepackage{pdflscape}
   \usepackage{multicol}
   \usepackage{tabularx}

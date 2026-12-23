@@ -59,7 +59,7 @@ La convolución lineal invierte espacialmente el kernel en ambos ejes coordenado
 
 $$(I * h)(x, y) = \sum_{u=-k}^{k} \sum_{v=-k}^{k} I(x-u, y-v) \, h(u, v) = \sum_{u=-k}^{k} \sum_{v=-k}^{k} I(x+u, y+v) \, h(-u, -v)$$
 
-La inversión de índices dota a la convolución de propiedades algebraicas fundamentales en el análisis de sistemas lineales e invariantes a la traslación (LTI (Linear Time-Invariant, lineal e invariante en el tiempo)):
+La inversión de índices dota a la convolución de propiedades algebraicas fundamentales en el análisis de sistemas lineales e invariantes a la traslación (LSI, *Linear Shift-Invariant*):
 
 \vspace{0.3cm}
 
@@ -78,7 +78,7 @@ Al evaluar la convolución cerca de los bordes exteriores de la matriz de tamañ
 
 1. **Relleno con ceros (*Zero Padding*):** Asume que todos los píxeles fuera del dominio de la imagen tienen intensidad nula. Introduce una caída artificial de energía que oscurece el perímetro de la imagen filtrada.
 2. **Replicación de borde (*Clamp / Border Replicate*):** Extiende el valor del píxel frontera más próximo de forma constante. Evita contrastes bruscos espurios.
-3. **Reflexión o Simetría (*Reflect / Mirroring*):** Refleja la señal hacia el interior en torno al eje de la frontera. Preserva la continuidad de las derivadas de primer orden y minimiza artefactos de alta frecuencia.
+3. **Reflexión o Simetría (*Reflect / Mirroring*):** Refleja la señal hacia el interior en torno al eje de la frontera. Mantiene la continuidad de la intensidad en la frontera, aunque no necesariamente la de su derivada, y reduce los artefactos de alta frecuencia.
 4. **Periódica o Toroidal (*Wrap around*):** Conecta el borde superior con el inferior y el izquierdo con el derecho. Es la condición implícita en la convolución circular mediante la Transformada Rápida de Fourier (FFT).
 
 \vspace{0.4cm}
@@ -121,7 +121,7 @@ donde $\sigma$ es la desviación típica que parametriza la escala o anchura efe
   $$I * G_{\sigma}(x, y) = (I * G_{\sigma}(x)) * G_{\sigma}(y)$$
   Esta descomposición reduce la complejidad algorítmica de aplicar un kernel de $K \times K$ píxeles de $O(K^2)$ operaciones por píxel a tan solo $O(2K)$, permitiendo aceleraciones de más de un orden de magnitud en kernels medianos y grandes.
 
-Para discretizar el kernel en una matriz de tamaño $(2k+1) \times (2k+1)$, se trunca habitualmente el soporte a una distancia de $k = \lceil 3\sigma \rceil$, abarcando el $99.73\%$ de la masa probabilística, y se normalizan los coeficientes resultantes dividiendo entre la suma total para garantizar ganancia unitaria en continua (preservación del nivel medio de iluminación).
+Para discretizar el kernel en una matriz de tamaño $(2k+1) \times (2k+1)$, se trunca habitualmente el soporte a una distancia de $k = \lceil 3\sigma \rceil$, abarcando el $99.73\%$ de la masa en cada dimensión (en torno al $99.46\%$ en 2D), y se normalizan los coeficientes resultantes dividiendo entre la suma total para garantizar ganancia unitaria en continua (preservación del nivel medio de iluminación).
 
 \vspace{0.4cm}
 
@@ -205,7 +205,7 @@ $$\text{LoG}_{\sigma}(x, y) = \nabla^2 G_{\sigma}(x, y) = \frac{1}{\pi \sigma^4}
 
 Este filtro adopta el característico perfil de *"sombrero mexicano"* (*Mexican hat*). Asimismo, puede aproximarse de forma computacionalmente eficiente mediante la Diferencia de Gaussianas (DoG):
 
-$$\text{DoG}(x, y) = G_{\sigma_1}(x, y) - G_{\sigma_2}(x, y) \approx (\sigma_1 - \sigma_2) \, \nabla^2 G_{\sigma}$$
+$$\text{DoG}(x, y) = G_{\sigma_1}(x, y) - G_{\sigma_2}(x, y) \approx (\sigma_1 - \sigma_2) \, \sigma \, \nabla^2 G_{\sigma}$$
 
 \vspace{0.4cm}
 
@@ -286,7 +286,7 @@ Entre las aplicaciones directas destacan el mezclado suave de imágenes (*image 
 La Transformada de Fourier (FT) descompone una señal $f(x, y)$ en suma de sinusoides complejas sin pérdida de información (`2.3.Pyramids`, diapos. 40-44; Szeliski, 2022, §3.4). Para cada frecuencia $(u, v)$, $F(u, v) = R(u, v) + j I(u, v) = |F(u, v)| e^{j\varphi(u,v)}$ codifica:
 
 - **Magnitud** $|F(u, v)| = \sqrt{R^2 + I^2}$: indica cuánta energía de esa frecuencia está presente. En un espectro centrado (`fftshift`), la componente central $(0, 0)$ es el término DC (brillo medio), las bajas frecuencias rodean el centro y las altas se alejan hacia los bordes. Las franjas espaciales generan pares simétricos de picos perpendiculares a la orientación de las franjas y a una distancia del centro proporcional a la frecuencia (`2.3.Pyramids`, diapos. 47-54).
-- **Fase** $\varphi(u, v) = \arctan(I/R)$: codifica dónde se sitúan espacialmente las estructuras. Si se reconstruye una imagen conservando solo la fase (con magnitud normalizada a 1), los contornos siguen siendo reconocibles; si se conserva solo la magnitud con fase nula, la estructura espacial se destruye (`2.3.Pyramids`, diapos. 66-71).
+- **Fase** $\varphi(u, v) = \operatorname{atan2}(I, R)$: codifica dónde se sitúan espacialmente las estructuras. Si se reconstruye una imagen conservando solo la fase (con magnitud normalizada a 1), los contornos siguen siendo reconocibles; si se conserva solo la magnitud con fase nula, la estructura espacial se destruye (`2.3.Pyramids`, diapos. 66-71).
 
 El **Teorema de la Convolución** establece que la convolución en el dominio espacial equivale a la multiplicación punto a punto en el dominio de la frecuencia, y viceversa:
 

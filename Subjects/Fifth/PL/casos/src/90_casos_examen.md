@@ -1,8 +1,8 @@
 # Cuestiones de Parcial y Ejercicios Tipo Examen (Temas 1 al 6)
 
-Este capítulo recopila cuestiones de teoría resueltas del primer parcial (curso 2023/2024), diez preguntas cortas de respuesta rápida y catorce problemas completos de examen sobre los Temas 1 al 6 con su solución detallada.
+Este capítulo recopila cuestiones de teoría resueltas de un primer parcial, diez preguntas cortas de respuesta rápida y catorce problemas completos de examen sobre los Temas 1 al 6 con su solución detallada.
 
-## Primer parcial 2023/2024: cuestiones de teoría resueltas
+## Primer parcial: cuestiones de teoría resueltas
 
 1. **¿Para qué se usa la construcción de Thompson en los analizadores léxicos? Pon un ejemplo.**
    Sirve para generar de manera sistemática y automática un autómata finito no determinista con transiciones vacías ($\text{AFN-}\lambda$) a partir de la expresión regular que define cada token. Se construye por inducción estructural: autómatas base para $\varepsilon$ y cada símbolo del alfabeto, y plantillas con transiciones $\lambda$ para unión, concatenación y clausura de Kleene. Luego se unen los AFN de todos los patrones desde un estado inicial común, se determinizan mediante el algoritmo de subconjuntos y el AFD resultante implementa el reconocedor léxico (como hace LEX). Por ejemplo, `a|b` crea un estado inicial con dos ramas $\lambda$ paralelas (una con `a` y otra con `b`) que convergen mediante $\lambda$ en el estado final; `(a|b)*` añade además una transición $\lambda$ de retorno desde el final al inicio y otra $\lambda$ directa para aceptar cero repeticiones.
@@ -218,6 +218,6 @@ expr : expr '+' expr | expr '-' expr | expr '*' expr | expr '^' expr
      | '-' expr %prec UMINUS | '(' expr ')' | NUM | ID ;
 ```
 
-- **Agrupación:** `1-2-3` $\to$ `(1-2)-3`; `2^3^2` $\to$ `2^(3^2)`; `1+2*3` $\to$ `1+(2*3)`; `-2^2` $\to$ `(-2)^2` (porque `UMINUS` está por debajo de `'^'`). Sin `%prec UMINUS`, `'-' expr` heredaría la precedencia de `'-'`, menor que `'^'`, agrupando `-(2^2)`.
+- **Agrupación:** `1-2-3` $\to$ `(1-2)-3`; `2^3^2` $\to$ `2^(3^2)`; `1+2*3` $\to$ `1+(2*3)`; `-2^2` $\to$ `(-2)^2` (porque `UMINUS` se declara después de `'^'` y tiene mayor precedencia). Sin `%prec UMINUS`, `'-' expr` heredaría la precedencia de `'-'`, menor que `'^'`, agrupando `-(2^2)`.
 - **Conflicto con `-` frente a `*`:** la regla `expr '-' expr` toma la precedencia de su último terminal (`'-'`); ante `'*'` (mayor precedencia) **desplaza**, y ante `'-'` (igual precedencia y `%left`) **reduce**.
 - **Traza de `x = 3 ; y = = 4 ; z = 5 ;`:** tras `y =`, al llegar el segundo `=` falla y llama a `yyerror` una sola vez; desapila hasta el estado que espera `sent` con `sent -> . error ';'`, desplaza `error`, descarta `= 4` hasta encontrar `;`, desplaza `;`, reduce `sent -> error ';'`, ejecuta `yyerrok` para reactivar el aviso de errores y analiza `z = 5 ;` sin problemas. Si la regla fuera `sent : error` sin `;`, tras `error` descartaría todo hasta el siguiente símbolo de $\mathrm{SIG}(\mathit{sent})$ (`ID`, `error`, `$`), perdiendo incluso el `;`.

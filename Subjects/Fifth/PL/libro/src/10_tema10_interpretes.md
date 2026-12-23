@@ -104,11 +104,11 @@ Cuando el lenguaje admite sentencias compuestas (un `while` que contiene un `if`
 
 ### Cuestión 1: Tipos de intérpretes, similitudes y diferencias
 
-*Pregunta oficial ordinaria 2023/24.* Hay dos tipos: **iterativos** y **recursivos**. Similitudes: ambos toman el programa fuente y lo ejecutan directamente sin fase previa de compilación a código objeto, realizando análisis léxico, sintáctico y semántico. Diferencias: los iterativos se usan cuando todas las instrucciones son primitivas (sin sentencias compuestas), siguen un esquema de bucle y realizan la captura y análisis dentro de cada iteración; los recursivos son necesarios ante sentencias compuestas o anidadas, realizan la fase completa de análisis de $P$ antes de ejecutar y luego recorren recursivamente su estructura (AST).
+*Pregunta de examen de un curso anterior.* Hay dos tipos: **iterativos** y **recursivos**. Similitudes: ambos toman el programa fuente y lo ejecutan directamente sin fase previa de compilación a código objeto, realizando análisis léxico, sintáctico y semántico. Diferencias: los iterativos se usan cuando todas las instrucciones son primitivas (sin sentencias compuestas), siguen un esquema de bucle y realizan la captura y análisis dentro de cada iteración; los recursivos son necesarios ante sentencias compuestas o anidadas, realizan la fase completa de análisis de $P$ antes de ejecutar y luego recorren recursivamente su estructura (AST).
 
 ### Cuestión 2: Cuándo elegir intérprete frente a compilador
 
-*Pregunta del recopilatorio P2.* El intérprete es adecuado en entornos interactivos donde se quiere ver el resultado paso a paso, cuando el programa se ejecuta pocas veces sin exigencia de velocidad, cuando las instrucciones son simples y cuando cada instrucción se ejecuta una sola vez. El compilador es preferible en producción, cuando la velocidad de ejecución importa, cuando el lenguaje tiene construcciones complejas o cuando el código se ejecuta de forma repetitiva en bucles.
+*Cuestión frecuente.* El intérprete es adecuado en entornos interactivos donde se quiere ver el resultado paso a paso, cuando el programa se ejecuta pocas veces sin exigencia de velocidad, cuando las instrucciones son simples y cuando cada instrucción se ejecuta una sola vez. El compilador es preferible en producción, cuando la velocidad de ejecución importa, cuando el lenguaje tiene construcciones complejas o cuando el código se ejecuta de forma repetitiva en bucles.
 
 ### Cuestión 3: Compromiso de formato en memoria en Mini BASIC
 

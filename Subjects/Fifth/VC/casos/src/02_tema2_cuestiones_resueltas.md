@@ -333,7 +333,7 @@ En el límite estricto de diseño óptimo donde el soporte del filtro trunca la 
 
 $$3\sigma = 4 \implies \sigma = \frac{4}{3} \approx 1,3333$$
 
-Con este valor de $\sigma$, el intervalo de discretización $[-4, 4]$ cubre el rango $[-3\sigma, +3\sigma]$, garantizando que el filtro contenga más del $99,73\%$ del volumen de la campana Gaussiana continua y minimizando los artefactos de discontinuidad en los bordes del kernel.
+Con este valor de $\sigma$, el intervalo de discretización $[-4, 4]$ cubre el rango $[-3\sigma, +3\sigma]$, de modo que el filtro contiene aproximadamente el $99,46\%$ del volumen de la campana Gaussiana continua (el $99,73\%$ por cada dimensión) y minimizando los artefactos de discontinuidad en los bordes del kernel.
 
 \vspace{0.5cm}
 
@@ -416,7 +416,7 @@ Por consiguiente, el tamaño del kernel equivalente en cuanto a desenfoque es de
 Existe una aparente discrepancia entre el resultado del Apartado 2 ($25 \times 25$) y el del Apartado 3 ($15 \times 15$). Su justificación radica en la naturaleza de la discretización:
 
 - El cálculo algebraico $25 \times 25$ determina el soporte exterior estricto de convolucionar tres matrices truncadas. Sin embargo, los coeficientes en las coronas exteriores (para radios de distancia entre 8 y 12 píxeles respecto al centro) son producto de multiplicar valores ya infinitesimales de las colas de la campana. La suma de todos los pesos en esa franja externa representa menos del $0,05\%$ de la masa energética total del filtro.
-- Al emplear la propiedad continua y truncar la Gaussiana equivalente en el umbral del $99,73\%$ ($3\sigma_{eq}$), un kernel de $15 \times 15$ captura prácticamente la totalidad de la función. Convolucionar con una matriz de $15 \times 15$ requiere $15^2 = 225$ operaciones por píxel (o $2 \times 15 = 30$ si se descompone de forma separable 1D), mientras que una matriz ingenua de $25 \times 25$ exige $25^2 = 625$ multiplicaciones (o $2 \times 25 = 50$). El tratamiento analítico mediante $\sigma\sqrt{3}$ permite reducir el coste computacional en un $64\%$ produciendo una salida indistinguible perceptualmente.
+- Al emplear la propiedad continua y truncar la Gaussiana equivalente a una distancia de $3\sigma_{eq}$ (el $99,73\%$ de la masa en cada dimensión), un kernel de $15 \times 15$ captura prácticamente la totalidad de la función. Convolucionar con una matriz de $15 \times 15$ requiere $15^2 = 225$ operaciones por píxel (o $2 \times 15 = 30$ si se descompone de forma separable 1D), mientras que una matriz ingenua de $25 \times 25$ exige $25^2 = 625$ multiplicaciones (o $2 \times 25 = 50$). El tratamiento analítico mediante $\sigma\sqrt{3}$ permite reducir el coste computacional en un $64\%$ produciendo una salida indistinguible perceptualmente.
 
 \vspace{0.5cm}
 
@@ -453,7 +453,7 @@ $$[I * K_1] * K_2 = I * [K_1 * K_2]$$
 
 Esta identidad permite convolucionar previamente los dos núcleos elementales entre sí para sintetizar un único operador compuesto $K_{comp} = K_1 * K_2$ de forma estática (*offline*). Al procesar la imagen, basta realizar una única convolución directa $I * K_{comp}$ en lugar de filtrar secuencialmente toda la escena en dos etapas sucesivas.
 
-El ejemplo principal en visión por computador es el operador de **Derivada de la Gaussiana** (DoG o gradiente suavizado): en lugar de suavizar la imagen completa con una Gaussiana $G$ y luego derivar numéricamente el resultado ($D * (G * I)$), la propiedad asociativa permite derivar analíticamente la función Gaussiana primero y aplicar directamente el kernel precalculado:
+El ejemplo principal en visión por computador es el operador de **Derivada de la Gaussiana** (gradiente suavizado, distinto de la diferencia de Gaussianas o DoG): en lugar de suavizar la imagen completa con una Gaussiana $G$ y luego derivar numéricamente el resultado ($D * (G * I)$), la propiedad asociativa permite derivar analíticamente la función Gaussiana primero y aplicar directamente el kernel precalculado:
 
 $$\frac{\partial}{\partial x}(I * G) = I * \left(\frac{\partial G}{\partial x}\right)$$
 
@@ -710,7 +710,7 @@ Al ser las tres proposiciones verdaderas, la opción correcta es la **d**.
 
 La siguiente figura representa el perfil de un kernel 1D. ¿Qué tipo de filtro representa?
 
-*(Gráfica: Función unidimensional continua y suave, simétrica respecto a $x = 0$, no negativa en todo su soporte $[-7, 7]$, con un único valor máximo unitario en el origen y decaimiento asintótico hacia cero en los extremos).*
+*(Gráfica: Función unidimensional continua, simétrica respecto a $x = 0$, no negativa en todo su soporte $[-7, 7]$, con un único valor máximo unitario en el origen, donde forma un vértice, y decaimiento asintótico hacia cero en los extremos).*
 
 a) Un kernel de suavizado Gaussiano.  
 b) Un kernel de primeras derivadas.  
@@ -721,7 +721,7 @@ d) Ninguno de los anteriores.
 
 *Respuesta breve:*
 
-Opción **d) Ninguno de los anteriores**. Aunque el perfil muestra una campana simétrica positiva, no corresponde a un kernel de suavizado Gaussiano operativo porque **no está normalizado** (la suma de sus coeficientes supera con creces la unidad, $\sum K[n] \approx 6,32 \gg 1$, lo que multiplicaría la energía y saturaría la imagen) y porque en el origen $x = 0$ presenta una **cúspide puntiaguda no suave** en lugar de la tangente horizontal plana ($g'(0) = 0$) propia de una campana de Gauss.
+Opción **d) Ninguno de los anteriores**. Aunque el perfil muestra una campana simétrica positiva, no corresponde a un kernel de suavizado Gaussiano operativo porque **no está normalizado** (la suma de sus coeficientes supera con creces la unidad, $\sum K[n] \approx 6,28 \gg 1$, lo que multiplicaría la energía y saturaría la imagen) y porque en el origen $x = 0$ presenta una **cúspide puntiaguda no suave** en lugar de la tangente horizontal plana ($g'(0) = 0$) propia de una campana de Gauss.
 
 \vspace{0.3cm}
 

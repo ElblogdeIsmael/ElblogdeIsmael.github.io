@@ -1,7 +1,7 @@
 # Procesadores de Lenguajes · Banco de Teoría Segunda Parte (Temas 7 a 12)
 
 * **Autor:** Ismael Sallami Moreno
-* **Descripción:** Banco de 40 cuestiones de autoevaluación de la segunda parte de Procesadores de Lenguajes (Temas 7 a 12), elaboradas a partir del examen real de ordinaria 2023/2024 (UGR), los recopilatorios de preguntas cortas de Wuolah y las diapositivas oficiales. Como el examen oficial es escrito de desarrollo breve, cada explicación recoge el esquema completo de respuesta para estudiar de forma activa.
+* **Descripción:** Banco de 40 cuestiones de autoevaluación de la segunda parte de Procesadores de Lenguajes (Temas 7 a 12), elaboradas a partir de las diapositivas, del libro de teoría y de cuestiones de cursos anteriores. Cada explicación recoge el esquema completo de respuesta para estudiar de forma activa.
 * **Titulación:** Doble Grado en Ingeniería Informática y ADE (UGR) · Procesadores de Lenguajes
 
 <!-- Tema 7: Análisis Semántico -->
@@ -13,7 +13,7 @@
     - ( ) c) El sintáctico construye la tabla de símbolos completa y el semántico solo tokeniza los identificadores.
     - ( ) d) El semántico sustituye completamente al léxico cuando el lenguaje tiene estructura de bloques.
 
-    > Correcta: b. El análisis sintáctico comprueba que los tokens aparecen en el orden permitido por la gramática; el semántico verifica que las construcciones tienen significado válido (errores semánticos, compatibilidad operador-operando, unicidad y relación de nombres) y reúne la información de tipos necesaria para la generación de código. Fuente: Tema 7 (diap. 3) y recopilatorio P2.
+    > Correcta: b. El análisis sintáctico comprueba que los tokens aparecen en el orden permitido por la gramática; el semántico verifica que las construcciones tienen significado válido (errores semánticos, compatibilidad operador-operando, unicidad y relación de nombres) y reúne la información de tipos necesaria para la generación de código. Fuente: Tema 7 (diap. 3).
 
 2. En un lenguaje con declaración **explícita** de variables (como C o Pascal), ¿qué operaciones sobre la Tabla de Símbolos se invocan en una declaración frente a una referencia?
 
@@ -22,7 +22,7 @@
     - ( ) c) En declaraciones se usa MODIFICAR y en referencias siempre INSERTAR.
     - ( ) d) Tanto en declaraciones como en referencias se usa primero CONSULTAR y después INSERTAR.
 
-    > Correcta: b. Con declaración explícita, al procesar una declaración únicamente se inserta (comprobando que no haya duplicado en el ámbito) y al usar el identificador solo se consulta (error si no existe). El patrón consultar-y-si-no-está-insertar corresponde a la declaración implícita. Fuente: Tema 7 (diap. 8) y recopilatorio P2.
+    > Correcta: b. Con declaración explícita, al procesar una declaración únicamente se inserta (comprobando que no haya duplicado en el ámbito) y al usar el identificador solo se consulta (error si no existe). El patrón consultar-y-si-no-está-insertar corresponde a la declaración implícita. Fuente: Tema 7 (diap. 8).
 
 3. ¿Qué campos suele incluir la estructura de una Tabla de Símbolos según los apuntes de la UGR?
 
@@ -31,7 +31,7 @@
     - ( ) c) Solo el árbol sintáctico abstracto y el registro de activación del procedimiento llamador.
     - ( ) d) Exclusivamente el mapa de bits de Ritchie y la cadena de enlaces de control.
 
-    > Correcta: b. Estos son los seis campos estudiados en clase (Tema 7, diap. 9-12) y preguntados textualmente en la ordinaria 2023/2024. En formato variable se usa un área auxiliar contigua para los lexemas y dos enteros (`Inicio`, `Longitud`) en la tabla. Fuente: Ordinaria 2023/24 y Tema 7 (diap. 9-12).
+    > Correcta: b. Estos son los seis campos estudiados en clase (Tema 7, diap. 9-12) y preguntados textualmente en exámenes de cursos anteriores. En formato variable se usa un área auxiliar contigua para los lexemas y dos enteros (`Inicio`, `Longitud`) en la tabla. Fuente: Ordinaria 2023/24 y Tema 7 (diap. 9-12).
 
 4. ¿Cómo se organiza la Tabla de Símbolos en un lenguaje con estructura de bloques y para qué sirven `Set` y `Reset`?
 
@@ -58,7 +58,7 @@
     - ( ) c) La L-atribuida permite que $X_1$ dependa de los atributos sintetizados de $X_n$ a su derecha.
     - ( ) d) Ninguna gramática L-atribuida puede evaluarse mediante análisis sintáctico ascendente.
 
-    > Correcta: b. Toda gramática S-atribuida es L-atribuida, y toda gramática L-atribuida puede evaluarse en análisis sintáctico ascendente adaptando la pila (diap. 33-34). La restricción L-atribuida prohíbe dependencias hacia la derecha. Fuente: Tema 7 (diap. 33-34) y recopilatorio P2.
+    > Correcta: b. Toda gramática S-atribuida es L-atribuida, y toda gramática L-atribuida puede evaluarse en análisis sintáctico ascendente adaptando la pila (diap. 33-34). La restricción L-atribuida prohíbe dependencias hacia la derecha. Fuente: Tema 7 (diap. 33-34).
 
 7. En un esquema de traducción, ¿qué tres restricciones rigen la colocación de las acciones semánticas `{ ... }`?
 
@@ -76,7 +76,7 @@
     - ( ) c) Sí, usando únicamente `%left` en YACC.
     - ( ) d) No, ningún atributo de ningún tipo puede evaluarse en análisis ascendente.
 
-    > Correcta: b. Un atributo heredado de la parte izquierda viene determinado por el contexto superior (el padre y hermanos izquierdos en la regla que lo invoca), no por sus propios hijos. En análisis ascendente sí pueden calcularse atributos heredados de símbolos de la parte derecha cuando cumplen la condición L-atribuida. Fuente: recopilatorio P2 (pregunta 9 de T7).
+    > Correcta: b. Un atributo heredado de la parte izquierda viene determinado por el contexto superior (el padre y hermanos izquierdos en la regla que lo invoca), no por sus propios hijos. En análisis ascendente sí pueden calcularse atributos heredados de símbolos de la parte derecha cuando cumplen la condición L-atribuida. Fuente: banco de cuestiones (pregunta 9 de T7).
 
 9. ¿Qué inconvenientes provoca intercalar acciones semánticas en mitad de las reglas de YACC?
 
@@ -85,7 +85,7 @@
     - ( ) c) Convierte el analizador LALR(1) en un autómata de precedencia de operador sin pila.
     - ( ) d) Obliga a escribir todo el analizador léxico dentro de la sección de reglas de YACC.
 
-    > Correcta: b. La transformación `A : B $$1 C D` añade una $\varepsilon$-producción oculta (`$$1`), desplaza la numeración (`C` pasa a `$3`), prohíbe leer `$3`/`$4` dentro de la acción media y provoca efectos laterales prematuros si luego falla la entrada. Fuente: Tema 7 (diap. 61) y recopilatorio P2.
+    > Correcta: b. La transformación `A : B $$1 C D` añade una $\varepsilon$-producción oculta (`$$1`), desplaza la numeración (`C` pasa a `$3`), prohíbe leer `$3`/`$4` dentro de la acción media y provoca efectos laterales prematuros si luego falla la entrada. Fuente: Tema 7 (diap. 61).
 
 10. Dadas las declaraciones `type A = array[1..10] of integer; type B = array[1..10] of integer; var x: A; var y: B;`, ¿son compatibles `x` e `y`?
 
@@ -94,7 +94,7 @@
     - ( ) c) Son incompatibles bajo ambos criterios por tener distinto identificador de variable (`x` e `y`).
     - ( ) d) Son compatibles bajo ambos criterios porque tienen la misma longitud en memoria.
 
-    > Correcta: b. La equivalencia estructural expande los nombres de tipo y compara constructores y tipos básicos (`equivest` o GDA); la equivalencia de nombre exige igualdad exacta del nombre del tipo declarado. Fuente: Tema 7 (diap. 45-47) y recopilatorio P2.
+    > Correcta: b. La equivalencia estructural expande los nombres de tipo y compara constructores y tipos básicos (`equivest` o GDA); la equivalencia de nombre exige igualdad exacta del nombre del tipo declarado. Fuente: Tema 7 (diap. 45-47).
 
 11. ¿Cómo codifica el mapa de bits de D. M. Ritchie la expresión de tipo `array(pointer(freturn(char)))`?
 
@@ -114,7 +114,7 @@
     - ( ) c) Solo si el lenguaje carece de sentencias `if` y `while`.
     - ( ) d) No, ya que el código intermedio nunca aporta ventaja alguna para la optimización.
 
-    > Correcta: b. Aunque su misión básica es descomponer expresiones y sentencias complejas, el código intermedio aporta independencia de máquina en el *front-end* y permite ejecutar las complejas rutinas de optimización una sola vez para múltiples arquitecturas (a costa de añadir una etapa más de traducción). Fuente: Tema 8 (diap. 3) y recopilatorio P2.
+    > Correcta: b. Aunque su misión básica es descomponer expresiones y sentencias complejas, el código intermedio aporta independencia de máquina en el *front-end* y permite ejecutar las complejas rutinas de optimización una sola vez para múltiples arquitecturas (a costa de añadir una etapa más de traducción). Fuente: Tema 8 (diap. 3).
 
 13. ¿Qué diferencia hay entre tercetos, tercetos indirectos y cuartetos al representar `d = a + b * c`?
 
@@ -123,7 +123,7 @@
     - ( ) c) Los tercetos tienen 4 campos y los cuartetos 3 campos.
     - ( ) d) Los cuartetos impiden cualquier tipo de optimización posterior porque fijan posiciones de línea.
 
-    > Correcta: b. En tercetos: `[1] (*, b, c)`, `[2] (+, a, [1])`, `[3] (=, d, [2])`. En cuartetos: `(*, b, c, temp1)`, `(+, a, temp1, temp2)`, `(=, temp2, --, d)`. Al nombrar explícitamente los temporales, los cuartetos facilitan mover instrucciones al optimizar. Fuente: Tema 8 (diap. 5) y recopilatorio P2.
+    > Correcta: b. En tercetos: `[1] (*, b, c)`, `[2] (+, a, [1])`, `[3] (=, d, [2])`. En cuartetos: `(*, b, c, temp1)`, `(+, a, temp1, temp2)`, `(=, temp2, --, d)`. Al nombrar explícitamente los temporales, los cuartetos facilitan mover instrucciones al optimizar. Fuente: Tema 8 (diap. 5).
 
 14. En la generación de código de tres direcciones a partir de un árbol sintáctico, ¿qué funciones auxiliares y atributos sintetizados se usan?
 
@@ -132,7 +132,7 @@
     - ( ) c) Únicamente el atributo `val` de tipo entero y `trata_error()`.
     - ( ) d) Solo `Set` y `Reset` sobre la pila de símbolos.
 
-    > Correcta: b. `tempnuevo` genera temporales frescos `t1, t2, ...`, `etiqnueva` genera etiquetas únicas `e1, e2, ...` y `gen(...)` construye la proposición de tres direcciones concatenada en `codigo`. Fuente: Tema 8 (diap. 12) y recopilatorio P2.
+    > Correcta: b. `tempnuevo` genera temporales frescos `t1, t2, ...`, `etiqnueva` genera etiquetas únicas `e1, e2, ...` y `gen(...)` construye la proposición de tres direcciones concatenada en `codigo`. Fuente: Tema 8 (diap. 12).
 
 15. ¿Qué diferencia a los dos métodos principales de evaluación de expresiones lógicas en código intermedio?
 
@@ -141,7 +141,7 @@
     - ( ) c) El numérico solo funciona con Código P y el de control de flujo solo con tercetos indirectos.
     - ( ) d) Ambos generan exactamente las mismas instrucciones de tres direcciones.
 
-    > Correcta: b. En control de flujo, `not E1` ni siquiera emite código: simplemente intercambia `E1.verdadera = E.falsa` y `E1.falsa = E.verdadera`. Para una sola pasada ascendente se usan listas de *backpatching* (`listaverdad`, `listafalso`). Fuente: Tema 8 (diap. 14-19) y recopilatorio P2.
+    > Correcta: b. En control de flujo, `not E1` ni siquiera emite código: simplemente intercambia `E1.verdadera = E.falsa` y `E1.falsa = E.verdadera`. Para una sola pasada ascendente se usan listas de *backpatching* (`listaverdad`, `listafalso`). Fuente: Tema 8 (diap. 14-19).
 
 16. ¿Cómo funciona la segunda forma de implantar `switch E` en cuartetos (diap. 11 del Tema 8)?
 
@@ -159,7 +159,7 @@
     - ( ) c) Una gramática libre de contexto en forma normal de Chomsky.
     - ( ) d) Un algoritmo de optimización de mirilla sobre registros RISC.
 
-    > Correcta: b. Pregunta oficial de la ordinaria 2023/2024. La máquina P consta de conjunto de instrucciones (`ldc`, `lod`, `mpi`, `sbi`, `adi`), datos, memoria con pila y montículo, y registros de control; está más cerca del código máquina que del de tres direcciones. Fuente: Ordinaria 2023/24 y Tema 8 (diap. 23-24).
+    > Correcta: b. Pregunta de examen de un curso anterior. La máquina P consta de conjunto de instrucciones (`ldc`, `lod`, `mpi`, `sbi`, `adi`), datos, memoria con pila y montículo, y registros de control; está más cerca del código máquina que del de tres direcciones. Fuente: Ordinaria 2023/24 y Tema 8 (diap. 23-24).
 
 18. En Código P, ¿qué secuencia traduce la expresión `2*a + (b-3)`?
 
@@ -179,7 +179,7 @@
     - (x) c) Determinar el algoritmo de determinización de Thompson a AFD.
     - ( ) d) Permitir o no pasar o devolver procedimientos y la asignación dinámica bajo control del programa.
 
-    > Correcta: c. Las siete cuestiones del diseño del mapa de memoria son: recursividad, persistencia de locales al salir, valores no locales, paso de parámetros, procedimientos como parámetros, devolución de procedimientos, y asignación dinámica controlada por el programa. Fuente: Tema 9 (diap. 3) y recopilatorio P2.
+    > Correcta: c. Las siete cuestiones del diseño del mapa de memoria son: recursividad, persistencia de locales al salir, valores no locales, paso de parámetros, procedimientos como parámetros, devolución de procedimientos, y asignación dinámica controlada por el programa. Fuente: Tema 9 (diap. 3).
 
 20. ¿Qué campos componen la estructura general de un Registro de Activación (Aho et al.)?
 
@@ -188,7 +188,7 @@
     - ( ) c) Tabla de símbolos completa, grafo de flujo y árbol de dominación.
     - ( ) d) Solo los registros físicos de propósito general y la lista de bloques libres del montículo.
 
-    > Correcta: b. Pregunta oficial de la ordinaria 2023/2024. Como mínimo absoluto un RA precisa argumentos, administración (dirección de retorno), datos locales y temporales locales; la composición general incluye los siete campos citados. Fuente: Ordinaria 2023/24 y Tema 9 (diap. 8-9).
+    > Correcta: b. Pregunta de examen de un curso anterior. Como mínimo absoluto un RA precisa argumentos, administración (dirección de retorno), datos locales y temporales locales; la composición general incluye los siete campos citados. Fuente: Ordinaria 2023/24 y Tema 9 (diap. 8-9).
 
 21. ¿Cuáles son las características y limitaciones de la gestión **estática** de memoria en ejecución?
 
@@ -197,7 +197,7 @@
     - ( ) c) Usa exclusivamente el montículo para todas las variables locales y parámetros.
     - ( ) d) Necesita enlaces de acceso y Display para acceder a variables globales.
 
-    > Correcta: b. Pregunta oficial de la ordinaria 2023/2024. Es el modelo clásico de Fortran 77: la memoria se divide en un área fija de código y un área fija de datos globales más un único RA estático por subprograma. Fuente: Ordinaria 2023/24 y Tema 9 (diap. 12-14).
+    > Correcta: b. Pregunta de examen de un curso anterior. Es el modelo clásico de Fortran 77: la memoria se divide en un área fija de código y un área fija de datos globales más un único RA estático por subprograma. Fuente: Ordinaria 2023/24 y Tema 9 (diap. 12-14).
 
 22. En un programa en C (pila sin procedimientos anidados), ¿dónde se almacenan una variable global `x` y una variable `static int y` declarada dentro de una función `f`?
 
@@ -215,7 +215,7 @@
     - ( ) c) El enlace de acceso solo se usa en lenguajes sin procedimientos anidados como Fortran 77.
     - ( ) d) Son nombres sinónimos para el mismo puntero del registro `SP`.
 
-    > Correcta: b. Pregunta del recopilatorio P2. En el Ejemplo 9.5 (`main -> p -> r -> q` donde `q` y `r` están declarados dentro de `p`), el enlace de control de `q` apunta a `r`, pero su enlace de acceso apunta a `p`. Fuente: Tema 9 (diap. 9, 32-33) y recopilatorio P2.
+    > Correcta: b. Cuestión frecuente. En el Ejemplo 9.5 (`main -> p -> r -> q` donde `q` y `r` están declarados dentro de `p`), el enlace de control de `q` apunta a `r`, pero su enlace de acceso apunta a `p`. Fuente: Tema 9 (diap. 9, 32-33).
 
 24. ¿Qué es el **Display** en la gestión de pila con procedimientos anidados y qué relación guarda con los enlaces de acceso?
 
@@ -224,7 +224,7 @@
     - ( ) c) Un algoritmo de compactación del montículo basado en marcas de borde.
     - ( ) d) El conjunto de registros libres del procesador RISC.
 
-    > Correcta: b. Pregunta del recopilatorio P2. Para acceder a una variable no local de nivel léxico $i$ basta consultar `d[i]`; al entrar o salir de un procedimiento se actualiza `d` apoyándose en los enlaces de acceso. Fuente: Tema 9 (diap. 34-35) y recopilatorio P2.
+    > Correcta: b. Cuestión frecuente. Para acceder a una variable no local de nivel léxico $i$ basta consultar `d[i]`; al entrar o salir de un procedimiento se actualiza `d` apoyándose en los enlaces de acceso. Fuente: Tema 9 (diap. 34-35).
 
 25. ¿Qué se pasa exactamente en la pila cuando un lenguaje con procedimientos anidados permite pasar un procedimiento como parámetro?
 
@@ -251,7 +251,7 @@
     - ( ) c) Bloques variables evita por completo toda fragmentación interna y externa.
     - ( ) d) Contador de referencias solo se ejecuta cuando el montículo queda lleno mediante marcado y barrido.
 
-    > Correcta: b. Las cuatro estrategias de gestión de *heap* son bloques fijos, bloques variables, *first-fit* y bordes marcados; las tres técnicas de liberación automática son contador de referencias, recolector de basura (marcar/barrer) y compactación. Fuente: Tema 9 (diap. 44-48) y recopilatorio P2.
+    > Correcta: b. Las cuatro estrategias de gestión de *heap* son bloques fijos, bloques variables, *first-fit* y bordes marcados; las tres técnicas de liberación automática son contador de referencias, recolector de basura (marcar/barrer) y compactación. Fuente: Tema 9 (diap. 44-48).
 
 28. ¿Qué diferencia al paso de parámetros por **valor-resultado** del paso por **referencia** y del paso por **nombre**?
 
@@ -260,7 +260,7 @@
     - ( ) c) Nombre copia el valor una sola vez al entrar y no permite expresiones como `v[i]`.
     - ( ) d) Resultado copia el argumento real al parámetro formal al comienzo de la llamada.
 
-    > Correcta: b. En llamadas como `P(i, v[i])`, referencia fija la dirección de `v[i]` antes de empezar, mientras que por nombre el índice `i` se reevalúa cada vez que se accede al parámetro formal. Fuente: Tema 9 (diap. 49-50) y recopilatorio P2.
+    > Correcta: b. En llamadas como `P(i, v[i])`, referencia fija la dirección de `v[i]` antes de empezar, mientras que por nombre el índice `i` se reevalúa cada vez que se accede al parámetro formal. Fuente: Tema 9 (diap. 49-50).
 
 <!-- Tema 10: Intérpretes -->
 
@@ -271,7 +271,7 @@
     - ( ) c) Cuando se quiere generar código máquina absoluto o relocalizable.
     - ( ) d) Exclusivamente cuando el código fuente supera el millón de líneas en producción.
 
-    > Correcta: b. Si las instrucciones son complejas, se ejecutan con frecuencia o prima el rendimiento en producción, compensa pagar la compilación previa. Fuente: Tema 10 (diap. 2-3) y recopilatorio P2.
+    > Correcta: b. Si las instrucciones son complejas, se ejecutan con frecuencia o prima el rendimiento en producción, compensa pagar la compilación previa. Fuente: Tema 10 (diap. 2-3).
 
 30. ¿Qué tipos de intérpretes existen y cuál es la diferencia clave entre ellos?
 
@@ -280,7 +280,7 @@
     - ( ) c) Estáticos y dinámicos; solo los estáticos ejecutan código fuente directamente.
     - ( ) d) De una pasada y de mil pasadas; ambos traducen primero a ensamblador x86.
 
-    > Correcta: b. Pregunta oficial de la ordinaria 2023/2024. Ambos comparten la ejecución inmediata del programa fuente sin fase previa de generación de código objeto. Fuente: Ordinaria 2023/24 y Tema 10 (diap. 4-16).
+    > Correcta: b. Pregunta de examen de un curso anterior. Ambos comparten la ejecución inmediata del programa fuente sin fase previa de generación de código objeto. Fuente: Ordinaria 2023/24 y Tema 10 (diap. 4-16).
 
 31. En el intérprete iterativo de Mini BASIC (diap. 10 del Tema 10), ¿qué formato en memoria ofrece el mejor equilibrio entre edición interactiva fácil y velocidad de ejecución?
 

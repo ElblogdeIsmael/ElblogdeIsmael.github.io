@@ -50,7 +50,7 @@ Desde la perspectiva de la psicología de la actividad, \textcite{rogers2023inte
 - **Explorar (*Exploring*):** el usuario recorre libremente un entorno virtual, un mapa tridimensional o un espacio físico aumentado con sensores, obteniendo información bajo demanda al acercarse o dirigir la atención hacia los elementos del entorno.
 
 \begin{ejemplo}[Un mismo edificio visto desde los cuatro tipos de interacción]
-En un quiosco inteligente de la ETSIIT, preguntar en voz alta ``¿dónde está el despacho del profesor Cabrera?'' ejemplifica la interacción \textbf{conversacional}; pulsar el botón ``Ver horario de secretaría'' es \textbf{instruir}; pellizcar y rotar el plano 3D de la tercera planta con dos dedos es \textbf{manipular}; y caminar con el móvil por los pasillos recibiendo notificaciones al cruzar un pasillo con balizas BLE es \textbf{explorar}.
+En un quiosco inteligente de la ETSIIT, preguntar en voz alta ``¿dónde está el despacho de tutorías?'' ejemplifica la interacción \textbf{conversacional}; pulsar el botón ``Ver horario de secretaría'' es \textbf{instruir}; pellizcar y rotar el plano 3D de la tercera planta con dos dedos es \textbf{manipular}; y caminar con el móvil por los pasillos recibiendo notificaciones al cruzar un pasillo con balizas BLE es \textbf{explorar}.
 \end{ejemplo}
 
 ## Interacción multimodal y arquitectura de fusión

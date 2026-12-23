@@ -38,6 +38,16 @@ export default {
                   href: "/Subjects/Fifth/CE/libro/build/CE_Libro.pdf",
                   kind: "PDF",
                 },
+                {
+                  name: "Resumen",
+                  href: "/Subjects/Fifth/CE/resumen/build/CE_Resumen.pdf",
+                  kind: "PDF",
+                },
+                {
+                  name: "Casos prácticos resueltos (15)",
+                  href: "/Subjects/Fifth/CE/casos/build/CE_Casos.pdf",
+                  kind: "PDF",
+                },
               ],
             },
           ],
@@ -139,6 +149,16 @@ export default {
                   name: "Guía docente",
                   href: "https://grados.ugr.es/informatica-ade/docencia/plan-estudios/direccion-estrategica-la-empresa-i/guia-docente",
                   kind: "GUIA",
+                },
+                {
+                  name: "Libro · temas 1-7",
+                  href: "/Subjects/Fifth/DE-1/libro/build/DE-1_Libro.pdf",
+                  kind: "PDF",
+                },
+                {
+                  name: "Resumen · temas 1-7",
+                  href: "/Subjects/Fifth/DE-1/resumen/build/DE-1_Resumen.pdf",
+                  kind: "PDF",
                 },
                 {
                   name: "Test de la ordinaria · temas 1-7 (94)",
@@ -337,6 +357,11 @@ export default {
                   href: "/Subjects/Fifth/NPI/libro/build/NPI_Libro.pdf",
                   kind: "PDF",
                 },
+                {
+                  name: "Resumen",
+                  href: "/Subjects/Fifth/NPI/resumen/build/NPI_Resumen.pdf",
+                  kind: "PDF",
+                },
               ],
             },
           ],
@@ -350,7 +375,7 @@ export default {
               resources: [
                 {
                   name: "Guía docente",
-                  href: "https://grados.ugr.es/informatica/pages/docencia/guias-docentes",
+                  href: "https://grados.ugr.es/ramas/ingenieria-arquitectura/grado-ingenieria-informatica/procesadores-lenguajes-especialidad-computacion-y-sistemas-inteligentes/guia-docente",
                   kind: "GUIA",
                 },
                 {
@@ -396,7 +421,7 @@ export default {
               resources: [
                 {
                   name: "Guía docente",
-                  href: "https://grados.ugr.es/informatica/pages/docencia/guias-docentes",
+                  href: "https://grados.ugr.es/ramas/ingenieria-arquitectura/grado-ingenieria-informatica/vision-computador-especialidad-computacion-y-sistemas-inteligentes/guia-docente",
                   kind: "GUIA",
                 },
                 {

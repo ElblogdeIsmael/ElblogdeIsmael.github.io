@@ -112,7 +112,9 @@ Etapas:
 2. Rediseñar: detallar el mapa de procesos para eliminar actividades duplicadas, identificar excesos de capacidad, subcontratar, simplificar y automatizar; generar ideas de rediseño y optimización (hacen falta innovación y creatividad del equipo); evaluar la gestión del cambio, donde importan la cultura, el clima y la motivación.
 3. Realizar: planificar en detalle la implantación de los cambios y seguir los resultados para corregir desviaciones (control).
 
-Nota sobre la fuente: las diapositivas anuncian el estudio de la productividad y de la curva de experiencia, pero el texto del PDF disponible termina en la reingeniería, así que esos dos apartados no se desarrollan aquí.
+## Productividad y curva de experiencia
+
+La productividad es la relación entre la producción obtenida y los factores empleados. La curva de experiencia relaciona el coste unitario con la producción acumulada: cada vez que esta se duplica, el coste unitario en términos reales disminuye en un porcentaje aproximadamente constante, que varía según el sector.
 
 ## Errores típicos de examen
 

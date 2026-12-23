@@ -1,8 +1,8 @@
 # Exámenes y Cuestiones de la Segunda Parte (Temas 7 a 12)
 
-Este capítulo reúne la resolución completa del examen real de la segunda parte de la convocatoria ordinaria 2023/2024 en la UGR, el recopilatorio deduplicado de cuestiones cortas de teoría (Temas 7 a 12) y tres problemas tipo examen sobre memoria en ejecución, código objeto con GDAs y optimización de flujo de datos.
+Este capítulo reúne la resolución de un examen de la segunda parte de un curso anterior, un banco de cuestiones cortas de teoría (Temas 7 a 12) y tres problemas tipo examen sobre memoria en ejecución, código objeto con GDAs y optimización de flujo de datos.
 
-## 1. Examen real: Ordinaria Segunda Parte 2023/2024 (UGR)
+## 1. Examen resuelto de la segunda parte
 
 ### Bloque de Teoría (5 cuestiones)
 
@@ -64,7 +64,7 @@ Fin -> clla     { Fin.val = 3; }
 
 Al ser una gramática L-atribuida, el atributo heredado `Mas.val` se propaga por la pila sin necesidad de variables globales. Con `alla elem sep elem ccor`, `Mas.val` recibe `3` y `Fin.val` recibe `2`, disparando `trata_error()` al reducir `Mas -> Fin`.
 
-## 2. Banco deduplicado de cuestiones cortas de teoría
+## 2. Banco de cuestiones cortas de teoría
 
 ### Tema 7: Análisis semántico
 

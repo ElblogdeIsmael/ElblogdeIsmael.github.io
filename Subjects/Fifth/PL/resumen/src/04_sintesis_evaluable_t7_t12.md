@@ -1,8 +1,8 @@
 # Síntesis Evaluable de los Temas 7 a 12
 
-Este bloque recoge los puntos concretos que más se repiten en los exámenes escritos de la segunda parte (ordinaria de enero) junto con las comprobaciones prácticas habituales en problemas de análisis semántico y generación de código intermedio.
+Este bloque recoge los puntos concretos que más se repiten en la segunda parte junto con las comprobaciones prácticas habituales en problemas de análisis semántico y generación de código intermedio.
 
-## 1. Preguntas cortas de teoría más preguntadas en UGR
+## 1. Preguntas cortas de teoría de la segunda parte
 
 1. **Tabla de símbolos (T7):** campos habituales (símbolo fijo o variable con `Inicio` y `Longitud`, dirección o par `bloque + dirección`, tipo, número de dimensiones o parámetros, lista cruzada de referencias, puntero de orden), operaciones (`CREAR`, `INSERTAR`, `CONSULTAR`, `MODIFICAR`, `CREAR SUBTABLAS`) y diferencia entre declaración explícita e implícita, así como organización con pila (`Set` y `Reset`) en lenguajes con bloques.
 2. **Gramáticas atribuidas y YACC (T7):** atributos sintetizados frente a heredados; gramáticas S-atribuidas frente a L-atribuidas; por qué un atributo heredado en la parte izquierda no se evalúa directamente al reducir en ascendente; los tres problemas de intercalar acciones en mitad de una regla YACC (creación de no terminal vacío `$$1`, imposibilidad de leer sintetizados de la derecha, dependencia temporal y desplazamiento de `$n`).

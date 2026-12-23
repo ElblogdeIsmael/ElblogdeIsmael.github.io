@@ -2,7 +2,7 @@
 
 ## Tema 4: Fundamentos, Aritmética de Capas y Arquitecturas CNN
 
-Este capítulo desarrolla los contenidos de los bloques `4.1.Intro_to_DeepLearning`, `4.2.DL_quizzes` y `4.3.ImageClassificationArchitectures`, junto con la resolución paso a paso de los ejercicios numéricos de dimensiones, parámetros y operaciones trabajados en clase (`vc-vistoenclase.md`).
+Este capítulo desarrolla los contenidos de los bloques `4.1.Intro_to_DeepLearning`, `4.2.DL_quizzes` y `4.3.ImageClassificationArchitectures`, junto con la resolución paso a paso de los ejercicios numéricos de dimensiones, parámetros y operaciones trabajados en clase.
 
 \vspace{0.4cm}
 
@@ -52,7 +52,7 @@ En la salida multiclase se aplica **Softmax** sobre los *logits* para obtener pu
 
 ### 3. Cálculo de Dimensiones, Parámetros, FLOPs y Campo Receptivo
 
-Estas cuatro cuentas aparecen de forma fija en los exámenes de la asignatura (`vc-vistoenclase.md`; `4.1`, diapos. 55-61; `4.2`, Q20, Q21, Q29, Q46, Q47).
+Estas cuatro cuentas aparecen de forma fija en los exámenes de la asignatura (`4.1`, diapos. 55-61; `4.2`, Q20, Q21, Q29, Q46, Q47).
 
 \vspace{0.3cm}
 
@@ -73,7 +73,7 @@ Para una entrada cuadrada $N \times N \times C_{\text{in}}$, $K$ filtros de tama
    - **Fully Connected (`FC`):** $\text{Params}_{\text{FC}} = (N_{\text{in}} + 1) \cdot N_{\text{out}}$ (incluyendo sesgos).
    - **ReLU, Pooling, Dropout, Flatten:** **0** parámetros entrenables.
 
-3. **Multiplicaciones y FLOPs (Floating Point Operations, operaciones de punto flotante)** (`4.1`, diapo. 60; `vc-vistoenclase.md`):
+3. **Multiplicaciones y FLOPs (Floating Point Operations, operaciones de punto flotante)** (`4.1`, diapo. 60):
    Para obtener cada uno de los $O \cdot O \cdot C_{\text{out}}$ elementos de salida se hace el producto escalar entre un parche y un filtro de tamaño $F_h \cdot F_w \cdot C_{\text{in}}$:
    $$\text{Mults} = (O_h \cdot O_w \cdot C_{\text{out}}) \cdot (F_h \cdot F_w \cdot C_{\text{in}})$$
    Cada elemento requiere $F_h F_w C_{\text{in}}$ multiplicaciones y $(F_h F_w C_{\text{in}} - 1)$ sumas internas más $1$ suma del *bias* ($= F_h F_w C_{\text{in}}$ sumas), por lo que $\text{FLOPs} = 2 \cdot \text{Mults}$ (o $\text{Mults}$ MACs (Multiply-Accumulate Operations, operaciones de multiplicación-acumulación)).
@@ -83,7 +83,7 @@ Para una entrada cuadrada $N \times N \times C_{\text{in}}$, $K$ filtros de tama
 
 \vspace{0.3cm}
 
-#### 3.2. Ejercicio Tipo Completo (`vc-vistoenclase.md`)
+#### 3.2. Ejercicio Tipo Completo
 
 **Enunciado:** Volumen de entrada $32 \times 32 \times 3$, con $10$ filtros $5 \times 5$, *stride* $S = 1$ y *padding* $P = 2$.
 
@@ -138,7 +138,7 @@ Se quiere pasar de un volumen $28\times 28\times 192$ a $28\times 28\times 32$ (
 
 #### Backpropagation frente a Descenso de Gradiente
 
-Es una pregunta fija de examen (`vc-vistoenclase.md`; `4.1`, diapo. 74; `4.2`, Q32):
+Es una pregunta fija de examen (`4.1`, diapo. 74; `4.2`, Q32):
 
 - **Backpropagation** calcula eficientemente el vector gradiente $\nabla_\theta \mathcal{L}$ aplicando de forma sistemática la **regla de la cadena** desde la salida hacia atrás.
 - **Descenso de gradiente** es el método de optimización que actualiza los pesos ($\theta \leftarrow \theta - \eta \nabla_\theta \mathcal{L}$) usando los gradientes calculados por *backpropagation*.

@@ -164,7 +164,7 @@ $$\mathit{exp} \to \mathit{exp}\;\mathrm{MAS}\;\mathit{exp} \mid \mathit{exp}\;\
 
 ### Ejercicio 2.10: Prioridad en LEX y palabras reservadas
 
-Si la regla `[a-zA-Z]([a-zA-Z0-9])*` antecede a `while` e `if`, al leer `while` las tres reglas empatan en longitud (5 caracteres) y LEX elige la primera, devolviendo siempre `ID`. Soluciones:
+Si la regla `[a-zA-Z]([a-zA-Z0-9])*` antecede a `while` e `if`, al leer `while` la regla del identificador y la de `while` empatan en longitud (5 caracteres), igual que ocurre con `if`, y LEX elige la primera, devolviendo siempre `ID`. Soluciones:
 
 1. Colocar las palabras reservadas **antes** de la regla de `ID`.
 2. Reconocer cualquier palabra con la regla de `ID` y consultar en su acción una tabla de palabras reservadas antes de insertarla en la tabla de símbolos.

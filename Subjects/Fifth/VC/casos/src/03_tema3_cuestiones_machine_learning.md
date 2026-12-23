@@ -2,7 +2,7 @@
 
 ## Tema 3: Introducción al Aprendizaje Automático
 
-Este capítulo recoge la resolución de la batería oficial de autoevaluación correspondiente al bloque temático 3.1 (*(A Very Brief) Introduction to Machine Learning*) de la asignatura Visión por Computador, impartida por el profesor Pablo Mesejo en el Departamento de Ciencias de la Computación e Inteligencia Artificial de la Universidad de Granada.
+Este capítulo recoge la resolución de la batería oficial de autoevaluación correspondiente al bloque temático 3.1 (*(A Very Brief) Introduction to Machine Learning*) de la asignatura Visión por Computador de la Universidad de Granada.
 
 El aprendizaje automático proporciona las herramientas para que un sistema aprenda patrones complejos directamente a partir de datos visuales. La colección de 32 cuestiones aborda los fundamentos de la disciplina: paradigmas de supervisión, formulación de modelos lineales y redes neuronales, dinámica del descenso de gradiente, prevención del sobreajuste mediante regularización, protocolos de validación rigurosos y fenómenos contemporáneos como el doble descenso. Las deducciones se apoyan en los manuales de referencia del curso: Abu-Mostafa et al. (2012), Bishop (2006), Hastie et al. (2009), Murphy (2022) y Szeliski (2022).
 
@@ -593,7 +593,7 @@ La dinámica del descenso de gradiente depende de la curvatura local de la funci
 
 \vspace{0.2cm}
 
-- **1 $\to$ A ($\eta$ demasiado pequeña):** Cada actualización resta un vector gradiente escalado por una fracción reducida. Aunque la estabilidad matemática está asegurada en funciones convexas Lipschitz-continuas ($\eta < 2/\lambda_{max}$), el avance resulta ineficiente y susceptible de quedar atrapado en mesetas prolongadas.
+- **1 $\to$ A ($\eta$ demasiado pequeña):** Cada actualización resta un vector gradiente escalado por una fracción reducida. Aunque la estabilidad matemática está asegurada en funciones cuadráticas convexas ($\eta < 2/\lambda_{max}$, con $\lambda_{max}$ el mayor autovalor de la hessiana), el avance resulta ineficiente y susceptible de quedar atrapado en mesetas prolongadas.
 - **2 $\to$ B ($\eta$ demasiado grande):** Cuando $\eta > 2/\lambda_{max}$, el paso supera la anchura del valle parabólico. El optimizador evalúa el gradiente en puntos con pendientes opuestas cada vez mayores, generando oscilaciones divergentes donde $E_{in} \to \infty$.
 - **3 $\to$ C ($\eta$ adecuada):** El valor de paso aprovecha la curvatura local para recortar distancias de forma sustancial en las primeras etapas y aproximarse con precisión al mínimo.
 

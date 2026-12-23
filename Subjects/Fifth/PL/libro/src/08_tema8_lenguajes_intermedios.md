@@ -183,8 +183,8 @@ adi      ; desapila (2*a) y (b-3), apila el resultado final
 
 ### Cuestión 2: Tercetos frente a cuartetos en `d = a + b * c`
 
-*Pregunta del recopilatorio P2.* Un terceto consta de 3 campos `(op, op1, op2)` y referencia resultados previos por su posición (`[1] (*, b, c)`, `[2] (+, a, [1])`, `[3] (=, d, [2])`). Un cuarteto consta de 4 campos `(op, op1, op2, res)` y guarda explícitamente el resultado en una variable temporal (`(*, b, c, temp1)`, `(+, a, temp1, temp2)`, `(=, temp2, --, d)`). El cuarteto facilita la reordenación de instrucciones al optimizar porque no depende de los índices de línea.
+*Cuestión frecuente.* Un terceto consta de 3 campos `(op, op1, op2)` y referencia resultados previos por su posición (`[1] (*, b, c)`, `[2] (+, a, [1])`, `[3] (=, d, [2])`). Un cuarteto consta de 4 campos `(op, op1, op2, res)` y guarda explícitamente el resultado en una variable temporal (`(*, b, c, temp1)`, `(+, a, temp1, temp2)`, `(=, temp2, --, d)`). El cuarteto facilita la reordenación de instrucciones al optimizar porque no depende de los índices de línea.
 
 ### Cuestión 3: Métodos de evaluación de expresiones lógicas
 
-*Pregunta del recopilatorio P2.* Los dos métodos principales son: **representación numérica** (asocia valores numéricos como `1` y `0` a `true` y `false` y almacena resultados intermedios en temporales) y **control de flujo** (representa el valor booleano mediante la posición alcanzada en el código usando etiquetas `E.verdadera` y `E.falsa`, evitando temporales y logrando evaluación en cortocircuito).
+*Cuestión frecuente.* Los dos métodos principales son: **representación numérica** (asocia valores numéricos como `1` y `0` a `true` y `false` y almacena resultados intermedios en temporales) y **control de flujo** (representa el valor booleano mediante la posición alcanzada en el código usando etiquetas `E.verdadera` y `E.falsa`, evitando temporales y logrando evaluación en cortocircuito).

@@ -134,7 +134,7 @@ En `c_num : error { err_asientos++; $$ = -1; yyerrok; }` (e igual en `c_fecha` y
 *Resolución:*
 
 - **(a) Gramática y jerarquía de Chomsky:** $A \to R A \mid R$, $R \to \texttt{COD}\;\texttt{DESC}\;\texttt{CANT}\;\texttt{PU}\;\texttt{PT}$ (con `error` en `DESC` y `PT` como subproducciones recuperables, y `R -> error` para fallo fatal en `COD`, `CANT` o `PU`). Sin cláusulas de error, es **lineal por la derecha (Tipo 3 / regular)** porque equivale a $A \to w A \mid w$.
-- **(b) Tokens (traducción):** `COD` (sin atributo), `DESC` (sin atributo), `CANT` (`int`), `PU` (`double`), `PT` (`double`). Aquí `PU` y `PT` son ambos reales, pero conviene mantenerlos o agruparlos como `REAL` si ambos tienen atributo `double` (son sintácticamente intercambiables en `CANT REAL REAL`, aunque `DESC` y `COD` no pueden unirse porque un error en `COD` descarta el registro y en `DESC` no).
+- **(b) Tokens (traducción):** `COD` (sin atributo), `DESC` (sin atributo), `CANT` (`int`), `PU` (`double`), `PT` (`double`). Aquí `PU` y `PT` son ambos reales, pero conviene mantenerlos o agruparlos como `REAL` si ambos tienen atributo `double` (la regla queda `CANT REAL REAL` y la posición distingue uno de otro; `DESC` y `COD` no pueden unirse porque un error en `COD` descarta el registro y en `DESC` no).
 - **(c) Tokens (solo sintáctico):** los mismos sin atributos (pudiendo unificar `PU` y `PT` en `REAL`).
 - **(d) Especificación YACC:**
 
@@ -169,7 +169,7 @@ pt_campo : REAL { $$ = $1; }
 - **(b) Tokens (traducción):** `TEL` (cadena 9 dígitos, para deduplicar móviles y distinguir si empieza por `6`/`7` móvil o `8`/`9` fijo cuando el campo `Tipo` es `E`), `TIPO` (`'E'` o `'R'`), `FECHA`, `HORA` (sin atributos necesarios), `DUR` (`int`), `OPERADOR` (`char`: `'M'`, `'V'`, `'A'`).
 - **(c) Especificación YACC:** en la acción de `reg : TEL TIPO FECHA HORA DUR op_opt`:
   - Si `TIPO == 'R'`, se suma `DUR` a `total_recibidas`. Si además `op_opt != '\0'`, el teléfono origen `TEL` es un móvil del operador `op_opt` y se inserta en el conjunto de móviles distintos de ese operador (`inserta_movil(op_opt, TEL)`).
-  - Si `TIPO == 'E'`, el campo `op_opt` (que indica el operador cuando la llamada *origen* viene de móvil) también refleja si sale de móvil propio o se clasifica el destino `TEL` (en España fijo empieza por `8` o `9`, móvil por `6` o `7`): si es móvil (`es_movil(TEL)`) se suma `DUR` a `t_emit_movil`, si no a `t_emit_fijo`. *(Conviene aclarar en examen que si `Operador` solo aparece para llamadas `R` recibidas desde móvil, la distinción móvil/fijo en llamadas `E` se deduce del prefijo de `TEL`.)*
+  - Si `TIPO == 'E'`, se clasifica el destino `TEL` por su prefijo (fijo si empieza por `8` o `9`, móvil si empieza por `6` o `7`), sin usar `op_opt`: si es móvil (`es_movil(TEL)`) se suma `DUR` a `t_emit_movil`, si no a `t_emit_fijo`.
 
 ### Ejercicio 4.8: Log de firewall Linux
 
@@ -181,12 +181,12 @@ pt_campo : REAL { $$ = $1; }
 
 ```yacc
 datos_log : IPSOURCE fechahora_ok host_ok msg_ok ACCESS ;
-fechahora_ok : MONTH DAY YEAR HOUR MIN | error { yyerrok; } ;
-host_ok      : HOSTNAME | error { yyerrok; } ;
-msg_ok       : MESSAGE  | error { yyerrok; } ;
+fechahora_ok : MONTH DAY YEAR HOUR MIN | error { linea_con_error = 1; yyerrok; } ;
+host_ok      : HOSTNAME | error { linea_con_error = 1; yyerrok; } ;
+msg_ok       : MESSAGE  | error { linea_con_error = 1; yyerrok; } ;
 ```
 
-- **(b) Contar entradas erróneas:** introducimos un flag por línea `int linea_con_error = 0;` que se activa a `1` en cualquiera de las tres reglas `error` anteriores; al reducir `datos_log`, si `linea_con_error` vale `1`, se incrementa `total_errores++` y se reinicia `linea_con_error = 0;` (así una línea con dos campos rotos cuenta como una sola entrada errónea).
+- **(b) Contar entradas erróneas:** introducimos un flag por línea `int linea_con_error = 0;` que las tres reglas `error` anteriores ponen a `1`; al reducir `datos_log`, si `linea_con_error` vale `1`, se incrementa `total_errores++` y se reinicia `linea_con_error = 0;` (así una línea con dos campos rotos cuenta como una sola entrada errónea).
 - **(c) Lista de IPs distintas con accesos `DENY`:** en `datos_log`, si `ACCESS == DENY` (mediante atributo entero o cadena de `ACCESS`), se llama a `registrar_deny($1)` sobre la tabla de IPs (busca `IPSOURCE` en la estructura; si existe incrementa su contador de denegaciones, y si no existe la inserta con contador 1). Al finalizar `archivo_log`, se imprime la tabla.
 
 ### Ejercicio 4.9: Control de acceso IN / OUT de trabajadores
@@ -458,6 +458,8 @@ S -> break     { if (S.salida == NULL) error_semantico("break fuera de while");
 S -> otras     { S.codigo = otras.codigo; }
 ```
 
+Las asignaciones a `S1.salida` son atributos heredados: deben fijarse antes de analizar `S1`. En YACC se consigue con un marcador vacío que cree `Lfin` y la apile antes del cuerpo del bucle.
+
 ### Ejercicio 5.11: Acceso a matriz almacenada por columnas (`id[E]`)
 
 *Enunciado:* $L \to \texttt{id} \mid \texttt{id}[E]$, $E \to E, R \mid R$, $R \to \texttt{id} \mid \texttt{exp}$ *(corrigiendo la errata de impresión `E -> E | E, R` del cuadernillo por `E -> E, R | R`, idéntica a 4.11)*. Almacenamiento por **columnas** (*column-major*).
@@ -571,7 +573,7 @@ Al terminar el programa raíz `P -> S`, se invoca `completa(S.siguiente, sig_ins
 - **(a) Algoritmo iterativo:**
   - Definimos para cada bloque básico $B_i$:
     - $\text{gen}[B_i]$: expresiones $x \mathbin{\text{op}} y$ evaluadas dentro de $B_i$ antes de ninguna redefinición de $x$ ni de $y$ en $B_i$.
-    - $\text{desact}[B_i]$: expresiones $x \mathbin{\text{op}} y$ tales que alguno de sus operandos ($x$ o $y$) se define dentro de $B_i$ antes de que la expresión se evalúe en $B_i$.
+    - $\text{desact}[B_i]$: expresiones $x \mathbin{\text{op}} y$ tales que alguno de sus operandos ($x$ o $y$) se define en algún punto de $B_i$. Si la expresión se evalúa antes de esa definición, $\text{gen}[B_i]$ la vuelve a añadir.
   - Ecuaciones de transferencia y confluencia:
     $$\text{sal}[B_i] = \bigcap_{S \in \text{Sucesor}(B_i)} \text{ent}[S] \quad (\text{con } \text{sal}[B_{\text{salida}}] = \emptyset), \qquad \text{ent}[B_i] = (\text{sal}[B_i] - \text{desact}[B_i]) \cup \text{gen}[B_i]$$
   - **Inicialización:** $\text{ent}[B_i] = U$ (todas las expresiones del programa) salvo para los bloques sin sucesores o salida, donde $\text{sal} = \emptyset$ (o bien $\text{ent}[B_i] = \text{gen}[B_i] \cup (U - \text{desact}[B_i])$ inicialmente y luego se estrecha iterando hasta punto fijo, exactamente dual al algoritmo de expresiones disponibles).

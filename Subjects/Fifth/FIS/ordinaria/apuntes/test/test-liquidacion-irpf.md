@@ -371,7 +371,7 @@
 
     - ( ) a) Sí, siempre.
     - (x) b) No.
-    - ( ) c) Sí, si factura menos de 150.000 €.
+    - ( ) c) Sí, si factura menos de 250.000 €.
     - ( ) d) Sí, si la segunda es nueva.
 
     > Correcta: b. Son métodos incompatibles (artículo 31.1.3.ª.a).

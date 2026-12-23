@@ -1,7 +1,7 @@
 # Derecho Fiscal — Test Completo Convocatoria Ordinaria (Temas 1 a 9)
 
 * **Autor:** Ismael Sallami Moreno
-* **Descripción:** Banco de 90 preguntas tipo test recopiladas y deduplicadas a partir de exámenes reales de Derecho Fiscal de la UGR (enero 2019, enero 2020, extraordinaria julio 2020, parciales y bancos de Wuolah), actualizadas a las cifras vigentes del ejercicio 2026 (LIRPF, RIRPF y Ley 5/2021 de Andalucía). Cubre de forma íntegra los Temas 1 a 9 para la convocatoria ordinaria (11-ene-2027), con solución y artículo de apoyo en cada cuestión.
+* **Descripción:** Banco de 90 preguntas tipo test recopiladas y deduplicadas a partir de exámenes reales de Derecho Fiscal de la UGR (convocatorias y parciales de cursos anteriores), actualizadas a las cifras vigentes del ejercicio 2026 (LIRPF, RIRPF y Ley 5/2021 de Andalucía). Cubre de forma íntegra los Temas 1 a 9, con solución y artículo de apoyo en cada cuestión.
 * **Titulación:** Doble Grado en Ingeniería Informática y ADE (UGR) · Derecho Fiscal
 
 <!-- Tema 1: Nociones básicas tributarias, LGT, LOFCA y sistema tributario -->
@@ -13,7 +13,7 @@
     - ( ) c) Impuestos directos, impuestos indirectos y precios públicos.
     - ( ) d) Tasas, precios públicos y exacciones parafiscales.
 
-    > Correcta: b. El art. 2.2 LGT clasifica los tributos exclusivamente en tres categorías: tasas, contribuciones especiales e impuestos. Los precios públicos son contraprestaciones patrimoniales no tributarias (art. 24 Ley 8/1989). Fuente: examen Tema 1 (Wuolah `Examen.pdf`).
+    > Correcta: b. El art. 2.2 LGT clasifica los tributos exclusivamente en tres categorías: tasas, contribuciones especiales e impuestos. Los precios públicos son contraprestaciones patrimoniales no tributarias (art. 24 Ley 8/1989). Fuente: examen Tema 1.
 
 2. Lo que la Universidad de Granada cobra a la empresa adjudicataria de una cafetería o copistería por ocupar un local dentro de la facultad es:
 
@@ -22,7 +22,7 @@
     - (x) c) Una tasa por utilización privativa o aprovechamiento especial del dominio público.
     - ( ) d) Un precio público, al prestarse en libre concurrencia con bares privados.
 
-    > Correcta: c. El art. 2.2.a LGT califica como tasa la utilización privativa o el aprovechamiento especial del dominio público (un local universitario demanial), con independencia de que el servicio interior se preste en competencia privada. Fuente: examen Tema 1 (`Examen.pdf` y `TEST-PRIMER-EXAMEN-DERECHO-FISCAL.-CECILIO.pdf`).
+    > Correcta: c. El art. 2.2.a LGT califica como tasa la utilización privativa o el aprovechamiento especial del dominio público (un local universitario demanial), con independencia de que el servicio interior se preste en competencia privada. Fuente: examen Tema 1.
 
 3. Un Ayuntamiento pretende crear un nuevo impuesto propio sobre viviendas desocupadas. ¿Puede hacerlo?
 
@@ -31,7 +31,7 @@
     - (x) c) No, porque la reserva de ley exige una norma con rango de ley y las corporaciones locales carecen de potestad legislativa.
     - ( ) d) No, porque solo el Estado y las Comunidades Autónomas pueden gravar bienes inmuebles mediante recargos del IBI.
 
-    > Correcta: c. Conforme a los arts. 31.3, 133.1 y 133.2 CE y al art. 8 LGT, el establecimiento de tributos exige ley formal. Los entes locales tienen poder tributario derivado y solo pueden exigir los impuestos previstos en el TRLRHL (arts. 4 y 59), pudiendo aplicar en el IBI el recargo legal sobre inmuebles desocupados. Fuente: banco exámenes UGR (`Examen.pdf`).
+    > Correcta: c. Conforme a los arts. 31.3, 133.1 y 133.2 CE y al art. 8 LGT, el establecimiento de tributos exige ley formal. Los entes locales tienen poder tributario derivado y solo pueden exigir los impuestos previstos en el TRLRHL (arts. 4 y 59), pudiendo aplicar en el IBI el recargo legal sobre inmuebles desocupados. Fuente: banco exámenes UGR.
 
 4. La Junta de Andalucía se plantea establecer un recargo propio sobre el Impuesto sobre Sociedades. ¿Es jurídicamente posible?
 
@@ -40,7 +40,7 @@
     - (x) c) No, porque las Comunidades Autónomas solo pueden establecer recargos sobre tributos estatales susceptibles de cesión, y el IS no es cedible.
     - ( ) d) Sí, siempre que lo autorice previamente la Ley 22/2009.
 
-    > Correcta: c. El art. 12.1 LOFCA limita los recargos autonómicos a los tributos estatales susceptibles de cesión, y el art. 11 LOFCA excluye de la cesión al Impuesto sobre Sociedades. Fuente: banco exámenes UGR (`Examen.pdf`).
+    > Correcta: c. El art. 12.1 LOFCA limita los recargos autonómicos a los tributos estatales susceptibles de cesión, y el art. 11 LOFCA excluye de la cesión al Impuesto sobre Sociedades. Fuente: banco exámenes UGR.
 
 5. ¿Cuál es el porcentaje de cesión del rendimiento del Impuesto sobre Sucesiones y Donaciones (ISD) y del IVA a las Comunidades Autónomas de régimen común según la Ley 22/2009?
 
@@ -49,7 +49,7 @@
     - ( ) c) 100 % el ISD y 58 % el IVA.
     - ( ) d) 50 % el ISD y 100 % el IVA.
 
-    > Correcta: b. Conforme a la Ley 22/2009 (arts. 25 y ss.), están cedidos al 100 % ISD, ITPAJD e IP; al 50 % IRPF e IVA; y al 58 % los impuestos especiales de fabricación (alcohol, tabaco, hidrocarburos tipo general). Fuente: examen Tema 1 (`test-wuolah.md`).
+    > Correcta: b. Conforme a la Ley 22/2009 (arts. 25 y ss.), están cedidos al 100 % ISD, ITPAJD e IP; al 50 % IRPF e IVA; y al 58 % los impuestos especiales de fabricación (alcohol, tabaco, hidrocarburos tipo general). Fuente: examen Tema 1.
 
 6. De las siguientes afirmaciones sobre el poder tributario de las Comunidades Autónomas, señale la correcta según la LOFCA:
 
@@ -58,7 +58,7 @@
     - ( ) c) Solo tienen prohibido gravar hechos imponibles estatales, pero sí pueden duplicar impuestos municipales sin límite.
     - ( ) d) Pueden establecer recargos sobre el IVA desde 2009 sin necesitar competencia normativa en los tipos.
 
-    > Correcta: b. El art. 6.2 LOFCA prohíbe a las CCAA gravar hechos imponibles gravados por el Estado, y el art. 6.3 LOFCA extiende la prohibición a hechos imponibles gravados por tributos locales (salvo medidas de compensación previstas por ley). Sobre el IVA, el art. 12.2 LOFCA veta recargos mientras no tengan competencia normativa sobre los tipos. Fuente: examen Tema 1 (`Examen.pdf`).
+    > Correcta: b. El art. 6.2 LOFCA prohíbe a las CCAA gravar hechos imponibles gravados por el Estado, y el art. 6.3 LOFCA extiende la prohibición a hechos imponibles gravados por tributos locales (salvo medidas de compensación previstas por ley). Sobre el IVA, el art. 12.2 LOFCA veta recargos mientras no tengan competencia normativa sobre los tipos. Fuente: examen Tema 1.
 
 7. ¿Cuál de las siguientes materias NO está sujeta al principio de reserva de ley tributaria del artículo 8 de la LGT?
 
@@ -141,7 +141,7 @@
     - ( ) c) Queda exenta de presentar declaración por el ejercicio en que fallece.
     - ( ) d) Debe presentar obligatoriamente declaración conjunta con su cónyuge hasta el 31 de diciembre.
 
-    > Correcta: b. Conforme a los arts. 12 y 13.2 LIRPF, el fallecimiento en día distinto del 31 de diciembre pone fin al período impositivo en esa fecha y produce el devengo del IRPF. Según el art. 97.4 LIRPF y el art. 39.1 LGT, los sucesores asumen las obligaciones pendientes del causante sin sanciones. Fuente: examen Tema 2 (`test-wuolah.md`).
+    > Correcta: b. Conforme a los arts. 12 y 13.2 LIRPF, el fallecimiento en día distinto del 31 de diciembre pone fin al período impositivo en esa fecha y produce el devengo del IRPF. Según el art. 97.4 LIRPF y el art. 39.1 LGT, los sucesores asumen las obligaciones pendientes del causante sin sanciones. Fuente: examen Tema 2.
 
 16. Un hijo de 26 años gana 2.300 euros en el cupón de la ONCE durante el ejercicio. ¿Cómo tributa dicho premio?
 
@@ -224,7 +224,7 @@
     - ( ) c) No tiene derecho a reducción por superar 14.852 euros de ingresos brutos.
     - ( ) d) Se le aplica el 30 % sobre el sueldo bruto.
 
-    > Correcta: b. El art. 20 LIRPF fija la base de cálculo de la reducción en el rendimiento neto resultante de minorar únicamente los gastos de las letras a) a e) del art. 19.2, **sin** restar los gastos de la letra f) (2.000 € ni 3.500 € por discapacidad). Con $18.088{,}65\text{ €}$ entra en el tercer tramo ($17.673{,}52 - 19.747{,}50\text{ €}$). Fuente: `SUPUESTO-PRACTICO-DE-IRPF-EXAMEN.pdf` y `CLAUDE.md`.
+    > Correcta: b. El art. 20 LIRPF fija la base de cálculo de la reducción en el rendimiento neto resultante de minorar únicamente los gastos de las letras a) a e) del art. 19.2, **sin** restar los gastos de la letra f) (2.000 € ni 3.500 € por discapacidad). Con $18.088{,}65\text{ €}$ entra en el tercer tramo ($17.673{,}52 - 19.747{,}50\text{ €}$). Fuente: `SUPUESTO-PRACTICO-DE-IRPF-EXAMEN.pdf`.
 
 25. Un trabajador realiza un viaje en su coche propio recorriendo 300 km fuera de su municipio durante 3 días (2 noches), con facturas de hotel de 200 euros y de restaurante de 180 euros, recibiendo 900 euros de dieta global. ¿Qué importe de dieta queda exento conforme al artículo 9 RIRPF?
 
@@ -307,7 +307,7 @@
     - ( ) c) Un año completo desde el impago sin necesidad de requerimiento alguno.
     - ( ) d) Basta con declarar bajo juramento el impago en la autoliquidación.
 
-    > Correcta: b. El art. 13.e RIRPF considera suficientemente justificado el saldo de dudoso cobro cuando el deudor esté en concurso o cuando entre la primera gestión de cobro y el 31 de diciembre hayan transcurrido más de seis meses sin renovación de crédito. Fuente: examen T4 (`test-wuolah.md`).
+    > Correcta: b. El art. 13.e RIRPF considera suficientemente justificado el saldo de dudoso cobro cuando el deudor esté en concurso o cuando entre la primera gestión de cobro y el 31 de diciembre hayan transcurrido más de seis meses sin renovación de crédito. Fuente: examen T4.
 
 34. Una finca rústica sin construcciones de ningún tipo heredada en febrero por Dña. Dolores, con valor catastral de 170.000 euros, permanece improductiva todo el año. ¿Genera imputación de rentas inmobiliarias en el IRPF?
 
@@ -426,7 +426,7 @@
     - ( ) c) Tributan como ganancia patrimonial en la Base General sin retención.
     - ( ) d) Soportan retención fija del 19 % en el momento de su amortización.
 
-    > Correcta: b. Conforme al art. 25.2 LIRPF, las Letras del Tesoro generan rendimiento del capital mobiliario por diferencia entre reembolso/venta y compra, integrado en la Base del Ahorro; sin embargo, el art. 75.3.c RIRPF las exceptúa expresamente de la obligación de retener. Fuente: `test-wuolah.md` (Q108).
+    > Correcta: b. Conforme al art. 25.2 LIRPF, las Letras del Tesoro generan rendimiento del capital mobiliario por diferencia entre reembolso/venta y compra, integrado en la Base del Ahorro; sin embargo, el art. 75.3.c RIRPF las exceptúa expresamente de la obligación de retener. Fuente: banco de preguntas de cursos anteriores.
 
 <!-- Tema 5: Rendimientos de actividades económicas -->
 
@@ -500,7 +500,7 @@
     - (x) c) 150 euros (el 30 % de la proporción de metros afectos: $30\% \times 25\% \times 2.000$).
     - ( ) d) 0 euros si no tiene contadores separados.
 
-    > Correcta: c. Conforme al art. 30.2.5.ª.b LIRPF, en viviendas parcialmente afectas los suministros son deducibles en el porcentaje resultante de aplicar el 30 % a la proporción entre metros afectos y metros totales ($0{,}30 \times 0{,}25 = 7{,}5\%$; $7{,}5\% \times 2.000 = 150\text{ €}$). Fuente: `test-wuolah.md` (Q119).
+    > Correcta: c. Conforme al art. 30.2.5.ª.b LIRPF, en viviendas parcialmente afectas los suministros son deducibles en el porcentaje resultante de aplicar el 30 % a la proporción entre metros afectos y metros totales ($0{,}30 \times 0{,}25 = 7{,}5\%$; $7{,}5\% \times 2.000 = 150\text{ €}$). Fuente: banco de preguntas de cursos anteriores.
 
 55. Un empresario tiene dos actividades económicas incluidas en la Orden de Módulos: en una obtuvo el año anterior ingresos íntegros de 300.000 euros y en la otra de 200.000 euros. ¿Puede tributar en Estimación Objetiva por alguna de ellas?
 
@@ -554,7 +554,7 @@
     - ( ) c) Una reducción del 30 % por ser el primer ejercicio económico.
     - ( ) d) Una reducción fija de 2.000 euros compatible con el 5 % de EDS.
 
-    > Correcta: b. El art. 32.3 LIRPF establece una reducción del 20 % sobre el rendimiento neto positivo en Estimación Directa en el primer período impositivo en que el rendimiento sea positivo y en el inmediato siguiente, con una base máxima de 100.000 euros anuales. Fuente: `test-wuolah.md` (Q122).
+    > Correcta: b. El art. 32.3 LIRPF establece una reducción del 20 % sobre el rendimiento neto positivo en Estimación Directa en el primer período impositivo en que el rendimiento sea positivo y en el inmediato siguiente, con una base máxima de 100.000 euros anuales. Fuente: banco de preguntas de cursos anteriores.
 
 <!-- Tema 6: Ganancias y pérdidas patrimoniales -->
 
@@ -583,7 +583,7 @@
     - ( ) c) Tributa por una ganancia patrimonial de 7.000 euros.
     - ( ) d) La donación solo tributa en el IRPF del hijo donatario.
 
-    > Correcta: b. Conforme al art. 33.5.c LIRPF, **no se computarán como pérdidas patrimoniales** las debidas a transmisiones lucrativas por actos inter vivos (donaciones) ni a liberalidades. (En cambio, si hubiera habido ganancia sí tributaría en el IRPF del donante). Fuente: `Pr-6.pdf` y `test-wuolah.md` (Q128).
+    > Correcta: b. Conforme al art. 33.5.c LIRPF, **no se computarán como pérdidas patrimoniales** las debidas a transmisiones lucrativas por actos inter vivos (donaciones) ni a liberalidades. (En cambio, si hubiera habido ganancia sí tributaría en el IRPF del donante). Fuente: `Pr-6.pdf` y banco de preguntas de cursos anteriores.
 
 64. El matrimonio formado por Sr. A y Sra. B compra acciones de una empresa cotizada: la mitad en 2017 por 6.000 euros y la otra mitad en 2018 por 7.000 euros. En 2026 venden la mitad de las acciones por 5.000 euros. ¿Qué ganancia o pérdida patrimonial se produce?
 
@@ -601,7 +601,7 @@
     - ( ) c) Sí, salvo que haya pasado más de un año desde la compra inicial.
     - ( ) d) Solo puede compensar el 25 % en ese ejercicio y el resto se pierde.
 
-    > Correcta: b. El art. 33.5.f LIRPF prohíbe computar pérdidas por transmisión de valores admitidos a negociación cuando el contribuyente haya adquirido valores homogéneos dentro de los **dos meses anteriores o posteriores** (en valores no cotizados o bienes generales el plazo es de **un año**, letras e y g). La pérdida se integra cuando se transmitan definitivamente los títulos adquiridos. Fuente: `test-wuolah.md` y Práctica 21.
+    > Correcta: b. El art. 33.5.f LIRPF prohíbe computar pérdidas por transmisión de valores admitidos a negociación cuando el contribuyente haya adquirido valores homogéneos dentro de los **dos meses anteriores o posteriores** (en valores no cotizados o bienes generales el plazo es de **un año**, letras e y g). La pérdida se integra cuando se transmitan definitivamente los títulos adquiridos. Fuente: banco de preguntas de cursos anteriores y Práctica 21.
 
 66. Un contribuyente vende por 180.000 euros una segunda vivienda que había comprado por 120.000 euros y que estuvo alquilada durante cuatro años (en los que olvidó deducir en su IRPF la amortización del 3 % anual). Para calcular la ganancia patrimonial al venderla:
 
@@ -619,7 +619,7 @@
     - (x) c) Está totalmente exenta en el IRPF sin necesidad de reinversión alguna.
     - ( ) d) Está exenta en un 50 % y tributa por el resto.
 
-    > Correcta: c. El art. 33.4.b LIRPF declara exentas sin condición de reinversión las ganancias patrimoniales derivadas de la transmisión de la vivienda habitual por contribuyentes mayores de 65 años o personas en situación de dependencia severa o gran dependencia. Fuente: `test-wuolah.md` (Q126).
+    > Correcta: c. El art. 33.4.b LIRPF declara exentas sin condición de reinversión las ganancias patrimoniales derivadas de la transmisión de la vivienda habitual por contribuyentes mayores de 65 años o personas en situación de dependencia severa o gran dependencia. Fuente: banco de preguntas de cursos anteriores.
 
 68. Si un contribuyente de 68 años vende unas **acciones** (o un local comercial) con una ganancia patrimonial de 50.000 euros por un precio total de 200.000 euros, ¿puede dejar exenta esa ganancia?
 
@@ -693,7 +693,7 @@
     - (x) c) Las pensiones compensatorias al cónyuge y anualidades por alimentos distintas de los hijos fijadas judicialmente (art. 55).
     - ( ) d) La reducción por rendimientos del trabajo del artículo 20.
 
-    > Correcta: c. El artículo 50.2 LIRPF dispone que la Base Liquidable del Ahorro será el resultado de disminuir la Base Imponible del Ahorro en el remanente, si lo hubiera, de la reducción prevista en el art. 55 (y del art. 84.2.3.º-4.º en tributación conjunta), sin que pueda resultar negativa. Fuente: examen T7 (`test-wuolah.md`).
+    > Correcta: c. El artículo 50.2 LIRPF dispone que la Base Liquidable del Ahorro será el resultado de disminuir la Base Imponible del Ahorro en el remanente, si lo hubiera, de la reducción prevista en el art. 55 (y del art. 84.2.3.º-4.º en tributación conjunta), sin que pueda resultar negativa. Fuente: examen T7.
 
 76. ¿En qué orden estricto deben practicarse las reducciones sobre la Base Imponible General para calcular la Base Liquidable General (arts. 50 y 84.2 LIRPF)?
 
@@ -776,7 +776,7 @@
     - (x) c) Nunca pueden declarar juntos entre sí; solo uno de ellos (previo acuerdo) puede hacer conjunta monoparental incluyendo al hijo común, pero sin derecho a la reducción de 2.150 euros por convivir con el otro progenitor.
     - ( ) d) Ninguno puede presentar declaración conjunta en ningún caso.
 
-    > Correcta: c. Por los arts. 82.1, 82.2, 83.2 y 84.2.4.º LIRPF (y Resolución TEAC 19-7-2024), las parejas de hecho no forman unidad familiar matrimonial; nadie puede pertenecer a dos unidades familiares ni excluir al hijo común con el que convive. Solo uno puede optar por conjunta monoparental con acuerdo previo, pero pierde la reducción de 2.150 € por convivencia con el otro progenitor del hijo común. Fuente: Práctica 27.
+    > Correcta: c. Por los arts. 82.1, 82.2, 83.2 y 84.2.4.º LIRPF, las parejas de hecho no forman unidad familiar matrimonial; nadie puede pertenecer a dos unidades familiares ni excluir al hijo común con el que convive. Solo uno puede optar por conjunta monoparental con acuerdo previo, pero pierde la reducción de 2.150 € por convivencia con el otro progenitor del hijo común. Fuente: Práctica 27.
 
 85. ¿Cuál es la regla correcta para el Mínimo Personal y Familiar en la tributación conjunta de un matrimonio donde ambos cónyuges tienen 68 años?
 
