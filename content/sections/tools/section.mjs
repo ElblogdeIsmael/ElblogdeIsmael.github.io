@@ -17,7 +17,7 @@ export default {
   titleOutline: "mientas",
   blurb:
     "Pequeñas apps que funcionan al 100% en tu navegador y utilidades nativas de alto rendimiento: sin que tus archivos salgan de tu equipo.",
-  summary: "9 herramientas · CLI y Web nativos · código abierto",
+  summary: "11 herramientas · CLI y Web nativos · código abierto",
   pages: [],
   links: [
     {
@@ -75,6 +75,20 @@ export default {
       href: "https://ismael-sallami.github.io/english-c1-suite/",
       kind: "WEB",
       repo: "https://github.com/Ismael-Sallami/english-c1-suite",
+    },
+    {
+      name: "German Suite",
+      blurb: "alemán de cero a B1: vídeos, gramática, vocabulario y simulacros con el formato del Goethe-Zertifikat",
+      href: "https://ismael-sallami.github.io/german-suite/",
+      kind: "WEB",
+      repo: "https://github.com/Ismael-Sallami/german-suite",
+    },
+    {
+      name: "French Suite",
+      blurb: "francés de cero a B1: vídeos, gramática, vocabulario y simulacros con el formato del DELF",
+      href: "https://ismael-sallami.github.io/french-suite/",
+      kind: "WEB",
+      repo: "https://github.com/Ismael-Sallami/french-suite",
     },
     {
       name: "agentop",
