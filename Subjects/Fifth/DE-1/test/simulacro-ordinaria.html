@@ -1,0 +1,810 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dirección Estratégica de la Empresa I · Simulacro de la ordinaria</title>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/github-dark.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+    <script>hljs.highlightAll();</script>
+    
+    <script>
+      window.MathJax = {
+        tex: {
+          inlineMath: [['$', '$'], ['\\(', '\\)']],
+          displayMath: [['$$', '$$'], ['\\[', '\\]']],
+          processEscapes: true
+        },
+        options: {
+          ignoreHtmlClass: 'tex2jax_ignore',
+          processHtmlClass: 'tex2jax_process'
+        }
+      };
+    </script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+    <style>
+      :root {
+        --bg-color: #f0f2f5;
+        --text-color: #333;
+        --card-bg: #fff;
+        --border-color: #ddd;
+        --primary-color: #007bff;
+        --hover-color: #0056b3;
+      }
+
+      body {
+        font-family: "Segoe UI", "Palatino Linotype", serif;
+        background-color: var(--bg-color);
+        color: var(--text-color);
+        line-height: 1.6;
+        padding: 20px;
+        font-size: 18px;
+        max-width: 900px;
+        margin: 0 auto;
+      }
+
+      h1 {
+        text-align: center;
+        color: var(--primary-color);
+        margin-bottom: 10px;
+      }
+      
+      h2 {
+        color: var(--primary-color);
+        margin-top: 40px;
+        border-bottom: 2px solid var(--primary-color);
+        padding-bottom: 10px;
+      }
+
+      .author {
+        text-align: center;
+        margin-bottom: 20px;
+        font-size: 16px;
+        font-style: italic;
+        color: #666;
+      }
+      
+      .question {
+        background: var(--card-bg);
+        border: 1px solid var(--border-color);
+        border-radius: 8px;
+        padding: 20px;
+        margin-bottom: 25px;
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+        transition: transform 0.2s, box-shadow 0.2s;
+        overflow-wrap: break-word; 
+      }
+      .question:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+      }
+
+      .correct { border-color: #28a745; background-color: #d4edda; }
+      .partial { border-color: #ffc107; background-color: #fff3cd; }
+      .incorrect { border-color: #dc3545; background-color: #f8d7da; }
+
+      .enunciado { margin-bottom: 15px; }
+      .enunciado-bloque { display: flex; gap: 10px; margin-bottom: 15px; }
+      .enunciado-bloque .num { font-weight: bold; min-width: 25px; }
+      
+      ol { padding-left: 0; list-style: none; }
+      li { margin-bottom: 10px; position: relative; }
+      
+      .opcion-linea, .opcion-bloque {
+        display: block;      
+        padding-left: 35px;  
+        position: relative;
+        cursor: pointer;
+        min-height: 24px;   
+      }
+
+      .opcion-linea input[type="checkbox"], 
+      .opcion-bloque input[type="checkbox"] {
+        position: absolute;
+        left: 0;
+        top: 2px;
+        transform: scale(1.3);
+        margin: 0;
+        cursor: pointer;
+      }
+
+      .opcion-linea label, .opcion-linea span, .opcion-bloque div {
+        display: inline; 
+      }
+
+      mjx-container { font-size: 110% !important; }
+      
+      img { max-width: 100%; height: auto; border-radius: 4px; }
+      table { border-collapse: collapse; width: 100%; margin: 10px 0; overflow-x: auto; display: block; }
+      th, td { border: 1px solid #ccc; padding: 8px; text-align: left; }
+      th { background-color: #f8f9fa; }
+
+      .btn-explicacion {
+        background-color: transparent;
+        color: var(--primary-color);
+        border: 1px solid var(--primary-color);
+        padding: 6px 12px;
+        margin: 10px 0 0 0;
+        border-radius: 5px;
+        cursor: pointer;
+        font-size: 14px;
+      }
+      .btn-explicacion:hover {
+        background-color: var(--primary-color);
+        color: #fff;
+      }
+      .explicacion {
+        margin-top: 12px;
+        padding: 12px 16px;
+        border-left: 4px solid var(--primary-color);
+        background-color: rgba(0, 123, 255, 0.07);
+        border-radius: 4px;
+        font-size: 0.96em;
+      }
+      .dark-mode .btn-explicacion {
+        color: #93c5fd;
+        border-color: #93c5fd;
+      }
+      .dark-mode .btn-explicacion:hover {
+        background-color: #93c5fd;
+        color: #121212;
+      }
+      .dark-mode .explicacion {
+        background-color: rgba(147, 197, 253, 0.1);
+        border-left-color: #93c5fd;
+      }
+
+      .info-box {
+        background: var(--card-bg);
+        border: 1px solid var(--border-color);
+        border-radius: 8px;
+        padding: 20px;
+        margin-bottom: 20px;
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+      }
+      button {
+        background-color: var(--primary-color);
+        color: white;
+        border: none;
+        padding: 10px 15px;
+        margin: 5px;
+        border-radius: 5px;
+        cursor: pointer;
+        font-size: 14px;
+        transition: background 0.3s;
+      }
+      button:hover { background-color: var(--hover-color); }
+      .extra-buttons-grid {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        margin-top: 15px;
+      }
+      
+      .instrucciones-extra ul {
+        padding-left: 20px;
+        margin-top: 10px;
+        font-size: 0.95em;
+        color: #555;
+      }
+      .instrucciones-extra li {
+        margin-bottom: 5px;
+      }
+
+      body.dark-mode {
+        --bg-color: #121212;
+        --text-color: #e0e0e0;
+        --card-bg: #1e1e1e;
+        --border-color: #444;
+        --primary-color: #374151;
+        --hover-color: #4b5563;
+      }
+      .dark-mode .author { color: #aaa; }
+      .dark-mode th { background-color: #333; }
+      .dark-mode .correct { background-color: #064e3b !important; border-color: #059669; }
+      .dark-mode .partial { background-color: #451a03 !important; border-color: #d97706; }
+      .dark-mode .incorrect { background-color: #450a0a !important; border-color: #dc2626; }
+      .dark-mode .instrucciones-extra ul { color: #bbb; }
+
+      @media print {
+        body { background: white; color: black; max-width: 100%; padding: 0; }
+        .question { page-break-inside: avoid; border: none; box-shadow: none; padding: 0; margin-bottom: 20px; }
+        .info-box, button, #extra-buttons { display: none !important; }
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Dirección Estratégica de la Empresa I · Simulacro de la ordinaria</h1>
+    <div class="author">Autor: Ismael Sallami Moreno | Doble Grado en Ingeniería Informática y ADE (UGR) · Dirección Estratégica de la Empresa I</div>
+
+    <div class="info-box">
+      <p>20 preguntas de aplicación sobre los temas 1 a 7. Tiempo orientativo: 30 minutos. Penalización por error: un tercio del acierto.</p>
+      
+      <div class="instrucciones-extra">
+        
+      </div>
+      
+      <button id="toggleMenuBtn" onclick="toggleMenu()">Mostrar menú de opciones</button>
+      
+      <div id="extra-buttons" class="extra-buttons-grid" style="display: none">
+        <button onclick="shuffleQuestions()">Desordenar preguntas</button>
+        <button onclick="showCorrectAnswers()">Ver soluciones</button>
+        <button onclick="resetAnswers()">Reiniciar</button>
+        <button onclick="toggleModo()" id="modoBtn">Modo oscuro</button>
+        <button onclick="toggleMostrarIncorrectas()" id="toggleIncorrectasBtn">Mostrar fallos</button>
+        <button onclick="activarModoExamen()">Modo examen</button>
+        <button onclick="window.print()">Imprimir / PDF</button>
+      </div>
+    </div>
+
+    <div id="questions-container">
+      <div class="question" id="q1" data-correct="2">
+  <div class="enunciado"><strong>1.</strong> Una cadena de gimnasios decide vender su filial de ropa deportiva. ¿De qué nivel es la decisión?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q1" value="0"> a) De negocio.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q1" value="1"> b) Funcional.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q1" value="2"> c) Corporativo.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q1" value="3"> d) Operativo.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q1')">Ver explicación</button>
+  <div class="explicacion" id="exp-q1" style="display:none">Correcta: c. Modifica el ámbito de actividades de la empresa (Tema 1).</div>
+</div>
+<div class="question" id="q2" data-correct="0">
+  <div class="enunciado"><strong>2.</strong> Una empresa planificó crecer en grandes almacenes. Tras varios pedidos imprevistos, sus vendedores consolidaron la venta directa y la dirección la adoptó. ¿Qué estrategia es la venta directa?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q2" value="0"> a) Emergente.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q2" value="1"> b) Deliberada.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q2" value="2"> c) Corporativa.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q2" value="3"> d) Irrealizada.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q2')">Ver explicación</button>
+  <div class="explicacion" id="exp-q2" style="display:none">Correcta: a. Surge como patrón de decisiones no previsto en el plan (Tema 1).</div>
+</div>
+<div class="question" id="q3" data-correct="3">
+  <div class="enunciado"><strong>3.</strong> Un plan a diez años supone que la demanda crecerá un 4 % anual y no contempla otra posibilidad. ¿Qué falacia de Mintzberg refleja?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q3" value="0"> a) La de la independencia.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q3" value="1"> b) La de la formalización.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q3" value="2"> c) La de la implantación.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q3" value="3"> d) La de la predicción.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q3')">Ver explicación</button>
+  <div class="explicacion" id="exp-q3" style="display:none">Correcta: d. Supone que el futuro puede preverse con exactitud (Tema 1).</div>
+</div>
+<div class="question" id="q4" data-correct="1">
+  <div class="enunciado"><strong>4.</strong> Un sector tiene costes fijos altos, exceso de capacidad y activos muy especializados. ¿Qué cabe esperar?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q4" value="0"> a) Rivalidad reducida, por las barreras de salida.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q4" value="1"> b) Rivalidad intensa.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q4" value="2"> c) Ausencia de sustitutivos.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q4" value="3"> d) Mayor poder frente a los compradores.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q4')">Ver explicación</button>
+  <div class="explicacion" id="exp-q4" style="display:none">Correcta: b. Las tres condiciones empujan a competir en precio (Tema 2).</div>
+</div>
+<div class="question" id="q5" data-correct="0">
+  <div class="enunciado"><strong>5.</strong> Un fabricante vende un componente estándar que supone el 40 % del coste de sus clientes. ¿Cómo será la sensibilidad de estos al precio?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q5" value="0"> a) Alta, por el peso en el coste y la estandarización.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q5" value="1"> b) Baja, porque el componente es necesario.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q5" value="2"> c) Baja, porque es estándar.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q5" value="3"> d) Nula, si hay varios clientes.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q5')">Ver explicación</button>
+  <div class="explicacion" id="exp-q5" style="display:none">Correcta: a. Son los dos factores que aumentan la presión de los compradores (Tema 2).</div>
+</div>
+<div class="question" id="q6" data-correct="2">
+  <div class="enunciado"><strong>6.</strong> ¿Cuándo es contestable un sector?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q6" value="0"> a) Cuando hay muchos sustitutivos.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q6" value="1"> b) Cuando los costes hundidos son altos.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q6" value="2"> c) Cuando no hay barreras de entrada ni de salida.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q6" value="3"> d) Cuando existe un líder dominante.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q6')">Ver explicación</button>
+  <div class="explicacion" id="exp-q6" style="display:none">Correcta: c. La entrada potencial limita los precios aunque haya pocas empresas (Tema 2).</div>
+</div>
+<div class="question" id="q7" data-correct="1">
+  <div class="enunciado"><strong>7.</strong> Una marca de relojes baratos no logra vender en el segmento de lujo, pese a tener la tecnología. ¿Qué lo explica?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q7" value="0"> a) Una barrera de salida.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q7" value="1"> b) Una barrera a la movilidad.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q7" value="2"> c) Una economía de escala.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q7" value="3"> d) Un coste hundido.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q7')">Ver explicación</button>
+  <div class="explicacion" id="exp-q7" style="display:none">Correcta: b. Protege a un segmento frente a empresas de otros segmentos del mismo sector (Tema 3).</div>
+</div>
+<div class="question" id="q8" data-correct="3">
+  <div class="enunciado"><strong>8.</strong> ¿En qué se diferencian un segmento y un grupo estratégico?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q8" value="0"> a) El segmento agrupa empresas; el grupo, clientes.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q8" value="1"> b) Son sinónimos.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q8" value="2"> c) El grupo solo existe en sectores fragmentados.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q8" value="3"> d) El segmento agrupa mercados de producto; el grupo, empresas.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q8')">Ver explicación</button>
+  <div class="explicacion" id="exp-q8" style="display:none">Correcta: d. El grupo reúne empresas con estrategias similares (Tema 3).</div>
+</div>
+<div class="question" id="q9" data-correct="2">
+  <div class="enunciado"><strong>9.</strong> En un sector dominado por dos empresas, ¿qué utilidad tiene analizar al competidor?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q9" value="0"> a) Baja, porque hay pocas empresas.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q9" value="1"> b) Nula, si los productos son iguales.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q9" value="2"> c) Alta, porque cada una reacciona a la otra.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q9" value="3"> d) Solo sirve para fijar salarios.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q9')">Ver explicación</button>
+  <div class="explicacion" id="exp-q9" style="display:none">Correcta: c. El análisis de competidores es más útil en sectores concentrados (Tema 3).</div>
+</div>
+<div class="question" id="q10" data-correct="0">
+  <div class="enunciado"><strong>10.</strong> Todos los bancos disponen de aplicación móvil. Según VRIO, ¿qué aporta tener una aplicación similar?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q10" value="0"> a) Paridad competitiva.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q10" value="1"> b) Ventaja temporal.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q10" value="2"> c) Ventaja sostenida.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q10" value="3"> d) Desventaja.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q10')">Ver explicación</button>
+  <div class="explicacion" id="exp-q10" style="display:none">Correcta: a. Es valiosa, pero no escasa (Tema 4).</div>
+</div>
+<div class="question" id="q11" data-correct="3">
+  <div class="enunciado"><strong>11.</strong> Una empresa compra una máquina que solo tiene ella y la explota bien. El fabricante puede venderla a cualquiera. ¿Qué obtiene?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q11" value="0"> a) Una ventaja sostenida.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q11" value="1"> b) Paridad.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q11" value="2"> c) Una ventaja sin explotar.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q11" value="3"> d) Una ventaja temporal.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q11')">Ver explicación</button>
+  <div class="explicacion" id="exp-q11" style="display:none">Correcta: d. Falta la inimitabilidad: el recurso es transferible (Tema 4).</div>
+</div>
+<div class="question" id="q12" data-correct="1">
+  <div class="enunciado"><strong>12.</strong> Una empresa detecta una tecnología nueva, invierte en ella y cierra su línea tradicional. ¿Qué demuestra?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q12" value="0"> a) Capacidades operativas.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q12" value="1"> b) Capacidades dinámicas.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q12" value="2"> c) Economías de aprendizaje.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q12" value="3"> d) Benchmarking.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q12')">Ver explicación</button>
+  <div class="explicacion" id="exp-q12" style="display:none">Correcta: b. Detecta, aprovecha y transforma (Tema 4).</div>
+</div>
+<div class="question" id="q13" data-correct="0">
+  <div class="enunciado"><strong>13.</strong> En la cadena de valor de un fabricante de muebles, ¿qué actividad es de apoyo?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q13" value="0"> a) La selección y formación del personal.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q13" value="1"> b) El montaje a domicilio.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q13" value="2"> c) El almacenamiento de la madera.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q13" value="3"> d) La publicidad.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q13')">Ver explicación</button>
+  <div class="explicacion" id="exp-q13" style="display:none">Correcta: a. Los recursos humanos son una actividad de apoyo (Tema 4).</div>
+</div>
+<div class="question" id="q14" data-correct="2">
+  <div class="enunciado"><strong>14.</strong> Un rival conoce el éxito de una empresa, quiere imitarla y tiene recursos, pero no logra saber qué lo causa. ¿Qué condición de la imitación falla?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q14" value="0"> a) La identificación.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q14" value="1"> b) El incentivo.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q14" value="2"> c) El diagnóstico.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q14" value="3"> d) La adquisición de recursos.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q14')">Ver explicación</button>
+  <div class="explicacion" id="exp-q14" style="display:none">Correcta: c. Es un caso de ambigüedad causal (Tema 5).</div>
+</div>
+<div class="question" id="q15" data-correct="1">
+  <div class="enunciado"><strong>15.</strong> Una empresa lanza variantes de su producto para ocupar todos los huecos del mercado. ¿Qué mecanismo utiliza?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q15" value="0"> a) La ambigüedad causal.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q15" value="1"> b) La anticipación.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q15" value="2"> c) La disuasión mediante amenazas.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q15" value="3"> d) El enfoque.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q15')">Ver explicación</button>
+  <div class="explicacion" id="exp-q15" style="display:none">Correcta: b. La proliferación de productos reduce el incentivo a imitar (Tema 5).</div>
+</div>
+<div class="question" id="q16" data-correct="3">
+  <div class="enunciado"><strong>16.</strong> ¿Qué ejemplo corresponde a una economía de aprendizaje?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q16" value="0"> a) Una planta mayor reparte mejor el coste fijo.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q16" value="1"> b) Se negocian mejores precios con proveedores.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q16" value="2"> c) Se traslada la producción a un país con salarios menores.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q16" value="3"> d) El montaje tarda menos conforme el equipo gana experiencia.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q16')">Ver explicación</button>
+  <div class="explicacion" id="exp-q16" style="display:none">Correcta: d. Depende de la experiencia acumulada, no del tamaño (Tema 6).</div>
+</div>
+<div class="question" id="q17" data-correct="2">
+  <div class="enunciado"><strong>17.</strong> Una fábrica supera el tamaño mínimo eficiente. ¿Qué ocurre con el coste unitario si sigue creciendo?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q17" value="0"> a) Se reduce al mismo ritmo.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q17" value="1"> b) Se anula el coste fijo.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q17" value="2"> c) Deja de reducirse de forma apreciable por la escala.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q17" value="3"> d) Se reduce a la mitad.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q17')">Ver explicación</button>
+  <div class="explicacion" id="exp-q17" style="display:none">Correcta: c. A partir de ese tamaño se agotan las economías de escala relevantes (Tema 6).</div>
+</div>
+<div class="question" id="q18" data-correct="0">
+  <div class="enunciado"><strong>18.</strong> Una aseguradora rediseña desde cero su tramitación de siniestros para reducirla de diez días a uno. ¿Qué aplica?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q18" value="0"> a) Reingeniería de procesos.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q18" value="1"> b) Calidad total.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q18" value="2"> c) Downsizing.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q18" value="3"> d) Diseño modular.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q18')">Ver explicación</button>
+  <div class="explicacion" id="exp-q18" style="display:none">Correcta: a. Es un rediseño radical de un proceso (Tema 6).</div>
+</div>
+<div class="question" id="q19" data-correct="3">
+  <div class="enunciado"><strong>19.</strong> Un vino es difícil de evaluar antes de consumirlo. ¿Qué recurso ayuda más a que el comprador perciba su valor?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q19" value="0"> a) La reducción de componentes.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q19" value="1"> b) El aumento de la capacidad.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q19" value="2"> c) La eliminación de servicios.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q19" value="3"> d) Las señales de valor, como la reputación.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q19')">Ver explicación</button>
+  <div class="explicacion" id="exp-q19" style="display:none">Correcta: d. Es un bien de experiencia y solo se paga el valor percibido (Tema 7).</div>
+</div>
+<div class="question" id="q20" data-correct="1">
+  <div class="enunciado"><strong>20.</strong> Una empresa añade prestaciones que sus clientes no aprecian y sube el precio. ¿Qué error comete?</div>
+  <ol type="a">
+    <li><label class="opcion-linea"><input type="checkbox" name="q20" value="0"> a) Segmentar en exceso.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q20" value="1"> b) Ser diferente sin crear valor para el comprador.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q20" value="2"> c) Imitar al líder.</label></li>
+    <li><label class="opcion-linea"><input type="checkbox" name="q20" value="3"> d) Posponer la diferenciación.</label></li>
+  </ol>
+  <button class="btn-explicacion" onclick="toggleExplicacion('q20')">Ver explicación</button>
+  <div class="explicacion" id="exp-q20" style="display:none">Correcta: b. La exclusividad solo compensa si el comprador la valora (Tema 7).</div>
+</div>
+
+    </div>
+
+    <script>
+      function toggleMenu() {
+        const menu = document.getElementById("extra-buttons");
+        const btn = document.getElementById("toggleMenuBtn");
+        if (menu.style.display === "none") {
+          menu.style.display = "flex";
+          btn.textContent = "Ocultar menú";
+        } else {
+          menu.style.display = "none";
+          btn.textContent = "Mostrar menú de opciones";
+        }
+      }
+
+      function toggleExplicacion(id) {
+        const exp = document.getElementById("exp-" + id);
+        if (!exp) return;
+        const btn = exp.previousElementSibling;
+        if (exp.style.display === "none") {
+          exp.style.display = "block";
+          if (btn) btn.textContent = "Ocultar explicación";
+        } else {
+          exp.style.display = "none";
+          if (btn) btn.textContent = "Ver explicación";
+        }
+      }
+
+      function toggleModo() {
+        document.body.classList.toggle("dark-mode");
+        const btn = document.getElementById("modoBtn");
+        btn.textContent = document.body.classList.contains("dark-mode") ? "Modo claro" : "Modo oscuro";
+      }
+
+      document.querySelectorAll(".question").forEach((q) => {
+        const correct = q.dataset.correct.split(",").map(Number);
+        const checkboxes = q.querySelectorAll('input[type="checkbox"]');
+        
+        checkboxes.forEach((cb) => {
+          cb.addEventListener("change", () => {
+            if (document.body.classList.contains('modo-examen')) return;
+
+            const checked = Array.from(checkboxes).map((c, i) => (c.checked ? i : null)).filter((i) => i !== null);
+            q.classList.remove("correct", "partial", "incorrect");
+
+            if (checked.length === 0) return;
+
+            const allCorrect = correct.every((i) => checked.includes(i));
+            const onlyCorrect = checked.every((i) => correct.includes(i));
+
+            if (allCorrect && onlyCorrect) {
+              q.classList.add("correct");
+            } else if (checked.some((i) => correct.includes(i)) && onlyCorrect) {
+              q.classList.add("partial");
+            } else {
+              q.classList.add("incorrect");
+            }
+          });
+        });
+      });
+
+      function shuffleQuestions() {
+        const container = document.getElementById("questions-container");
+        const questions = Array.from(container.children);
+        const realQuestions = questions.filter(el => el.classList.contains('question'));
+        
+        if(document.querySelector('h2')) {
+            alert("Atención: Al desordenar con secciones activas, las preguntas se mezclarán entre todas las secciones visualmente.");
+        }
+        
+        for (let i = questions.length - 1; i > 0; i--) {
+          const j = Math.floor(Math.random() * (i + 1));
+          container.appendChild(questions[j]);
+        }
+      }
+
+      function showCorrectAnswers() {
+        if (document.body.classList.contains('modo-examen')) return;
+        document.querySelectorAll(".question").forEach((q) => {
+          const correct = q.dataset.correct.split(",").map(Number);
+          const checkboxes = q.querySelectorAll('input[type="checkbox"]');
+          checkboxes.forEach((cb, i) => {
+            cb.checked = correct.includes(i);
+          });
+          q.classList.remove("partial", "incorrect");
+          q.classList.add("correct");
+          const exp = q.querySelector(".explicacion");
+          if (exp) {
+            exp.style.display = "block";
+            const btn = exp.previousElementSibling;
+            if (btn) btn.textContent = "Ocultar explicación";
+          }
+        });
+      }
+
+      function resetAnswers() {
+        document.querySelectorAll('.question').forEach(q => {
+          q.querySelectorAll('input').forEach(cb => cb.checked = false);
+          q.classList.remove('correct', 'partial', 'incorrect');
+        });
+        const resumen = document.getElementById('resumen-examen');
+        if(resumen) resumen.remove();
+        document.body.classList.remove('modo-examen');
+        const btnExam = document.getElementById('btn-corregir-examen');
+        if(btnExam) btnExam.remove();
+      }
+
+      let showingIncorrect = false;
+      function toggleMostrarIncorrectas() {
+        const btn = document.getElementById('toggleIncorrectasBtn');
+        const preguntas = document.querySelectorAll('.question');
+        
+        const hayCorregidas = Array.from(preguntas).some(q => q.classList.contains('incorrect') || q.classList.contains('correct'));
+        if(!hayCorregidas) {
+            alert("Responde y corrige algunas preguntas primero.");
+            return;
+        }
+
+        if (!showingIncorrect) {
+          preguntas.forEach(q => {
+            if (!q.classList.contains('incorrect') && !q.classList.contains('partial')) {
+              q.style.display = 'none';
+            }
+          });
+          btn.textContent = 'Mostrar todas';
+        } else {
+          preguntas.forEach(q => q.style.display = 'block');
+          btn.textContent = 'Mostrar fallos';
+        }
+        showingIncorrect = !showingIncorrect;
+      }
+
+      function activarModoExamen() {
+        resetAnswers();
+        document.body.classList.add('modo-examen');
+        alert("Modo Examen activo. Las respuestas no se validarán hasta finalizar.");
+        
+        if(!document.getElementById('btn-corregir-examen')){
+            const btn = document.createElement('button');
+            btn.id = 'btn-corregir-examen';
+            btn.textContent = "Finalizar y Corregir Examen";
+            btn.style.display = "block";
+            btn.style.margin = "30px auto";
+            btn.style.fontSize = "1.2em";
+            btn.onclick = finalizarExamen;
+            document.getElementById('questions-container').after(btn);
+        }
+      }
+
+      function finalizarExamen() {
+        let correctas = 0, incorrectas = 0, parciales = 0, sin_responder = 0;
+        const preguntas = document.querySelectorAll('.question');
+        
+        preguntas.forEach(q => {
+            const correct = q.dataset.correct.split(",").map(Number);
+            const checkboxes = Array.from(q.querySelectorAll('input[type="checkbox"]'));
+            const checkedIdx = checkboxes.map((cb, i) => cb.checked ? i : null).filter(i => i !== null);
+            
+            q.classList.remove("correct", "partial", "incorrect");
+            
+            if (checkedIdx.length === 0) {
+                sin_responder++;
+                return;
+            }
+
+            const allCorrect = correct.every((i) => checkedIdx.includes(i));
+            const onlyCorrect = checkedIdx.every((i) => correct.includes(i));
+
+            if (allCorrect && onlyCorrect) {
+                q.classList.add("correct");
+                correctas++;
+            } else if (checkedIdx.some((i) => correct.includes(i)) && onlyCorrect) {
+                q.classList.add("partial");
+                parciales++;
+            } else {
+                q.classList.add("incorrect");
+                incorrectas++;
+            }
+        });
+
+        const total = preguntas.length;
+        const nota = total > 0 ? ((correctas + (parciales * 0.5)) / total) * 10 : 0;
+        
+        const resumenHTML = `
+            <div id="resumen-examen" class="info-box" style="margin-top:20px; border-color: var(--primary-color);">
+                <h3>Resultados del examen</h3>
+                <p><strong>Nota: ${nota.toFixed(2)} / 10</strong></p>
+                <ul>
+                    <li>Correctas: ${correctas}</li>
+                    <li>Parciales: ${parciales}</li>
+                    <li>Incorrectas: ${incorrectas}</li>
+                    <li>Sin responder: ${sin_responder}</li>
+                </ul>
+            </div>
+        `;
+        
+        const oldResumen = document.getElementById('resumen-examen');
+        if(oldResumen) oldResumen.remove();
+        
+        document.getElementById('questions-container').insertAdjacentHTML('beforebegin', resumenHTML);
+        document.body.classList.remove('modo-examen');
+        document.getElementById('btn-corregir-examen').remove();
+        window.scrollTo(0,0);
+      }
+    </script>
+  <!-- md2html: modo repaso de errores (se inyecta en todas las plantillas) -->
+<style>
+  #repaso-barra { display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin:15px 0; }
+  #repaso-barra .repaso-info { font-size:14px; opacity:.85; }
+  .btn-marcar { background:transparent !important; color:inherit !important; border:1px solid #c0392b !important;
+    padding:4px 10px !important; font-size:13px !important; margin:10px 0 0 8px !important; border-radius:5px; cursor:pointer; }
+  .question.marcada { box-shadow: inset 4px 0 0 #c0392b; }
+  .question.marcada .btn-marcar { background:#c0392b !important; color:#fff !important; }
+  .repaso-fallos { font-size:12px; color:#c0392b; margin-left:6px; }
+  @media print { #repaso-barra, .btn-marcar { display:none !important; } }
+</style>
+<script>
+(function () {
+  // Errores guardados por test (clave = título) y por pregunta (clave = texto del enunciado),
+  // así sobreviven a regenerar el HTML o a desordenar las preguntas.
+  const CLAVE = "md2html-errores::" + document.title;
+  const ACIERTOS_PARA_SALIR = 2;   // aciertos seguidos para quitar una pregunta de errores
+  const cargar = () => { try { return JSON.parse(localStorage.getItem(CLAVE)) || {}; } catch (e) { return {}; } };
+  const guardar = (d) => { try { localStorage.setItem(CLAVE, JSON.stringify(d)); } catch (e) {} };
+  const idDe = (q) => {
+    const t = (q.querySelector(".enunciado") || q).textContent.replace(/^\s*\d+\.\s*/, "").replace(/\s+/g, " ").trim();
+    let h = 0; for (let i = 0; i < t.length; i++) h = (h * 31 + t.charCodeAt(i)) | 0;
+    return "p" + (h >>> 0).toString(36);
+  };
+  let datos = cargar();
+  let soloErrores = false;
+  const preguntas = () => Array.from(document.querySelectorAll(".question"));
+
+  function pintar() {
+    let n = 0;
+    preguntas().forEach((q) => {
+      const e = datos[idDe(q)];
+      const marcada = !!(e && e.marcada);
+      if (marcada) n++;
+      q.classList.toggle("marcada", marcada);
+      const b = q.querySelector(".btn-marcar");
+      if (b) b.textContent = marcada ? "Quitar de errores" : "Marcar como error";
+      const s = q.querySelector(".repaso-fallos");
+      if (s) s.textContent = e && e.fallos ? `fallada ${e.fallos} ${e.fallos === 1 ? "vez" : "veces"}` : "";
+      if (soloErrores) q.style.display = marcada ? "" : "none";
+    });
+    const info = document.getElementById("repaso-n");
+    if (info) info.textContent = n;
+    const bt = document.getElementById("repaso-toggle");
+    if (bt) bt.textContent = soloErrores ? "Ver todas las preguntas" : `Test solo de errores (${n})`;
+    if (soloErrores && n === 0) { soloErrores = false; pintar(); }
+  }
+
+  function registrar(q, resultado) {
+    const id = idDe(q);
+    const e = datos[id] || { fallos: 0, racha: 0, marcada: false };
+    // "partial" (solo parte de las correctas, sin ninguna mala) no cuenta ni como fallo
+    // ni como acierto: en preguntas de varias respuestas pasa mientras vas marcando.
+    if (resultado === "partial") return;
+    if (resultado === "incorrect") {
+      e.fallos++; e.racha = 0; e.marcada = true;
+    } else if (resultado === "correct" && e.marcada) {
+      e.racha++;
+      if (e.racha >= ACIERTOS_PARA_SALIR) e.marcada = false;
+    }
+    datos[id] = e; guardar(datos); pintar();
+  }
+
+  // Lee el resultado que pone la propia plantilla (clases correct/partial/incorrect)
+  // en cuanto cambia, tanto al responder como al corregir el modo examen.
+  function vigilar(q) {
+    let previo = null;
+    new MutationObserver(() => {
+      const r = ["correct", "partial", "incorrect"].find((c) => q.classList.contains(c)) || null;
+      const viendoSoluciones = window.__md2htmlSoluciones;
+      if (r && r !== previo && !viendoSoluciones) registrar(q, r);
+      previo = r;
+    }).observe(q, { attributes: true, attributeFilter: ["class"] });
+  }
+
+  function iniciar() {
+    // "Ver soluciones" marca todo como correcto: eso no debe contar como acierto.
+    if (typeof window.showCorrectAnswers === "function") {
+      const orig = window.showCorrectAnswers;
+      window.showCorrectAnswers = function () {
+        window.__md2htmlSoluciones = true;
+        try { orig.apply(this, arguments); } finally { setTimeout(() => { window.__md2htmlSoluciones = false; }, 0); }
+      };
+    }
+    preguntas().forEach((q) => {
+      const b = document.createElement("button");
+      b.type = "button"; b.className = "btn-marcar";
+      b.addEventListener("click", () => {
+        const id = idDe(q);
+        const e = datos[id] || { fallos: 0, racha: 0, marcada: false };
+        e.marcada = !e.marcada; e.racha = 0; datos[id] = e; guardar(datos); pintar();
+      });
+      const s = document.createElement("span"); s.className = "repaso-fallos";
+      const ol = q.querySelector("ol");
+      if (ol) ol.after(b, s); else q.append(b, s);
+      vigilar(q);
+    });
+
+    const barra = document.createElement("div");
+    barra.id = "repaso-barra";
+    barra.innerHTML =
+      '<button type="button" id="repaso-toggle"></button>' +
+      '<button type="button" id="repaso-desordenar">Desordenar errores</button>' +
+      '<button type="button" id="repaso-limpiar">Borrar mis errores</button>' +
+      '<span class="repaso-info">Errores guardados: <b id="repaso-n">0</b>. Las falladas se guardan solas; ' +
+      'salen de la lista tras ' + ACIERTOS_PARA_SALIR + ' aciertos seguidos. También puedes marcar a mano las que aciertes de chiripa.</span>';
+    const cont = document.getElementById("questions-container");
+    if (cont) cont.before(barra); else document.body.prepend(barra);
+
+    document.getElementById("repaso-toggle").onclick = () => {
+      soloErrores = !soloErrores;
+      if (!soloErrores) preguntas().forEach((q) => (q.style.display = ""));
+      else preguntas().forEach((q) => {
+        q.classList.remove("correct", "partial", "incorrect");
+        q.querySelectorAll("input").forEach((c) => (c.checked = false));
+      });
+      pintar(); window.scrollTo(0, barra.offsetTop - 10);
+    };
+    document.getElementById("repaso-desordenar").onclick = () => {
+      if (!cont) return;
+      const qs = preguntas().filter((q) => q.parentElement === cont && q.style.display !== "none");
+      for (let i = qs.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [qs[i], qs[j]] = [qs[j], qs[i]]; }
+      qs.forEach((q) => cont.appendChild(q));
+    };
+    const limpiar = document.getElementById("repaso-limpiar");
+    limpiar.onclick = () => {
+      if (limpiar.dataset.confirmar !== "1") {
+        limpiar.dataset.confirmar = "1"; limpiar.textContent = "Pulsa otra vez para borrar";
+        setTimeout(() => { limpiar.dataset.confirmar = ""; limpiar.textContent = "Borrar mis errores"; }, 3000);
+        return;
+      }
+      datos = {}; guardar(datos); soloErrores = false;
+      preguntas().forEach((q) => (q.style.display = ""));
+      limpiar.dataset.confirmar = ""; limpiar.textContent = "Borrar mis errores"; pintar();
+    };
+    pintar();
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", iniciar); else iniciar();
+})();
+</script>
+</body>
+</html>

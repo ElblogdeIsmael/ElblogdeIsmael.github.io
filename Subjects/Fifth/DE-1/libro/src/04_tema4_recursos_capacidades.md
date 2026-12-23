@@ -135,6 +135,35 @@ b) Transferibilidad. La forma más sencilla de obtener un recurso es comprarlo, 
 
 c) Replicabilidad. Depende de la rapidez con que otras empresas consiguen recursos y capacidades para imitar el éxito. Si no se puede comprar un recurso, la alternativa es construirlo. Ejemplo: en el comercio minorista de Zara, la ventaja derivada del diseño de tienda, una tarjeta de crédito específica o la amplitud de horario se copia con facilidad. Son más difíciles de copiar las capacidades basadas en rutinas organizativas complejas; ejemplo de clase: el sistema de entrega rápida de Federal Express (eficiencia, flexibilidad y cultura corporativa única).
 
+### El modelo VRIO
+
+El modelo VRIO (Barney, 1991) ordena las condiciones anteriores en cuatro preguntas sucesivas sobre cada recurso o capacidad. Completa las diapositivas del tema y se aplica en los casos prácticos de la asignatura.
+
+- **Valor.** ¿Permite aprovechar una oportunidad o neutralizar una amenaza? Equivale a la relevancia.
+- **Rareza.** ¿Lo poseen pocos competidores? Equivale a la escasez.
+- **Inimitabilidad.** ¿Resulta costoso comprarlo o reproducirlo? Reúne la transferibilidad y la replicabilidad.
+- **Organización.** ¿Está la empresa organizada para explotarlo? Exige estructura, sistemas e incentivos adecuados.
+
+| Valor | Rareza | Inimitabilidad | Organización | Resultado competitivo |
+|:-----:|:------:|:--------------:|:------------:|:-------------------------------|
+| No | | | | Desventaja |
+| Sí | No | | | Paridad |
+| Sí | Sí | No | Sí | Ventaja temporal |
+| Sí | Sí | Sí | No | Ventaja sin explotar |
+| Sí | Sí | Sí | Sí | Ventaja sostenida |
+
+Las preguntas se responden en orden: la primera respuesta negativa determina el resultado. Por ejemplo, un tren moderno es valioso y puede ser escaso, pero un rival con capital puede comprarlo, por lo que proporciona una ventaja temporal. Las rutinas de mantenimiento acumuladas durante años son más difíciles de reproducir.
+
+### Capacidades dinámicas
+
+Las capacidades operativas permiten realizar con eficiencia la actividad actual. Las **capacidades dinámicas** permiten renovar los recursos y las capacidades cuando cambia el entorno (Teece, Pisano y Shuen, 1997). Teece (2007) distingue tres procesos:
+
+1. **Detectar** (*sensing*): identificar cambios tecnológicos, necesidades y amenazas.
+2. **Aprovechar** (*seizing*): comprometer recursos en la oportunidad elegida.
+3. **Transformar** (*transforming*): reorganizar la empresa y abandonar los activos que han perdido valor.
+
+Fujifilm ilustra la diferencia. Ante el declive de la película fotográfica, aplicó sus conocimientos de química a la cosmética, los materiales para pantallas y la salud. Producir película con eficiencia era una capacidad operativa; reorientar esos conocimientos fue una capacidad dinámica.
+
 ### Apropiación de las rentas
 
 La cuestión es quién se queda con el resultado de los recursos y capacidades: la empresa o sus propietarios. La propiedad no siempre está clara:
@@ -168,3 +197,5 @@ El benchmarking es una herramienta para valorar y desarrollar capacidades organi
 - Olvidar que las rutinas organizativas complejas son las más difíciles de imitar.
 - Confundir actividades primarias y de apoyo: desarrollo tecnológico, recursos humanos e infraestructura son de apoyo; postventa es primaria.
 - Pensar que el balance recoge el valor real de los intangibles.
+- Llamar ventaja sostenida a la que procede de un recurso valioso y escaso que se puede comprar: es temporal.
+- Confundir una capacidad dinámica con hacer mejor la actividad de siempre: la primera cambia los recursos y las capacidades.

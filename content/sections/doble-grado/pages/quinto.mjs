@@ -146,6 +146,11 @@ export default {
                   kind: "HTML",
                 },
                 {
+                  name: "Simulacro de la ordinaria (20)",
+                  href: "/Subjects/Fifth/DE-1/test/simulacro-ordinaria.html",
+                  kind: "HTML",
+                },
+                {
                   name: "Actividades de clase resueltas (1-7)",
                   href: "/Subjects/Fifth/DE-1/casos/build/DE-1_Casos.pdf",
                   kind: "PDF",

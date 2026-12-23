@@ -62,6 +62,8 @@
 - Integración: reglas y procedimientos (formal) y rutinas organizativas (informal). Las rutinas son a la organización lo que las habilidades a las personas.
 - Eficacia de la combinación: procesos, estructura, motivación y alineamiento.
 - Ventaja: escasez y relevancia. Sostenibilidad: durabilidad, transferibilidad (inmovilidad geográfica, información imperfecta, recursos específicos) y replicabilidad.
+- VRIO (Barney), en orden: valor (si falta, desventaja), rareza (paridad), inimitabilidad (ventaja temporal) y organización (ventaja sin explotar). Con las cuatro, ventaja sostenida.
+- Capacidades dinámicas (Teece): detectar, aprovechar y transformar. Renuevan los recursos; las operativas ejecutan la actividad actual (Fujifilm).
 - Benchmarking, 4 etapas: actividades a mejorar, líderes mundiales, analizar cómo lo hacen y aplicar lo aprendido.
 - Implicaciones: explotar fortalezas clave (poca fortaleza, nicho), gestionar debilidades (subcontratación) y reconvertir las fortalezas superfluas.
 
