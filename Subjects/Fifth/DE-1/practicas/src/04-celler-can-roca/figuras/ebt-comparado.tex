@@ -1,0 +1,20 @@
+% EBT de restaurantes con tres estrellas en España, 2015 (caso, anexo 12; valores leídos de la gráfica, aprox.)
+\begin{tikzpicture}
+  \begin{axis}[editorial,
+      width=0.72\linewidth, height=0.52\textheight,
+      xbar, bar width=8pt, bar shift=0pt,
+      xmin=0, xmax=1450,
+      ytick=data, yticklabels from table={\ebtcomparado}{restaurante},
+      yticklabel style={font=\scriptsize, color=tinta},
+      axis x line=none, xmajorgrids=false, ymajorgrids=false,
+      axis y line*=left,
+      enlarge y limits=0.08,
+      nodes near coords={\pgfmathprintnumber[assume math mode=true]{\pgfplotspointmeta}},
+      nodes near coords style={font=\scriptsize, color=tinta},
+      title={\footnotesize EBT en 2015 (miles de €)},
+      every axis title/.style={font=\footnotesize\bfseries, at={(0,1.03)}, anchor=south west},
+    ]
+    \addplot[fill=gris!60, draw=none] table[x=ebt, y=pos] {\ebtcomparado};
+    \addplot[fill=acento, draw=none] coordinates {(1250,8)};
+  \end{axis}
+\end{tikzpicture}

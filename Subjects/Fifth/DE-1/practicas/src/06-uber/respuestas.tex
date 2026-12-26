@@ -1,0 +1,166 @@
+% Documento de entrega: preguntas y respuestas del caso 6 · Uber (Express POOL)
+\documentclass[10pt]{article}
+\usepackage[spanish, es-noshorthands]{babel}
+\usepackage{csquotes}
+\usepackage{documentoeditorial}
+\usepackage{booktabs, tabularx, array}
+\usepackage[backend=biber, style=apa]{biblatex}
+\addbibresource{../comun/referencias.bib}
+\addbibresource{referencias.bib}
+\renewcommand*{\bibfont}{\footnotesize}
+\newcolumntype{L}{>{\RaggedRight\arraybackslash}X}
+\newcolumntype{R}{>{\raggedleft\arraybackslash}X}
+\newcolumntype{P}[1]{>{\RaggedRight\arraybackslash}p{#1}}
+\linespread{1.13}
+\setlength{\parskip}{0.38em}
+\setlength{\emergencystretch}{1.5em}
+\hfuzz=0.25pt
+\setlist{itemsep=0.08em, topsep=0.18em, leftmargin=1.1em, label={\color{acento}\rule[0.2ex]{0.45em}{0.45em}}}
+
+\acento{0F766E}
+\caso{Caso 6 · La innovación en Uber: el lanzamiento de Express POOL · Dirección Estratégica 1}
+\titulo{Respuestas a las cuestiones del caso}
+\autores{David Bacas Posadas · Ismael Sallami Moreno · Jesús Rodríguez González · Julián Carrión Tovar}
+\fecha{Grupo 1 · Universidad de Granada · 15 de diciembre de 2026}
+
+\begin{document}
+\cabecera
+
+\pregunta{1}{¿Cómo innova Uber?}
+
+Uber innova mediante un ciclo corto de observación empírica, prototipado rápido y validación en mercado real apoyado en datos masivos. Su enfoque responde a una presión competitiva intensa más que a una cultura abstracta de creatividad \parencite{farronato2020}.
+
+\textbf{Impulsores de la innovación.} Identificamos cuatro motores concretos:
+\begin{itemize}
+  \item \emph{Bajos costes de cambio y competencia feroz.} En Estados Unidos, alrededor del 70\,\% de los conductores trabajaba para al menos dos plataformas a la vez y solo el 15\,\% de los adultos había usado viajes compartidos en 2016 (apenas el 1\,\% de los kilómetros recorridos). Aunque Uber mantenía un 77\,\% de cuota interna, había tenido que ceder China a Didi (2016) y el sudeste asiático a Grab (2018).
+  \item \emph{Presión por la rentabilidad.} Pese a recaudar 21.000 millones de dólares y alcanzar una valoración de 62.000 millones en 2018 (75 millones de pasajeros y 15 millones de viajes diarios en 600 ciudades), Uber operaba en pérdidas globales. Hacer rentable el coche compartido era urgente: casi la mitad de los viajes de UberPOOL no encontraba compañero y seguía perdiendo dinero a finales de 2016.
+  \item \emph{Escala de datos en tiempo real.} Con tres millones de conductores y millones de trayectos diarios, los datos revelaban oportunidades invisibles desde un despacho, como coincidencias horarias y de ruta que originaron UberPOOL.
+  \item \emph{Cultura de producto mínimo viable (PMV).} Como resume Duncan Gilchrist, Uber lanza versiones mínimas al mercado e itera rápido en función de lo que mide.
+\end{itemize}
+
+\textbf{Cultura y estructura organizativa.} Uber se organiza en tres verticales (Pasajero, Conductor y Mercado), respaldadas por Operaciones Centrales y equipos locales por ciudad. Cada proyecto reúne a cuatro perfiles con tensión productiva: un gerente de Producto (equilibra intereses), un científico de datos (aporta visión estratégica), un diseñador (ambición de experiencia) y un ingeniero (pragmatismo técnico). Además, Operaciones de Productos actúa como puente entre San Francisco y los mercados locales para evitar sesgos de sede central, como diseñar reglas pensadas solo para el aeropuerto de San Francisco que no sirven en otras ciudades.
+
+Esta estructura favorece la velocidad y la adaptación local, pero dificulta la innovación ordenada por tres vías: la alta rotación de personal rompe la memoria de los equipos; el cruce entre verticales exige negociaciones largas (como transferir el precio de POOL a Mercado y celebrar ``reuniones de viajes'' varias veces por semana para pactar parámetros); y la cultura agresiva previa a 2017 generó tanto problemas internos (que forzaron la salida de Travis Kalanick) como experimentos sin coordinación.
+
+\textbf{Papel de la ciencia de datos.} La ciencia de datos constituye el núcleo de decisión del producto. De los 200 empleados de la vertical de Mercado, 60 son científicos de datos (habitualmente con doctorado en estadística o ciencia de datos); en el conjunto de la empresa, este perfil representa el 2,4\,\% de los más de 16.000 trabajadores de Uber (tercer puesto entre grandes tecnológicas tras Facebook y Airbnb, frente al 0,9\,\% de Lyft). Su papel abarca tres tareas: detectar patrones de demanda para idear productos (como UberPOOL), automatizar el equilibrio del mercado (recalibración semanal de precios dinámicos y despacho) y diseñar experimentos que separen causalidad de ruido estadístico. Nuestra postura es que Uber innova mejor cuando combina esa potencia analítica con el criterio local de Operaciones; cuando deja que los datos corran sin control, confunde correlación con aprendizaje.
+
+\pregunta{2}{¿Por qué Uber utiliza tantas formas diferentes de realizar experimentos?}
+
+En una plataforma bilateral con conductores y pasajeros compartidos en la misma ciudad, un único método experimental no sirve para todas las preguntas. Si dos usuarios cercanos compiten por el mismo coche o por el mismo compañero de viaje, el tratamiento aplicado a un usuario afecta al usuario de control (efecto de red o interferencia). Como señala \textcite{thomke2020}, la calidad de la experimentación depende de elegir la unidad de aleatorización adecuada para aislar el efecto real.
+
+\textbf{Los tres métodos experimentales.} La tabla siguiente sintetiza cómo funciona cada enfoque, sus ventajas, sus límites y el uso que le da Uber según el caso \parencite{farronato2020}.
+
+\medskip
+{\small
+\renewcommand{\arraystretch}{1.1}
+\noindent\begin{tabularx}{\linewidth}{@{}P{2.2cm} L L P{2.4cm}@{}}
+  \toprule
+  Método & Qué es y cuándo se usa & Ventaja principal & Límite clave \\
+  \midrule
+  Pruebas A/B a nivel de usuario & Aleatoriza usuarios dentro de una ciudad. Uber las usa en cambios de interfaz o posición de botones en la app. & Rápidas, baratas y autónomas (sin pasar por comité). & No captan efectos de red ni cambios de oferta o algoritmo compartido. \\
+  Alternancias (\emph{switchbacks}) & Alterna dos versiones del algoritmo cada 160 minutos para toda una ciudad durante unas dos semanas (ej. espera de 2 frente a 5 min en Boston). & Mide el equilibrio real de mercado y evita que usuarios de control y tratamiento compitan por el mismo coche. & Solo cabe una prueba a la vez por ciudad (calendario bloqueado 1-2 meses). \\
+  Controles sintéticos & Lanza el producto en varias ciudades experimentales (ej. 6 ciudades con Express) frente a 6 ciudades de control comparables durante semanas. & Captura efectos de adopción, aprendizaje y equilibrio a nivel de ciudad completa sin interferencia intradía. & Baja sensibilidad (solo detecta cambios de al menos un 5\,\%) y consume mercados limitados. \\
+  \bottomrule
+\end{tabularx}}
+\medskip
+
+\textbf{Influencia en la toma de decisiones estratégicas.} Hasta mediados de 2017, Uber experimentaba bajo un enfoque de ``salvaje oeste'': muchos equipos lanzaban pruebas simultáneas en las mismas ciudades y sobreestimaban los resultados por contaminación cruzada. La llegada de Gilchrist y la creación del Protocolo de Cambios en el Mercado (MCP) cambiaron la gobernanza estratégica. Ahora, las pruebas A/B menores siguen siendo autónomas, pero todo experimento con impacto entre productos debe aprobarse ante un Comité Directivo semanal en presentaciones de 15 minutos, reservando las ciudades de alternancia con uno o dos meses de antelación.
+
+En nuestra valoración, este arsenal metodológico convierte la experimentación en una restricción estratégica real: como advierte Hamid Nazerzadeh, Uber puede ``quedarse sin ciudades'' para probar. Por ello, los datos obligan a priorizar qué hipótesis merecen consumir mercados enteros y a respetar ventanas limpias antes de escalar decisiones irreversibles.
+
+\pregunta{3}{Evalúa el proyecto de desarrollo de Express POOL.}
+
+El desarrollo de Express POOL es un ejemplo sólido de disciplina interfuncional, aunque con errores claros de contexto en su primer despliegue.
+
+\textbf{Efectividad del diseño, prueba y lanzamiento.} Uber partió de un diagnóstico certero: a finales de 2016, POOL no era rentable porque el algoritmo codicioso puerta a puerta generaba desvíos frustrantes y casi la mitad de los viajes quedaba sin emparejar. Tras crear un grupo de trabajo conjunto entre Viajes Compartidos y Mercado en julio de 2017 bajo dirección de Ethan Stock, el diseño siguió una secuencia lógica muy eficaz: adaptar en dos meses con un ``equipo tigre'' de diez ingenieros el despacho Justo a Tiempo (JIT) creado seis meses antes para UberX y probado a principios de 2017 en UberEATS (porque ``los sándwiches no tienen sentimientos''), depurarlo mediante pruebas en la sombra sobre datos históricos de POOL, simular dos semanas de tráfico en dos horas, consensuar parámetros en ``reuniones de viajes'', fijar precios con encuestas conjuntas (garantizando al menos un 20\,\% de descuento frente a POOL) y lanzar en noviembre de 2017 en barrios de Boston y San Francisco antes de abrir ambas ciudades en diciembre \parencite{farronato2020}.
+
+\textbf{Compensaciones entre eficiencia y experiencia del usuario.} El proyecto obligó a gestionar cuatro \emph{trade-offs} explícitos:
+\begin{itemize}
+  \item \emph{Agrupación frente a inmediatez.} Esperar dos minutos multiplica las combinaciones de emparejamiento, pero choca con la impaciencia del usuario.
+  \item \emph{Esquinas dinámicas frente a paradas fijas.} Ronak Trivedi defendía paradas fijas como en HOP (Nueva York) por previsibilidad, pero Miraj Rahematpura impuso un radio dinámico de 3 a 4 esquinas para maximizar la ocupación por kilómetro.
+  \item \emph{Caminata y ahorro frente a accesibilidad.} En lugar de obligar a todos los usuarios de POOL a caminar y esperar, Uber lanzó Express como producto separado para no excluir a personas con discapacidad o preocupadas por su seguridad al caminar y esperar.
+  \item \emph{Precio atractivo frente a margen.} Si el ahorro sobre POOL era de solo 0,50 dólares no convencía, pero bajar demasiado las tarifas exigía aumentar también los emparejamientos dobles manteniendo el esquema retributivo de POOL (que solo añade entre 0,50 y 1,00 dólares por pasajero adicional).
+\end{itemize}
+
+\textbf{Qué hizo bien y qué pudo mejorar.} Lo mejor del proyecto fue cuantificar el conflicto con siete métricas objetivas de experiencia frente a asientos ocupados por minuto y kilómetro, aprovechar aprendizajes previos (HOP en Nueva York y pruebas de espera en Chicago y San Francisco) y lanzar junto a la sede en San Francisco, donde Express alcanzó la mitad de los viajes compartidos con un 95\,\% de emparejamiento en febrero de 2018.
+
+En cambio, detectamos tres fallos claros: no anticipar el impacto del invierno en Boston sobre la disposición a caminar y esperar al aire libre; comunicar mal la duración real en hora punta (el usuario percibía grandes retrasos cuando en San Francisco apenas sumaba un par de minutos respecto a UberX); y reabrir el debate sobre el tiempo de espera antes de cerrar las cinco semanas de medición en las doce ciudades.
+
+\textbf{Postura ante el dilema de Boston.} El suplemento del experimento de alternancia en Boston (126 periodos de 160 minutos entre el 19 de febrero y el 5 de marzo de 2018: 63 periodos con 2 minutos y 63 con 5 minutos) muestra que la intuición de Rahematpura es incompleta:
+
+\medskip
+{\small
+\renewcommand{\arraystretch}{1.1}
+\noindent\begin{tabularx}{\linewidth}{@{}L RRR R@{}}
+  \toprule
+  Variable (media por periodo de 160 min) & 2 min & 5 min & Var. total & Var. hora punta \\
+  \midrule
+  Viajes POOL & 1.355,3 & 1.460,7 & +7,8\,\% & +1,4\,\% \\
+  Viajes Express & 2.611,7 & 2.419,4 & -7,4\,\% & -9,7\,\% \\
+  Total viajes compartidos & 3.967,0 & 3.880,1 & -2,2\,\% & -6,4\,\% \\
+  Cancelaciones de pasajeros & 165,3 & 190,1 & +15,0\,\% & +22,8\,\% \\
+  Pago total a conductores (\$) & 29.291 & 27.183 & -7,2\,\% & -9,6\,\% \\
+  Coste por viaje (\$) & 7,37 & 6,99 & -5,1\,\% & -3,1\,\% \\
+  Tasa de emparejamiento & 65,9\,\% & 62,4\,\% & -3,5 pp & -1,5 pp \\
+  Tasa de emparejamiento doble & 32,2\,\% & 34,9\,\% & +2,7 pp & +2,9 pp \\
+  \bottomrule
+\end{tabularx}}
+\medskip
+
+Con cinco minutos, el coste por viaje cae un 5,1\,\% (de 7,37 a 6,99 dólares) y suben los emparejamientos dobles (+2,7 puntos porcentuales), pero se pierden un 7,4\,\% de viajes Express (parte huye a POOL, +7,8\,\%, y parte cancela, +15,0\,\%), lo que irónicamente empeora la tasa global de emparejamiento (65,9\,\% a 62,4\,\%). Además, en hora punta (20 periodos de 7:00-9:40 y 15:00-17:40) las cancelaciones se disparan un 22,8\,\% (de 246,9 a 303,2) por un ahorro de coste de solo el 3,1\,\% (7,81 a 7,57 dólares), mientras que fuera de hora punta el coste cae un 5,5\,\% (7,28 a 6,88 dólares) con una caída mínima de viajes totales (-1,1\,\%).
+
+Por tanto, nuestra postura es clara: \textbf{Ethan Stock no debe romper la congelación de cinco semanas} en las seis ciudades experimentales (Denver, Los Ángeles, Miami, Filadelfia, San Diego y Washington DC). Hacerlo invalidaría los datos limpios del control sintético, impediría diagnosticar futuros fallos locales (como advertía Lior Seeman con el ejemplo de Denver) y se apoyaría en una extrapolación arriesgada de Rahematpura (1,6 millones de dólares estimados desde un mercado frío en invierno). Una vez concluido el test limpio, conviene superar el dilema entre 2 o 5 minutos fijos y probar una regla dinámica por franja horaria: mantener 2 minutos en hora punta y ampliar la espera a 4 o 5 minutos en horas valle.
+
+\pregunta{4}{Analiza el enfoque de Uber para equilibrar la exploración y la explotación.}
+
+\textcite{march1991} plantea que toda organización compite por recursos escasos entre \emph{explotar} el conocimiento actual (eficiencia, certidumbre, mejora incremental) y \emph{explorar} nuevas alternativas (búsqueda, variación, riesgo a largo plazo). Si abusa de la explotación se vuelve obsoleta; si solo explora no monetiza sus hallazgos.
+
+\textbf{¿Es Uber una organización ambidiestra?} Siguiendo a \textcite{oreilly2004}, la ambidexteridad estructural exige separar las unidades exploratorias de las unidades maduras para protegerlas de la inercia y de las métricas de corto plazo, pero mantener un vínculo estrecho en la alta dirección para compartir activos críticos (marca, base de usuarios, tecnología). Uber cumple este patrón de forma clara en sus apuestas más lejanas y de forma híbrida en su negocio central:
+\begin{itemize}
+  \item \emph{Explotación del núcleo (UberX y cartera básica).} Mejora continua del algoritmo de precios dinámicos (recalibrado cada semana), ajuste de interfaz con pruebas A/B y renovación constante del software (ciclos de vida inferiores a 18 meses). Aquí priman el volumen, la densidad y la rentabilidad en ciudades maduras.
+  \item \emph{Exploración estructuralmente separada.} Las apuestas más arriesgadas, como UberEATS (2016) y los vehículos autónomos (acuerdo con Daimler AG en 2017), tendían a desarrollarse en unidades organizativas separadas \parencite{farronato2020}, junto a iniciativas como Uber Freight o Uber Health. Así protegen esos proyectos de las métricas diarias de UberX, aprovechando activos centrales (tecnología, marca o plataforma) cuando son compatibles.
+  \item \emph{Zona intermedia con Express POOL.} Express no se aisló en una unidad aparte ni se dejó solo en manos del equipo de Viajes Compartidos. Cuando POOL demostró no ser rentable a finales de 2016, la dirección transfirió sus precios al equipo de Mercado y formó un grupo mixto que unía orientación al crecimiento (Pasajero) y disciplina de margen (Mercado).
+\end{itemize}
+
+\textbf{Límites de esta ambidexteridad.} Aunque el diseño es sofisticado para una empresa joven, nuestra lectura es que su ambidexteridad es imperfecta. Primero, porque Uber seguía operando con pérdidas globales pese a su valoración de 62.000 millones: la exploración se financiaba con capital riesgo (21.000 millones captados), no con excedentes consolidados de la explotación. Segundo, porque la alta rotación de personal y los cambios constantes de equipo dificultaban consolidar el aprendizaje entre proyectos. Tercero, porque dentro de la misma app convivían productos que podían canibalizarse: un usuario de UberX que pasa a POOL o Express reduce ingresos por viaje si el aumento de volumen y ocupación no compensa el descuento.
+
+\pregunta{5}{Analiza Express POOL como una innovación estratégica.}
+
+\textbf{Tipo de innovación.} Con la matriz de \textcite{henderson1990}, Express POOL constituye fundamentalmente una \textbf{innovación arquitectural}. A diferencia de una mejora incremental (que perfecciona componentes sin alterar cómo se conectan) o una radical (que cambia tanto los conceptos básicos como la arquitectura), Express mantiene intactos los componentes tecnológicos y operativos conocidos de Uber: red de conductores independientes, GPS móvil, pagos automáticos, precios dinámicos y el propio algoritmo de despacho JIT creado para UberX y probado en UberEATS.
+
+Lo que cambia de raíz es la \emph{arquitectura del emparejamiento} y la interfaz de servicio: pasa de una asignación secuencial puerta a puerta por orden de llegada (algoritmo codicioso de POOL) a una asignación por lotes tras una ventana de espera inicial, combinada con puntos de recogida y descenso en esquinas dinámicas. Reconfigurar esos vínculos transforma la geometría de la ruta sin reinventar el coche ni la plataforma.
+
+Al mismo tiempo, Express supone una \textbf{innovación parcial de modelo de negocio} en el sentido de \textcite{teece2010} y \textcite{chesbrough2010}. Una innovación de modelo de negocio redefine cómo se crea, entrega y captura valor. Aquí Uber modifica la propuesta de valor (acepta perder la recogida inmediata puerta a puerta a cambio de un ahorro mínimo del 20\,\% sobre POOL) y rediseña la ecuación de costes: traslada parte del esfuerzo operativo al pasajero (esperar y caminar) mientras mantiene la compensación al conductor igual que en POOL, capturando mayor margen por kilómetro al encadenar emparejamientos dobles y triples.
+
+\textbf{Contribución competitiva y rentabilidad.} Estratégicamente, Express cumple dos funciones. En primer lugar, amplía el mercado direccionable hacia la población estudiantil en Boston y otros clientes sensibles al precio, defendiendo cuota frente a Lyft Line sin entrar en una guerra de subsidios puros, ya que el ahorro nace de la eficiencia del algoritmo y no solo de quemar caja. De hecho, en mercados nuevos donde no existía POOL (como Australia en 2018), Uber pudo lanzar directamente Express como producto compartido por defecto.
+
+En segundo lugar, ataca la debilidad financiera de los viajes compartidos. En San Francisco, donde la madurez del mercado ayudó, Express alcanzó en febrero de 2018 el 50\,\% de los viajes compartidos con un 95\,\% de emparejamiento, reduciendo el coste unitario del servicio. Sin embargo, el propio caso muestra los límites de esta ventaja: el producto funciona mucho mejor en ciudades densas, con buen clima y alta cultura de uso compartido (San Francisco frente a Boston en invierno). Fuera del caso, tras pausar los viajes compartidos en 2020 por la pandemia, Uber relanzó los viajes compartidos en junio de 2022 como UberX Share, con hasta un 20\,\% de descuento si se empareja a otro pasajero y llegada como mucho 8 minutos más tarde que UberX \parencite{uber2022share}.
+
+\pregunta{6}{Reflexiona sobre el papel del aprendizaje organizativo y la experimentación en la innovación sostenida.}
+
+La trayectoria de Uber ilustra que la experimentación continua genera una ventaja de aprendizaje difícil de igualar cuando se apoya en datos reales y no en opiniones jerárquicas. Como resumía Trivedi tras el fracaso del botón ``Me siento afortunado'' en 2014 (los clientes preferían pagar más por un viaje sin paradas antes que jugar a una tarifa incierta): ``optimizar en base a suposiciones es una tontería'' \parencite{farronato2020}.
+
+\textbf{Qué pueden aprender otras empresas.} Del modelo de Uber destacamos cuatro lecciones válidas más allá del sector tecnológico, alineadas con \textcite{thomke2020}:
+\begin{enumerate}
+  \item \emph{Validar hipótesis en pequeño antes de comprometer escala.} Usar pruebas en la sombra, simulaciones rápidas (dos semanas en dos horas) y barrios piloto acotados permite descubrir detalles invisibles en laboratorio, como que al usuario no le molesta caminar 30 metros al final para ahorrar un minuto.
+  \item \emph{Traducir sensaciones en métricas equilibradas.} Ethan Stock obligó al equipo a definir siete indicadores de experiencia frente a la eficiencia por kilómetro, evitando discusiones estériles basadas en intuiciones.
+  \item \emph{Adaptar el método experimental a las interdependencias.} No toda decisión cabe en una prueba A/B; cuando hay efectos de red, hacen falta alternancias o controles por mercado.
+  \item \emph{Reutilizar aprendizaje previo entre líneas de negocio.} Express combinó la experiencia de usuario de HOP (Nueva York) con la infraestructura técnica JIT probada primero en UberEATS.
+\end{enumerate}
+
+\textbf{Riesgos del lema ``muévete rápido y rompe esquemas''.} Sin contrapesos de gobernanza, la velocidad extrema destruye valor por cuatro vías visibles en el propio caso:
+\begin{itemize}
+  \item \emph{Contaminación experimental y falsas certezas.} El ``salvaje oeste'' anterior a 2017 producía efectos inflados y enfrentamientos por recursos escasos entre equipos, lo que obligó a imponer el MCP y reservar ciudades con meses de antelación.
+  \item \emph{Deterioro de la experiencia y la marca.} Lanzar un producto ``cuando solo era la mitad de bueno de lo que queríamos'' (Bradford Church) puede generar rechazo temprano en ciudades difíciles como Boston o canibalizar productos rentables.
+  \item \emph{Desgaste interno y crisis cultural.} La presión constante por iterar a alta velocidad convivió con una rotación elevada y una cultura laboral hostil que acabó costando el puesto al fundador en junio de 2017.
+  \item \emph{Choque regulatorio y sesgo cortoplacista.} Saltarse licencias desde la etapa de UberCab provocó prohibiciones y litigios continuos; además, depender en exceso de experimentos cortos sesga a la organización hacia mejoras incrementales medibles en dos semanas, descuidando innovaciones de largo plazo cuyo retorno tarda años en aparecer.
+\end{itemize}
+
+La ventaja estratégica de Uber nace de someter las pruebas a reglas como el MCP para convertir cada experimento en conocimiento acumulable y fiable.
+
+\vspace{0.8em}
+{\color{grisclaro}\rule{\linewidth}{0.4pt}}
+\nocite{farronato2020}
+\printbibliography[heading=subbibliography, title={Referencias}]
+
+\end{document}
