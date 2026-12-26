@@ -166,6 +166,16 @@ export default {
                   kind: "HTML",
                 },
                 {
+                  name: "Test de los temas 1-5 (24)",
+                  href: "/Subjects/Fifth/DE-1/test/test-temas-1-5.html",
+                  kind: "HTML",
+                },
+                {
+                  name: "Test de los temas 6-7 (20)",
+                  href: "/Subjects/Fifth/DE-1/test/test-temas-6-7.html",
+                  kind: "HTML",
+                },
+                {
                   name: "Simulacro de la ordinaria (20)",
                   href: "/Subjects/Fifth/DE-1/test/simulacro-ordinaria.html",
                   kind: "HTML",
@@ -447,6 +457,11 @@ export default {
                 {
                   name: "Práctica 1 · filtros y gradientes con OpenCV",
                   href: "/ipynb/?file=Subjects/Fifth/VC/practicas/practica1.ipynb",
+                  kind: "IPYNB",
+                },
+                {
+                  name: "Práctica 2 · filtrado gaussiano, pirámides e imágenes híbridas",
+                  href: "/ipynb/?file=Subjects/Fifth/VC/practicas/practica2.ipynb",
                   kind: "IPYNB",
                 },
               ],
