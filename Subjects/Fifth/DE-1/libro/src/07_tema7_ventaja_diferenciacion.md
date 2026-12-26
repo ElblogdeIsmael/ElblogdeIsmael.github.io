@@ -1,6 +1,5 @@
 # Ventaja en diferenciación
 
-Fuente: diapositivas DE1-T7.
 
 ## Introducción
 

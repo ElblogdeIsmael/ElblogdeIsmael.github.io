@@ -1,7 +1,7 @@
 # Dirección Financiera · Parcial 2 (Temas 5 a 8) · Test
 
 * **Autor:** Ismael Sallami Moreno
-* **Descripción:** Banco de 164 preguntas tipo test para el Parcial 2 de Dirección Financiera (UGR). Las 55 primeras son el test base, extraído de exámenes reales (2020-2026), la relación oficial de problemas 25-26 y bancos del bloque 2, deduplicado y verificado numéricamente. Las 109 siguientes son la ampliación, procedente del dossier de los temas 5-8, de bancos de preguntas de Wuolah y de exámenes de 2020 a 2025; cada respuesta se ha resuelto de nuevo y se ha corregido cuando la clave de origen era errónea. Cubre los temas 5 a 8 hasta el problema 58 de la relación (sin opciones ni problemas largos del Tema 8).
+* **Descripción:** Banco de 164 preguntas tipo test para el Parcial 2 de Dirección Financiera (UGR). Las 55 primeras son el test base, extraído de exámenes reales (2020-2026), la relación oficial de problemas 25-26 y bancos del bloque 2, deduplicado y verificado numéricamente. Las 109 siguientes son la ampliación, procedente del dossier de los temas 5-8, de bancos de preguntas y de exámenes de 2020 a 2025; cada respuesta se ha resuelto de nuevo y se ha corregido cuando la clave de origen era errónea. Cubre los temas 5 a 8 hasta el problema 58 de la relación (sin opciones ni problemas largos del Tema 8).
 * **Titulación:** Doble Grado en Ingeniería Informática y ADE (UGR) · Dirección Financiera · Prof. Salvador Rayo Cantón
 
 ---
@@ -518,7 +518,7 @@
     - ( ) c) La relación entre ingresos y costes operativos.
     - ( ) d) El crecimiento esperado de la inversión.
 
-    > Correcta: a.<br>**Concepto:** el riesgo es la incertidumbre sobre los resultados futuros y se mide por la dispersión (varianza o desviación típica) de los flujos o rentabilidades respecto a su valor esperado.<br>**Por qué a:** la variabilidad de los flujos de caja esperados es justo esa dispersión.<br>**Por qué no las otras:** b) los beneficios contables no miden incertidumbre; c) la relación ingresos-costes es un dato de rentabilidad operativa; d) el crecimiento esperado es una media, no una dispersión.<br>**Idea:** riesgo = variabilidad, no nivel.<br>**Origen:** Banco Wuolah, tema 5.
+    > Correcta: a.<br>**Concepto:** el riesgo es la incertidumbre sobre los resultados futuros y se mide por la dispersión (varianza o desviación típica) de los flujos o rentabilidades respecto a su valor esperado.<br>**Por qué a:** la variabilidad de los flujos de caja esperados es justo esa dispersión.<br>**Por qué no las otras:** b) los beneficios contables no miden incertidumbre; c) la relación ingresos-costes es un dato de rentabilidad operativa; d) el crecimiento esperado es una media, no una dispersión.<br>**Idea:** riesgo = variabilidad, no nivel.<br>**Origen:** Banco de preguntas, tema 5.
 
 1. A medida que aumentamos el número de títulos incluidos en una cartera:
 
@@ -671,7 +671,7 @@
     - ( ) c) El riesgo diversificable de un activo.
     - ( ) d) El rendimiento esperado de un activo.
 
-    > Correcta: b.<br>**Concepto:** $\beta_i = \dfrac{\operatorname{Cov}(R_i, R_M)}{\sigma^2(R_M)}$ mide la sensibilidad del título a los movimientos del mercado.<br>**Por qué b:** esa sensibilidad es el riesgo sistemático o de mercado.<br>**Por qué no las otras:** a) el riesgo total es $\sigma_i$, que suma sistemático y único; c) el riesgo diversificable es el único, que la beta no recoge; d) el rendimiento esperado lo da la SML a partir de la beta, no es la beta.<br>**Idea:** beta = riesgo sistemático; $\sigma$ = riesgo total.<br>**Origen:** Banco Wuolah, tema 5.
+    > Correcta: b.<br>**Concepto:** $\beta_i = \dfrac{\operatorname{Cov}(R_i, R_M)}{\sigma^2(R_M)}$ mide la sensibilidad del título a los movimientos del mercado.<br>**Por qué b:** esa sensibilidad es el riesgo sistemático o de mercado.<br>**Por qué no las otras:** a) el riesgo total es $\sigma_i$, que suma sistemático y único; c) el riesgo diversificable es el único, que la beta no recoge; d) el rendimiento esperado lo da la SML a partir de la beta, no es la beta.<br>**Idea:** beta = riesgo sistemático; $\sigma$ = riesgo total.<br>**Origen:** Banco de preguntas, tema 5.
 
 1. ¿Qué indica un coeficiente beta mayor que 1?
 
@@ -680,7 +680,7 @@
     - (x) c) Que el activo es más volátil que el mercado.
     - ( ) d) Que el activo no tiene riesgo sistemático.
 
-    > Correcta: c.<br>**Concepto:** la cartera de mercado tiene $\beta_M = 1$. Un título con beta $\beta$ varía, en promedio, $\beta$ veces lo que varía el mercado.<br>**Por qué c:** con $\beta > 1$ el título amplifica los movimientos del mercado, así que su riesgo sistemático es mayor que el de $M$.<br>**Por qué no las otras:** a) eso corresponde a $\beta < 1$; b) eso corresponde a $\beta = 1$; d) eso corresponde a $\beta = 0$.<br>**Idea:** compara siempre con $\beta_M = 1$.<br>**Origen:** Banco Wuolah, tema 5.
+    > Correcta: c.<br>**Concepto:** la cartera de mercado tiene $\beta_M = 1$. Un título con beta $\beta$ varía, en promedio, $\beta$ veces lo que varía el mercado.<br>**Por qué c:** con $\beta > 1$ el título amplifica los movimientos del mercado, así que su riesgo sistemático es mayor que el de $M$.<br>**Por qué no las otras:** a) eso corresponde a $\beta < 1$; b) eso corresponde a $\beta = 1$; d) eso corresponde a $\beta = 0$.<br>**Idea:** compara siempre con $\beta_M = 1$.<br>**Origen:** Banco de preguntas, tema 5.
 
 1. ¿Qué indica una beta igual a 0?
 
@@ -689,7 +689,7 @@
     - ( ) c) Que el activo genera un rendimiento superior al mercado.
     - ( ) d) Que el activo es menos volátil que el mercado.
 
-    > Correcta: b.<br>**Concepto:** $\beta = 0$ significa que la rentabilidad no covaría con la del mercado. Por el CAPM, su rentabilidad de equilibrio es $r_i = r_f + 0 \cdot \text{PRM} = r_f$.<br>**Por qué b:** sin covarianza con el mercado no hay riesgo sistemático. Puede tener riesgo único, pero no se remunera.<br>**Por qué no las otras:** a) mismo riesgo que el mercado sería $\beta = 1$; c) con $\beta = 0$ rinde $r_f$, menos que el mercado; d) «menos volátil» es ambiguo: describe $\beta < 1$ en general, pero lo que define a $\beta = 0$ es la ausencia de riesgo sistemático.<br>**Idea:** $\beta = 0$ no implica $\sigma = 0$; solo que no tiene riesgo de mercado.<br>**Origen:** Banco Wuolah, tema 5.
+    > Correcta: b.<br>**Concepto:** $\beta = 0$ significa que la rentabilidad no covaría con la del mercado. Por el CAPM, su rentabilidad de equilibrio es $r_i = r_f + 0 \cdot \text{PRM} = r_f$.<br>**Por qué b:** sin covarianza con el mercado no hay riesgo sistemático. Puede tener riesgo único, pero no se remunera.<br>**Por qué no las otras:** a) mismo riesgo que el mercado sería $\beta = 1$; c) con $\beta = 0$ rinde $r_f$, menos que el mercado; d) «menos volátil» es ambiguo: describe $\beta < 1$ en general, pero lo que define a $\beta = 0$ es la ausencia de riesgo sistemático.<br>**Idea:** $\beta = 0$ no implica $\sigma = 0$; solo que no tiene riesgo de mercado.<br>**Origen:** Banco de preguntas, tema 5.
 
 1. ¿Qué es la prima de mercado en el modelo CAPM?
 
@@ -698,7 +698,7 @@
     - ( ) c) La rentabilidad de un activo menos volátil que el mercado.
     - ( ) d) La tasa de descuento aplicada a los proyectos de inversión.
 
-    > Correcta: b.<br>**Concepto:** la prima por riesgo del mercado es $\text{PRM} = E(R_M) - r_f$, la compensación extra que se exige por soportar el riesgo de la cartera de mercado.<br>**Por qué b:** es exactamente esa diferencia.<br>**Por qué no las otras:** a) eso es $r_f$; c) un activo menos volátil que el mercado tiene $\beta < 1$, no es la prima; d) la tasa de descuento de un proyecto es su coste de oportunidad, $r_f + \beta \cdot \text{PRM}$.<br>**Idea:** PRM = mercado menos libre de riesgo, no la rentabilidad del mercado entera.<br>**Origen:** Banco Wuolah, tema 5.
+    > Correcta: b.<br>**Concepto:** la prima por riesgo del mercado es $\text{PRM} = E(R_M) - r_f$, la compensación extra que se exige por soportar el riesgo de la cartera de mercado.<br>**Por qué b:** es exactamente esa diferencia.<br>**Por qué no las otras:** a) eso es $r_f$; c) un activo menos volátil que el mercado tiene $\beta < 1$, no es la prima; d) la tasa de descuento de un proyecto es su coste de oportunidad, $r_f + \beta \cdot \text{PRM}$.<br>**Idea:** PRM = mercado menos libre de riesgo, no la rentabilidad del mercado entera.<br>**Origen:** Banco de preguntas, tema 5.
 
 1. Según el CAPM, ¿qué determina la rentabilidad esperada de un activo?
 
@@ -707,7 +707,7 @@
     - ( ) c) La variabilidad de los flujos de caja del activo.
     - ( ) d) El rendimiento contable histórico del activo.
 
-    > Correcta: b.<br>**Concepto:** según la SML, $r_i = r_f + \beta_i[E(R_M) - r_f]$.<br>**Por qué b:** además de $r_f$, común a todos, lo que distingue la rentabilidad de cada activo es su beta multiplicada por la prima de mercado.<br>**Por qué no las otras:** a) el riesgo diversificable no se remunera; c) la variabilidad total de los flujos no es la medida relevante, lo es la beta; d) el CAPM es un modelo de expectativas de mercado, no de rendimientos contables históricos.<br>**Idea:** solo se paga por el riesgo sistemático (beta).<br>**Origen:** Banco Wuolah, tema 5.
+    > Correcta: b.<br>**Concepto:** según la SML, $r_i = r_f + \beta_i[E(R_M) - r_f]$.<br>**Por qué b:** además de $r_f$, común a todos, lo que distingue la rentabilidad de cada activo es su beta multiplicada por la prima de mercado.<br>**Por qué no las otras:** a) el riesgo diversificable no se remunera; c) la variabilidad total de los flujos no es la medida relevante, lo es la beta; d) el CAPM es un modelo de expectativas de mercado, no de rendimientos contables históricos.<br>**Idea:** solo se paga por el riesgo sistemático (beta).<br>**Origen:** Banco de preguntas, tema 5.
 
 1. ¿Qué tipo de riesgo NO afecta a la rentabilidad esperada según el CAPM?
 
@@ -716,7 +716,7 @@
     - (x) c) Riesgo diversificable.
     - ( ) d) Riesgo de tipo de interés.
 
-    > Correcta: c.<br>**Concepto:** el riesgo total se divide en sistemático (de mercado) y único (diversificable). El único se elimina diversificando sin coste.<br>**Por qué c:** como se puede eliminar gratis, el mercado no paga prima por el riesgo diversificable.<br>**Por qué no las otras:** a) y b) son el mismo riesgo, el sistemático, que sí se remunera según la beta; d) el riesgo de tipo de interés es un factor macroeconómico que afecta a todo el mercado, luego forma parte del riesgo sistemático.<br>**Idea:** diversificable = no remunerado.<br>**Origen:** Banco Wuolah, tema 5.
+    > Correcta: c.<br>**Concepto:** el riesgo total se divide en sistemático (de mercado) y único (diversificable). El único se elimina diversificando sin coste.<br>**Por qué c:** como se puede eliminar gratis, el mercado no paga prima por el riesgo diversificable.<br>**Por qué no las otras:** a) y b) son el mismo riesgo, el sistemático, que sí se remunera según la beta; d) el riesgo de tipo de interés es un factor macroeconómico que afecta a todo el mercado, luego forma parte del riesgo sistemático.<br>**Idea:** diversificable = no remunerado.<br>**Origen:** Banco de preguntas, tema 5.
 
 1. Indique cuál de las siguientes afirmaciones es correcta:
 
@@ -851,7 +851,7 @@
     - ( ) c) La volatilidad total del activo.
     - ( ) d) El flujo de caja descontado del activo.
 
-    > Correcta: b.<br>**Concepto:** $\beta_i = \sigma_{iM}/\sigma_M^2$ mide la sensibilidad de la rentabilidad del activo a los movimientos del mercado.<br>**Por qué b:** esa sensibilidad es el riesgo sistemático (no diversificable).<br>**Por qué no las otras:** a) el rendimiento esperado se obtiene con la SML a partir de la beta, no es la beta; c) la volatilidad total es $\sigma_i$, que incluye además el riesgo específico; d) el flujo de caja descontado es una valoración, no una medida de riesgo.<br>**Idea:** beta = riesgo sistemático; $\sigma$ = riesgo total.<br>**Origen:** Banco Wuolah, tema 6.
+    > Correcta: b.<br>**Concepto:** $\beta_i = \sigma_{iM}/\sigma_M^2$ mide la sensibilidad de la rentabilidad del activo a los movimientos del mercado.<br>**Por qué b:** esa sensibilidad es el riesgo sistemático (no diversificable).<br>**Por qué no las otras:** a) el rendimiento esperado se obtiene con la SML a partir de la beta, no es la beta; c) la volatilidad total es $\sigma_i$, que incluye además el riesgo específico; d) el flujo de caja descontado es una valoración, no una medida de riesgo.<br>**Idea:** beta = riesgo sistemático; $\sigma$ = riesgo total.<br>**Origen:** Banco de preguntas, tema 6.
 
 1. ¿Qué implica una beta mayor que 1 en un proyecto?
 
@@ -860,7 +860,7 @@
     - (x) c) El proyecto es más arriesgado que el mercado.
     - ( ) d) El proyecto no está correlacionado con el mercado.
 
-    > Correcta: c.<br>**Concepto:** el mercado tiene $\beta_M = 1$. Por la SML, la rentabilidad exigida es $r_f + \beta(r_M - r_f)$.<br>**Por qué c:** con $\beta > 1$ el proyecto amplifica los movimientos del mercado, soporta más riesgo sistemático y exige más rentabilidad que el mercado.<br>**Por qué no las otras:** a) eso es $\beta < 1$; b) eso es $\beta = 1$; d) una correlación nula daría $\beta = 0$.<br>**Idea:** beta mayor que 1 = más riesgo de mercado = mayor tasa de descuento.<br>**Origen:** Banco Wuolah, tema 6.
+    > Correcta: c.<br>**Concepto:** el mercado tiene $\beta_M = 1$. Por la SML, la rentabilidad exigida es $r_f + \beta(r_M - r_f)$.<br>**Por qué c:** con $\beta > 1$ el proyecto amplifica los movimientos del mercado, soporta más riesgo sistemático y exige más rentabilidad que el mercado.<br>**Por qué no las otras:** a) eso es $\beta < 1$; b) eso es $\beta = 1$; d) una correlación nula daría $\beta = 0$.<br>**Idea:** beta mayor que 1 = más riesgo de mercado = mayor tasa de descuento.<br>**Origen:** Banco de preguntas, tema 6.
 
 1. Si llamamos $x_1$ a la proporción del presupuesto invertida en el activo libre de riesgo y $x_2$ a la proporción destinada a activos con riesgo, determine cuál de las siguientes afirmaciones es correcta:
 
@@ -988,7 +988,7 @@
     - ( ) c) Dividiendo los beneficios contables entre el apalancamiento operativo.
     - ( ) d) Sumando la beta del mercado y el riesgo específico de la empresa.
 
-    > Correcta: b.<br>**Concepto:** la beta de las acciones se obtiene reapalancando la beta de los activos: $\beta_E = \beta_A + \frac{D}{E}(\beta_A - \beta_D)$; con $\beta_D = 0$, $\beta_E = \beta_A(1 + D/E)$.<br>**Por qué b:** es justo ajustar $\beta_A$ por el apalancamiento financiero.<br>**Por qué no las otras:** a) multiplicar $\beta_A \cdot D/E$ olvida sumar la propia $\beta_A$; c) los beneficios contables y el apalancamiento operativo no dan la beta; d) la beta no se obtiene sumando la del mercado y el riesgo específico (este no afecta a la beta).<br>**Idea:** $\beta_E = \beta_A(1 + D/E)$ si la deuda no tiene riesgo.<br>**Origen:** Banco Wuolah, tema 6.
+    > Correcta: b.<br>**Concepto:** la beta de las acciones se obtiene reapalancando la beta de los activos: $\beta_E = \beta_A + \frac{D}{E}(\beta_A - \beta_D)$; con $\beta_D = 0$, $\beta_E = \beta_A(1 + D/E)$.<br>**Por qué b:** es justo ajustar $\beta_A$ por el apalancamiento financiero.<br>**Por qué no las otras:** a) multiplicar $\beta_A \cdot D/E$ olvida sumar la propia $\beta_A$; c) los beneficios contables y el apalancamiento operativo no dan la beta; d) la beta no se obtiene sumando la del mercado y el riesgo específico (este no afecta a la beta).<br>**Idea:** $\beta_E = \beta_A(1 + D/E)$ si la deuda no tiene riesgo.<br>**Origen:** Banco de preguntas, tema 6.
 
 1. ¿Qué tasas de descuento se aplican cuando no se puede calcular directamente la beta del proyecto?
 
@@ -997,7 +997,7 @@
     - ( ) c) Tasas de descuento nominales.
     - ( ) d) Únicamente la tasa libre de riesgo.
 
-    > Correcta: b.<br>**Concepto:** si no se puede estimar la beta del proyecto, se toma la de comparables puros (empresas o sectores con el mismo riesgo económico): se desapalanca su beta y se reapalanca a nuestra estructura.<br>**Por qué b:** usa tasas de proyectos o empresas de riesgo similar.<br>**Por qué no las otras:** a) el rendimiento contable no mide el riesgo de mercado; c) que la tasa sea nominal no dice nada del riesgo; d) la tasa libre de riesgo solo vale para flujos sin riesgo o equivalentes ciertos.<br>**Idea:** sin beta propia, beta de comparables; los riesgos específicos van a los flujos, no a la tasa.<br>**Origen:** Banco Wuolah, tema 6.
+    > Correcta: b.<br>**Concepto:** si no se puede estimar la beta del proyecto, se toma la de comparables puros (empresas o sectores con el mismo riesgo económico): se desapalanca su beta y se reapalanca a nuestra estructura.<br>**Por qué b:** usa tasas de proyectos o empresas de riesgo similar.<br>**Por qué no las otras:** a) el rendimiento contable no mide el riesgo de mercado; c) que la tasa sea nominal no dice nada del riesgo; d) la tasa libre de riesgo solo vale para flujos sin riesgo o equivalentes ciertos.<br>**Idea:** sin beta propia, beta de comparables; los riesgos específicos van a los flujos, no a la tasa.<br>**Origen:** Banco de preguntas, tema 6.
 
 1. ¿Qué son los flujos equivalentes ciertos?
 
@@ -1006,7 +1006,7 @@
     - ( ) c) Flujos ajustados únicamente por inflación.
     - ( ) d) Los flujos de caja esperados del proyecto descontados al tipo libre de riesgo.
 
-    > Correcta: a.<br>**Concepto:** el equivalente cierto es el flujo seguro que el inversor valora igual que el flujo arriesgado: $EC_t = \alpha_t\, E(C_t)$, con $\alpha_t = \left[\frac{1+r_f}{1+r}\right]^t$. Como ya no tiene riesgo, se descuenta a $r_f$.<br>**Por qué a:** son flujos ajustados por riesgo tratados como seguros.<br>**Por qué no las otras:** b) no son flujos sin descontar, sino flujos corregidos por riesgo; c) el ajuste es por riesgo, no por inflación; d) descontar los flujos esperados a $r_f$ sin corregirlos sobrevalora el proyecto; primero hay que pasarlos a equivalentes ciertos.<br>**Idea:** o se ajusta la tasa ($r$) o se ajustan los flujos (equivalente cierto a $r_f$), nunca las dos cosas.<br>**Origen:** Banco Wuolah, tema 6.
+    > Correcta: a.<br>**Concepto:** el equivalente cierto es el flujo seguro que el inversor valora igual que el flujo arriesgado: $EC_t = \alpha_t\, E(C_t)$, con $\alpha_t = \left[\frac{1+r_f}{1+r}\right]^t$. Como ya no tiene riesgo, se descuenta a $r_f$.<br>**Por qué a:** son flujos ajustados por riesgo tratados como seguros.<br>**Por qué no las otras:** b) no son flujos sin descontar, sino flujos corregidos por riesgo; c) el ajuste es por riesgo, no por inflación; d) descontar los flujos esperados a $r_f$ sin corregirlos sobrevalora el proyecto; primero hay que pasarlos a equivalentes ciertos.<br>**Idea:** o se ajusta la tasa ($r$) o se ajustan los flujos (equivalente cierto a $r_f$), nunca las dos cosas.<br>**Origen:** Banco de preguntas, tema 6.
 
 1. ¿Qué sucede si se usa una tasa de descuento incorrecta en la valoración de un proyecto?
 
@@ -1015,7 +1015,7 @@
     - ( ) c) La inversión inicial aumenta automáticamente.
     - ( ) d) El proyecto se vuelve más viable.
 
-    > Correcta: a.<br>**Concepto:** la tasa de descuento debe reflejar el riesgo sistemático del proyecto.<br>**Por qué a:** con una tasa demasiado baja el VAN sale inflado y con una demasiado alta sale reducido; se pueden aceptar proyectos malos o rechazar proyectos buenos.<br>**Por qué no las otras:** b) los flujos de caja no dependen de la tasa; c) la inversión inicial tampoco; d) el proyecto no se vuelve más viable, solo se valora mal.<br>**Idea:** la tasa solo cambia la valoración (el VAN), no el proyecto.<br>**Origen:** Banco Wuolah, tema 6.
+    > Correcta: a.<br>**Concepto:** la tasa de descuento debe reflejar el riesgo sistemático del proyecto.<br>**Por qué a:** con una tasa demasiado baja el VAN sale inflado y con una demasiado alta sale reducido; se pueden aceptar proyectos malos o rechazar proyectos buenos.<br>**Por qué no las otras:** b) los flujos de caja no dependen de la tasa; c) la inversión inicial tampoco; d) el proyecto no se vuelve más viable, solo se valora mal.<br>**Idea:** la tasa solo cambia la valoración (el VAN), no el proyecto.<br>**Origen:** Banco de preguntas, tema 6.
 
 1. ¿Qué ocurre si una empresa usa una tasa de descuento más alta de lo debido?
 
@@ -1024,7 +1024,7 @@
     - ( ) c) La rentabilidad de los proyectos aumenta.
     - ( ) d) El coste de capital se reduce.
 
-    > Correcta: b.<br>**Concepto:** el valor actual de un flujo es $C_t/(1+r)^t$; si $r$ sube, el valor actual baja.<br>**Por qué b:** una tasa más alta de lo debido infravalora el VAN, y se pueden rechazar proyectos con $VAN > 0$.<br>**Por qué no las otras:** a) al bajar el VAN se aceptan menos proyectos, no más; c) la rentabilidad del proyecto no cambia por la tasa que use la empresa; d) el coste de capital no se reduce por usar una tasa mayor.<br>**Idea:** tasa alta, VAN bajo; tasa baja, VAN alto.<br>**Origen:** Banco Wuolah, tema 6.
+    > Correcta: b.<br>**Concepto:** el valor actual de un flujo es $C_t/(1+r)^t$; si $r$ sube, el valor actual baja.<br>**Por qué b:** una tasa más alta de lo debido infravalora el VAN, y se pueden rechazar proyectos con $VAN > 0$.<br>**Por qué no las otras:** a) al bajar el VAN se aceptan menos proyectos, no más; c) la rentabilidad del proyecto no cambia por la tasa que use la empresa; d) el coste de capital no se reduce por usar una tasa mayor.<br>**Idea:** tasa alta, VAN bajo; tasa baja, VAN alto.<br>**Origen:** Banco de preguntas, tema 6.
 
 1. Una empresa pretende abordar un nuevo proyecto de inversión cuyo riesgo es muy diferente del de los activos existentes en la empresa, siendo muy inferior al que soportan los proyectos actuales. Indique cuál de las siguientes afirmaciones es falsa:
 
@@ -1080,7 +1080,7 @@
     - ( ) c) El apalancamiento financiero no afecta al riesgo.
     - ( ) d) El apalancamiento siempre disminuye el coste del capital propio.
 
-    > Correcta: b.<br>**Concepto:** con el mismo riesgo económico, más deuda concentra ese riesgo en menos capital propio: $\beta_E = \beta_A + \frac{D}{E}(\beta_A - \beta_D)$ y $r_E$ suben (MM-II).<br>**Por qué b:** más deuda, más riesgo financiero para el accionista.<br>**Por qué no las otras:** a) la deuda aumenta el riesgo financiero, no lo reduce; c) el apalancamiento sí afecta al riesgo de las acciones; d) el coste del capital propio sube con la deuda, no baja.<br>**Idea:** apalancamiento financiero = riesgo financiero para el accionista.<br>**Origen:** Banco Wuolah, tema 6.
+    > Correcta: b.<br>**Concepto:** con el mismo riesgo económico, más deuda concentra ese riesgo en menos capital propio: $\beta_E = \beta_A + \frac{D}{E}(\beta_A - \beta_D)$ y $r_E$ suben (MM-II).<br>**Por qué b:** más deuda, más riesgo financiero para el accionista.<br>**Por qué no las otras:** a) la deuda aumenta el riesgo financiero, no lo reduce; c) el apalancamiento sí afecta al riesgo de las acciones; d) el coste del capital propio sube con la deuda, no baja.<br>**Idea:** apalancamiento financiero = riesgo financiero para el accionista.<br>**Origen:** Banco de preguntas, tema 6.
 
 1. ¿Qué relación tiene la estructura de capital con el coste de capital de una empresa?
 
@@ -1089,7 +1089,7 @@
     - ( ) c) El coste de capital permanece constante independientemente de la estructura de capital.
     - ( ) d) Incrementar la deuda siempre aumenta el coste medio ponderado.
 
-    > Correcta: b.<br>**Concepto:** con impuestos, el ahorro fiscal de los intereses reduce el $CMPC^{\ast}$ al endeudarse, pero a partir de cierto nivel los costes de insolvencia financiera lo compensan (teoría del equilibrio o *trade-off*; también la posición tradicional defiende un óptimo).<br>**Por qué b:** la deuda reduce el coste medio solo hasta cierto punto.<br>**Por qué no las otras:** a) «siempre» es falso: con mucha deuda los costes de insolvencia lo hacen subir; c) solo vale en MM sin impuestos, que no es el caso general; d) a niveles moderados la deuda lo reduce, no lo aumenta.<br>**Idea:** el $CMPC$ tiene forma de U: baja con deuda moderada y sube con deuda excesiva.<br>**Origen:** Banco Wuolah, tema 6.
+    > Correcta: b.<br>**Concepto:** con impuestos, el ahorro fiscal de los intereses reduce el $CMPC^{\ast}$ al endeudarse, pero a partir de cierto nivel los costes de insolvencia financiera lo compensan (teoría del equilibrio o *trade-off*; también la posición tradicional defiende un óptimo).<br>**Por qué b:** la deuda reduce el coste medio solo hasta cierto punto.<br>**Por qué no las otras:** a) «siempre» es falso: con mucha deuda los costes de insolvencia lo hacen subir; c) solo vale en MM sin impuestos, que no es el caso general; d) a niveles moderados la deuda lo reduce, no lo aumenta.<br>**Idea:** el $CMPC$ tiene forma de U: baja con deuda moderada y sube con deuda excesiva.<br>**Origen:** Banco de preguntas, tema 6.
 
 1. La Proposición I de Modigliani y Miller establece que:
 
@@ -1125,7 +1125,7 @@
     - (x) c) El valor de la empresa depende exclusivamente de su capacidad de generar flujos de caja operativos.
     - ( ) d) El valor de la empresa depende de la combinación óptima de fuentes de financiación.
 
-    > Correcta: c.<br>**Concepto:** MM-I supone que particulares y empresas se endeudan en las mismas condiciones (apalancamiento casero) y aplica la ley de conservación del valor: la empresa vale lo que valen sus activos reales, sus flujos operativos descontados a $r_A$.<br>**Por qué c:** el valor depende solo de su capacidad de generar flujos de caja operativos.<br>**Por qué no las otras:** a) MM supone el mismo acceso al préstamo para empresas e individuos; b) el valor es igual a la suma de los valores actuales de sus proyectos, no superior; d) no hay combinación óptima de financiación, porque la estructura no afecta al valor.<br>**Idea:** en MM-I la financiación no crea valor; solo los activos.<br>**Origen:** Banco Wuolah (igual que bloque 7).
+    > Correcta: c.<br>**Concepto:** MM-I supone que particulares y empresas se endeudan en las mismas condiciones (apalancamiento casero) y aplica la ley de conservación del valor: la empresa vale lo que valen sus activos reales, sus flujos operativos descontados a $r_A$.<br>**Por qué c:** el valor depende solo de su capacidad de generar flujos de caja operativos.<br>**Por qué no las otras:** a) MM supone el mismo acceso al préstamo para empresas e individuos; b) el valor es igual a la suma de los valores actuales de sus proyectos, no superior; d) no hay combinación óptima de financiación, porque la estructura no afecta al valor.<br>**Idea:** en MM-I la financiación no crea valor; solo los activos.<br>**Origen:** Banco de preguntas (igual que bloque 7).
 
 1. Considerando el contexto de Modigliani y Miller, indique cuál de las siguientes afirmaciones es correcta cuando se asume endeudamiento en las empresas y una economía sin impuestos:
 
@@ -1143,7 +1143,7 @@
     - ( ) c) Si la ratio de endeudamiento bajara, la rentabilidad esperada del capital propio subiría proporcionalmente.
     - (x) d) Todas son falsas.
 
-    > Correcta: d.<br>**Datos:** $r_A = 6\%$, $r_D = 6\%$, ratio de endeudamiento 25 %; mercados perfectos sin impuestos.<br>**Piden:** cómo cambia $r_E$ si sube o baja el endeudamiento.<br>**Fórmula:** MM-II, $r_E = r_A + \frac{D}{E}(r_A - r_D)$.<br>**Cálculo:** $r_A - r_D = 6\% - 6\% = 0$, luego $r_E = 6\% + \frac{D}{E}\cdot 0 = 6\%$ para cualquier nivel de deuda.<br>**Por qué no las otras:** a), b) y c) dicen que $r_E$ cambia (sube o baja) con el endeudamiento, pero la pendiente es nula y $r_E$ se queda en el 6 %.<br>**Idea:** si $r_A = r_D$, la deuda no mueve $r_E$; el dato del 25 % es una distracción.<br>**Origen:** Banco Wuolah.
+    > Correcta: d.<br>**Datos:** $r_A = 6\%$, $r_D = 6\%$, ratio de endeudamiento 25 %; mercados perfectos sin impuestos.<br>**Piden:** cómo cambia $r_E$ si sube o baja el endeudamiento.<br>**Fórmula:** MM-II, $r_E = r_A + \frac{D}{E}(r_A - r_D)$.<br>**Cálculo:** $r_A - r_D = 6\% - 6\% = 0$, luego $r_E = 6\% + \frac{D}{E}\cdot 0 = 6\%$ para cualquier nivel de deuda.<br>**Por qué no las otras:** a), b) y c) dicen que $r_E$ cambia (sube o baja) con el endeudamiento, pero la pendiente es nula y $r_E$ se queda en el 6 %.<br>**Idea:** si $r_A = r_D$, la deuda no mueve $r_E$; el dato del 25 % es una distracción.<br>**Origen:** Banco de preguntas.
 
 1. ¿Qué ocurre con el coste del capital propio al aumentar el apalancamiento financiero según Modigliani y Miller (sin impuestos)?
 
@@ -1152,7 +1152,7 @@
     - ( ) c) Permanece constante.
     - ( ) d) Aumenta hasta cierto nivel y luego disminuye.
 
-    > Correcta: b.<br>**Concepto:** MM-II: $r_E = r_A + \frac{D}{E}(r_A - r_D)$ crece linealmente con $D/E$ (con $r_A > r_D$ y $r_D$ estable) para compensar el mayor riesgo financiero del accionista.<br>**Por qué b:** $r_E$ aumenta de forma constante (línea recta) con el apalancamiento.<br>**Por qué no las otras:** a) no disminuye; c) lo que permanece constante es el $CMPC = r_A$, no $r_E$; d) subir y luego bajar no es lo que dice MM.<br>**Idea:** en MM sin impuestos, $r_E$ sube en línea recta y $r_A$ es plana.<br>**Origen:** Banco Wuolah.
+    > Correcta: b.<br>**Concepto:** MM-II: $r_E = r_A + \frac{D}{E}(r_A - r_D)$ crece linealmente con $D/E$ (con $r_A > r_D$ y $r_D$ estable) para compensar el mayor riesgo financiero del accionista.<br>**Por qué b:** $r_E$ aumenta de forma constante (línea recta) con el apalancamiento.<br>**Por qué no las otras:** a) no disminuye; c) lo que permanece constante es el $CMPC = r_A$, no $r_E$; d) subir y luego bajar no es lo que dice MM.<br>**Idea:** en MM sin impuestos, $r_E$ sube en línea recta y $r_A$ es plana.<br>**Origen:** Banco de preguntas.
 
 1. Según los tradicionalistas, existe una estructura financiera óptima de la empresa porque:
 
@@ -1170,7 +1170,7 @@
     - ( ) c) Aumentar la deuda siempre incrementa el valor de la empresa.
     - ( ) d) La deuda es más costosa que el capital propio.
 
-    > Correcta: b.<br>**Concepto:** según la Posición Tradicional, incluso sin impuestos, con deuda moderada $r_E$ sube más despacio que en MM-II y la deuda, más barata, reduce $r_A$. Pasado un umbral, $r_D$ y $r_E$ se disparan. El mínimo de $r_A$ coincide con el máximo de $V$.<br>**Por qué b:** existe un nivel óptimo de deuda que maximiza el valor.<br>**Por qué no las otras:** a) la deuda sí genera riesgo, y a partir de cierto nivel lo penaliza; c) más deuda no siempre aumenta el valor: pasado el óptimo, lo reduce; d) la deuda es más barata que el capital propio, no más cara.<br>**Idea:** tradicionalistas = $r_A$ en forma de U y deuda óptima.<br>**Origen:** Banco Wuolah.
+    > Correcta: b.<br>**Concepto:** según la Posición Tradicional, incluso sin impuestos, con deuda moderada $r_E$ sube más despacio que en MM-II y la deuda, más barata, reduce $r_A$. Pasado un umbral, $r_D$ y $r_E$ se disparan. El mínimo de $r_A$ coincide con el máximo de $V$.<br>**Por qué b:** existe un nivel óptimo de deuda que maximiza el valor.<br>**Por qué no las otras:** a) la deuda sí genera riesgo, y a partir de cierto nivel lo penaliza; c) más deuda no siempre aumenta el valor: pasado el óptimo, lo reduce; d) la deuda es más barata que el capital propio, no más cara.<br>**Idea:** tradicionalistas = $r_A$ en forma de U y deuda óptima.<br>**Origen:** Banco de preguntas.
 
 1. De acuerdo con los principios de la Posición Tradicional, determine cuál es correcta:
 
@@ -1179,7 +1179,7 @@
     - ( ) c) El coste del endeudamiento es siempre decreciente.
     - ( ) d) Ninguna de las respuestas anteriores es correcta.
 
-    > Correcta: b.<br>**Concepto:** el coste de capital de la empresa es el coste medio $r_A$ (el $CMPC$). Para los tradicionalistas tiene forma de U y la estructura óptima está en su mínimo, donde el valor es máximo.<br>**Por qué b:** la estructura óptima es la que minimiza el coste de capital.<br>**Por qué no las otras:** a) la Posición Tradicional sí defiende un óptimo; c) el coste de la deuda $r_D$ es constante hasta cierto nivel y después crece, nunca decrece; d) la b) es correcta.<br>**Idea:** mínimo $CMPC$ = máximo valor de la empresa.<br>**Origen:** Banco Wuolah.
+    > Correcta: b.<br>**Concepto:** el coste de capital de la empresa es el coste medio $r_A$ (el $CMPC$). Para los tradicionalistas tiene forma de U y la estructura óptima está en su mínimo, donde el valor es máximo.<br>**Por qué b:** la estructura óptima es la que minimiza el coste de capital.<br>**Por qué no las otras:** a) la Posición Tradicional sí defiende un óptimo; c) el coste de la deuda $r_D$ es constante hasta cierto nivel y después crece, nunca decrece; d) la b) es correcta.<br>**Idea:** mínimo $CMPC$ = máximo valor de la empresa.<br>**Origen:** Banco de preguntas.
 
 1. Según Modigliani y Miller con impuestos, ¿por qué se utiliza deuda en la estructura de capital?
 
@@ -1188,7 +1188,7 @@
     - ( ) c) Para evitar el efecto de dilución de las acciones.
     - ( ) d) Para reducir los dividendos.
 
-    > Correcta: b.<br>**Concepto:** los intereses son deducibles en el Impuesto sobre Sociedades y generan un ahorro fiscal anual $t_c \cdot r_D \cdot D$. Por eso $V_L = V_U + VA(\text{AF})$, que con deuda fija perpetua es $V_U + t_c D$.<br>**Por qué b:** en MM con impuestos la deuda crea valor por el ahorro fiscal de los intereses.<br>**Por qué no las otras:** a) los costes de agencia no forman parte del modelo de MM con impuestos; c) la dilución de acciones no es el motivo; d) reducir dividendos tampoco.<br>**Idea:** MM con impuestos: la deuda vale por el escudo fiscal, $t_c D$.<br>**Origen:** Banco Wuolah.
+    > Correcta: b.<br>**Concepto:** los intereses son deducibles en el Impuesto sobre Sociedades y generan un ahorro fiscal anual $t_c \cdot r_D \cdot D$. Por eso $V_L = V_U + VA(\text{AF})$, que con deuda fija perpetua es $V_U + t_c D$.<br>**Por qué b:** en MM con impuestos la deuda crea valor por el ahorro fiscal de los intereses.<br>**Por qué no las otras:** a) los costes de agencia no forman parte del modelo de MM con impuestos; c) la dilución de acciones no es el motivo; d) reducir dividendos tampoco.<br>**Idea:** MM con impuestos: la deuda vale por el escudo fiscal, $t_c D$.<br>**Origen:** Banco de preguntas.
 
 1. ¿Qué ocurre con el riesgo financiero del accionista al aumentar el apalancamiento?
 
@@ -1197,7 +1197,7 @@
     - ( ) c) Permanece constante.
     - ( ) d) Se reduce si el mercado es eficiente.
 
-    > Correcta: b.<br>**Concepto:** la deuda amplifica las oscilaciones del BPA y de la ROE ante un mismo BAIT ($\beta_E$ sube con $D/E$) y, a niveles altos, eleva la probabilidad de no poder atender los pagos. El riesgo económico ($\beta_A$) no cambia.<br>**Por qué b:** el riesgo financiero del accionista aumenta, también por el mayor riesgo de insolvencia.<br>**Por qué no las otras:** a) no disminuye; c) no permanece constante; d) la eficiencia del mercado no reduce el riesgo que crea la deuda.<br>**Idea:** más deuda, más variabilidad del beneficio por acción y más riesgo de insolvencia.<br>**Origen:** Banco Wuolah.
+    > Correcta: b.<br>**Concepto:** la deuda amplifica las oscilaciones del BPA y de la ROE ante un mismo BAIT ($\beta_E$ sube con $D/E$) y, a niveles altos, eleva la probabilidad de no poder atender los pagos. El riesgo económico ($\beta_A$) no cambia.<br>**Por qué b:** el riesgo financiero del accionista aumenta, también por el mayor riesgo de insolvencia.<br>**Por qué no las otras:** a) no disminuye; c) no permanece constante; d) la eficiencia del mercado no reduce el riesgo que crea la deuda.<br>**Idea:** más deuda, más variabilidad del beneficio por acción y más riesgo de insolvencia.<br>**Origen:** Banco de preguntas.
 
 1. ¿Qué efecto tiene el aumento del apalancamiento financiero sobre el riesgo de la deuda?
 
@@ -1206,7 +1206,7 @@
     - ( ) c) Lo mantiene constante.
     - ( ) d) Lo elimina por completo.
 
-    > Correcta: a.<br>**Concepto:** con niveles altos de deuda los obligacionistas empiezan a soportar riesgo de impago: $\beta_D$ y $r_D$ suben. Por eso la pendiente de $r_E$ en MM-II se modera.<br>**Por qué a:** más apalancamiento, más riesgo para los acreedores.<br>**Por qué no las otras:** b) el riesgo de los acreedores no baja al haber más deuda; c) no se mantiene constante a niveles altos de deuda; d) la deuda nunca elimina su propio riesgo.<br>**Idea:** con mucha deuda también sube $r_D$, no solo $r_E$.<br>**Origen:** Banco Wuolah.
+    > Correcta: a.<br>**Concepto:** con niveles altos de deuda los obligacionistas empiezan a soportar riesgo de impago: $\beta_D$ y $r_D$ suben. Por eso la pendiente de $r_E$ en MM-II se modera.<br>**Por qué a:** más apalancamiento, más riesgo para los acreedores.<br>**Por qué no las otras:** b) el riesgo de los acreedores no baja al haber más deuda; c) no se mantiene constante a niveles altos de deuda; d) la deuda nunca elimina su propio riesgo.<br>**Idea:** con mucha deuda también sube $r_D$, no solo $r_E$.<br>**Origen:** Banco de preguntas.
 
 1. ¿Qué relación determina la estructura óptima de capital según la teoría del *Trade-Off*?
 
@@ -1215,7 +1215,7 @@
     - ( ) c) Entre los dividendos y los beneficios netos.
     - ( ) d) Entre el apalancamiento operativo y el financiero.
 
-    > Correcta: b.<br>**Concepto:** la teoría del *Trade-Off* (o del equilibrio) parte de $V_L = V_U + VA(\text{AF}) - VA(\text{costes de insolvencia})$. La deuda aporta ahorros fiscales, pero eleva los costes esperados de insolvencia (directos, indirectos y de agencia).<br>**Por qué b:** el óptimo está donde el ahorro fiscal de una unidad más de deuda iguala el aumento de los costes de insolvencia que provoca.<br>**Por qué no las otras:** a) el coste de capital no es uno de los dos efectos que se comparan, sino su consecuencia (en el óptimo el $CMPC$ es mínimo); c) dividendos frente a beneficios es política de dividendos; d) el apalancamiento operativo y el financiero miden riesgo, no definen el óptimo del *Trade-Off*.<br>**Idea:** *Trade-Off* = ahorro fiscal frente a costes de insolvencia.<br>**Origen:** Banco Wuolah.
+    > Correcta: b.<br>**Concepto:** la teoría del *Trade-Off* (o del equilibrio) parte de $V_L = V_U + VA(\text{AF}) - VA(\text{costes de insolvencia})$. La deuda aporta ahorros fiscales, pero eleva los costes esperados de insolvencia (directos, indirectos y de agencia).<br>**Por qué b:** el óptimo está donde el ahorro fiscal de una unidad más de deuda iguala el aumento de los costes de insolvencia que provoca.<br>**Por qué no las otras:** a) el coste de capital no es uno de los dos efectos que se comparan, sino su consecuencia (en el óptimo el $CMPC$ es mínimo); c) dividendos frente a beneficios es política de dividendos; d) el apalancamiento operativo y el financiero miden riesgo, no definen el óptimo del *Trade-Off*.<br>**Idea:** *Trade-Off* = ahorro fiscal frente a costes de insolvencia.<br>**Origen:** Banco de preguntas.
 
 1. ¿Qué ocurre con el $CMPC$ en el nivel óptimo de endeudamiento?
 
@@ -1224,7 +1224,7 @@
     - ( ) c) Permanece constante.
     - ( ) d) Se vuelve irrelevante.
 
-    > Correcta: b.<br>**Concepto:** el valor de la empresa es el valor actual de sus flujos descontados al $CMPC$. Con los mismos flujos, maximizar el valor equivale a minimizar el $CMPC$.<br>**Por qué b:** en el óptimo del *Trade-Off* (o de la Posición Tradicional) el $CMPC$ alcanza su mínimo.<br>**Por qué no las otras:** a) el $CMPC$ sube con rapidez solo después del óptimo, cuando dominan los costes de insolvencia; c) un $CMPC$ constante es el caso de MM sin impuestos, en el que no hay óptimo; d) la estructura de capital sí importa en estas teorías.<br>**Idea:** valor máximo y $CMPC$ mínimo son la misma condición.<br>**Origen:** Banco Wuolah.
+    > Correcta: b.<br>**Concepto:** el valor de la empresa es el valor actual de sus flujos descontados al $CMPC$. Con los mismos flujos, maximizar el valor equivale a minimizar el $CMPC$.<br>**Por qué b:** en el óptimo del *Trade-Off* (o de la Posición Tradicional) el $CMPC$ alcanza su mínimo.<br>**Por qué no las otras:** a) el $CMPC$ sube con rapidez solo después del óptimo, cuando dominan los costes de insolvencia; c) un $CMPC$ constante es el caso de MM sin impuestos, en el que no hay óptimo; d) la estructura de capital sí importa en estas teorías.<br>**Idea:** valor máximo y $CMPC$ mínimo son la misma condición.<br>**Origen:** Banco de preguntas.
 
 1. Indique la afirmación falsa respecto a la estructura financiera:
 
@@ -1233,7 +1233,7 @@
     - (x) c) Las empresas tecnológicas suelen utilizar más deuda que las industriales.
     - ( ) d) El coste de capital propio aumenta con el apalancamiento.
 
-    > Correcta: c.<br>**Concepto:** según el *Trade-Off*, se endeudan más las empresas con activos tangibles y beneficios estables, y menos las que tienen activos intangibles y flujos volátiles, porque sus costes de insolvencia son mayores.<br>**Por qué c:** las tecnológicas (intensivas en I+D e intangibles) usan menos deuda que las industriales, así que la afirmación es falsa.<br>**Por qué no las otras:** son ciertas. a) más deuda supone más probabilidad de no poder pagarla; b) la volatilidad eleva el riesgo de insolvencia y lleva a endeudarse menos; d) por MM-II, $r_E$ crece con $D/E$.<br>**Idea:** se pide la falsa; activos intangibles y volátiles, poca deuda.<br>**Origen:** Banco Wuolah.
+    > Correcta: c.<br>**Concepto:** según el *Trade-Off*, se endeudan más las empresas con activos tangibles y beneficios estables, y menos las que tienen activos intangibles y flujos volátiles, porque sus costes de insolvencia son mayores.<br>**Por qué c:** las tecnológicas (intensivas en I+D e intangibles) usan menos deuda que las industriales, así que la afirmación es falsa.<br>**Por qué no las otras:** son ciertas. a) más deuda supone más probabilidad de no poder pagarla; b) la volatilidad eleva el riesgo de insolvencia y lleva a endeudarse menos; d) por MM-II, $r_E$ crece con $D/E$.<br>**Idea:** se pide la falsa; activos intangibles y volátiles, poca deuda.<br>**Origen:** Banco de preguntas.
 
 1. Indique cuál de las siguientes afirmaciones es correcta sobre el coste medio ponderado del capital ($CMPC$):
 
@@ -1242,7 +1242,7 @@
     - ( ) c) Depende solo del nivel de endeudamiento de la empresa.
     - ( ) d) Depende de las preferencias de los accionistas mayoritarios.
 
-    > Correcta: b.<br>**Concepto:** $CMPC^{\ast} = \frac{D}{V}r_D(1 - t_c) + \frac{E}{V}r_E$: pondera el coste de cada fuente por su peso a valor de mercado.<br>**Por qué b:** es exactamente esa media ponderada del coste de la deuda y del capital propio.<br>**Por qué no las otras:** a) ignora la deuda; c) el endeudamiento solo fija los pesos, también cuentan $r_D$, $r_E$ y $t_c$; d) los costes los fija el mercado según el riesgo, no las preferencias de los mayoritarios.<br>**Idea:** pesos a valor de mercado y deuda corregida por impuestos.<br>**Origen:** Banco Wuolah.
+    > Correcta: b.<br>**Concepto:** $CMPC^{\ast} = \frac{D}{V}r_D(1 - t_c) + \frac{E}{V}r_E$: pondera el coste de cada fuente por su peso a valor de mercado.<br>**Por qué b:** es exactamente esa media ponderada del coste de la deuda y del capital propio.<br>**Por qué no las otras:** a) ignora la deuda; c) el endeudamiento solo fija los pesos, también cuentan $r_D$, $r_E$ y $t_c$; d) los costes los fija el mercado según el riesgo, no las preferencias de los mayoritarios.<br>**Idea:** pesos a valor de mercado y deuda corregida por impuestos.<br>**Origen:** Banco de preguntas.
 
 1. Determine cuál de las siguientes actuaciones no contribuiría a crear valor para los accionistas de una empresa muy endeudada y próxima a la insolvencia:
 
@@ -1251,7 +1251,7 @@
     - ( ) c) La renovación de la deuda con un mayor plazo de vencimiento.
     - ( ) d) Ninguna de las medidas propuestas interesa al accionista.
 
-    > Correcta: b.<br>**Concepto:** las acciones se comportan como una *call* sobre los activos con precio de ejercicio igual a la deuda, $E = \max(V - D, 0)$. Su valor crece con la volatilidad y con el plazo. Cerca de la insolvencia, los accionistas ganan con jugadas que trasladan valor desde los acreedores.<br>**Por qué b:** liquidar los activos y comprar Letras del Tesoro elimina la volatilidad. La *call* pierde su valor temporal y, si $V < D$, el valor queda casi entero para los obligacionistas.<br>**Por qué no las otras:** a) el dividendo saca dinero de la empresa antes de que cobren los acreedores y reduce su garantía, así que favorece al accionista; c) alargar el vencimiento da más tiempo a que $V$ supere a $D$ y aumenta el valor de la *call*; d) es falsa porque a y c sí interesan al accionista.<br>**Idea:** para el accionista de una empresa al borde de la quiebra, menos riesgo y menos plazo restan valor.<br>**Origen:** Banco Wuolah.
+    > Correcta: b.<br>**Concepto:** las acciones se comportan como una *call* sobre los activos con precio de ejercicio igual a la deuda, $E = \max(V - D, 0)$. Su valor crece con la volatilidad y con el plazo. Cerca de la insolvencia, los accionistas ganan con jugadas que trasladan valor desde los acreedores.<br>**Por qué b:** liquidar los activos y comprar Letras del Tesoro elimina la volatilidad. La *call* pierde su valor temporal y, si $V < D$, el valor queda casi entero para los obligacionistas.<br>**Por qué no las otras:** a) el dividendo saca dinero de la empresa antes de que cobren los acreedores y reduce su garantía, así que favorece al accionista; c) alargar el vencimiento da más tiempo a que $V$ supere a $D$ y aumenta el valor de la *call*; d) es falsa porque a y c sí interesan al accionista.<br>**Idea:** para el accionista de una empresa al borde de la quiebra, menos riesgo y menos plazo restan valor.<br>**Origen:** Banco de preguntas.
 
 1. Según las teorías de Modigliani y Miller, en mercados competitivos perfectos, un director financiero llevará a cabo un proyecto de inversión siempre que:
 
@@ -1316,7 +1316,7 @@
     - ( ) c) El coste total de la deuda de la empresa.
     - ( ) d) El rendimiento histórico del mercado.
 
-    > Correcta: b.<br>**Concepto:** $CMPC^{\ast} = r_D(1 - t_c)\frac{D}{V} + r_E\frac{E}{V}$, con pesos a valores de mercado.<br>**Por qué b:** es la definición: coste medio de las fuentes ponderado por su peso en el valor de la empresa.<br>**Por qué no las otras:** a) no sirve para todos los proyectos, solo para los que tienen el mismo riesgo económico y la misma proporción $D/V$ que la empresa; c) el coste de la deuda es solo una parte; d) es un coste esperado a valores de mercado, no un rendimiento histórico.<br>**Idea:** el $CMPC$ no es una tasa universal para cualquier proyecto.<br>**Origen:** Banco Wuolah, tema 6.
+    > Correcta: b.<br>**Concepto:** $CMPC^{\ast} = r_D(1 - t_c)\frac{D}{V} + r_E\frac{E}{V}$, con pesos a valores de mercado.<br>**Por qué b:** es la definición: coste medio de las fuentes ponderado por su peso en el valor de la empresa.<br>**Por qué no las otras:** a) no sirve para todos los proyectos, solo para los que tienen el mismo riesgo económico y la misma proporción $D/V$ que la empresa; c) el coste de la deuda es solo una parte; d) es un coste esperado a valores de mercado, no un rendimiento histórico.<br>**Idea:** el $CMPC$ no es una tasa universal para cualquier proyecto.<br>**Origen:** Banco de preguntas, tema 6.
 
 1. El coste de capital de la empresa como tasa de descuento de un nuevo proyecto de inversión:
 
@@ -1442,7 +1442,7 @@
     - (x) c) Ninguna es correcta.
     - ( ) d) 450,75 €
 
-    > Correcta: c.<br>**Datos:** flujos antes de impuestos de 300 € anuales durante 3 años; inversión 200 €; intereses del 10 % de cada flujo (30 €); $r_A = 20\%$; $t_c = 30\%$.<br>**Piden:** el $VAA$.<br>**Fórmula:** $VAA = VAN_{\text{caso base}} + VA(AF)$, con $AF = t_c\cdot\text{intereses}$. Como los intereses varían con los flujos (deuda reequilibrada), el ahorro fiscal se descuenta a $r_A$.<br>**Cálculo:** flujo después de impuestos $300(1 - 0{,}3) = 210$ €. Factor de renta $1/1{,}2 + 1/1{,}2^2 + 1/1{,}2^3 = 2{,}1065$. $VAN_{\text{caso base}} = -200 + 210\cdot 2{,}1065 = 242{,}36$ €. $AF = 0{,}3\cdot 30 = 9$ € al año; $VA(AF) = 9\cdot 2{,}1065 = 18{,}96$ €. $VAA = 242{,}36 + 18{,}96 = 261{,}32$ €.<br>**Por qué no las otras:** a) 248,56 € exigiría un $VA(AF)$ de 6,2 €, es decir, descontar el ahorro fiscal a una tasa absurda, cercana al 135 %; b) 0 € es imposible porque el caso base ya vale 242,36 €; d) 450,75 € se parece a usar los flujos antes de impuestos ($-200 + 300\cdot 2{,}1065 + 18{,}96 \approx 450{,}9$ €), lo que es un error.<br>**Idea:** intereses proporcionales al flujo equivalen a deuda reequilibrada, y el ahorro fiscal va a $r_A$.<br>**Origen:** Banco Banco Wuolah (Wuolah T8).
+    > Correcta: c.<br>**Datos:** flujos antes de impuestos de 300 € anuales durante 3 años; inversión 200 €; intereses del 10 % de cada flujo (30 €); $r_A = 20\%$; $t_c = 30\%$.<br>**Piden:** el $VAA$.<br>**Fórmula:** $VAA = VAN_{\text{caso base}} + VA(AF)$, con $AF = t_c\cdot\text{intereses}$. Como los intereses varían con los flujos (deuda reequilibrada), el ahorro fiscal se descuenta a $r_A$.<br>**Cálculo:** flujo después de impuestos $300(1 - 0{,}3) = 210$ €. Factor de renta $1/1{,}2 + 1/1{,}2^2 + 1/1{,}2^3 = 2{,}1065$. $VAN_{\text{caso base}} = -200 + 210\cdot 2{,}1065 = 242{,}36$ €. $AF = 0{,}3\cdot 30 = 9$ € al año; $VA(AF) = 9\cdot 2{,}1065 = 18{,}96$ €. $VAA = 242{,}36 + 18{,}96 = 261{,}32$ €.<br>**Por qué no las otras:** a) 248,56 € exigiría un $VA(AF)$ de 6,2 €, es decir, descontar el ahorro fiscal a una tasa absurda, cercana al 135 %; b) 0 € es imposible porque el caso base ya vale 242,36 €; d) 450,75 € se parece a usar los flujos antes de impuestos ($-200 + 300\cdot 2{,}1065 + 18{,}96 \approx 450{,}9$ €), lo que es un error.<br>**Idea:** intereses proporcionales al flujo equivalen a deuda reequilibrada, y el ahorro fiscal va a $r_A$.<br>**Origen:** Banco de preguntas, tema 8.
 
 1. Indique cuál de las siguientes afirmaciones sobre el cálculo del coste medio ponderado del capital después de impuestos ($CMPC^{\ast}$) es falsa:
 

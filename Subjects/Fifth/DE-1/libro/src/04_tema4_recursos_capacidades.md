@@ -1,6 +1,5 @@
 # Análisis de los recursos y las capacidades
 
-Fuente: diapositivas DE1-T4. Abreviaturas de las diapositivas: RR (recursos), CC (capacidades), VC (ventaja competitiva).
 
 ## Introducción y objetivos
 
@@ -30,9 +29,19 @@ El análisis sectorial subraya el poder de mercado: la rentabilidad depende del 
 - La dificultad de definir el sector.
 - La falta de demostración empírica, en muchos sectores, de la relación entre rentabilidad y estructura sectorial.
 
-Ahora se sostiene que la rentabilidad depende de la combinación de recursos y capacidades, que son la base de la ventaja competitiva. Se analizan recursos individuales (bienes de equipo, destrezas de cada empleado, patentes, marcas) y recursos que trabajan conjuntamente para crear capacidades. El inventario es difícil de elaborar, por lo que se parte de una clasificación en recursos tangibles, intangibles y humanos.
+Ahora se sostiene que la rentabilidad depende de la combinación de recursos y capacidades, que son la base de la ventaja competitiva. Se analizan recursos individuales (bienes de equipo, destrezas de cada empleado, patentes, marcas) y recursos que trabajan conjuntamente para crear capacidades. El inventario es difícil de elaborar, por lo que se parte de una clasificación de los recursos.
 
 ## Identificación de recursos y capacidades
+
+Un **recurso** es algo que la empresa posee o controla; no hace falta que sea de su propiedad. Los recursos se clasifican así:
+
+| Tipo | Clase | Ejemplos |
+|:---------------|:-----------------------|:------------------------------------|
+| Tangibles | Físicos | Edificios, maquinaria, existencias |
+| Tangibles | Financieros | Tesorería, derechos de cobro, capacidad de endeudamiento |
+| Intangibles humanos | Capital humano | Conocimientos, habilidades y experiencia de las personas |
+| Intangibles no humanos | Tecnológicos | Patentes, diseños, *know-how* |
+| Intangibles no humanos | Organizativos | Marca, reputación, relaciones |
 
 ### Recursos tangibles
 
@@ -50,14 +59,25 @@ Con el tiempo algunos recursos tangibles han perdido importancia, tanto por su v
 
 ### Recursos humanos
 
-Las personas son un recurso tangible, pero lo que aportan son destrezas, conocimientos, habilidades de razonamiento y de toma de decisiones. Su capacidad productiva se llama capital humano. Identificarlo y valorarlo es complejo: se puede evaluar por el resultado del trabajo, pero eso solo indica su potencial. Además las personas trabajan en equipo y es difícil observar la contribución directa de cada una. Las empresas recurren a métodos indirectos (horas de presencia, entusiasmo, actuación profesional, actitudes). Para adaptarse a los cambios la empresa debe conocer no solo el pasado y el presente sino las destrezas y habilidades que podrá usar en el futuro. La habilidad de los empleados para trabajar juntos se relaciona con la cultura.
+El recurso no es la persona, sino lo que aporta: destrezas, conocimientos y habilidades de razonamiento y de toma de decisiones. Esa capacidad productiva se llama **capital humano** y es un recurso **intangible**. Identificarlo y valorarlo es complejo: se puede evaluar por el resultado del trabajo, pero eso solo indica su potencial. Además las personas trabajan en equipo y es difícil observar la contribución directa de cada una. Las empresas recurren a métodos indirectos (horas de presencia, entusiasmo, actuación profesional, actitudes). Para adaptarse a los cambios la empresa debe conocer no solo el pasado y el presente sino las destrezas y habilidades que podrá usar en el futuro. La habilidad de los empleados para trabajar juntos se relaciona con la cultura.
 
 ### Capacidades y competencias
 
-La capacidad organizativa es la capacidad de la empresa para acometer una actividad concreta. Implica integrar un conjunto de recursos (humanos, tecnología, bienes de equipo) que trabajan juntos. Las diapositivas usan competencia como sinónimo de capacidad. Dos términos relacionados:
+La capacidad organizativa es la capacidad de la empresa para acometer una actividad concreta. Implica integrar un conjunto de recursos (humanos, tecnología, bienes de equipo) que trabajan juntos. En la asignatura se usa competencia como sinónimo de capacidad. Dos términos relacionados:
 
 - Competencia distintiva: lo que una organización hace mejor que sus competidores.
 - Capacidad básica: se usa para separar las capacidades fundamentales para la ventaja competitiva y el resultado de las más periféricas.
+
+Una competencia puede ser **funcional**, si pertenece a un área (el control de calidad), o **cultural**, si está extendida por toda la empresa (una actitud compartida hacia el cliente).
+
+Los recursos y las competencias se sitúan en dos niveles:
+
+| Nivel | Recursos | Competencias |
+|:----------------------------------|:-------------------|:-----------------------------|
+| **Umbral**: lo mínimo para competir | Recursos umbral | Competencias umbral |
+| **Ventaja**: lo que distingue de los rivales | Recursos únicos | Competencias nucleares (*core competences*) |
+
+En la banca, la aplicación móvil es un recurso umbral: no atrae clientes por sí sola, pero quien no la tiene los pierde. El umbral sube con el tiempo, porque lo que ayer distinguía acaba siendo lo mínimo exigible.
 
 Ambos conceptos se centran en la ventaja competitiva. Antes de decidir qué capacidades son distintivas o básicas hay que identificar las que posee la empresa. Para clasificar las actividades hay dos enfoques:
 
@@ -70,7 +90,7 @@ Toda actividad añade valor (utilidad) al producto o servicio que recibe el comp
 
 Actividades primarias (creación física, venta y servicio posterior):
 
-1. Logística interna: compra, recepción, almacenamiento y distribución interna de los materiales.
+1. Logística interna: recepción, almacenamiento y distribución interna de los materiales.
 2. Producción (operaciones): transformación de los materiales en producto final o servicio.
 3. Logística externa: recepción del producto terminado, almacenamiento y distribución a canales y compradores.
 4. Marketing y ventas: medio para que los compradores adquieran el producto (selección del canal) e inducirles a comprar (publicidad, fuerza de ventas).
@@ -78,19 +98,35 @@ Actividades primarias (creación física, venta y servicio posterior):
 
 Actividades de apoyo (facilitan las primarias):
 
-1. Desarrollo tecnológico: esfuerzos para mejorar el producto.
-2. Administración de recursos humanos: búsqueda, contratación, entrenamiento, desarrollo y remuneración.
-3. Infraestructura: dirección general, planificación, contabilidad, finanzas, servicios jurídicos.
+1. Aprovisionamiento (o compras): adquisición de los recursos que usan todas las actividades, desde materias primas hasta maquinaria o servicios.
+2. Desarrollo tecnológico: esfuerzos para mejorar el producto y los procesos.
+3. Administración de recursos humanos: búsqueda, contratación, entrenamiento, desarrollo y remuneración.
+4. Infraestructura: dirección general, planificación, contabilidad, finanzas, servicios jurídicos.
+
+El aprovisionamiento es la función de comprar; la logística interna mueve y guarda lo comprado. Por eso el primero es de apoyo y la segunda, primaria.
 
 Todas las empresas realizan estas actividades, pero según el sector cambia cuáles son las más relevantes para la ventaja competitiva. Ejemplos de clase: distribuidor mayorista, logística interna y externa; empresa de construcción, operaciones y compras; fabricante de maquinaria pesada, operaciones y servicio; consultoría, administración de recursos humanos.
 
 El modelo es genérico. Para una empresa concreta depende de qué actividades realiza y de cómo se agrupan. Las actividades no son independientes: están eslabonadas, y la forma de hacer una incide en el coste o el desempeño de otra. La ventaja puede venir no solo de realizar bien las actividades sino de explotar los eslabones (ejemplo: la relación entre I+D, operaciones y marketing al lanzar un producto).
+
+Los eslabones son de dos tipos:
+
+- **Horizontales:** unen actividades de la misma empresa.
+- **Verticales:** unen la cadena de la empresa con las de sus proveedores y distribuidores.
+
+Ambos dan ventaja de dos formas: por **coordinación** (compartir previsiones con el proveedor reduce existencias) y por **optimización** (gastar más en el diseño para gastar menos en la postventa).
 
 El concepto de eslabón muestra que las capacidades se organizan en estructuras jerárquicas:
 
 - Nivel alto: integración de varias funciones, capacidad muy compleja.
 - Nivel medio: se integran en capacidades complejas, la función.
 - Base: tareas individuales.
+
+### La red de valor
+
+Pocas empresas hacen todo el recorrido del producto. La **red de valor** es el conjunto de organizaciones y vínculos necesarios para crearlo y llevarlo al cliente. Analizarla ayuda a decidir qué actividades conviene hacer dentro, cuáles comprar fuera y con qué socios.
+
+El beneficio no se reparte por igual a lo largo de la red. Los **depósitos de beneficios** (*profit pools*) son las partes donde se gana más dinero. En el automóvil, por ejemplo, la financiación y el mantenimiento pueden dejar más margen que la venta del vehículo.
 
 ### Mecanismos de integración: dirección y rutinas organizativas
 
@@ -107,7 +143,7 @@ Reconocer el papel de estos mecanismos aporta tres ideas sobre la relación entr
 2. Correspondencia entre eficiencia y flexibilidad: dirigir en crisis consiste en tener competencia para gestionar eventualidades de baja probabilidad pero consecuencias devastadoras.
 3. Economías de experiencia: las capacidades se desarrollan y mantienen con la experiencia, como las destrezas individuales con la práctica. Es una ventaja de las empresas establecidas frente a las entrantes, salvo en sectores con cambio tecnológico rápido, donde ocurre al contrario.
 
-Factores que determinan la eficacia con la que los recursos se combinan en capacidades (las diapositivas lo marcan como pregunta tipo examen):
+Factores que determinan la eficacia con la que los recursos se combinan en capacidades (pregunta frecuente de examen):
 
 - Procesos: secuencias de acciones coordinadas para tareas productivas específicas, que se pueden dibujar con diagramas de flujo.
 - Estructura organizativa: para coordinar bien, las personas que intervienen en una capacidad deben estar en la misma unidad organizativa.
@@ -137,7 +173,7 @@ c) Replicabilidad. Depende de la rapidez con que otras empresas consiguen recurs
 
 ### El modelo VRIO
 
-El modelo VRIO (Barney, 1991) ordena las condiciones anteriores en cuatro preguntas sucesivas sobre cada recurso o capacidad. Completa las diapositivas del tema y se aplica en los casos prácticos de la asignatura.
+El modelo VRIO (Barney, 1991) ordena las condiciones anteriores en cuatro preguntas sucesivas sobre cada recurso o capacidad. Se aplica en los casos prácticos de la asignatura.
 
 - **Valor.** ¿Permite aprovechar una oportunidad o neutralizar una amenaza? Equivale a la relevancia.
 - **Rareza.** ¿Lo poseen pocos competidores? Equivale a la escasez.
@@ -153,6 +189,29 @@ El modelo VRIO (Barney, 1991) ordena las condiciones anteriores en cuatro pregun
 | Sí | Sí | Sí | Sí | Ventaja sostenida |
 
 Las preguntas se responden en orden: la primera respuesta negativa determina el resultado. Por ejemplo, un tren moderno es valioso y puede ser escaso, pero un rival con capital puede comprarlo, por lo que proporciona una ventaja temporal. Las rutinas de mantenimiento acumuladas durante años son más difíciles de reproducir.
+
+**La cuarta condición tiene dos versiones.** En las siglas VRIO, la O significa *organización*. Otros manuales formulan cuatro condiciones para que la ventaja sea sostenible: que el recurso sea valioso, raro, inimitable e **insustituible**, es decir, sin alternativas que den un resultado parecido.
+
+| Condiciones que se cumplen | Resultado |
+|:--------------------------------------------|:-------------------------|
+| Ninguna | Desventaja |
+| Valioso | Paridad |
+| Valioso y raro | Ventaja temporal |
+| Valioso, raro, inimitable e insustituible | Ventaja sostenible |
+
+Si la pregunta es por las siglas, la respuesta es organización. Si pregunta qué hace sostenible la ventaja, inimitable e insustituible.
+
+### Por qué cuesta imitar una competencia
+
+1. **Complejidad.** Nace de muchas actividades enlazadas que no se ven desde fuera.
+2. **Cultura e historia.** Depende del camino recorrido (*path dependence*), que el rival no puede repetir.
+3. **Ambigüedad causal.** El rival no sabe qué causa la ventaja. Puede ser *de las características*, si no identifica qué la produce, o *de los vínculos*, si no entiende cómo se combinan las actividades.
+
+Aunque no pueda imitarse, una competencia puede perder valor por **sustitución**, tanto del producto como de la propia competencia. Una red de oficinas difícil de copiar pierde peso cuando el cliente opera desde el móvil.
+
+### Rigideces nucleares
+
+Una competencia nuclear puede convertirse en un freno. Se habla de **rigidez nuclear** cuando la empresa se aferra a lo que hacía bien y eso le impide adaptarse. Dell dominaba la venta directa de ordenadores, y esa misma fortaleza le dificultó vender en tiendas.
 
 ### Capacidades dinámicas
 
@@ -193,9 +252,10 @@ El benchmarking es una herramienta para valorar y desarrollar capacidades organi
 
 - Creer que un recurso valioso y disponible para todos da ventaja: sin escasez no hay ventaja.
 - Mezclar las tres condiciones de sostenibilidad: durabilidad, transferibilidad (movilidad) y replicabilidad.
-- Clasificar a las personas solo como intangible: son un recurso tangible cuyo aporte es el capital humano.
+- Clasificar a las personas como recurso tangible: lo que cuenta es el capital humano, que es intangible.
+- Confundir umbral con ventaja: cumplir el umbral permite competir, no ganar.
 - Olvidar que las rutinas organizativas complejas son las más difíciles de imitar.
-- Confundir actividades primarias y de apoyo: desarrollo tecnológico, recursos humanos e infraestructura son de apoyo; postventa es primaria.
+- Confundir actividades primarias y de apoyo: aprovisionamiento, desarrollo tecnológico, recursos humanos e infraestructura son de apoyo; logística interna y postventa son primarias.
 - Pensar que el balance recoge el valor real de los intangibles.
 - Llamar ventaja sostenida a la que procede de un recurso valioso y escaso que se puede comprar: es temporal.
 - Confundir una capacidad dinámica con hacer mejor la actividad de siempre: la primera cambia los recursos y las capacidades.

@@ -82,7 +82,7 @@ $$VAN_1 = -180.500 + \frac{6.500}{0{,}0992} = -180.500 + 65.524{,}19 = \mathbf{-
 
 $$VAN_2 = -180.500 + \frac{6.500}{0{,}1041} = -180.500 + 62.439{,}96 = \mathbf{-118.060{,}04\text{ €}}$$
 
-**Escenario 3 (cambio de sector: desapalancar el comparable y reapalancar al 40 %).** En los apuntes manuscritos que circulan en Wuolah suelen cometer dos errores aquí: olvidan desapalancar el 30 % del sector y toman $180.000$ en vez de $180.500$. Aplicando el procedimiento riguroso de los tres pasos:
+**Escenario 3 (cambio de sector: desapalancar el comparable y reapalancar al 40 %).** Aquí se suelen cometer dos errores: olvidar desapalancar el 30 % del sector y tomar $180.000$ en vez de $180.500$. Aplicando el procedimiento riguroso de los tres pasos:
 
 1. Desapalancar el sector comparable ($D_{\text{sec}}/V_{\text{sec}} = 30\%$, $E_{\text{sec}}/V_{\text{sec}} = 70\%$):
 
@@ -116,7 +116,7 @@ En todos los escenarios el proyecto debe rechazarse porque su rentabilidad opera
 
 $$E_W = V_W - D_W = 250.000 - 60.000 = \mathbf{190.000\text{ €}}$$
 
-*(Cuidado: en la copia manuscrita de Wuolah de este examen dividieron $7.600$ entre $250.000$, obteniendo erróneamente $3{,}04\%$; la inversión se realiza en el capital propio $E_W$, no en $V_W$.)*
+*(Cuidado: en alguna resolución manuscrita de este examen dividieron $7.600$ entre $250.000$, obteniendo erróneamente $3{,}04\%$; la inversión se realiza en el capital propio $E_W$, no en $V_W$.)*
 
 La fracción de acciones adquirida en Whites Corp es:
 

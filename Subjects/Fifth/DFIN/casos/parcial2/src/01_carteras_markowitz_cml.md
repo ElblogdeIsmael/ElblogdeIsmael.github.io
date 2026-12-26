@@ -58,7 +58,7 @@ $$\begin{aligned}
 
 $$\sigma(R_P) = \sqrt{0{,}0351} = 0{,}18735 = \mathbf{18{,}73\%}$$
 
-*(Nota sobre apuntes circulantes: en alguna copia manuscrita de Wuolah de este examen aparece $\sigma^2 = 0{,}07897$ por un error de cálculo en los productos cruzados; la varianza exacta es $0{,}0351$ y $\sigma(R_P) = 18{,}73\%$.)*
+*(Nota sobre apuntes circulantes: en alguna copia manuscrita de este examen aparece $\sigma^2 = 0{,}07897$ por un error de cálculo en los productos cruzados; la varianza exacta es $0{,}0351$ y $\sigma(R_P) = 18{,}73\%$.)*
 
 **b) Cartera mixta con endeudamiento del 50 %.** Endeudarse en un 50 % del presupuesto inicial (625 € al 3 %) para invertir 1.875 € en la cartera $P$ equivale a $x_1 = -0{,}50$ y $x_2 = 1{,}50$:
 
