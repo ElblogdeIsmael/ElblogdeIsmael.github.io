@@ -17,7 +17,7 @@ export default {
   titleOutline: "mientas",
   blurb:
     "Pequeñas apps que funcionan al 100% en tu navegador y utilidades nativas de alto rendimiento: sin que tus archivos salgan de tu equipo.",
-  summary: "11 herramientas · CLI y Web nativos · código abierto",
+  summary: "12 herramientas · CLI y Web nativos · código abierto",
   pages: [],
   links: [
     {
@@ -89,6 +89,13 @@ export default {
       href: "https://ismael-sallami.github.io/french-suite/",
       kind: "WEB",
       repo: "https://github.com/Ismael-Sallami/french-suite",
+    },
+    {
+      name: "Interview Studio",
+      blurb: "simulador de entrevistas técnicas en tu equipo: problemas en 6 lenguajes, entrevistador con voz y avatar, y plan de estudio",
+      href: "https://github.com/Ismael-Sallami/interview-studio",
+      kind: "WEB",
+      repo: "https://github.com/Ismael-Sallami/interview-studio",
     },
     {
       name: "agentop",
