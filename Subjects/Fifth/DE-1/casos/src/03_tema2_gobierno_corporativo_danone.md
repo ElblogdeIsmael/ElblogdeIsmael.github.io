@@ -62,3 +62,17 @@ El modelo de empresa con propósito y compromiso socioambiental no fracasó. Gig
 El fallo en Danone se debió a una **deficiencia de gestión directiva y diseño organizativo**:
 * Emmanuel Faber descuidó la disciplina en costes operativos, permitió estructuras administrativas sobredimensionadas y ralentizó el ritmo de lanzamiento de nuevos productos en segmentos dinámicos.
 * El propósito corporativo exige solvencia económica para sostenerse en el tiempo. La acumulación indebida de cargos ejecutivos y de supervisión impidió corregir estos desvíos a tiempo, provocando una crisis de gobernanza que acabó forzando su cese.
+
+## Cuestionario de clase: el Código de Buen Gobierno
+
+Las cinco preguntas se resuelven con el texto del Código de buen gobierno de las sociedades cotizadas (CNMV, 2020).
+
+| Pregunta | Respuesta | Fundamento |
+|:------|:----|:--------|
+| 1. ¿Qué promueve el Código sobre la composición del consejo? | Un porcentaje mínimo de consejeros **independientes** (b) | La Recomendación 17 pide que sean al menos la mitad del consejo. Basta un tercio si la sociedad no es de elevada capitalización o si un accionista controla más del 30 % del capital. Para los dominicales no hay mínimo, y los ejecutivos deben ser los imprescindibles (Recomendación 15). |
+| 2. ¿Qué son los paracaídas dorados? | Cláusulas que fijan una **indemnización para el directivo** si es despedido (b) | No resuelven por sí mismos el problema de agencia y son habituales en las grandes cotizadas. La Recomendación 64 los limita a dos años de retribución total. |
+| 3. ¿Qué obligación genera el Código? | Sigue el principio de **cumplir o explicar** (b) | Las recomendaciones son voluntarias, pero la sociedad que no sigue una debe explicar el motivo en su informe anual de gobierno corporativo. |
+| 4. ¿Qué afirmación sobre la retribución variable es **incorrecta**? | Que el Código recomienda **no devolverla en ningún caso** (c) | La Recomendación 63 pide lo contrario: una cláusula que permita reclamar el reembolso si el pago no se ajustó al rendimiento o se basó en datos inexactos. |
+| 5. ¿Qué deben identificar las políticas de sostenibilidad? | **Todas** las opciones son correctas (d) | La Recomendación 55 incluye los mecanismos de supervisión del riesgo no financiero, los canales de diálogo con los grupos de interés y las prácticas de comunicación responsable. |
+
+La tercera pregunta es la que más confusión genera. «Voluntario» no significa que la empresa pueda guardar silencio: puede apartarse de una recomendación, pero tiene que justificarlo.

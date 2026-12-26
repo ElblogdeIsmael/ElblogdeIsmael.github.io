@@ -13,6 +13,10 @@ PDFS = \
 	$(OUTDIR)/02-unilever.pdf \
 	$(OUTDIR)/02-unilever-respuestas.pdf \
 	$(OUTDIR)/03-lego-respuestas.pdf \
+	$(OUTDIR)/04-celler-can-roca.pdf \
+	$(OUTDIR)/04-celler-can-roca-respuestas.pdf \
+	$(OUTDIR)/05-aldi-respuestas.pdf \
+	$(OUTDIR)/06-uber-respuestas.pdf \
 	$(OUTDIR)/hackathon-puleva-health.pdf
 
 LATEXMK_LUA = latexmk -lualatex -interaction=nonstopmode -halt-on-error
@@ -48,6 +52,26 @@ $(OUTDIR)/03-lego-respuestas.pdf: src/03-lego/respuestas.tex
 	@mkdir -p $(OUTDIR)/_tmp_lego
 	cd src/03-lego && TEXINPUTS=".:../comun//:$$TEXINPUTS" $(LATEXMK_LUA) -outdir=../../$(OUTDIR)/_tmp_lego respuestas.tex
 	cp $(OUTDIR)/_tmp_lego/respuestas.pdf $@
+
+$(OUTDIR)/04-celler-can-roca.pdf: src/04-celler-can-roca/main.tex
+	@mkdir -p $(OUTDIR)/_tmp_roca
+	cd src/04-celler-can-roca && TEXINPUTS=".:../comun//:$$TEXINPUTS" $(LATEXMK_LUA) -outdir=../../$(OUTDIR)/_tmp_roca main.tex
+	cp $(OUTDIR)/_tmp_roca/main.pdf $@
+
+$(OUTDIR)/04-celler-can-roca-respuestas.pdf: src/04-celler-can-roca/respuestas.tex
+	@mkdir -p $(OUTDIR)/_tmp_roca
+	cd src/04-celler-can-roca && TEXINPUTS=".:../comun//:$$TEXINPUTS" $(LATEXMK_LUA) -outdir=../../$(OUTDIR)/_tmp_roca respuestas.tex
+	cp $(OUTDIR)/_tmp_roca/respuestas.pdf $@
+
+$(OUTDIR)/05-aldi-respuestas.pdf: src/05-aldi/respuestas.tex
+	@mkdir -p $(OUTDIR)/_tmp_aldi
+	cd src/05-aldi && TEXINPUTS=".:../comun//:$$TEXINPUTS" $(LATEXMK_LUA) -outdir=../../$(OUTDIR)/_tmp_aldi respuestas.tex
+	cp $(OUTDIR)/_tmp_aldi/respuestas.pdf $@
+
+$(OUTDIR)/06-uber-respuestas.pdf: src/06-uber/respuestas.tex
+	@mkdir -p $(OUTDIR)/_tmp_uber
+	cd src/06-uber && TEXINPUTS=".:../comun//:$$TEXINPUTS" $(LATEXMK_LUA) -outdir=../../$(OUTDIR)/_tmp_uber respuestas.tex
+	cp $(OUTDIR)/_tmp_uber/respuestas.pdf $@
 
 $(OUTDIR)/hackathon-puleva-health.pdf: src/hackathon-puleva-health/main.tex
 	@mkdir -p $(OUTDIR)/_tmp_puleva

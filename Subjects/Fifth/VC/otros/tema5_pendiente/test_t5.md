@@ -18,7 +18,7 @@
     - ( ) c) U-Net guarda solo los índices del último MaxPooling y descarta las skip connections tempranas.
     - ( ) d) SegNet predice únicamente cajas delimitadoras rectangulares sin máscara píxel a píxel.
 
-    > Correcta: b. Al almacenar solo índices enteros de posición del máximo (en lugar de tensores densos completos de activación), SegNet reduce consumo de memoria reconstruyendo posiciones espaciales esenciales durante el upsampling. Fuente: Tema-7 / Resumen-tema-5 (Wuolah) y bibliografía.
+    > Correcta: b. Al almacenar solo índices enteros de posición del máximo (en lugar de tensores densos completos de activación), SegNet reduce consumo de memoria reconstruyendo posiciones espaciales esenciales durante el upsampling. Fuente: bibliografía del tema.
 
 85. ¿Qué cambio arquitectónico principal introdujo Faster R-CNN respecto a R-CNN y qué papel cumplen los anchors (anclas) en su Region Proposal Network (RPN)?
 
@@ -27,7 +27,7 @@
     - ( ) c) Faster R-CNN prescinde completamente de regresión de coordenadas y solo clasifica una cuadrícula 7x7 fija.
     - ( ) d) Los anchors son capas de Batch Normalization que normalizan las imágenes a $[0,1]$.
 
-    > Correcta: b. R-CNN requería evaluar la CNN de forma independiente sobre ~2.000 recortes; Faster R-CNN comparte el backbone convolucional con la RPN, y los anchors actúan como cajas de referencia multiescala cuya existencia de objeto y desplazamiento $(\Delta x, \Delta y, \Delta w, \Delta h)$ se predicen en paralelo. Fuente: Tema-7 / Resumen-tema-5 (Wuolah) y Cuestionario-1 (P6).
+    > Correcta: b. R-CNN requería evaluar la CNN de forma independiente sobre ~2.000 recortes; Faster R-CNN comparte el backbone convolucional con la RPN, y los anchors actúan como cajas de referencia multiescala cuya existencia de objeto y desplazamiento $(\Delta x, \Delta y, \Delta w, \Delta h)$ se predicen en paralelo. Fuente: Cuestionario 1 (P6) y bibliografía del tema.
 
 86. En comparación con Faster R-CNN y SSD, ¿en qué escenario resulta poco adecuado YOLOv1 debido al diseño original de su cuadrícula?
 
@@ -36,7 +36,7 @@
     - ( ) c) Aplicaciones donde prima la detección en tiempo real en una sola pasada hacia delante.
     - ( ) d) Escenas con objetos de fondo uniforme.
 
-    > Correcta: b. YOLOv1 divide la imagen en una rejilla fija ($7\times 7$) donde cada celda solo predice una única clase de objeto y un número reducido de cajas ($B=2$), perdiendo objetos pequeños cuando varios centros caen dentro de la misma celda. Fuente: Tema-7 / Preguntas Parcial 1 (Wuolah) y Redmon et al. (2016).
+    > Correcta: b. YOLOv1 divide la imagen en una rejilla fija ($7\times 7$) donde cada celda solo predice una única clase de objeto y un número reducido de cajas ($B=2$), perdiendo objetos pequeños cuando varios centros caen dentro de la misma celda. Fuente: Redmon et al. (2016).
 
 87. ¿Qué diferencia estructural distingue al detector SSD (Single Shot MultiBox Detector) de YOLOv1?
 
@@ -45,7 +45,7 @@
     - ( ) c) SSD solo utiliza el último mapa $7\times 7$ porque añade dos capas densas para fusionar escalas.
     - ( ) d) SSD sustituye toda la red convolucional por histogramas HOG y máquinas SVM.
 
-    > Correcta: b. Mientras YOLOv1 aplanaba un mapa $7\times 7$ hacia capas densas a una única escala, SSD genera predicciones multiescala desde capas tempranas (objetos pequeños) hasta capas profundas (objetos grandes) mediante filtros convolucionales y cajas por defecto. Fuente: Tema-7 y Resumen-tema-5 (Wuolah).
+    > Correcta: b. Mientras YOLOv1 aplanaba un mapa $7\times 7$ hacia capas densas a una única escala, SSD genera predicciones multiescala desde capas tempranas (objetos pequeños) hasta capas profundas (objetos grandes) mediante filtros convolucionales y cajas por defecto. Fuente: bibliografía del tema.
 
 88. En detectores de una etapa como RetinaNet, ¿qué problema específico resuelve la Focal Loss frente a la entropía cruzada estándar?
 
@@ -54,7 +54,7 @@
     - ( ) c) Elimina la necesidad de pirámides de características (FPN) al forzar que todos los objetos tengan el mismo tamaño.
     - ( ) d) Convierte automáticamente cualquier problema de regresión en descenso por gradiente de segundo orden.
 
-    > Correcta: b. Un detector denso de una etapa evalúa miles de ubicaciones de fondo fáciles que dominan el gradiente con cross-entropy normal; el factor modulador $(1 - p_t)^\gamma$ de la Focal Loss concentra el entrenamiento en los ejemplos difíciles o mal clasificados. Fuente: Tema-7 / Resumen-tema-5 (Wuolah).
+    > Correcta: b. Un detector denso de una etapa evalúa miles de ubicaciones de fondo fáciles que dominan el gradiente con cross-entropy normal; el factor modulador $(1 - p_t)^\gamma$ de la Focal Loss concentra el entrenamiento en los ejemplos difíciles o mal clasificados. Fuente: bibliografía del tema.
 
 89. ¿Cómo extiende la arquitectura Mask R-CNN a Faster R-CNN para abordar la segmentación de instancias?
 
@@ -63,7 +63,7 @@
     - ( ) c) Sustituye toda la red por una única capa k-NN sobre los histogramas TF-IDF de los píxeles.
     - ( ) d) Aplica umbralización de Otsu independiente sobre cada canal RGB de la imagen original.
 
-    > Correcta: b. Mask R-CNN conserva la estructura de dos etapas de Faster R-CNN pero añade RoIAlign (evitando errores de redondeo espacial críticos para máscaras) y una cabecera FCN que segmenta cada instancia detectada dentro de su caja. Fuente: Resumen-tema-5 (Wuolah) y bibliografía.
+    > Correcta: b. Mask R-CNN conserva la estructura de dos etapas de Faster R-CNN pero añade RoIAlign (evitando errores de redondeo espacial críticos para máscaras) y una cabecera FCN que segmenta cada instancia detectada dentro de su caja. Fuente: bibliografía del tema.
 
 90. ¿Qué diferencia principal introduce un Vision Transformer (ViT) respecto a una CNN estándar en el procesado visual inicial?
 

@@ -181,7 +181,7 @@ export default {
                   kind: "HTML",
                 },
                 {
-                  name: "Actividades de clase resueltas (1-7)",
+                  name: "Actividades de clase resueltas (1-15)",
                   href: "/Subjects/Fifth/DE-1/casos/build/DE-1_Casos.pdf",
                   kind: "PDF",
                 },
@@ -196,7 +196,7 @@ export default {
               label: "Caso 1 · Honda",
               resources: [
                 {
-                  name: "Enunciado",
+                  name: "Exposición (diapositivas)",
                   href: "/Subjects/Fifth/DE-1/practicas/build/01-honda.pdf",
                   kind: "PDF",
                 },
@@ -216,7 +216,7 @@ export default {
               label: "Caso 2 · Unilever",
               resources: [
                 {
-                  name: "Enunciado",
+                  name: "Exposición (diapositivas)",
                   href: "/Subjects/Fifth/DE-1/practicas/build/02-unilever.pdf",
                   kind: "PDF",
                 },
@@ -253,6 +253,56 @@ export default {
                 {
                   name: "Respuestas a las cuestiones",
                   href: "/Subjects/Fifth/DE-1/practicas/build/03-lego-respuestas.pdf",
+                  kind: "PDF",
+                },
+              ],
+            },
+            {
+              label: "Caso 4 · El Celler de Can Roca",
+              resources: [
+                {
+                  name: "Exposición (diapositivas)",
+                  href: "/Subjects/Fifth/DE-1/practicas/build/04-celler-can-roca.pdf",
+                  kind: "PDF",
+                },
+                {
+                  name: "Ideas clave",
+                  href: "/viewer/?file=Subjects/Fifth/DE-1/practicas/src/04-celler-can-roca/ideas-clave.md",
+                  kind: "MD",
+                },
+                {
+                  name: "Respuestas a las cuestiones",
+                  href: "/Subjects/Fifth/DE-1/practicas/build/04-celler-can-roca-respuestas.pdf",
+                  kind: "PDF",
+                },
+              ],
+            },
+            {
+              label: "Caso 5 · Aldi",
+              resources: [
+                {
+                  name: "Ideas clave",
+                  href: "/viewer/?file=Subjects/Fifth/DE-1/practicas/src/05-aldi/ideas-clave.md",
+                  kind: "MD",
+                },
+                {
+                  name: "Respuestas a las cuestiones",
+                  href: "/Subjects/Fifth/DE-1/practicas/build/05-aldi-respuestas.pdf",
+                  kind: "PDF",
+                },
+              ],
+            },
+            {
+              label: "Caso 6 · Uber",
+              resources: [
+                {
+                  name: "Ideas clave",
+                  href: "/viewer/?file=Subjects/Fifth/DE-1/practicas/src/06-uber/ideas-clave.md",
+                  kind: "MD",
+                },
+                {
+                  name: "Respuestas a las cuestiones",
+                  href: "/Subjects/Fifth/DE-1/practicas/build/06-uber-respuestas.pdf",
                   kind: "PDF",
                 },
               ],

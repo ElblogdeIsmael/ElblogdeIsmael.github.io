@@ -550,7 +550,7 @@ export default {
               resources: [
                 {
                   name: "Test Exámenes Anteriores",
-                  href: "/Subjects/Fourth/OE/test/test-wuolah.html",
+                  href: "/Subjects/Fourth/OE/test/test-examenes-anteriores.html",
                   kind: "HTML",
                 },
                 {
