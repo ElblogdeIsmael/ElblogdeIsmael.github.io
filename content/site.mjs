@@ -6,7 +6,7 @@
  */
 
 export const site = {
-  name: "Recursos GIIADE",
+  name: "El blog de Ismael",
   shortName: "GIIADE",
   url: "https://elblogdeismael.github.io",
   lang: "es",
@@ -14,11 +14,10 @@ export const site = {
   /** Browser chrome colour. Matches the light theme background, the default. */
   themeColor: "#eef2ef",
 
-  title: "Recursos Ingeniería Informática - ADE del Blog de Ismael",
+  title: "El blog de Ismael | Apuntes de Informática y ADE y herramientas",
   description:
-    "Recursos, apuntes, prácticas y materiales del Doble Grado en Ingeniería " +
-    "Informática y ADE de la Universidad de Granada. Plataforma creada por " +
-    "Ismael Sallami para compartir materiales útiles y facilitar el aprendizaje.",
+    "Apuntes, prácticas y exámenes del Doble Grado en Informática y ADE (UGR), " +
+    "y herramientas gratuitas que funcionan en el navegador. Por Ismael Sallami.",
   keywords:
     "Ismael, Sallami, Moreno, elblogdeismael, ingeniería informática, " +
     "administración y dirección de empresas, ugr, giiade, ade, apuntes, " +

@@ -11,10 +11,10 @@
 
 export const home = {
   hero: {
-    kicker: "Universidad de Granada · GIIADE",
-    title: "Web de",
-    titleOutline: "recursos",
-    name: "Web de recursos",
+    kicker: "Universidad de Granada · Informática y ADE",
+    title: "El blog de",
+    titleOutline: "Ismael",
+    name: "El blog de Ismael",
     lead:
       "Apuntes, prácticas, herramientas y más. " +
       "La mantiene <strong>Ismael Sallami Moreno</strong>.",
@@ -63,7 +63,7 @@ export const home = {
     body:
       "¿Una duda, una errata que reportar o una propuesta de colaboración? " +
       "Rellena el formulario y te responderé lo antes posible.",
-    subject: "Nuevo mensaje · Recursos GIIADE",
+    subject: "Nuevo mensaje · El blog de Ismael",
   },
 };
 
