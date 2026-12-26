@@ -1,6 +1,5 @@
 # Fuentes y dimensiones de la ventaja competitiva
 
-Fuente: diapositivas DE1-T5. Abreviatura de las diapositivas: VC (ventaja competitiva).
 
 ## Introducción y objetivos
 
@@ -21,7 +20,7 @@ El cambio externo crea oportunidades de beneficio. Aprovecharlas depende de la h
 - Aptitud para anticiparse a los cambios del entorno.
 - Velocidad de respuesta para explotar la oportunidad.
 
-Cuanto mayor es la turbulencia del entorno, más importante es la capacidad de reacción como fuente de ventaja. También supone anticiparse a los cambios en los fundamentos de la propia ventaja (ejemplos de las diapositivas: IBM, Zara).
+Cuanto mayor es la turbulencia del entorno, más importante es la capacidad de reacción como fuente de ventaja. También supone anticiparse a los cambios en los fundamentos de la propia ventaja (ejemplos: IBM, Zara).
 
 ### Ventaja debida a la innovación
 
@@ -61,7 +60,7 @@ Quien ocupa primero una posición estratégica o un nicho consigue acceso a recu
 
 ## Ventajas competitivas en los diferentes tipos de mercados
 
-Para establecer y mantener la ventaja hay que comprender el proceso competitivo del mercado y los recursos y capacidades necesarios para competir. Las diapositivas distinguen mercados comerciales (comercio) y mercados de producción.
+Para establecer y mantener la ventaja hay que comprender el proceso competitivo del mercado y los recursos y capacidades necesarios para competir. Se distinguen mercados comerciales (comercio) y mercados de producción.
 
 ### Mercados eficientes: ausencia de ventaja
 
@@ -82,7 +81,45 @@ Combinando el tipo de ventaja con el ámbito de la empresa (mercado amplio o seg
 - Diferenciación.
 - Orientada a un solo segmento (enfoque).
 
-Según Porter, costes y diferenciación son mutuamente excluyentes: las empresas que persiguen ambas se quedan "atrapadas en el medio". Las diapositivas critican esa idea por extrema: las empresas suelen atender tanto a la eficiencia en costes como a la diferenciación. El reto estratégico es lograr alta diferenciación a costes bajos. La gestión de la calidad total (Honda, Toyota, Sony) ha refutado el mito de que calidad y costes se oponen, y diferenciación y costes pueden complementarse.
+Según Porter, costes y diferenciación son mutuamente excluyentes: las empresas que persiguen ambas se quedan "atrapadas en el medio". La idea se ha criticado por extrema: las empresas suelen atender tanto a la eficiencia en costes como a la diferenciación. El reto estratégico es lograr alta diferenciación a costes bajos. La gestión de la calidad total (Honda, Toyota, Sony) ha refutado el mito de que calidad y costes se oponen, y diferenciación y costes pueden complementarse.
+
+### Coste, precio y valor percibido
+
+El valor que crea una empresa se reparte entre ella y el cliente:
+
+- **Margen de la empresa** = precio - coste.
+- **Excedente del consumidor** = valor percibido - precio.
+- **Valor creado** = valor percibido - coste, es decir, la suma de los dos anteriores.
+
+**Ejemplo.** Un producto cuesta 40 euros, se vende a 60 y el cliente lo valora en 75. El margen es 20, el excedente 15 y el valor creado 35. La empresa tiene ventaja si crea más valor que sus rivales, ya sea porque baja el coste o porque sube el valor percibido.
+
+### Estrategia de enfoque
+
+Consiste en concentrarse en un **segmento o nicho** y atenderlo mejor que quienes se dirigen a todo el mercado. Tiene dos variantes: **enfoque en costes** y **enfoque en diferenciación**.
+
+- **Cuándo conviene:** el segmento tiene necesidades propias, es rentable y los grandes no lo atienden bien. Es habitual en pymes.
+- **Riesgos:** que el segmento cambie o desaparezca, que sus necesidades se igualen a las del mercado general o que crezca tanto que atraiga a empresas grandes.
+
+### Estrategia híbrida
+
+Combina un valor percibido alto con un precio inferior al de los rivales diferenciados. No es lo mismo que quedarse atrapado en el medio: la híbrida **supera** a los rivales en la relación entre valor y precio, mientras que la empresa atrapada no destaca en nada. Exige mucha disciplina en costes y coherencia entre actividades. IKEA es un ejemplo habitual.
+
+### El reloj estratégico de Bowman
+
+El modelo \parencite{bowman1997} sitúa ocho rutas según el **precio** y el **valor percibido** por el cliente. A diferencia de Porter, parte de lo que ve el cliente y no del coste interno.
+
+| Ruta | Precio | Valor percibido | Estrategia |
+|:--|:---|:---|:------|
+| 1 | Bajo | Bajo | Sin lujos: segmentos muy sensibles al precio |
+| 2 | Bajo | Medio | Precio bajo, con calidad similar a la de los rivales |
+| 3 | Bajo o medio | Alto | Híbrida |
+| 4 | Medio | Alto | Diferenciación amplia, sin sobreprecio o con uno pequeño |
+| 5 | Alto | Alto | Diferenciación enfocada, propia del lujo |
+| 6 | Alto | Medio | Abocada al fracaso: se cobra más sin dar más |
+| 7 | Alto | Bajo | Abocada al fracaso, salvo en un monopolio |
+| 8 | Medio | Bajo | Abocada al fracaso: se pierde cuota |
+
+Las rutas 1 y 2 se basan en el precio, la 3 es la híbrida, la 4 y la 5 son de diferenciación y de la 6 a la 8 no son sostenibles en un mercado competitivo.
 
 ## Errores típicos de examen
 
@@ -91,3 +128,5 @@ Según Porter, costes y diferenciación son mutuamente excluyentes: las empresas
 - Atribuir al diagnóstico la disuasión o la anticipación: esas son formas de actuar sobre el incentivo.
 - Decir que en un mercado eficiente hay ventajas sostenidas; por definición no las hay.
 - Presentar la tesis de Porter de exclusión entre costes y diferenciación sin la matización de la calidad total.
+- Confundir la estrategia híbrida con quedarse atrapado en el medio.
+- Confundir precio con coste en el reloj de Bowman: sus ejes son el precio y el valor percibido.

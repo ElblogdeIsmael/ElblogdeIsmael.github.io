@@ -1,6 +1,5 @@
 # Análisis del entorno sectorial
 
-Fuente: diapositivas DE1-T2. En el material de clase de la asignatura este bloque aparece como análisis del entorno competitivo; aquí se mantiene la numeración de las diapositivas.
 
 ## Introducción y objetivos
 
@@ -23,6 +22,18 @@ El entorno de la empresa son todas las influencias externas que afectan a sus de
 Explorar continuamente todas las influencias tiene un coste alto y genera exceso de información. En la práctica hay que centrarse en los factores relevantes para la planificación estratégica y distinguir lo vital de lo simplemente importante.
 
 El núcleo del entorno es la red de relaciones comerciales: transacciones con suministradores y clientes e interacción con competidores. Es el entorno sectorial. Los factores del macroentorno (tendencias políticas y sociales, marcha de la economía, estructura demográfica) son oportunidades y amenazas y pueden afectar a la demanda, los costes y la posición competitiva del sector.
+
+### Relaciones entre industrias
+
+Un sector no está aislado. Puede relacionarse con otros de cinco formas:
+
+| Relación | En qué consiste | Ejemplo |
+|:-------------------|:-------------------------------|:-------------------------|
+| Proveedor-cliente | Una vende a la otra | Acero y automóvil |
+| Competidoras | Cubren la misma necesidad | Tren y avión |
+| Complementarias | Sus productos se usan juntos | Consolas y videojuegos |
+| De transformación | Una elabora lo que produce la otra | Aceituna y aceite |
+| Tecnológicas | Comparten una base técnica | Cámaras y teléfonos |
 
 ### Distrito industrial o clúster
 
@@ -75,6 +86,10 @@ La amenaza depende de dos factores:
 - La propensión de los compradores hacia los sustitutivos: no basta con que existan, el consumidor debe estar dispuesto a cambiar.
 - La relación precio/prestaciones del sustitutivo: cuanto más complejas son las necesidades que satisface el producto y más difícil es distinguir las prestaciones, menor es la predisposición a sustituir.
 
+Los sustitutivos ponen un techo al precio del sector. Los favorecen la innovación, los bajos costes de cambio, los cambios de gustos y las políticas públicas. Son más peligrosos si vienen de un sector muy rentable, porque tienen margen para bajar precios.
+
+La empresa puede responder vigilando otros sectores, diferenciándose, bajando costes, elevando los costes de cambio o aliándose con productores de bienes complementarios.
+
 #### Amenaza de entrada de nuevos competidores
 
 Un sector donde el rendimiento del capital supera su coste actúa como un imán. Si no hay obstáculos a la entrada, la tasa de beneficios cae hasta el nivel competitivo. Un sector sin barreras de entrada ni de salida es contestable (ejemplo: un bar) y sus precios y beneficios se mantienen en un nivel totalmente competitivo, con márgenes muy pequeños.
@@ -91,6 +106,8 @@ Las siete fuentes de barreras de entrada son:
 6. Barreras administrativas y legales. Algunos economistas sostienen que las únicas barreras importantes son las creadas por los gobiernos: taxis, bancos, telecomunicaciones, patentes, licencias, copyrights.
 7. Represalias. La eficacia de las barreras anteriores depende de lo que los entrantes esperen que hagan las empresas establecidas: bajar precios drásticamente, aumentar la publicidad y la promoción, litigios. La probabilidad de represalia depende de la forma de entrada; si es a pequeña escala y no amenaza directamente, no habrá reacción. Las represalias efectivas requieren una amenaza creíble, y la de bajar precios solo lo es si se apoya en exceso de capacidad.
 
+Los **costes de cambio** refuerzan estas barreras. Son lo que le cuesta al cliente pasar de un proveedor a otro: formación, equipos nuevos, tiempo. Si son altos, el entrante tiene que compensarlos para atraerlo.
+
 #### Rivalidad entre competidores establecidos
 
 En la mayoría de sectores es el principal determinante de la competencia y del beneficio: competencia en precios, publicidad, innovación. Cuanta más competencia, menos rentabilidad. Cinco factores determinan su intensidad:
@@ -101,6 +118,10 @@ En la mayoría de sectores es el principal determinante de la competencia y del 
 4. Exceso de capacidad y barreras de salida. La rentabilidad de muchos sectores es cíclica por los desequilibrios entre demanda y capacidad. Con exceso de capacidad hay incentivo para bajar precios, ampliar cuota y repartir costes fijos. Cuánto dure ese exceso depende de las barreras de salida: costes y otros impedimentos para abandonar el sector (costes de despido, inversiones en activos específicos como plantas y equipos que otros no pueden comprar). Exceso de capacidad y barreras de salida reducen la rentabilidad.
 5. Condiciones de costes: economías de escala y relación entre costes fijos y variables. La agresividad por la cuota depende del coste. El ratio costes fijos/costes variables a corto plazo determina hasta dónde bajarán los precios las empresas para reducir la capacidad sobrante. Ejemplos de clase: las aerolíneas (con un coste fijo igual lleven más o menos pasajeros, aceptan un billete a 3 euros o a 10) y los hoteles. Solo ocurre cuando el servicio tiene un coste fijo muy grande y uno variable muy pequeño; en un restaurante no, porque la comida es un coste variable alto. En un supermercado, el coste de los productos perecederos ya comprados es irrecuperable al final del día: se comporta como un coste fijo, y por eso interesa rebajarlos antes que tirarlos.
 
+La rivalidad aumenta también cuando el sector crece despacio, porque solo se crece quitando clientes a otro; cuando la capacidad se amplía a saltos, y cuando hay un gran interés estratégico en estar en ese mercado.
+
+Las **barreras de salida** tienen cinco fuentes: activos especializados que nadie quiere comprar, costes fijos de salida (indemnizaciones, contratos), interrelaciones con otros negocios de la empresa, barreras emocionales de los directivos y restricciones sociales o públicas.
+
 La verificación empírica del efecto de las variables estructurales sobre la rentabilidad no está clara. La relación entre concentración de la oferta y rentabilidad es discutible, y el equilibrio entre capacidad y demanda tiene un fuerte efecto sobre la rentabilidad.
 
 #### Poder de negociación de compradores y proveedores
@@ -110,6 +131,16 @@ Cuanto más poder de negociación tengan proveedores o clientes, menos rentabili
 - Peso del componente en el coste total: si los vuelos son el 70 % del presupuesto del viajero, buscará el más barato.
 - Producto estandarizado: da igual dónde se compre, se elige el más barato.
 - Calidad del producto: quien busca algo específico está dispuesto a pagar más.
+
+La sensibilidad al precio indica cuánto quiere negociar el comprador. Lo siguiente determina quién tiene fuerza para hacerlo:
+
+| Los clientes tienen poder si | Los proveedores tienen poder si |
+|:-----------------------------------|:-----------------------------------|
+| Son pocos o compran mucho volumen | Son pocos y están más concentrados que el sector |
+| El producto es estándar | Su producto es diferenciado o cuesta cambiarlo |
+| Pueden integrarse hacia atrás | Pueden integrarse hacia delante |
+| El producto pesa mucho en sus costes | El sector no es un cliente importante para ellos |
+| Tienen buena información | Su producto no tiene sustitutivos |
 
 ## Aplicación del análisis sectorial
 
@@ -122,6 +153,33 @@ El paradigma estructura, conducta, resultado recibe una crítica: el modelo de P
 La competencia schumpeteriana reconoce la interacción dinámica entre competencia y estructura, y da a la innovación el papel principal: la "tormenta de destrucción creativa". El sector está estructurado de una manera, llega una innovación y lo cambia todo.
 
 La cuestión es si la estructura actual sirve para prever la competencia y la rentabilidad futuras. La clave es la velocidad del cambio estructural. En sectores de cambio rápido (hipercompetitivos), con entrada de nuevas empresas e innovación que modifican radicalmente la estructura, es difícil prever y no sirve de mucho tomar la estructura como base (ejemplo: el sector informático). Los estudios empíricos indican que el cambio estructural es relativamente lento, "más una brisa que una tormenta".
+
+### Ciclo de vida de la industria
+
+Las fuerzas competitivas cambian según la fase en que se encuentra la industria. Las fases se distinguen por el crecimiento de la demanda.
+
+| Fase | Demanda | Competencia | Clave para la empresa |
+|:---|:-----|:-----|:-----|
+| Emergente | Baja, con pocos clientes | Escasa, con mucha incertidumbre y costes altos | Dar a conocer el producto y fijar el estándar |
+| Crecimiento | Aumenta con rapidez | Moderada: hay sitio para todos | Ganar cuota, experiencia y escala |
+| Madurez | Crece poco o nada | Intensa, centrada en costes y servicio | Tener una ventaja sólida o redefinir la actividad |
+| Declive | Cae de forma continuada | Agresiva en precios si hay exceso de capacidad y barreras de salida | Decidir si se mantiene, se busca un nicho o se sale |
+
+El modelo es orientativo: no todas las industrias recorren las cuatro fases, su duración varía y una innovación puede devolver a la fase de crecimiento a una industria madura.
+
+### Limitaciones del modelo de las cinco fuerzas
+
+- **Es estático:** describe un momento, no la evolución del sector. Pierde utilidad en sectores hipercompetitivos.
+- **Da demasiado peso a la estructura** y explica mal por qué dos empresas del mismo sector ganan cantidades distintas. Eso lo cubre el análisis de recursos y capacidades.
+- **Olvida a otros agentes** que influyen sin competir, como las administraciones o los grupos ecologistas.
+- **No incluye los productos complementarios**, que aumentan el valor del producto cuando se usan juntos, como el coche eléctrico y los puntos de carga.
+
+### Combinación de barreras de entrada y de salida
+
+| | Barreras de salida bajas | Barreras de salida altas |
+|:---|:-----|:-----|
+| **Barreras de entrada altas** | Rentabilidad alta y estable: el caso **más favorable** | Rentabilidad alta, pero con riesgo |
+| **Barreras de entrada bajas** | Rentabilidad baja y estable | Rentabilidad baja y con riesgo: el caso **peor**, porque es fácil entrar y difícil salir |
 
 ## Oportunidades para la ventaja competitiva: factores clave de éxito
 

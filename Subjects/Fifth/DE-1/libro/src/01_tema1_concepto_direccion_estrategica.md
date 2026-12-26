@@ -2,7 +2,6 @@
 
 # Concepto y naturaleza de la dirección estratégica
 
-Fuente: diapositivas DE1-T1. Este tema define qué es una estrategia, de dónde viene el concepto, cómo se forma en la práctica y qué marco se usa en el resto de la asignatura.
 
 ## Introducción y objetivos
 
@@ -17,7 +16,7 @@ El objetivo principal de la dirección estratégica es facilitar el éxito de la
 
 ## El papel de la estrategia en el éxito
 
-Las diapositivas señalan tres claves del éxito empresarial:
+Hay tres claves del éxito empresarial:
 
 1. Una estrategia sólidamente formulada y eficazmente implantada.
 2. Una visión clara del "juego": conocer bien el mercado en el que se compite.
@@ -53,7 +52,7 @@ Trasladar la estrategia militar a los negocios genera controversia. En la empres
 
 ### Definiciones de estrategia
 
-El concepto surge a finales de los años 50 y principios de los 60. Las diapositivas recogen tres definiciones:
+El concepto surge a finales de los años 50 y principios de los 60. Conviene conocer tres definiciones:
 
 | Autor | Definición |
 |---|---|
@@ -61,7 +60,7 @@ El concepto surge a finales de los años 50 y principios de los 60. Las diaposit
 | Porter (1982) | La esencia de la formulación de una estrategia consiste en relacionar a la empresa con su medio ambiente; supone emprender acciones ofensivas o defensivas para crear una posición defendible frente a las fuerzas competitivas del sector y obtener un rendimiento superior sobre la inversión. |
 | Johnson y Scholes (2001) | Orientación y alcance de la organización a largo plazo, que ajusta los recursos a su entorno cambiante, en particular a sus mercados y clientes, para satisfacer las expectativas de los stakeholders. |
 
-Las diapositivas indican que la definición con la que se queda la asignatura es la de Porter.
+La definición de referencia en la asignatura es la de Porter.
 
 ### De la planificación corporativa a la dirección estratégica
 
@@ -92,6 +91,8 @@ Lo que distingue la competencia entre personas de la del resto de especies es la
 - Imaginación para prever acciones alternativas y lógica para analizar sus consecuencias.
 - Recursos por encima de las necesidades actuales, para poder invertir en el futuro.
 
+Competir bien exige dos pasos distintos. **Crear valor** es generar una diferencia entre lo que el cliente está dispuesto a pagar y lo que cuesta el producto. **Capturar valor** es quedarse con una parte de esa diferencia. Una empresa puede crear mucho valor y capturar poco si la competencia la obliga a bajar el precio.
+
 La prioridad de la formulación estratégica es aislarse de las incertidumbres que surgen de las interacciones competitivas mediante una ventaja sostenible sobre los rivales: identificar, establecer y sostener una ventaja competitiva.
 
 ## El proceso estratégico
@@ -111,6 +112,8 @@ Estrategia emergente:
 - Insiste en los aspectos no deliberados, en el proceso mismo y en los problemas para implantar la estrategia.
 - Puede desviarse mucho de la deliberada, por tres razones: ningún director tiene toda la información para definir explícitamente la estrategia que pretende; ningún director general controla por completo la organización; y la formulación nunca es terreno exclusivo de la alta dirección, que no tiene el monopolio de las buenas ideas.
 
+El modelo racional tiene además **límites**. Los directivos no disponen de toda la información ni pueden procesarla entera; la cultura de la empresa condiciona qué opciones se consideran; el poder y la política interna influyen en la elección, y los objetivos cambian a medida que se aprende.
+
 ### La estrategia como arte
 
 Mintzberg es uno de los principales defensores de la Escuela del Proceso. Para él, el enfoque racionalista era un error y una mala manera de hacer estrategia. Separar formulación e implantación dificulta el aprendizaje, así que deben ir unidas.
@@ -127,7 +130,7 @@ La estrategia como proceso sirve para tres tareas directivas:
 
 ## El papel del análisis en la formación estratégica
 
-El enfoque de la estrategia que defienden las diapositivas es dinámico, flexible e innovador. Reconoce el papel de los valores y objetivos en la organización, la importancia del proceso estratégico para la comunicación y la coordinación, y el valor de la intuición, el conocimiento tácito y el aprendizaje mediante la acción (*learning by doing*), complementados por un análisis más científico.
+El enfoque de la estrategia que se adopta aquí es dinámico, flexible e innovador. Reconoce el papel de los valores y objetivos en la organización, la importancia del proceso estratégico para la comunicación y la coordinación, y el valor de la intuición, el conocimiento tácito y el aprendizaje mediante la acción (*learning by doing*), complementados por un análisis más científico.
 
 El análisis tiene límites: no existe un cuerpo teórico aceptado, consistente y contrastado empíricamente. Su propósito no es dar respuestas, sino ayudar a comprender los problemas.
 
@@ -145,7 +148,7 @@ Estos componentes se examinan concibiendo la estrategia como el eslabón entre l
 1. Coherencia con los objetivos y valores. Las empresas tienen objetivos que van más allá de la rentabilidad, y la estrategia debe comunicarlos para establecer su propósito estratégico (ejemplo de Apple: "una persona, un ordenador").
 2. Coherencia con el entorno sectorial. Los sectores se diferencian por la naturaleza de las necesidades de los clientes, las características del producto y la estructura competitiva, que determinan las fuentes de ventaja competitiva. La estrategia debe explotarlas y adaptarse al sector. Ejemplo: en alimentación (Mercadona, Dia, Carrefour) el volumen permite negociar con los proveedores.
 3. Coherencia con los recursos y capacidades. Las decisiones estratégicas comprometen recursos a largo plazo y la demanda de recursos debe ser coherente con su disponibilidad. Muchos fracasos vienen de este desajuste (ejemplo: los recursos financieros deben cubrir la inversión).
-4. Coherencia con la organización y los sistemas. Diferentes sistemas de dirección requieren estructuras diferentes. Ejemplo de las diapositivas: Telefónica en 2011, con estructura multidivisional (Telefónica España, Latinoamérica y Europa), acorde con su modelo de negocio integrado y más centrado en el cliente que en el producto.
+4. Coherencia con la organización y los sistemas. Diferentes sistemas de dirección requieren estructuras diferentes. Ejemplo: Telefónica en 2011, con estructura multidivisional (Telefónica España, Latinoamérica y Europa), acorde con su modelo de negocio integrado y más centrado en el cliente que en el producto.
 5. Coherencia interna. Conciliar objetivos y decisiones entre departamentos, unidades y miembros. La estrategia sirve internamente para conciliar objetivos y planes.
 
 ### Estrategia corporativa, empresarial y funcional
@@ -158,7 +161,36 @@ Una corporación es un conjunto de marcas o empresas.
 | Empresarial o de negocio | Cómo compite la empresa en las actividades elegidas; el enfoque sobre el crecimiento y la competencia en sus mercados. | Divisiones o líneas de negocio. |
 | Funcional | Las estrategias de las áreas funcionales (marketing, recursos humanos, operaciones, finanzas, I+D). | Directores de las áreas funcionales. |
 
+El **campo de actividad** es el conjunto de productos que ofrece la empresa y de mercados en los que los vende. Delimitarlo corresponde a la estrategia corporativa.
+
 En una empresa de un solo negocio no hay diferencia entre estrategia corporativa y de negocio. En la pequeña empresa es poco probable que las estrategias de negocio y funcionales estén separadas en la organización.
+
+Una **unidad estratégica de negocio (UEN)** es un conjunto homogéneo de actividades para el que se puede formular una estrategia común, distinta de la de las demás unidades de la empresa.
+
+## Eficacia operativa y posicionamiento
+
+Porter \parencite{porter1996} separa dos ideas que se confunden a menudo:
+
+- **Eficacia operativa:** hacer las mismas actividades que los rivales, pero mejor (más rápido, con menos recursos o menos errores). Es **necesaria, pero no suficiente**, porque las buenas prácticas se copian.
+- **Estrategia:** hacer actividades distintas, o las mismas de otra manera, para ocupar una posición propia.
+
+Tampoco son lo mismo **eficacia**, que es alcanzar el objetivo, y **eficiencia**, que es hacerlo con los menos recursos posibles. Una empresa puede ser eficiente en algo que no le conviene hacer.
+
+Una posición estratégica se apoya en tres principios:
+
+1. **Crear una posición única y valiosa.** Puede consistir en cubrir pocas necesidades de muchos clientes, muchas necesidades de pocos clientes o muchas necesidades de muchos clientes en un mercado reducido.
+2. **Renunciar** (*trade-offs*). Hay actividades incompatibles, y elegir implica decidir qué **no** se hace. Una marca que vende solo en farmacias renuncia al volumen del supermercado para cuidar su imagen.
+3. **Lograr el ajuste entre actividades** (*fit*). Cuando las actividades se refuerzan entre sí, copiar una sola no sirve: hay que copiar el sistema completo.
+
+## Fases del proceso de dirección estratégica
+
+| Fase | Qué se hace |
+|:---|:-------|
+| Análisis estratégico | Definir misión y objetivos, estudiar el entorno (oportunidades y amenazas) y el interior de la empresa (fortalezas y debilidades). Se resume en un DAFO |
+| Formulación | Diseñar alternativas, evaluarlas y elegir una |
+| Implantación | Ponerla en marcha, con la estructura, los recursos y los sistemas de control necesarios |
+
+En la práctica las fases se solapan y se corrigen unas a otras, como muestra la diferencia entre estrategia deliberada y emergente.
 
 ## Errores típicos de examen
 

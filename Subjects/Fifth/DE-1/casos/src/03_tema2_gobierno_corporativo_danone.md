@@ -41,7 +41,7 @@ En Danone se desencadenó un **problema de agencia de Tipo I** (accionistas fren
 
 La acumulación de responsabilidades de **Presidente del Consejo de Administración y Consejero Delegado (CEO)** en Emmanuel Faber agravó este problema:
 1. **Quiebra del control interno:** la función básica del consejo de administración reside en supervisar, evaluar, exigir responsabilidades y remunerar al equipo ejecutivo. Si la misma persona que ejecuta el plan de negocio preside el consejo que debe controlarla, la neutralidad del órgano fiscalizador desaparece y se neutralizan los contrapesos organizativos (*checks and balances*).
-2. **Recomendaciones de buen gobierno societario:** el Código de Buen Gobierno de la CNMV (2020) en su Recomendación 34 prescribe expresamente la conveniencia de separar la presidencia del consejo de la dirección ejecutiva para evitar concentraciones de poder que distorsionen la toma de decisiones estratégicas.
+2. **Tratamiento en los códigos de buen gobierno:** en España, el Código de Buen Gobierno de la CNMV (2020) no se pronuncia sobre si conviene separar ambos cargos. Reconoce ventajas (liderazgo claro, menores costes de información) y un inconveniente principal, la concentración de poder en una sola persona. Si el presidente es ejecutivo, la Ley de Sociedades de Capital (art. 529 septies) obliga a nombrar un consejero coordinador entre los independientes, y la Recomendación 34 propone ampliar sus funciones.
 
 ### 4. Actuación del consejo y papel de los consejeros independientes
 

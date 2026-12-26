@@ -1,6 +1,5 @@
 # Ventaja en costes
 
-Fuente: diapositivas DE1-T6. Abreviaturas de las diapositivas: CF (costes fijos), TME (tamaño mínimo eficiente).
 
 ## Introducción y objetivos
 
@@ -34,7 +33,7 @@ Son una actividad con rendimientos crecientes: la producción total aumenta más
 Tres fuentes principales:
 
 1. Relaciones input/output: en algunas actividades, aumentar la producción no exige aumentos proporcionales de los factores (refinerías de petróleo, barcos de gran tonelaje, plantas de ensamblaje de camiones).
-2. Indivisibilidad: ciertos factores no existen en tamaños pequeños, solo al por mayor, y permiten amortizar su coste sobre mayores volúmenes (campañas de publicidad, proyectos de I+D). Cifras de las diapositivas: desarrollo de Windows Vista, 7.000 millones de dólares; Airbus A380, 19.000 millones; PlayStation 3, 7.000 millones.
+2. Indivisibilidad: ciertos factores no existen en tamaños pequeños, solo al por mayor, y permiten amortizar su coste sobre mayores volúmenes (campañas de publicidad, proyectos de I+D). Cifras orientativas: desarrollo de Windows Vista, 7.000 millones de dólares; Airbus A380, 19.000 millones; PlayStation 3, 7.000 millones.
 3. Especialización: las empresas grandes dividen mejor el trabajo y aumentan la productividad (producción en masa, banca de inversión, consultoras).
 
 Las economías de escala son la causa fundamental del grado de concentración de un sector: si el TME es elevado, pocos oferentes pueden permanecer. Ejemplo del sector de televisores: en los años 60 el TME era de 50.000 aparatos y a comienzos de los 80 rondaba los 500.000. En otros sectores la concentración viene de economías de escala de marketing, porque la campaña publicitaria es indivisible (tabaco, cerveza, detergentes). También puede venir del aumento de costes indivisibles de desarrollar modelos: el Concorde fracasó con 20 aviones fabricados, el Boeing 747 tuvo éxito con 1.400.
@@ -66,7 +65,7 @@ La productividad de las nuevas tecnologías depende de rediseñar los productos:
 
 En la mayoría de sectores, las diferencias de coste de factores similares pueden dar una ventaja global de costes. Fuentes más comunes:
 
-1. Diferencias de localización en el precio de los factores. Sobre todo las salariales entre países: en sectores intensivos en mano de obra (textil, calzado, juguetes) producir en países en desarrollo da ventaja. Ejemplo de las diapositivas: un ingeniero de software cobra 86.000 dólares en Estados Unidos y 29.000 en India. También cuentan el transporte de materias primas (productores de papel canadienses, cerca de los bosques) y las diferencias de coste de energía.
+1. Diferencias de localización en el precio de los factores. Sobre todo las salariales entre países: en sectores intensivos en mano de obra (textil, calzado, juguetes) producir en países en desarrollo da ventaja. Ejemplo: un ingeniero de software cobra 86.000 dólares en Estados Unidos y 29.000 en India. También cuentan el transporte de materias primas (productores de papel canadienses, cerca de los bosques) y las diferencias de coste de energía.
 2. Propiedad de fuentes de suministro a bajo coste, donde las materias primas pesan (petroleras con reservas baratas).
 3. Mano de obra no sindicada: en algunos sectores con costes laborales importantes los líderes en costes son empresas que evitaron la sindicación.
 4. Poder de negociación: si los componentes comprados son una parte alta del coste, el poder de compra da ventaja (IKEA, Wal-Mart, Amazon).
@@ -100,7 +99,7 @@ Busca mejoras de calidad en todos los niveles y actividades, con orientación cl
 
 ### Reestructuración corporativa
 
-Son los drásticos cambios que hicieron las compañías para ajustarse al entorno (más competencia, inestabilidad, bajo crecimiento), sobre todo en los 80 y 90. Su objetivo principal es reducir costes para mejorar la rentabilidad. Medidas: cierre de plantas, obtención externa de componentes (outsourcing) y mayor eficiencia directiva reduciendo niveles directivos (downsizing). Críticas: problemas de motivación de los trabajadores (las diapositivas citan Scott Paper, Coca-Cola, Ericsson y Chrysler).
+Son los drásticos cambios que hicieron las compañías para ajustarse al entorno (más competencia, inestabilidad, bajo crecimiento), sobre todo en los 80 y 90. Su objetivo principal es reducir costes para mejorar la rentabilidad. Medidas: cierre de plantas, obtención externa de componentes (outsourcing) y mayor eficiencia directiva reduciendo niveles directivos (downsizing). Críticas: problemas de motivación de los trabajadores (casos citados: Scott Paper, Coca-Cola, Ericsson y Chrysler).
 
 ### Reingeniería de procesos
 

@@ -1,6 +1,5 @@
 # Análisis interno del sector: segmentación, grupos estratégicos y valoración de los competidores
 
-Fuente: diapositivas DE1-T3.
 
 ## Introducción y objetivos
 
@@ -51,6 +50,15 @@ La hipótesis es que las diferencias de rentabilidad dentro de un grupo son meno
 - Es improbable que explique por qué unas empresas son más rentables que otras.
 - Da una buena representación de la tipología de empresas del sector.
 - Ayuda a entender la estructura, la dinámica y la evolución del sector.
+
+### Barreras de movilidad
+
+Son los obstáculos que dificultan a una empresa pasar de un grupo estratégico a otro dentro del mismo sector: la marca, la red de distribución, la tecnología o la escala necesarias.
+
+- Si son **altas**, protegen a las empresas del grupo frente a las de otros grupos y permiten que se mantengan diferencias de rentabilidad.
+- Si son **bajas**, las empresas se desplazan hacia los grupos más rentables y las diferencias tienden a desaparecer.
+
+No hay que confundirlas con las barreras de **entrada**, que protegen al sector completo frente a empresas de fuera.
 
 ## Análisis de los competidores
 

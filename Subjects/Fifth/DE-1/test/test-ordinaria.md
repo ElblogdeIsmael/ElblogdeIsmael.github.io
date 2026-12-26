@@ -606,7 +606,7 @@
     - ( ) c) Primarias, divididas en abastecimiento, desarrollo tecnológico, recursos humanos e infraestructura.
     - ( ) d) De apoyo, divididas en logística interna, operaciones, logística externa, marketing y servicios.
 
-    > Correcta: b. Libro, Tema 4: las primarias son logística interna, producción, logística externa, marketing y ventas y postventa; las de apoyo, desarrollo tecnológico, recursos humanos e infraestructura. Fuente: Examen resuelto por temas, Tema 5, pregunta 12.
+    > Correcta: b. Libro, Tema 4: las primarias son logística interna, producción, logística externa, marketing y ventas y postventa; las de apoyo, aprovisionamiento, desarrollo tecnológico, recursos humanos e infraestructura. Fuente: Examen resuelto por temas, Tema 5, pregunta 12.
 
 67. Estoy analizando varios grupos de actividades y debo escoger el único grupo que solo incluye actividades primarias:
 
