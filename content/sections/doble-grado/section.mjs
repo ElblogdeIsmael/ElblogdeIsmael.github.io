@@ -14,6 +14,13 @@ import tercero from "./pages/tercero.mjs";
 import cuarto from "./pages/cuarto.mjs";
 import quinto from "./pages/quinto.mjs";
 
+const pages = [primero, segundo, tercero, cuarto, quinto];
+
+// Counted, not typed: the hand-written figure said 59 while the site held 62.
+const subjects = pages
+  .flatMap((page) => page.groups)
+  .reduce((total, group) => total + group.entries.length, 0);
+
 export default {
   slug: "doble-grado",
   index: "01",
@@ -24,6 +31,6 @@ export default {
     "Cinco cursos de Ingeniería Informática y ADE en la Universidad de Granada. " +
     "Los cuatro primeros cuentan con temario propio siguiendo la guía docente " +
     "de cada asignatura, y quinto se completa a lo largo del curso.",
-  summary: "5 cursos · 59 asignaturas",
-  pages: [primero, segundo, tercero, cuarto, quinto],
+  summary: `${pages.length} cursos · ${subjects} asignaturas`,
+  pages,
 };

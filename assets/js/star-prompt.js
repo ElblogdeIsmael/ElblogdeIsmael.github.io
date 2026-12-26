@@ -4,7 +4,8 @@
  * Prompts visitors to star the GitHub repository, follow the author, share
  * with classmates, or report erratas.
  *
- * Appears subtly after a brief reading delay or when scrolling down.
+ * Appears subtly after a brief reading delay or when scrolling down. On a phone it
+ * covers half the screen, so there it waits for two screens of scrolling instead.
  * Remembers dismissals in localStorage so it never annoys recurring visitors.
  *
  * @author Ismael Sallami Moreno
@@ -154,12 +155,14 @@
     show();
   }
 
+  var narrow = window.matchMedia("(max-width: 640px)").matches;
+
   function onScroll() {
-    if (window.scrollY > 250) {
+    if (window.scrollY > (narrow ? window.innerHeight * 2 : 250)) {
       trigger();
     }
   }
 
   window.addEventListener("scroll", onScroll, { passive: true });
-  var timer = setTimeout(trigger, 4000);
+  var timer = narrow ? null : setTimeout(trigger, 4000);
 })();

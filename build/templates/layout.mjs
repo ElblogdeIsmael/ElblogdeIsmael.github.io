@@ -107,7 +107,7 @@ function starPrompt() {
     <div class="star-prompt-inner">
       <div class="star-prompt-head">
         <div class="star-prompt-title-wrap">
-          <span class="star-prompt-badge" aria-hidden="true">${STAR_ICON} Recursos GIIADE · UGR</span>
+          <span class="star-prompt-badge" aria-hidden="true">${STAR_ICON} ${site.name}</span>
           <h2 id="star-prompt-title" class="star-prompt-title">¿Te sirven los apuntes?</h2>
         </div>
         <button type="button" class="star-prompt-close" id="star-prompt-close" aria-label="Cerrar notificación" title="Cerrar">
