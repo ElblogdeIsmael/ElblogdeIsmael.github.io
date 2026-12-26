@@ -17,7 +17,7 @@ export default {
   titleOutline: "mientas",
   blurb:
     "Pequeñas apps que funcionan al 100% en tu navegador y utilidades nativas de alto rendimiento: sin que tus archivos salgan de tu equipo.",
-  summary: "12 herramientas · CLI y Web nativos · código abierto",
+  summary: "13 herramientas · CLI y Web nativos · código abierto",
   pages: [],
   links: [
     {
@@ -89,6 +89,13 @@ export default {
       href: "https://ismael-sallami.github.io/french-suite/",
       kind: "WEB",
       repo: "https://github.com/Ismael-Sallami/french-suite",
+    },
+    {
+      name: "Pomodoro",
+      blurb: "temporizador de estudio con tiempos modificables, recomendaciones según la tarea y hora de fin",
+      href: "https://ismael-sallami.github.io/pomodoro/",
+      kind: "WEB",
+      repo: "https://github.com/Ismael-Sallami/pomodoro",
     },
     {
       name: "Interview Studio",
