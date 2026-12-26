@@ -109,10 +109,10 @@
 
     - ( ) a) (4, 5).
     - ( ) b) (5, 9).
-    - (x) c) (5, 5).
+    - (x) c) (5, 2).
     - ( ) d) (5, 4).
 
-    > Correcta: c. El primer valor es la posición inicial, contando desde 1, y el segundo, la longitud: `SUMA` ocupa las posiciones 1 a 4. Tema 7.
+    > Correcta: c. El primer valor es la posición inicial, contando desde 1, y el segundo, la longitud: `SUMA` ocupa las posiciones 1 a 4 y `50` empieza en la 5, con 2 caracteres. Tema 7.
 
 13. ¿Qué comprobación debe realizarse en tiempo de ejecución?
 
