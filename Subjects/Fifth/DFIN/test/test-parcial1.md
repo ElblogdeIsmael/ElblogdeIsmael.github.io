@@ -885,11 +885,11 @@
 1. Seleccione cuál de las respuestas siguientes se ajusta a la determinación y cuantificación de la inversión inicial en un proyecto de inversión:
 
     - ( ) a) Coste principal, materias primas, formación del personal y mano de obra.
-    - (x) b) Coste principal, coste secundario, formación del personal y variación inicial del fondo de maniobra.
+    - ( ) b) Coste principal, coste secundario, formación del personal y variación inicial del fondo de maniobra.
     - ( ) c) Coste principal, materias primas, mano de obra y gastos generales.
-    - ( ) d) Ninguna de las respuestas es correcta.
+    - (x) d) Ninguna de las respuestas es correcta.
 
-    > Correcta: b. El desembolso en t=0 recoge el activo, los costes secundarios (instalación, transporte), el FM inicial y los gastos de puesta en marcha o formación (estos, netos de impuestos por ser deducibles). Materias primas, mano de obra y gastos generales son costes operativos de cada año. Repetida en 2 fuentes.
+    > Correcta: d. La diapositiva 20 del tema 4 da tres partidas: coste principal, coste secundario y capital circulante, e indica que los gastos de formación no se incluyen, porque son un gasto del ejercicio. Por eso falla la b). Las opciones a) y c) incluyen costes de explotación de cada año. Repetida en 2 fuentes; una de ellas marca la b).
 
 1. Indique la respuesta correcta:
 
